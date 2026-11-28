@@ -570,8 +570,8 @@ BZ004	0-Retired	F	BZA5003	veneto	over85	primary-school
 BZ005	0-Students	F	BZA5004	trentino-alto-adige	21-25	university-degree-ongoing
 BZ006	0-Students	M	BZA5005	trentino-alto-adige	26-30	university-degree
 BZ007	0-Students	F	BZA5006	trentino-alto-adige	26-30	phd
-BZ008	3-Technicians 	M	BZA5007	trentino-alto-adige	26-30	university-degree
-BZ009	3-Technicians 	M	BZA5008;BZA4001	trentino-alto-adige	36-40	university-degree
+BZ008	3-Technicians	M	BZA5007	trentino-alto-adige	26-30	university-degree
+BZ009	3-Technicians	M	BZA5008;BZA4001	trentino-alto-adige	36-40	university-degree
 BZ010	0-Students	F	BZA5007	trentino-alto-adige	21-25	university-degree
 BZ012	8-Elementary	F	BZA4001	trentino-alto-adige	41-45	middle-school
 BX001	2-Professionals	M	BXA4001	estero	36-40	university-degree
