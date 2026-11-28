@@ -57,9 +57,16 @@ To request access, contact the corpus coordinators through the KIParla website.
 | Verticalized, token-level data with enriched features as columns
 |===
 
-See xref:KIP::index.adoc[KIP documentation] for a full description of the metadata schema and TSV format.
+The merged metadata contain only the core fields, with core values, and the derived fields:
+see xref:portal::metadata.adoc#collection[Metadata in KIParla-collection].
+See xref:KIP::index.adoc[KIP documentation] for the TSV format.
 
-All transcriptions follow the xref:portal:transcription-conventions.adoc[KIParla transcription conventions].
+The collection only offers the annotation that every module offers: language variation and
+translations are not included. See
+xref:portal::transcription-conventions.adoc#aggregated[What is kept in the aggregated resources]
+and refer to the module repositories for the complete transcriptions.
+
+All transcriptions follow the xref:portal::transcription-conventions.adoc[KIParla transcription conventions].
 
 == How it is built
 
@@ -72,7 +79,7 @@ The script:
 . Merges metadata using `tools/merge_metadata.py`.
 . Bumps the collection patch version and publishes a new GitHub Release.
 
-See xref:portal:collection-automation.adoc[Collection automation] for technical details.
+See xref:portal::collection-automation.adoc[Collection automation] for technical details.
 
 == How to cite
 

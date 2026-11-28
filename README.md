@@ -54,7 +54,7 @@ What is specific to a module is available in the module's own NoSketch corpus, a
 | Stra-ParlaBO | code variation; translation of the transcription units; community; collection point; languages; speaker's mother tongue, age of arrival and years in Italy; birth region, study level |
 | Stra-ParlaTO | the same as Stra-ParlaBO                                                                                                       |
 
-The `#`, `#*` and `$` markers of the transcription remain in the words of the aggregated corpus; the labels that make them searchable (`variety`, `nonce`, `contains_code_variation`) are offered only where the module uses these conventions.
+KIParla-collection follows the same rule as the aggregated corpus: language variation (the `#`, `#*`, `$`, `# ` and `#_` markers and the `code_variation` values) and translations are not included, neither in the aggregated corpus nor in the files of this repository (releases built before this rule still contain them). The module repositories keep the complete transcriptions.
 
 ## Repository organization
 
