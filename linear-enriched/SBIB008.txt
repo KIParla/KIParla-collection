@@ -213,7 +213,7 @@ PSB028	mh[mh]
 PSB054	[ah fantastico
 PSB054	quanti anni ha[nno]
 ??	[voi] dove abiti (.) vicino?
-PSB028	no io:, in
+PSB028	no io:, in @nomeluogo
 PSB028	quindi: [centro]
 ??	[xxx]
 PSB028	sì confusione: pazzesca in questi giorni (.) che fa caldo teniamo le finestre aperte c'è una confusione
@@ -300,7 +300,7 @@ PSB057	e:hm quest'anno diventa: set~ e otto anni
 PSB054	a:h
 PSB028	okay
 PSB054	sempre questa zona o vi siete un po' [spostati]
-PSB057	[e: spost]ato dal vicino qui via
+PSB057	[e: spost]ato dal vicino qui via @nomeluogo
 PSB054	a:h [oka]y
 PSB028	[sì]
 PSB054	sì sì sì
@@ -560,7 +560,7 @@ PSB057	((ride))
 PSB054	no no davvero
 PSB028	sì
 PSB054	e: quindi la parrocchia è sempre la stessa: qui della zona
-PSB057	no no no uh eh eh eh quando era in
+PSB057	no no no uh eh eh eh quando era in @nomeluogo
 PSB054	[a:h okay] okay
 PSB057	[vicino xx]
 PSB054	ho capito
@@ -922,7 +922,7 @@ PSB028	[sì lo conosc~] io abito proprio dietro u~ perché mi sa che sono due,
 PSB028	for[se]
 PSB057	[sì sì] sì sì [sì] (.) due
 PSB028	[eh]
-PSB028	eh sì dietro: casa c'è quello: e vicino
+PSB028	eh sì dietro: casa c'è quello: e vicino @nomeluogo
 PSB057	ah okay okay [sì sì]
 PSB028	[quello] però ancora non l'ho provato
 PSB054	no buo[no buono]
@@ -1153,7 +1153,7 @@ PSB028	wow
 PSB054	quindi avete una comunità:
 PSB054	musulmana [quindi freque]ntate rius[cite]
 PSB057	[sì sì sì qui]
-PSB057	[sì quella] e: mh non so che sai e quella
+PSB057	[sì quella] e: mh non so che sai e quella @nomeassociazione, @nomeassociazione
 PSB057	e mio marito è presidente di:
 PSB028	ah [okay ok][ay]
 PSB054	[a:h okay]
@@ -1163,7 +1163,7 @@ PSB054	[oka]y
 PSB054	°okay°
 PSB028	wow
 PSB054	e lui lavora? (.) [tuo marito]
-PSB057	[sì sì] lui e lavora in e: lui è ingegnere di so~ e:hm informatica
+PSB057	[sì sì] lui e lavora in @nomeluogo e: lui è ingegnere di so~ e:hm informatica
 PSB054	a:h okay
 PSB028	quindi anche lui ingegneria ((ride)) vi siete trovati
 PSB057	((ride))
@@ -1177,9 +1177,10 @@ PSB028	sì sì sì
 PSB054	sì sì sì
 PSB028	okay
 PSB054	in un'azienda: in un:
-PSB057	[sì sì] sai di pi t[i]?
+PSB057	[sì sì] @nomeazienda, sai di pi t[i]?
 PSB028	[mh:]
 PSB054	[e:mh no, però:] x[x o]kay okay
+PSB057	[@nomeluogo]
 PSB057	[sì sì]
 PSB028	essendo che noi siamo ((ride)) da tutt'altra parte]
 PSB054	[eh sì xxx]
@@ -1254,10 +1255,10 @@ PSB057	°xx°
 ??	°xx°
 PSB028	°madonna mia sto facendo una sauna°
 PSB054	((ride))
-PSB028	e e poi ti a proposito di a me sta cosa fa morire perché è la mia via di casa giù
+PSB028	e e poi ti a proposito di @nomeluogo a me sta cosa fa morire perché @nomeluogo è la mia via di casa giù
 PSB054	a:h xxx
 PSB057	((ride))
-PSB028	mi hai de~ mi hai scritto e ho detto uh
+PSB028	mi hai de~ mi hai scritto @nomeluogo e ho detto uh
 PSB054	((ride)) mi sento a casa ((ride)) hai detto
 PSB028	beh lo proviamo allora eh,
 PSB057	sì sì
@@ -1408,9 +1409,9 @@ PSB028	buonissimo veramente
 PSB057	grazie mille ((ride))
 PSB054	stavo dicendo a michela, che mh:
 PSB054	oggi la mia: anche la mia coinquilina
-PSB054	è venuta qui in perché aveva un impegno
+PSB054	è venuta qui in @nomeluogo perché aveva un impegno
 PSB054	e:hm
-PSB054	sta al
+PSB054	sta al @nomeluogo
 PSB054	non so se lo conosci visto che è a cinque minuti da: qui (.) a piedi
 PSB054	un bar [un caffè]
 PSB057	[ho visto] sì ma non non conosco
@@ -1418,7 +1419,7 @@ PSB054	perché: lei fa un corso di recitazione,
 PSB057	a:h,
 PSB054	e: dovevano filmare un cortometraggio un film breve
 PSB057	a:h, [okay]
-PSB054	[e:] è qui: infatti ieri sera mi ha detto ah domani vado in le ho detto anch'io devo andare in e:
+PSB054	[e:] è qui: infatti ieri sera mi ha detto ah domani vado in @nomeluogo le ho detto anch'io devo andare in @nomeluogo e:
 PSB057	((ride))
 PSB054	quindi è: qui (.) qui vicino ((ride))
 PSB057	((ride))

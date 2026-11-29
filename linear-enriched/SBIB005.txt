@@ -21,7 +21,7 @@ PSB054	sì
 PSB051	ho capito
 PSB028	okay quindi: eh dove abiti tu qui?
 PSB051	e:hm
-PSB051	abito:
+PSB051	abito: @nomeluogo
 PSB028	ah okay
 PSB028	°okay° (.) eh non troppo lontana allora dai
 PSB028	com'è [la zona]?
@@ -52,7 +52,7 @@ PSB051	[SI] (.) bambini piace molto piace
 PSB028	°perfetto° eh e la scuola cioè vanno anche lì: vi[cino]?
 PSB051	[sì]
 PSB028	c'è una scuola: asilo °mh non so°
-PSB051	in
+PSB051	in @nomeluogo?
 PSB028	ah ah
 PSB051	sì sì
 PSB028	(°ah (.) perfetto°)
@@ -60,7 +60,7 @@ PSB028	io non conosco: tanto quella z~
 PSB051	sì si
 PSB051	due tre scuole sì
 PSB028	ah °(okay)°
-PSB054	è da tanto che frequentate: il
+PSB054	è da tanto che frequentate: il @nomeluogo?
 PSB054	qui (.) portate i bambini al doposcuol[a]:
 PSB051	[sì] sì sì sempre
 PSB054	da tanto tempo?
@@ -70,19 +70,19 @@ PSB051	due ore (.) MEGLIO per bimbi meglio
 PSB028	allora vi aiutano
 PSB054	sì infatti
 PSB054	vi [piace? vi:]
-PSB051	[sì sì sì
-PSB051	molto aiutare per bimbi
+PSB051	[sì @nomeluogo] sì sì
+PSB051	@nomeluogo molto aiutare per bimbi
 PSB051	perché (.) io: (.) non capito tutti italiano
 PSB051	anche scienze storia geografia (.) molto difficile per me
 PSB028	(certo)
-PSB051	aiutare
+PSB051	aiutare @nomeluogo
 PSB051	molto
 PSB054	bello
 PSB051	loro tutti (.) gentili
 ??	ve lo lascio questo?
 PSB051	no
 ??	okay
-PSB051	(.) tutti persone (.) molto gentili
+PSB051	@nomeluogo (.) tutti persone (.) molto gentili
 PSB028	okay meno male
 PSB028	eh sì perché comun[que]
 PSB051	[compli]mento: (.) bene
@@ -251,17 +251,18 @@ PSB054	io abruzzese anch'io (più a) [sud]
 PSB036	[io] invece sono di bergamo
 PSB036	sono vicino a milano
 PSB051	dove abiti?
-PSB028	qua? e:h io in
-PSB051	ah
+PSB028	qua? e:h io in @nomeluogo
+PSB053	°@nomeluogo°
+PSB051	@nomeluogo ah
 PSB028	sì sì sì quella: [m:h]
 PSB051	[sì sì]
-PSB028	dove c'è la
-PSB053	xxxxxxx (tre mesi) xxx
+PSB028	dove c'è la @nomeluogo
+PSB053	xxxxxxx (tre mesi) xxx @nomeluogo
 PSB028	ah okay
 PSB053	tre mesi
 PSB028	ah e com'era?
-PSB053	e:h
-PSB053	xx[x]
+PSB053	e:h @nomeluogo
+PSB053	@nomeluogo xx[x]
 PSB051	[kemon chilo kemon lakse apnader
 PSB053	bene
 PSB028	mh forse un po' di macchine (.) sempre ma
@@ -483,7 +484,7 @@ PSB054	°sì°
 PSB051	non c'è tempo (fisso)
 PSB054	eh immagino immagino
 PSB028	sempre impegnati poi con i bambini
-PSB054	e: l'italiano? dove: l'avete imparato? sempre qui al oppure:?
+PSB054	e: l'italiano? dove: l'avete imparato? sempre qui al @nomeluogo oppure:?
 PSB054	avete studiato italiano [qui a bo]logna [o]?
 PSB051	[(io)]
 PSB051	[io sì] si pi i a si pi i a fat[to bi uno]

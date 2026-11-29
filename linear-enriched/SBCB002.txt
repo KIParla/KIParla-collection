@@ -74,7 +74,7 @@ PSB093	eita haray jabena oikhane rekhegele ami [to konodin j]ante par[bona bhujt
 ???	[xxx]
 ???	[dorja] khola ami to ante [gechilam]
 PSB095	[°>sì sì sì<], è solo da mettere a posto°
-PSB093	BANGLA acha thikache ami thaole ektu pore thike shater kotha boli sorry [scusa]
+PSB093	BANGLA acha thikache ami thaole ektu pore thike @maria @giulia shater kotha boli sorry [scusa]
 PSB005	>[no no] no< niente, niente
 PSB005	che lingua era questa?
 PSB094	<BAN[gla]:>
@@ -89,8 +89,8 @@ PSB005	ciao, [>ciao ciao<]
 PSB093	[ekhn] ami nilam (.) amake janio (.) oke [ami dekhi] ami (.) hae ami dekhi ami stampelle nhite hobe amake
 ???	[xxx]
 PSB005	allora ripetimi cosa devo dire a: quella ragazza
-PSB093	e::h (.) noi siamo:: un (.) o:h (.) cooperativa, si chiama
-PSB005	okay
+PSB093	e::h (.) noi siamo:: un (.) o:h (.) cooperativa, si chiama <@nomeassociazione>
+PSB005	<@nomeassociazione> okay
 PSB093	okay, okay
 PSB093	e:hm::, noi facciamo, scambi internazion[ale] (.) lo scopo è proprio volontariato e:, anche, riconoscimento dei diversi attività culturale:
 PSB005	[°mhmh°]
@@ -136,7 +136,7 @@ PSB005	[perché:]
 PSB094	>°siediti, [siediti]°<
 PSB005	[tutti], sediamoci tutti
 PSB093	((ride))
-PSB005	allora, scriviamo alla (.) si chiama
+PSB005	allora, scriviamo alla @sara: (.) @SARA si chiama
 PSB093	°io devo mangiare qualcosa, perché ho un vuoto dentro l'intestino, che non riesco proprio a xxxx°
 PSB093	°cantucci°
 PSB094	°i cantucci°
@@ -263,7 +263,7 @@ PSB005	((ride))
 PSB094	giravo il caffè e intanto mangiavo le crepes ((ride)) perché ero in ritardo: ((ride))
 PSB094	molto buono
 PSB094	molto buono
-PSB094	le ho fatte con ((ride))
+PSB094	le ho fatte con @aurora ((ride))
 PSB093	che brava
 PSB093	io non ho fatto colazione, ho bevuto solo: [il caffè e latte]
 PSB094	[perché:]? (.) eri [in ritardo:]?
@@ -273,7 +273,7 @@ PSB094	eh
 PSB094	((ride))
 PSB093	ieri sera:
 PSB094	sì
-PSB093	ha avuto una <bo:tta:>
+PSB093	@abdul ha avuto una <bo:tta:>
 PSB094	a:[:::h]
 PSB093	[fortissimo] qua, (col[lo])
 PSB094	[ha s]battuto?
@@ -357,10 +357,11 @@ PSB094	oggi? per la prima vol°[ta]°?
 PSB093	[m]:h
 PSB093	questa ragazzina:
 PSB094	mhmh
+PSB094	@ana?
 PSB093	mhmh
 PSB093	[e]
-PSB094	[e c]ome:? ma, è f~, è [una paren]te di:
-PSB093	[e
+PSB094	[e c]ome:? ma, è f~, è [una paren]te di: @sana?
+PSB093	[e @xxx]
 PSB093	mhmh
 PSB094	ah
 PSB093	nato duemilacinque
@@ -472,16 +473,16 @@ PSB093	((ride))
 PSB005	[ma perché tu conosci ma]tilda de angelis?
 PSB093	a:h, [perché: andando a scuola:] insieme [mia figlia]
 PSB094	[andava in classe con sua figlia]
-PSB005	[°a:::h°] (.) ma allora tua figlia era in:~, [a scuola anche con l'
+PSB005	[°a:::h°] (.) ma allora tua figlia era in:~, [a scuola anche con l'@iliaria: @ro]sso, @ro[ssi]
 PSB093	[novantacinque]
 PSB094	[°ecco°]
 PSB093	rossi::?
-PSB005	sì, la sorella dell'
+PSB005	sì, la sorella dell'@ilaria:
 PSB093	((ride))
 PSB094	scusate, [(ho fatto un x)]
-PSB005	[la sorella grande] di è la mia migliore amica praticamente
+PSB005	[la sorella grande] di @ilaria: @rossi:, è la mia migliore amica praticamente
 PSB093	okay
-PSB093	perché è andata a [mia: ehm]
+PSB093	perché è andata a @nomescuola: [mia: ehm]
 PSB005	[sì: >sì sì<] e il papà è il diacono del[la: mia:] parrocchia:
 PSB093	[xxxx]
 PSB093	°ah [>okay okay<°]
@@ -497,7 +498,7 @@ PSB093	esempio, lei, andava, (.) l'asilo nido
 PSB005	mhmh
 PSB093	nell'asilo nido i ragazzi che freque~ ((ride)) stava insieme
 PSB005	sì
-PSB093	t~, trovato al~ al~ scuola
+PSB093	t~, trovato al~ al~ scuola @nome[scuola:]
 PSB094	>[sì sì] sì<
 PSB005	[eh] sì
 PSB093	oppure, alcuni:, [trovato] scuola me[dia:]
@@ -774,7 +775,7 @@ PSB094	[ma era:, u]na di quelle due ragazze nel corridoio:?
 PSB093	e[satto]
 PSB094	[okay]
 PSB093	qui c'è il mani, tutto questo dell'[oggi]
-PSB094	[quindi] lei si chiama
+PSB094	[quindi] lei si chiama <@ana>
 PSB005	ma perché lavaggio del cervello non ho [capito]
 PSB093	[allora] ((ride)) lavaggio del cervello che dobbiamo fare a lei di convincere che lei deve (.) studia[re deve, deve] al[me:no:]
 PSB005	[mhmhmh mh]
@@ -848,7 +849,7 @@ PSB094	[no oggi sono venutre per l'appuntamen~]
 PSB005	[ah okay okay]
 PSB094	erano quelle due ragazze in corridoio che facevano avanti e indietro all'inizio
 PSB005	[non:]
-PSB094	[poi sono venu]ti qui a fare l'iscrizione avranno raccontanto questa storia a (.) °poi se ne sono andate°]
+PSB094	[poi sono venu]ti qui a fare l'iscrizione avranno raccontanto questa storia a @nur (.) °poi se ne sono andate°]
 PSB005	[>sì sì< ma non c'ho fatto caso, c'era troppa ge]nte oggi: ((ride))
 PSB094	>sì sì sì<
 PSB094	e invece quest'altri due moduli sono quei due bambini:
@@ -866,12 +867,12 @@ PSB093	questo non è [un]
 PSB094	[in] età scolare:, [eh]
 PSB093	[questo] non è una scuola materna:, [che po]ssiamo fare baby[sitter]
 PSB094	[esatto]
-PSB094	[l'unica] eccezione che abbiamo fatto era:, [per:,
+PSB094	[l'unica] eccezione che abbiamo fatto era:, [per:, @ha]san
 PSB093	[per la mam~]
 PSB094	[quest'es]tate:
 PSB005	[mhmh]
 PSB093	[mh mh]
-PSB094	[°e::, il°] fratellino piccolo di
+PSB094	[°e::, il°] fratellino piccolo di @sharmin
 PSB093	ah okay
 PSB094	ma perché adesso iniziava scuola:, e quest'estate non era un dopo scuola facevamo il prog[etto]
 PSB093	[un al]tro, un a[ltro proge~]
@@ -890,7 +891,7 @@ PSB005	[mh]mh
 PSB093	e:h
 PSB093	e:, possiamo dare un po': questo che i bambini che, devono imparare un po' di mate[matica: un po] di com[piti:]
 PSB094	[eh certo:]
-PSB094	[infatti] quest'estate veniva, faceva il progetto della scuola sotto il sole con noi
+PSB094	[infatti] @hasan quest'estate veniva, faceva il progetto della scuola sotto il sole con noi
 PSB093	mh
 PSB005	mh[mh]
 PSB094	[e anda]va bene adesso ha iniziato scuola:, e [quindi] inizia ad avere i primi compiti:
@@ -934,13 +935,15 @@ PSB094	a:h
 PSB005	un po' [così]
 PSB095	[ah (ada)] a:h
 PSB005	un [po' così:]
+PSB095	[@miriam:]?
 PSB005	sì, >sì sì<
 PSB093	a:h
+PSB094	@miri[am:]?
 PSB095	[mh]
 PSB005	sì
-PSB094	dol[cissima:>]
+PSB094	<@miriam dol[cissima:>]
 PSB005	[a un certo punto è venu]ta a dirmi che doveva i compiti di matematica: [NON LI AVEVA ANCORA FATTI AIUT~] ((ride))
-PSB094	[è dolcissima >sì sì< (.) è dolcissima
+PSB094	[è dolcissima >sì sì< (.) @miri]am è dolcissima
 PSB095	>sì sì<
 PSB005	poi è stata seduta finché non ha <fini:to:> (.) [c(io)è::] ((ride))
 PSB094	[ma ci sono tantis]simi bambini <s:uper bravi:diligenti:::>
@@ -952,7 +955,7 @@ PSB005	[°tra tutti] quanti:, [sì:°]
 PSB093	[hanno b][iso]gno: di [soste]gno: [°ecco°]
 PSB094	[io:]
 PSB005	[sì:]
-PSB094	[io s]olo per qualche bambino ho:, sono un po': preoccupata, per esempio (.) un po' mi pre[occupa:]
+PSB094	[io s]olo per qualche bambino ho:, sono un po': preoccupata, per esempio @yasmine (.) un po' mi pre[occupa:]
 PSB093	[sì: per]ché lei ha una malattia genetica
 PSB094	A:H, °e nessuno me l'ha detto° ((ride))
 PSB093	((ride))
@@ -995,16 +998,16 @@ PSB005	mhmh
 PSB093	però (.) lei sta facendo molto fatica
 PSB094	sì
 PSB093	anche un po': diciamo: che, lasciato a parte a [lei:]
-PSB094	[te ne sei] accorta anche [tu con
+PSB094	[te ne sei] accorta anche [tu con @yasmine]?
 PSB095	[sì sì sì sì]:
 PSB094	eh
 PSB095	°non riesce:°
-PSB094	anche ogni tanto:: m::h, NON come si impegna capisce quello che stiamo facendo:, ((batte_la_mano_sul_tavolo)) m:h, con le lettere, eh ogni tan[to::]
-PSB093	questa ragazza che: <MOLTO> grande [della sua:]
+PSB094	anche @sharmin ogni tanto:: m::h, NON come @yasmine, @sharmin si impegna capisce quello che stiamo facendo:, ((batte_la_mano_sul_tavolo)) m:h, con le lettere, eh ogni tan[to::]
+PSB093	[@sharmin] questa ragazza che: <MOLTO> grande [della sua:]
 PSB094	[è alta e] magrissima:
 PSB093	(ua) okay [°okay°]
-PSB094	[no è la s]orella di:, [quel bambino piccolo:]
-PSB093	oh, loro] sono appena arriv[ati:][::]
+PSB094	[no è la s]orella di:, @hasan [quel bambino piccolo:]
+PSB093	[@hasan oh, loro] sono appena arriv[ati:][::]
 PSB095	[°eh sì°]
 PSB094	[sì quest'esta]te son[o:: hanno iniziato]
 PSB093	[sì:, però], io, m::h, [pens~]
@@ -1013,7 +1016,7 @@ PSB093	[sì:]
 PSB093	per lei: possiamo >aspettare [perché]<
 PSB094	[cer]to cer-
 PSB093	papà ha detto in bangladesh loro erano molto intelligente [a scuola:]
-PSB094	[ma so:no mol]to intelligenti: [me ne so]no acco~ infatti ti dico non come che ha difficoltà proprio a rimanere concentrata (.) ((schiocca_la_lingua))
+PSB094	[ma so:no mol]to intelligenti: [me ne so]no acco~ infatti ti dico non come @yasmine che ha difficoltà proprio a rimanere concentrata (.) ((schiocca_la_lingua))
 PSB093	[°sì°]
 PSB094	certe volte anche a m:h, a capire quello che io sto dicen[do se] dobbiamo sommare due numeri: lei:, lo vedo che, m::h, e::h
 PSB093	[°sì°]
@@ -1024,9 +1027,9 @@ PSB094	non sa:
 PSB093	mh[mh]
 PSB094	[ep]pure, l'italiano lo capisce:
 PSB093	sì::
-PSB094	ehm:, invece
+PSB094	ehm:, invece @shar[min:]
 PSB093	[lei na]ta qu[i::]
-PSB094	capisce tutto quello che dobbiamo fare:, sa fare l'esercizio:, e:hm:, alcune volte scrive male le parole ma salta delle lettere:,
+PSB094	[@shar]min capisce tutto quello che dobbiamo fare:, sa fare l'esercizio:, e:hm:, alcune volte scrive male le parole ma salta delle lettere:,
 PSB094	°m:h° ora io aspetto un altro po'
 PSB093	sì: >sì sì sì< [°appena arriva~°]
 PSB094	[ma, perché so]no [piccoli: so][no piccoli: sono] piccoli: e sono appena arrivati quindi aspetto un altro po'
@@ -1036,10 +1039,14 @@ PSB094	però ecco °ho:°
 PSB093	io:: m::h, preoccupavo per l'altra ragazza
 PSB094	quale?
 PSB093	che fa:, scuola media secondo me: questa:, >°prima media [seconda]°<
+PSB094	[@alice]:?
 PSB094	no
-PSB093	for[se si chia]ma no? questa è un po' cicciottella:
+PSB095	@ariana:?
+PSB093	@ariana for[se si chia]ma @ariana no? questa è un po' cicciottella:
+PSB094	°[@ariana]°
 PSB094	mhmh
 PSB093	eh (.) perché: (.) lei:
+PSB094	[>°@ariana°<]
 PSB093	e::h, l'anno scorso la pagella:
 PSB094	MH °mhmhmh°
 PSB093	non è andata molto bene:

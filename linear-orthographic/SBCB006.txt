@@ -45,7 +45,7 @@ PSB005	questa è la mh
 PSB005	il motivo il problema sì
 PSB093	xxxx
 PSB093	allora
-PSB093	associazione questo lo mh dicitura è questa associazione promuovi
+PSB093	associazione questo lo mh dicitura è questa associazione @nomeassociazione promuovi
 PSB093	le attività di volontariato
 PSB093	per i giovani
 PSB093	con il promesso di promuovere mediazione sociale
@@ -62,6 +62,7 @@ PSB093	perché i giovani sarebbe in futuro cittadini che farebbe qualsiasi media
 PSB093	eh la pace
 PSB005	quindi noi vogl~ cioè allora noi vogliamo
 PSB005	però però cosa io io mi sfugge il collegamento un po' il collegamento tra
+??	@sara
 PSB093	eh
 ??	scusa ci sono i due tre ragazzini si ammazzano lì
 PSB093	e i genitori
@@ -70,7 +71,7 @@ PSB005	ma non c'è qualcuno di noi
 PSB093	okay
 ??	lo so
 PSB005	cioè io sono andata via perché c'erano due ragazze xx mi sembra
-PSB094	sì dovrebbero dovrebbero
+PSB094	sì dovrebbero @alessandra dovrebbero
 ??	sei a piedi
 ??	vuoi un passaggio
 PSB093	allora
@@ -96,9 +97,9 @@ PSB005	questo cosa centra con la promozione della mediazione della pace
 PSB093	una volta loro riesce esprimere loro desiderio loro dibattito
 PSB093	e diventeranno cittadini in futuro
 PSB093	che possono promuovere
-??	e non vanno a casa da soli o sì
+??	@paul e @mark non vanno a casa da soli o sì
 PSB093	chi
-??	e
+??	@paul e @mark
 PSB094	no
 PSB094	no
 PSB093	no queste due no
@@ -270,6 +271,7 @@ PSB095	ehm
 PSB005	cioè circa è questa cosa
 PSB093	perfetto
 PSB093	questo questo
+PSB095	@samira
 PSB093	perfetto
 PSB094	sì quello
 PSB005	miglioro lo miglioro un po'
@@ -291,7 +293,7 @@ PSB093	soprattutto per i studenti che
 PSB005	mhmh
 PSB093	ehm sono svolti di fare pi ci ti o
 PSB005	okay
-PSB093	presso dove abbiamo questo xx xx
+PSB093	presso @nomeluogo dove abbiamo questo xx xx
 PSB005	eh e queste cose pratiche adesso io provo a scriverle però magari mi sbaglio e dopo tu le correggi
 PSB093	no no no no va bene
 PSB093	certo certo certo certo
@@ -532,7 +534,7 @@ PSB094	la minore
 PSB093	eh eh
 PSB093	della vostra
 PSB094	ehm
-PSB005	eh
+PSB005	eh @sara
 PSB093	at your eh
 PSB005	qual~ scusami no finisci
 PSB005	eh
@@ -577,17 +579,22 @@ PSB093	potresti fare lo scan di queste pagine che mi mandi per mail hai già inv
 ??	mhmh
 PSB095	ho mandato sì
 PSB094	okay
+PSB093	@numero
 PSB094	e poi mettiamo l'altro
+PSB094	@numero
 PSB093	nove
+PSB093	@numero
+PSB094	@numero
+PSB093	@numero
 PSB094	sei otto
 PSB093	sei otto
 PSB094	okay
-PSB093	lasciamo questo apriamo che ha inviato quello non serve
+PSB093	lasciamo questo apriamo che @miri ha inviato quello non serve
 PSB094	no
 PSB093	no
 PSB094	okay
 PSB093	ehm
-PSB093	ha inviato un modulo nel mio email riesci a stampare per favore
+PSB093	@miri ha inviato un modulo nel mio email riesci a stampare per favore
 PSB094	se faccio posta in arrivo questo lo salva nelle bozze vero
 PSB093	sì sì sì sì sì
 PSB094	ah
@@ -681,6 +688,7 @@ PSB093	poi devo fare questo
 PSB093	mh devo anche fare
 PSB005	qual è la tua email c'è qui dentro salvata
 PSB093	ah f~ s~ puo darsi
+PSB093	@indirizzoemail
 PSB005	erre sì
 PSB005	sì sì sì sì
 PSB093	questo
@@ -730,6 +738,7 @@ PSB093	fantastico grazie
 PSB005	okay
 PSB094	ti piace molto
 ??	com'era la tua email
+??	@indirizzoemail
 PSB093	mhmh
 ??	chiocciola hotmail
 PSB093	mhmh
@@ -758,7 +767,7 @@ PSB094	chi lo stava usando prima
 PSB093	sì sì sì ci sono troppi computer lo puoi spegnere
 PSB005	sì non lo so chi lo stava usando mh
 ??	io ne ho preso un altro
-PSB093	forse
+PSB093	@patrizia forse
 PSB094	se lo deve usare lo riaccenderà
 PSB093	esatto
 PSB005	sì infatti sì
@@ -850,7 +859,7 @@ PSB005	sì
 PSB005	volevo vedere le ragazze somale ma non c'erano
 PSB094	oggi non sono venuti
 PSB093	martedì vengono sempre
-PSB094	eh sì tutti tranne sì solo non viene il martedì
+PSB094	eh sì tutti tranne sì solo @miriam non viene il martedì
 PSB093	sì
 PSB005	no ma io il martedì è difficile
 PSB093	mhmh

@@ -1,8 +1,11 @@
 PST217	okay (.) possiamo met~ lasciarlo qua,
 PST107	va bene va bene
-PST217	e com'è che si scrive
-PST217	con la no?
-PST108	con la: con la
+PST217	e com'è che si scrive @salah?
+PST108	@salah
+PST107	@salah
+PST217	@salah
+PST217	con la @acca no?
+PST108	con la: con la @acca
 PST107	così
 PST217	è solo::
 PST108	con la
@@ -10,13 +13,16 @@ PST107	sì
 PST107	a posto
 PST217	sì?
 PST107	nomi tuo?
-PST107	piace]re
+PST108	@sara
+PST217	@sara
+PST107	@sar[a piace]re @asan
 PST217	[xne::]
-PST217	((ride))
+PST217	((ride)) @asan,
 PST107	sì
 PST217	okay
 PST217	okay magari dopo mi dai anche tu il tuo numero
 PST107	sì okay
+PST217	@asan
 PST217	e:::hm
 PST217	e voi siete entrambi: del (.) siete (.) nat~ nati in marocco o: qua?
 PST108	no no no na~ qua
@@ -25,7 +31,7 @@ PST107	no io (.) nato in marocco? arrivato qua a quatto~ dodici anni qua
 PST217	ah okay
 PST107	lei famiglia qua [(.) con bambi]no e (una figlia)
 PST217	[ah a:h]
-PST217	ah di
+PST217	ah di @salah
 PST107	sì
 PST217	ah okay
 PST108	lavori là?
@@ -60,8 +66,8 @@ PST108	[sì]?
 PST108	d[ove]
 PST107	[do]ve marrakech
 PST217	sì: (.) e però: a par[te]
-PST108	[sei stata con] no?
-PST217	con (.) no: non con
+PST108	[sei stata con] @samuele no?
+PST217	con (.) no: non con @samuele
 PST108	perché anche lui fa gru:ppi porta xxx
 PST217	ah non lo so perché io:
 PST217	xxx io sono (qua) a torino da pochi:
@@ -206,7 +212,7 @@ PST108	solo: lingua italiana
 PST108	sento solo
 PST108	penso di essere [(.) penso che sembra] qua ((ride))
 PST217	((ride)) sì
-PST107	[tutti arriva]to (con
+PST107	[tutti arriva]to (con @samu)
 PST217	la mia foto di: telegram (.) è: in marocco
 PST107	sahara (.) sahara sì
 PST108	be:llo qua
@@ -739,8 +745,8 @@ PST107	[xx]
 PST107	kull shi zīn
 PST107	hā-hiya jāt-li twǝns-ǝk
 PST107	((ride))
-PST107	hādi ṛāh mārt
-??	ʔah
+PST107	hādi ṛāh mārt @amir
+??	ʔah @amir
 PST107	ʕanngī-ha w-būsī-ha
 ??	mnī kān mīm-čo
 PST107	((ride))
@@ -820,7 +826,7 @@ PST107	lā ma-ghādi-sh ʕa b-shwiyya ʕlī-k a-xti ʕa b-shwiyya
 PST107	mnaʕ ʕlī-k
 ??	ajī l-hnā yāḷḷāh
 PST107	l-uwwǝl fīn hū wa l-uwwǝl
-??	gǝlt-lǝk bghāt hādi
+??	@amina gǝlt-lǝk bghāt hādi
 PST107	con la clienti parla arabo
 PST217	cliente: fissa
 PST107	fissa bra:va
@@ -983,7 +989,7 @@ PST108	mamma mia
 ??	ʕā ḍ-ḍaw
 ??	luci
 ??	ancora non è arrivato il gas
-??	l'asilo
+??	@omar l'asilo
 PST107	shḥāl dyāl asilo?
 ??	l'affi:tto:
 ??	e il debito che ho
@@ -991,8 +997,8 @@ PST107	shḥāl dyāl asilo?
 ??	ḥsab ḥsab dīr l-total
 PST108	[vediamo se ti] [basta seicento]
 PST107	[hazz l-ha l-flūs] hā-hīya hazz l-ha
-??	hādīk dyāl xallāṣ
-PST107	shḥāl ka-txallṣī l-ʕām
+??	hādīk dyāl @ayman xallāṣ @omar
+PST107	shḥāl ka-txallṣī @ayman l-ʕām
 ??	māshi l-ʕām tamma xamsa w-ʕashrīn ʔūrū l-shhar w-ma-ʕart shḥāl dyāl mensa
 PST107	shḥāl hādi l-wrāq hādi ttharbu lī-k
 ??	ṛāh rbʕa ngūl-lǝk
@@ -1134,6 +1140,7 @@ PST217	sto
 PST217	non lo so
 ??	ashuwa hāda
 PST108	xx
+PST107	@salah
 ??	eh
 PST107	w-āji kǝmmǝl
 ??	[ghsǝl l-mwāʕin ngūl-līk hāk]
@@ -1180,7 +1187,7 @@ PST217	è iniziato adesso un progetto sul: tori:no torino plurilingue [(si chiam
 PST217	(sulle mille) lingue che si parlano:
 PST217	e questo
 ??	c'è tante tante nazionalità
-PST217	sì (.)
+PST217	sì @asan (.) @salah
 PST217	abbiamo iniziato (potremmo fare)
 PST217	inizia~ è que~ il pri:mo posto (che vado)
 ??	è il pri:mo (.) ah
@@ -1368,8 +1375,8 @@ PST217	e::
 ??	c'è un:: (accento) ((ridendo)) ism-i (ti)
 PST217	[smīyyt-i]
 ??	ah l'altra è un po' difficile parlare
-??	marḥaban āna ism-i w- xxxx w-ismu-k
-PST110	ism-i
+??	marḥaban āna ism-i @fatima w- xxxx w-ismu-k
+PST110	ism-i @ahmed
 ??	((ride)) tasharrafna nhadru shwiya b-l-fuṣḥā sʕbīn tahdər mʕā-ya fuṣḥā
 PST110	la [lā laʔa]
 ??	[è più: (.) non siamo] abituati a parlare con: questa: modo di:
@@ -1408,7 +1415,7 @@ PST110	wa-ʕlāsh hūma ydīru bḥāl hādāk ybqāw ysəjjəlu-ni
 ??	per cosa
 PST217	pe::r è un:: per questo progetto
 ??	mh mh
-PST217	che: si chiama
+PST217	che: si chiama @nomeprogetto
 ??	molti lingue (.) [sì]
 PST217	[sì]
 PST217	e::d è: sulle pratiche linguistiche delle persone
@@ -1432,7 +1439,7 @@ PST110	[fran]cese sì:
 ??	rabat francese,
 ??	xx je suis xx xx vous êtes ils sont
 ??	((ride))
-PST110	anta xāṭǝr
+PST110	anta @fatima xāṭǝr
 ??	a-wīlī bəllāti bghīti tmshi
 ??	mia esperienza
 ??	quando io vivo qua parlo italiano
@@ -1569,7 +1576,7 @@ PST107	[w-gltī-lī-h-sh] li-yy āna
 ??	t~
 ??	maʕlīsh maʕlīsh
 ??	ḥayyəd ḥayyəd l-ha j-jǝlda wu-xallī-ha ṣāyn
-PST107	tā ʕalay-kum s-salām
+PST107	tā @fatima ʕalay-kum s-salām
 ??	ṣāfi mshīti
 ??	ce l'hai figli
 PST217	no
@@ -1670,7 +1677,7 @@ PST107	tre ottanta
 PST108	tre kilo e mezza
 PST107	xūyā ḷḷāh yḥmī-k w-ṣāfi ḷḷāh yḥafḍ-ək
 PST107	ventinove totale
-PST107	dāba
+PST107	dāba @xx
 PST107	fai il ramadan
 PST107	xx
 ??	ḥayyǝd

@@ -9,12 +9,12 @@ PSB029	no non [è così]
 PSB005	[strana]mente
 PSB029	questo negozio è già da ventidue anni
 PSB005	okay [quindi non è nuovo]
-PSB029	[sono qui da sei an]ni no no no questo qua non è nuovo di prima era una
+PSB029	[sono qui da sei an]ni no no no questo qua non è nuovo di prima era una @nomenegozio
 PSB029	poi hanno:: <chiuso> allora:: già comprato un'altra persona e è fatta copisteria
 PSB005	okay
 PSB029	poi io sono da terza mano che::: i:- andando avanti
 PSB005	mhmh okay
-PSB005	m:h noi siamo venuti qui a chiedere a te la disponibilità perché il~ l~ la verità è che siamo andati alla copisteria di
+PSB005	m:h noi siamo venuti qui a chiedere a te la disponibilità perché il~ l~ la verità è che siamo andati alla copisteria di @nomeluogo
 PSB029	sì
 PSB005	a chiedere
 PSB029	mh[mh]
@@ -66,18 +66,18 @@ PSB005	[però sei andato] a scuola qui quindi
 PSB029	sì
 PSB005	che scuola hai fatto
 PSB005	perché anch'io sono andata a scuola qui un po' di anni fa ma
-PSB029	esattamente primo e:h andato il: m::h (.)
+PSB029	esattamente primo e:h andato il: m::h (.) @nomescuola
 PSB005	okay
-PSB029	che per la lingua che non riuscito: a passare e poi: e:h ci hanno trasferito (.) in
+PSB029	che per la lingua che non riuscito: a passare e poi: e:h ci hanno trasferito (.) in @nomescuola
 PSB005	oka[y]
-PSB029	[a]desso è
+PSB029	[a]desso è @nomescuol[a]
 PSB005	[mhmh] [e]
-PSB029	[però] quando ero fatto era era solo il
+PSB029	[però] quando ero fatto era era solo il @nomescuo[la]
 PSB005	[mh]mh okay e che indirizzo ha che non lo so
-PSB029	no era: boh cioè adesso mi sembrava di:
+PSB029	no era: boh cioè adesso mi sembrava di: @nomeluogo
 PSB005	okay okay okay [okay okay] ho capito
-PSB029	[il
-PSB005	s~ [e che] che cosa si studia al
+PSB029	[il @nomescuola]
+PSB005	s~ [e che] che cosa si studia al [@nomescuola]?
 PSB029	[sì]
 PSB029	[tecnico]
 PSB005	tecni[co]?
@@ -844,7 +844,7 @@ PSB054	sì bellissime
 PSB005	°infatti°
 PSB005	vabbè adesso le guarderò
 PSB005	da casa magari con calma
-PSB005	il tuo profilo è [comunque]
+PSB005	il tuo profilo è @nome, [comunque]
 PSB029	[sì lo facc~] [>cioè<]:
 PSB005	[okay]
 PSB029	così perché non volevo: darti il mio vero nome (e dicevo ho fatto una:) °un account così perché non sono professionale°

@@ -5,8 +5,10 @@ PST200	[okay:]
 PST201	[la salu:te]:,
 PST200	okay:
 PST200	a:h (.) hai una residenza?
-PST004	sì: in
-PST200	(.) [okay:] va bene così,
+PST004	sì: in @nomeluogo
+PST200	@nomeluogo?
+PST004	@nomeluogo
+PST200	@nomeluogo (.) [okay:] va bene così,
 PST004	[sì]
 PST200	qui appunto: dai:: il consenso per la registrazione, per la (.) diffusione dell'intervista però senza:, appunto i tuoi dati,
 PST200	e::hm e poi all'utilizzo di immagini: in cui,
@@ -24,11 +26,17 @@ PST003	°marzo,°
 PST200	no: io non sono brava con le date, ((ride)) e mi serve una tua firma se (.) ovviamente se (.) se ti va bene
 PST200	tu sabato ci sei?
 PST003	n:: sì=sì
-PST200	o
+PST200	@phelip o @philip,
+PST003	@phe:lip
+PST200	@pheli:[p]
+PST004	[@phe]lip
 PST200	[oka]y
-PST003	a::h
-PST003	com
+PST003	[@pi~]
+PST003	a::h @acca
+PST003	com @hotel
 PST200	okay,
+PST003	@phelip
+PST004	@phe~
 PST003	e:h n~ no=no: (.) no scrive (.) okay
 PST200	((ride))
 PST003	((ride))
@@ -48,6 +56,7 @@ PST201	sì
 PST004	m::h s:ì
 PST003	e::h i francesi scrivono (.) pi acca
 PST200	okay
+PST003	@phe[lip:]
 PST200	[sì]=sì,
 PST200	cognome,
 PST003	i: nato:, (.) a:
@@ -67,19 +76,20 @@ PST003	sì
 PST200	i:l: [(.) i]l giorno mese e anno, [di nasci]ta
 PST003	[e che]
 PST003	[okay],
+PST003	@datadinascita
 PST200	okay:
 PST003	e::h
 PST200	la resi[denza], ((ride))
 PST003	[vecchio:]
-PST003	la residenza: (.)
+PST003	la residenza: (.) @nomeassociazione
 PST200	okay
-PST200	puoi inserire magari: (.) puoi:
-PST003	e:h s~ qui: scrivi
+PST200	puoi inserire magari: (.) @nomeassociazione puoi:
+PST003	@nomeassociazione e:h s~ qui: scrivi @nomeassociazione?
 PST200	s~ scrivo io scrivo io non ti preoccupare:
 PST003	grazi(e)
 PST003	eh [no ho sbagliato la lettera:],
-PST200	((ride))
-PST003	ah
+PST200	<[@nomeassociazione]>, ((ride))
+PST003	[@no]meassociazione ah
 PST200	che data, abbiamo detto tredici:
 PST003	tredici:
 PST200	zero tre (.) duemilaventiquattro, e (.) s[erve la tua firma],
@@ -96,7 +106,7 @@ PST200	quanti anni hai?
 PST003	m:::h
 PST003	trentatré anni:
 PST200	trentatré
-PST200	[oka]y: e tu
+PST200	[oka]y: e tu @sara?
 PST003	[°sì°]
 PST004	ho venti::
 PST004	sei, (.) venticinque (.) ((ride))
@@ -122,7 +132,7 @@ PST200	[okay]
 PST200	quindi sono due anni che sei a torino?
 PST004	sì
 PST200	okay
-PST200	e tu?
+PST200	e tu? @phe[lip:]
 PST003	[sette] mesi
 PST200	sette, me:si:
 PST200	e prima: dov'eri?
@@ -168,16 +178,16 @@ PST003	per cercare dormir(i)
 PST200	m[:h]
 PST003	[non f]acile
 PST200	mh
-PST200	però (.) con il il [ti aiuta]:,
+PST200	però (.) con il @nomeassociazione il @nomeassociazione [ti aiuta]:,
 PST003	[(a:h) sì]
 PST003	così: (va)
-PST003	che:] e ti aiuta ta:nto e:h ti~ per dormire xx per mangiare, (.) [per l'i]giene l~ la lingua italiano:
+PST003	@nomeassociazio[ne che:] e ti aiuta ta:nto e:h ti~ per dormire xx per mangiare, (.) [per l'i]giene l~ la lingua italiano:
 PST004	[°basta?°]
 PST200	[ah=a:h]
 PST200	mh=[mh m:h]
 PST003	[son così i (ve]n~)
 PST200	m:h mh=mh=mh
-PST200	e:: tu come ti trovi? (.) a torino,
+PST200	e:: tu @sara come ti trovi? (.) a torino,
 PST004	io me trovo:: bene:, perché: mio mamma::
 PST004	eh è:
 PST004	più o meno quindici anni, che: abita qui in tori[no:],
@@ -202,10 +212,10 @@ PST200	okay
 PST004	mi zio abita in altra: (.) casa,
 PST200	mhmh
 PST004	pero: è a qui, (.) in torino y: noi abitiamo a qui con mia mamma,
-PST004	y[::] vicino a qui (.) al
+PST004	y[::] vicino a qui (.) al @nomeassociazione,
 PST200	[okay:]
-PST200	[okay okay okay=okay (.) sì=sì=sì]
-PST004	[è vicino a (.) sì è vicino]
+PST200	[okay okay okay=okay (.) @nomeluogo, sì=sì=sì]
+PST004	[è vicino a @nomeluogo:, (.) sì è vicino]
 PST200	sì non sono brava con le: vie:, (.) io m:h non so br~ m~ mi perdo,
 PST004	((ride))
 PST200	e::m:h
@@ -274,9 +284,11 @@ PST200	m:h [mh=mh=mh]
 PST003	[solo: s]olo passaporto:
 PST200	a:h sì (.) °[sì]=[sì=sì°]
 PST003	[ah]
+PST003	@informazionisensibili
 PST003	e::: li::
 PST003	trenta (.) trenta quattro: duemila e ventiquattro:,
 PST200	mh [okay:]
+PST003	@informazionisensibili
 PST200	ok[ay]
 PST003	[ma adesso] s:~ (.) cercare:
 PST003	la solution per:
@@ -286,7 +298,7 @@ PST200	okay (.) quindi non è facile dormire e trovare la[voro per] te:
 PST003	[ah sì]
 PST200	complicato
 PST200	sì=sì
-PST200	tu invece?
+PST200	tu @sara invece?
 PST200	cosa fai?
 PST200	lavori:? non lavori[:]?
 PST004	[m]:h (.) sì: lavoro esto(s) weekend(es)
@@ -391,7 +403,7 @@ PST003	e li:: pagare tanto:, ((ride)) no freddo:
 PST200	((ride))
 PST200	((ride)) hai ragio~ (.) hai ragione: hai ragione,
 PST003	((ride))
-PST200	e tu
+PST200	e tu @sara::
 PST200	ti sposti qualche volta dal: quartiere:: dove sei:, da questa zona?
 PST200	oppure: [rimani sempre] qui,
 PST004	[m::h no]
@@ -407,7 +419,7 @@ PST200	okay
 PST004	dipende dalla zona entonces per me no:: nessun probelma,
 PST200	a:h okay okay o[kay]
 PST004	[sì]
-PST200	e::: (.) come vi trovate qua al
+PST200	e::: (.) come vi trovate qua al @nomeassociazione?
 PST200	vi piace?
 PST003	m:i piace le persona, (.) m::h
 PST003	molto molto::
@@ -420,7 +432,7 @@ PST003	gentile
 PST200	okay
 PST200	°okay°
 PST003	a~ altra altra persona di fuori di::
-PST003	di (.) a:h
+PST003	di @nomeassociazione, (.) a:h
 PST003	no trovato l: cosa i:
 PST003	i li~ i li~ i li:~
 PST003	il i: il: xxxx
@@ -435,7 +447,7 @@ PST003	e: (il il i li: parti:,)
 PST003	di parola:
 PST003	brutta:
 PST200	mh=mh
-PST003	per
+PST003	per @nomeassociazione,
 PST003	va bene:
 PST200	°mh [mh mh]°
 PST003	[e al:] li trovi la: la medicina:, dottore: m:h dorm(eri:)
@@ -443,7 +455,7 @@ PST003	e::h
 PST003	e lì tante la (.) tante cose li belle: le parola: le parola:,
 PST003	gentili:
 PST200	sì: sì=sì=sì:
-PST004	il ayuda: bastante: (.) [a: tutte] le persona no importa de que: país è:
+PST004	il @nomeassociazione ayuda: bastante: (.) [a: tutte] le persona no importa de que: país è:
 PST003	[°sì°]
 PST200	m:h
 PST004	se era: entonce:s
@@ -507,7 +519,7 @@ PST003	m:h (e gli:)
 PST003	i i: leggere: (l)e scrivere:
 PST003	(tutti la giorni:) (.) facile,
 PST200	m:h mh=mh=mh
-PST200	e:: per te:?
+PST200	e:: @sara per te:?
 PST200	ita[liano] ti piace:, non ti piace:
 PST004	[sì]
 PST004	no: sì me piace: perché è similare all'(e)spagnolo:
@@ -539,7 +551,7 @@ PST200	sì sì
 PST004	sì?
 PST200	okay:
 PST200	e:: ma:,
-PST200	l'italiano lo usate solo al
+PST200	l'italiano lo usate solo al @nomeassociazione?
 PST200	o:: anche fuori:,
 PST200	ma come, (.) come lo usate l'italiano n[ella vos]tra:: giornata nella vostra vita:,
 PST003	[e:h]
@@ -566,7 +578,7 @@ PST200	[mh m:h]
 PST003	°okay?°
 PST200	sì=sì tutto bene: [tutto bene]
 PST003	[le leggi:] le scrivere:,
-PST003	e::h a e anche a scuola:
+PST003	e::h a @nomeassociazione, e anche a scuola:
 PST003	di cpia:
 PST200	okay:
 PST003	di cipia, (.) tre giorni:
@@ -630,7 +642,7 @@ PST003	di (.) di co~ di strada bene: no bene:,
 PST200	mh=m:h mh=mh,
 PST003	così, nel xxx
 PST200	m:h mh=mh m:h
-PST200	e pure per te è così hai:: ti senti:: senti che il tuo italiano è: (.) è migliorato:?
+PST200	e pure per te @sara è così hai:: ti senti:: senti che il tuo italiano è: (.) è migliorato:?
 PST004	non molto perché n:on lo uso:: (.) <costantemente>,
 PST200	o[kay:]
 PST004	[non lo u]so, (.) solo a qui quando: r~ ah (.) vengo a la, a: clases,
@@ -806,7 +818,7 @@ PST004	[sì]
 PST004	m[e pia]ce:
 PST200	[m:h]
 PST200	e tu:?
-PST200	(.) riesci: a tenere:: le tue tradizioni qui, oppure no?
+PST200	@phelip, (.) riesci: a tenere:: le tue tradizioni qui, oppure no?
 PST003	e::h
 PST200	anche n:~ anche non::
 PST200	non::
@@ -912,7 +924,7 @@ PST003	le due: sì: mi pia[ce]
 PST200	[s]ì:?
 PST200	sì?
 PST003	((ride))
-PST200	e tu hai tipo un piatto: un cibo: italiano, che dici quello mi piace troppo:,
+PST200	e @sara tu hai tipo un piatto: un cibo: italiano, che dici quello mi piace troppo:,
 PST004	m:h la pizza:,
 PST200	la pizza anche tu?
 PST200	però normalmente tu: preferisci i piatti::
@@ -947,13 +959,13 @@ PST200	m:h
 PST200	[sì=sì]
 PST004	[sì]
 PST200	e::hm:
-PST200	e quindi durante: (.) durante la giornata invece al
+PST200	e quindi durante: (.) durante la giornata invece al @nomeassociazione?
 PST200	e::hm:
 PST200	anche quando no:n fate le lezioni:,
 PST200	però non so: (.) fate pausa::
 PST200	e:: che: come, come comunicate tra di voi che avete tutti lingue diverse:,
 PST003	e::h
-PST003	di i: (.) per per a (.) la:: la cosa è bene, per
+PST003	di i: (.) per per a @nomeassociazione, (.) la:: la cosa è bene, per @nomeassociazione,
 PST200	okay:
 PST003	i li ta:nti tanti (.) paesi,
 PST200	m:h
@@ -1043,7 +1055,7 @@ PST200	e lo dici in spagnolo:,
 PST004	[sì:]
 PST200	[può capi]tare:,
 PST200	m:h
-PST200	per te:? invece:
+PST200	per te:? invece: @phelip,
 PST003	a::h italiano, a:h (l~ li parli,)
 PST200	[mh]
 PST003	[arabo:],
@@ -1076,7 +1088,7 @@ PST200	e::h
 PST200	quindi?
 PST200	quindi quando, (.) quando: parlate italiano:?
 PST200	tu:: cerchi di parlare: solo italiano:
-PST200	e: (.) non:, (.) di non: inserire: delle parole in arabo:, (.) mentre
+PST200	e: (.) non:, (.) di non: inserire: delle parole in arabo:, (.) mentre @sara:,
 PST004	io sì
 PST200	sì:
 PST200	ma tu pensi che: sia perché lei:, lei parla spagnolo qu[indi si capisce di più:]?
@@ -1090,7 +1102,7 @@ PST004	la parola,
 PST200	m:h mh=[mh]
 PST004	[(ca]pito?) (.) [sì]
 PST200	[o]kay (.) quindi per te::?
-PST200	è più facile dici: rispetto:: a
+PST200	è più facile dici: rispetto:: a @phelip,
 PST004	no: sì: è [diverso:],
 PST200	[dire qualche] parola: in spagnolo perché magari io lo capisco:,
 PST200	se lui mi [dice una parola i]:~ [in arabo] probabilmente, [(.) io [non la ca]pi]sco:
@@ -1166,7 +1178,7 @@ PST003	[sì (.) eh] sì:
 PST200	man mano che vai avanti: prima o poi:, te la [ricordi:] °quella parola°
 PST003	[a:h]
 PST200	hai ragio~,
-PST200	e tu anche tu ce l'hai in italiano:, il telefono (.) no:[:]?
+PST200	e tu @sara anche tu ce l'hai in italiano:, il telefono (.) no:[:]?
 PST003	[esp]a[ñolo]
 PST200	[eh e]:h in spagnolo:
 PST003	((ride))
@@ -1178,7 +1190,7 @@ PST200	è normale:,
 PST200	m:h mh
 PST200	e::hm:
 PST200	quindi tu:,
-PST200	senti che per te: è (.) è meno importante magari rispetto a imparare::
+PST200	senti che per te: è (.) è meno importante magari rispetto a @phelip, imparare::
 PST200	tanto: l'itali[ano:]?
 PST004	[m:]:h
 PST004	no: sempre:
@@ -1373,7 +1385,7 @@ PST200	fare sport::
 PST003	m[e::pia~ (.) me:]: pia[ci:], fare gli sport(i,) mi:: adesso:
 PST200	[andare a correre: non so:]
 PST200	[(al)meno],
-PST003	a:: dormire qui: (.) a
+PST003	a:: dormire qui: (.) a @nomeassociazione,
 PST200	m:h=mh
 PST003	non ho tempo di:
 PST200	non hai: tem[po],
@@ -1550,7 +1562,7 @@ PST003	((ride))
 PST200	bisogna:
 PST200	chiedere tante cose,
 PST200	e::
-PST200	mentre è venuta direttamente in italia:
+PST200	mentre @sara, è venuta direttamente in italia:
 PST004	sì: dir[etta],
 PST200	[sì sì] sì sì: e tu quindi: hai qualche:,
 PST200	qualche: hobby?
@@ -1563,7 +1575,7 @@ PST200	sì sì
 PST003	duemila (e) ventidue:,
 PST200	m:h=mh m:h=mh,
 PST004	sì:
-PST200	e:: e tu qui hai qualche hobby: qualcosa [qualche passio]ne:,
+PST200	e:: e tu @sara qui hai qualche hobby: qualcosa [qualche passio]ne:,
 PST004	[m::h]
 PST004	i[:o no]:
 PST200	[non so]
@@ -1647,7 +1659,7 @@ PST004	[sì]
 PST200	<su:periori:>,
 PST200	devo scrivermi tutte le cose io,
 PST200	scusate:
-PST200	e:: tu invece:, (.) che::
+PST200	e:: tu invece:, (.) @phelip, che::
 PST200	che scuola hai fatto:?
 PST003	m::h
 PST003	°(no: [i:o,)]°
@@ -1758,7 +1770,7 @@ PST003	°sono°
 PST200	quindi hai tanta esperienza:: lavorativa,
 PST003	sì
 PST200	ah ah bene,
-PST200	tu invece: hai: lavorato tanto: oppure no:,
+PST200	tu @sara invece: hai: lavorato tanto: oppure no:,
 PST004	no: nie[nte (.) no:]
 PST200	[m:h=mhmh mh]
 PST200	(ah >bhe<) tu sei [anche più gio]vane:,
@@ -1813,6 +1825,7 @@ PST200	o:kay:,
 PST200	quindi: ah (.) professione:,
 PST200	scriviamo così:
 PST003	((ride))
+PST200	@phelip,
 PST200	in cerca:
 PST004	((ride))
 PST200	e:h?
@@ -1820,6 +1833,7 @@ PST003	°okay°
 PST003	va bene,
 PST200	in cerca:
 PST200	mentre:
+PST200	@sara:
 PST200	m[::h]
 PST004	[contabili]dad (.) commercial
 PST200	okay: quello però è il tuo studio:, no? gli studi che hai fatto:,
@@ -1889,7 +1903,7 @@ PST200	penso che:: voi vi: vi facciate capire bene >cioè< le persone normalment
 PST200	no?
 PST004	sì
 PST200	eh,
-??	mi butti giù la chiave:,
+??	@matteo mi butti giù la chiave:,
 ??	no
 ??	eh?
 ??	no

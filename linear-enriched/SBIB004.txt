@@ -239,7 +239,7 @@ PSB041	[no] abitiamo: lontano: a via::
 PSB041	zona savena
 PSB005	ah io abi[to abba]stanza vicino
 PSB041	[via m~]
-PSB041	via
+PSB041	via @nomeluogo
 PSB005	ah sì sì sì e vi piace la zona savena?
 PSB041	molto bella
 PSB041	s:ilenzio:so
@@ -247,7 +247,7 @@ PSB005	avete cambiato (.) [zo:na] o sempre siete [sempre lì]?
 PSB041	[e~]
 PSB041	[<no>], no, cambiato perché prima abitava:: san donato
 PSB005	mh
-PSB041	via
+PSB041	via @nomeluogo
 PSB005	mh[mh]
 PSB041	[però] a otto anni (.) dopo:
 PSB041	contratto finito
@@ -312,7 +312,7 @@ PSB005	mhmh
 PSB041	perché
 PSB041	prima
 PSB041	ancora rimasto scuola:
-PSB041	via:::: san [donato]
+PSB041	via:::: @nomeluogo @nome[luogo], san [donato]
 PSB005	[mhmh]
 PSB005	[a:h], okay
 PSB041	quindi
@@ -324,11 +324,11 @@ PSB041	perché figlio non vuole cambiare scuola perché inizio materna scuola, [
 PSB005	[povero]
 PSB041	amici non vuole lasciare, però quest'anno xxxxx
 PSB041	vicino::
-PSB041	cambiato s~ scuola via fi]glia
+PSB041	cambiato s~ scuola via @nomeluog[o, fi]glia
 PSB005	[mhmh]
 PSB005	meglio
 PSB041	figlio
-PSB041	trovato
+PSB041	trovato @nomeluogo
 PSB005	mhmh
 PSB041	quindi
 PSB041	tra due settimana, tre settimana

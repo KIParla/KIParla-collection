@@ -23,7 +23,7 @@ PSB031	io vivo in centro
 PSB005	mhmh okay
 PSB031	in centro
 PSB005	in quale zona
-PSB031	eh in vicino da eh
+PSB031	eh in @nomeluogo vicino da eh @nomeluogo
 PSB005	ah okay sì sì sì okay okay
 PSB005	sì sì sì okay okay
 PSB005	e ti piace
@@ -420,7 +420,7 @@ PSB031	sì eh e f~ film e seriale
 PSB005	sì
 ??	ragazze sono qui i ragazzi
 ???	okay
-??	xxx gli altri con la eh
+??	xxx gli altri con la @franca eh
 ???	okay okay
 ??	scusa un attimo
 PSB005	prego prego sì sì
@@ -503,7 +503,7 @@ PSB030	ehm vorreste
 PSB005	mhmh
 PSB030	sì eh
 PSB005	qui
-PSB030	sì sì a bologna ehm mia figlia maggiore che si chiama ha ehm diciassette anni
+PSB030	sì sì a bologna ehm mia figlia maggiore che si chiama @iryna ha ehm diciassette anni
 PSB031	mh
 PSB005	mhmh
 PSB030	in
@@ -692,7 +692,7 @@ PSB030	mh
 PSB005	perché in italia proprio
 PSB030	perché in italia ehm
 PSB030	perché mia figlia eh a fare mh ginnastica ritmica
-PSB030	e noi aiutare ehm
+PSB030	e noi aiutare ehm @nomesocietà
 PSB005	ah
 PSB030	ehm ehm noi scrive a ponte vecchio e ehm
 PSB030	a noi rispondere
@@ -714,7 +714,7 @@ PSB005	campionessa
 PSB030	presto sì ehm la sabato scorsa
 PSB030	eh sab~ eh il sabato scorsa ehm era ehm gara
 PSB005	mhmh
-PSB030	e ehm ha preso primo posto
+PSB030	e @nadya ehm ha preso primo posto
 PSB005	eh ma sono sicura
 PSB030	sì
 PSB005	sì sì
@@ -807,21 +807,21 @@ PSB005	scopre
 PSB030	sarà
 PSB005	sì sì
 PSB005	ma loro vanno a scuola qui
-PSB030	sì essere scuola
+PSB030	sì essere scuola @nadya
 PSB005	le ragazze
-PSB030	ehm va a scuola
+PSB030	ehm va a scuola @nomescuola
 PSB005	mh
 PSB030	san lazzaro
 PSB005	sì sì
 PSB005	sì sì
-PSB030	ah mh vicino qui ehm
-PSB030	ehm
+PSB030	ah @lidia mh vicino qui ehm
+PSB030	ehm @nomeluogo
 PSB005	okay
 PSB005	e va abbastanza bene
 PSB030	sì
 PSB005	a scuola okay
 PSB030	sì sì ora sì
-PSB030	ma prima tempo tornare a casa in ucraina
+PSB030	ma prima tempo @iryna tornare a casa in ucraina
 PSB005	mhmh
 PSB030	era ogni giorno un anno ora più meno
 PSB005	con italiano come va
@@ -1098,12 +1098,13 @@ PSB005	sì sì
 PSB030	quanto tempo giorni
 PSB005	cioè siete qui da poco poco tempo sì
 PSB005	e le maestre sono brave
+PSB030	@paola
 PSB005	mhmh
 PSB030	sì sì
 PSB005	siete contente qui
-PSB030	eh sempre eh fretta da
+PSB030	eh sempre eh fretta da @paola
 PSB005	okay
-PSB030	mi piace
+PSB030	mi piace @paola
 PSB005	bene bene bene
 PSB005	va bene grazie
 PSB030	no grazie a te

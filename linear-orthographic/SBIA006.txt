@@ -7,7 +7,7 @@ PSB034	sì mi piace bologna
 PSB033	e vivi qua
 PSB034	vivo qua sì
 PSB033	no qua vivi in bo~
-PSB034	in via
+PSB034	in via @nomeluogo
 PSB033	ma vivi qua da solo con qualcuno
 PSB014	altra gente
 PSB034	con il mio fratello
@@ -614,7 +614,8 @@ PSB034	qua vicino
 PSB014	qua vicino
 PSB034	sì
 PSB014	mh e
-PSB014	e per andare in centro vai a piedi autobus
+PSB034	@nomeluogo
+PSB014	@nomeluogo e per andare in centro vai a piedi autobus
 PSB034	autobus
 PSB014	autobus
 PSB034	autobus o menopatino
@@ -672,8 +673,8 @@ PSB014	io invece abito lontano pilastro quindi
 PSB033	eh vabbè
 PSB014	eh
 PSB014	ehm quindi ti piace insomma
-PSB014	e ti sei mai spostato oppure hai sempre vissuto qua in sempre
-PSB034	sempre sì
+PSB014	e ti sei mai spostato oppure hai sempre vissuto qua in @nomeluogo sempre @nomeluogo
+PSB034	sempre @nomeluogo sì
 PSB014	okay
 PSB014	però ti piacerebbe andare a- altrove
 PSB034	non capito

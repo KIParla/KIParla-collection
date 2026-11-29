@@ -1,8 +1,8 @@
 PSB005	>okay< ma (.) ci sono molti clienti ancora o è c'è tro~ è già [troppo vacanze]?
 PSB056	[no: no no no] a:h questo giorni non è molto cliente
 PSB005	mhmh
-PSB056	hai visto poco roba (.) qua questo chiosco va in
-PSB005	°oh° (.) c'è un altro chiosco in
+PSB056	hai visto poco roba (.) qua questo chiosco va in @nomeluogo
+PSB005	°oh° (.) c'è un altro chiosco in [@nomeluogo]?
 PSB056	[no] questo porta: via là
 PSB005	ah [okay]
 PSB056	[per]ché: demolizione tus~ eh questo palazzo capito quindi
@@ -53,8 +53,8 @@ PSB005	[certo]
 PSB005	mhmh [sì]
 PSB056	[quando] bisogno fermano macchina quelli: [(va via)] adesso un po'
 PSB005	[°eh lo so°]
-PSB005	e andate in
-PSB056	via [pre]sente?
+PSB005	e andate in @nomeluogo
+PSB056	via @nomeluogo [pre]sente?
 PSB005	[sì]
 PSB056	ehm dopo rotondo
 PSB005	sì
@@ -188,7 +188,7 @@ PSB005	((ride))
 PSB005	sì sì è l'altro m~ il maschio che cosa fa?
 PSB056	maschio: lavora
 PSB056	e da: lui è un tecnico
-PSB056	e:h diplomato lui lavoro
+PSB056	e:h diplomato @nomescuol[a:] lui lavoro
 PSB005	[mhmh]
 PSB056	e:h telecom (francesi)
 PSB005	°okay°
@@ -770,11 +770,11 @@ PSB005	[sì sì]
 PSB005	sì sì
 PSB056	po~ grosso problema
 PSB005	e mi ha raccontato una:
-PSB005	ragazza di un:
+PSB005	ragazza di un: @nomeluogo
 PSB056	eh
 PSB005	che anche lei è induista
 PSB056	s~ dove?
-PSB005	in via:
+PSB005	in via: @nomeluogo
 PSB056	a::h quella suo mar~ marito mor[to]?
 PSB005	[sì]
 PSB056	e:h a:h grandissimo mio amico
@@ -1079,7 +1079,7 @@ PSB005	no no solo [femmine sì] solo femmine
 PSB056	[vabbè]
 PSB056	tutti studiando?
 PSB005	sì (.) mia sorella:
-PSB005	che ha: quasi la mia età,
+PSB005	@cristina che ha: quasi la mia età,
 PSB005	fa il medico
 PSB056	a[:h]
 PSB005	[già] finito e fa il medico sì

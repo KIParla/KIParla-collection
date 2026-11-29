@@ -187,7 +187,7 @@ PST061	no lo conoci~ non la conosci tu
 PST062	no
 PST061	no la conosceva yo
 PST062	no
-PST061	tu la si xx a sì xx a sì
+PST061	tu la si xx a sì xx a @rosa sì
 PST061	so che aveva un nipote
 PST211	mhmh
 PST061	che in perù è cantante
@@ -211,7 +211,7 @@ PST211	okay
 PST061	loro eh allí ha cantado y ha vinto en categoria giovani
 PST211	wow
 PST211	bene
-PST211	allora tu da quanto tempo sei a torino
+PST211	@carlos allora tu da quanto tempo sei a torino
 PST061	a tor~
 PST211	ma se ti rimetti la pulcetta addos~
 PST061	ah
@@ -583,7 +583,7 @@ PST061	eh piano piano ho imparato
 PST211	mhmh
 PST061	sì
 PST203	quindi chi sono stati i primi a venire della tua famiglia
-PST061	mia sorella
+PST061	mia sorella @giancarla
 PST203	tua sorella la prima
 PST061	sì sì mia sorella
 PST203	quindi è arrivata negli anni novanta più o meno
@@ -812,7 +812,8 @@ PST211	eh
 PST061	es la figlia de como se chiama
 PST061	de
 PST061	tu mamá cómo se llama
-PST061	ecco
+PST062	@lina
+PST061	@lina ecco
 PST062	quando xx
 PST062	al
 PST062	e loro hanno una famiglia grande che son bellissimi noi abbiamo una famiglia

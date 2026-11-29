@@ -11,11 +11,11 @@ PST083	((legge)) °[costruiamo] usate questa scheda per descrivere che cosavolet
 PST083	(xxx)
 PST085	eh?
 PST083	((legge)) e annotate tutte le informazioni che vi servono
-PST085	gruppo è un altro tipo (.) xxx del tipo:: (.) [titolo della sce::na]
+PST085	gruppo è un altro tipo (.) xxx del tipo:: @ele:: @anita:: @noemi (.) [titolo della sce::na]
 PST083	okay [titolo della sce::~]
 PST083	((legge)) °>tema generale di che cosa si parla in questa scena descrizione che cosa succede in ques[ta scena]<°
 PST093	[quindi dobbiamo fare le] sc~ (.) [noi tre un::]
-PST083	((legge)) >°chi è coinvolto in queste attività: persone di [persone che conoscete voi bla bla bla:]°<
+PST083	((legge)) >°chi è coinvolto in queste attività: persone di @nomeassociazione [persone che conoscete voi bla bla bla:]°<
 PST093	[quindi una scena xxx] di: interviste ste robe [qua]
 PST083	((legge)) °>location dove si svolge la scena quando ((sospira)) si farà la ripresa inquadratu~<°
 PST083	ma è (.) [un'ipotetica cosa]?
@@ -86,7 +86,7 @@ PST093	io farei anche organizzatore
 PST085	[vuoi],
 PST093	[proverei]
 PST093	sì
-PST093	è però
+PST093	è @eleonora però
 PST093	con la e
 PST085	ah o~
 PST085	ah e mi sembrava strano >ho detto< chi [ha sbagliato adesso io]
@@ -97,8 +97,8 @@ PST083	ma perché mi confondo sempre:
 PST093	è già [la quinta] volta oggi
 PST083	[perché alcuni]
 PST083	i~ io so che ti chiami
-PST083	cioè sapevo che ti chiamavi no,
-PST083	però (.) non so se ti chiama (.) e quindi ho detto oddio io per ora ho sempre sbagliato [il suo nome (e allora ho pensato un attimo)]
+PST083	cioè sapevo che ti chiamavi @eleonora no,
+PST083	però (.) non so se @james ti chiama @eleonora (.) e quindi ho detto oddio io per ora ho sempre sbagliato [il suo nome (e allora ho pensato un attimo)]
 PST085	[don't worry ho messo una e]
 PST093	sì=sì va bene
 PST085	cambia tutto
@@ -168,7 +168,7 @@ PST083	romena (.) tramite appunto:: quelle che sono una parte della tradi~ cioè
 PST083	e::::h appunto che cioè (.) lo svolgimento di un ballo insomma
 PST085	sì,
 PST083	poi come persone::
-PST083	appunto ansamblu cioè non ti metti a mettere tu~ tutti i nomi perché sarebbe complicato però comunque presso il
+PST083	appunto ansamblu cioè non ti metti a mettere tu~ tutti i nomi perché sarebbe complicato però comunque presso il @nomeassociazione
 PST083	e poi:: (.) eh la ocation cioè dipende cioè ipoteticamente forse magari in un
 PST083	teatro metti che se è uno spettacolo se no se (xx)
 PST083	se:::: tipo decidessimo di farle qua in sala invece
@@ -233,7 +233,7 @@ PST083	balli rumeni
 PST083	>poi< (.) descrizione ((legge)) >che cosa succede< in questa scena
 PST083	un gruppo d[i::::]
 PST093	adolescenti
-PST083	adolescent~ cioè l'ansamblu folclor~ [l'ansamblu
+PST083	adolescent~ cioè l'ansamblu folclor~ [l'ansamblu @nomegruppo]
 PST085	[sembra tipo uno di:] (.) uno di quei libri un gruppo di adolescenti
 PST083	((ride))
 PST093	((ride))
@@ -252,7 +252,7 @@ PST085	[mh=mh]
 PST083	[sì]
 PST085	mi sento~ mi è entrata una cosa stratosferica nell'occhio
 PST083	((ride))
-PST083	((legge)) °i gruppi (.) di ragazzi dell'ansamblu
+PST083	((legge)) °i gruppi (.) di ragazzi dell'ansamblu @nomegruppo,°
 PST083	e:::::h
 PST083	ballano.
 PST085	i ragazz[i]
@@ -272,7 +272,7 @@ PST083	ballano in un spett~ (.) ad un (.) spettacolo o (.) in uno spettacolo
 PST093	ad un s~ in un spe~ ad un spetta[colo]
 PST083	[ad un] spettacolo sì
 PST083	persone che~ (.) no ((legge)) °chi è coinvolto in queste attività° [i ragazzi del]
-PST085	[persone] persone di
+PST085	[persone] persone di @nomeassociazione
 PST083	((ride))
 PST085	c'è scritto qua
 PST083	sì=sì
@@ -291,7 +291,7 @@ PST083	cosa c'è il ventidue
 PST085	lo spettacolo
 PST083	[che spettacolo c'è] il ventidue,
 PST093	[xxx],
-PST085	°xx doamna
+PST085	°xx doamna @ecaterina°
 PST083	ma quando
 PST083	[adesso]?
 PST085	[c'è] sul gruppo °no sul gruppo°
@@ -301,7 +301,7 @@ PST083	ma dei genitori o dei nostri?
 PST093	infatti
 PST083	dei genitori
 PST083	perché se no sul gruppo non c'è niente
-PST083	ma oggi è il compleanno di
+PST083	ma oggi è il compleanno di @sam?
 PST093	sì=mh non sapevo [l'ho scoper]to oggi
 PST083	[ah]
 PST083	vabbè e::h
@@ -313,7 +313,7 @@ PST083	no che schifo sto coso [(xx xx che finiamo)]
 PST093	ah me lo mandi [per favore].
 PST085	((ride))
 PST083	non mi interessa,
-PST093	[me lo mandi]?
+PST093	@noemi [me lo mandi]?
 PST085	[me l'ha mandato mia madre] (.) [sul gruppo dei genitori]
 PST093	[eh vabè] me lo puoi ri inoltrare
 PST085	°sì°
@@ -374,7 +374,7 @@ PST085	(°così prend~°)
 PST093	perché tipo:: m::h
 ??	oh sto tipo però
 PST083	e non devo dire più tipo
-??	questa non era però
+??	questa non era @alba però
 PST085	<AD ESEMPIO>
 ??	[bra::va] ((batte_le_mani))
 ??	allora è proprio un'interiezione dell'associazione,
@@ -469,11 +469,11 @@ PST083	e:h descrivo poi le diverse inquadrature
 PST085	ecco
 PST083	e:::::h
 PST083	più che altro ci manca da dove quando e DOVE però:
-PST083	o chiediamo a doamna
+PST083	o chiediamo a doamna @ecaterin~
 PST085	quando in un prossimo spettacolo
 PST083	in uno spettacolo futuro
-PST083	ah ma è qua >doamna<
-PST083	doamna
+PST083	ah ma è qua >doamna< @ecaterina
+PST083	doamna @ecaterina,
 PST094	ei
 PST083	quali sono i prossimi spettacoli:::
 PST083	ipotetic[i:::]
@@ -513,13 +513,16 @@ PST094	san secondo
 PST083	sempre quell': oratorio
 PST094	sì
 PST083	okay
+PST094	@nuomeluogo
 PST093	scriviamo questa?
 PST083	poi vediamo
 PST083	rispondi
 PST083	((ride)) ad uno spettacolo ((ride))
 PST083	san~ san secondo ha detto,
 PST085	sì
+PST083	@nomeluogo
 PST085	se
+PST085	@nomeluogo
 PST083	[ah okay]
 PST083	((legge)) quando,
 PST083	nove
@@ -563,14 +566,14 @@ PST083	e::::h
 PST083	>vediamo< un po'
 PST083	[intanto]
 PST083	[eh io >sinceramente< pensavo:]
-PST083	pensavo a [sinceramente]
+PST083	pensavo a @ecaterina [sinceramente]
 PST083	[anche perché:] cioè di cose da dire ce ne sono.
 PST083	[m::h]
 PST083	[eh esatto esatto]
 PST083	allora (.) ((legge)) titolo della scena,
-PST083	intervista a doamna ((ride))
+PST083	intervista a doamna @ecaterina ((ride))
 PST083	eh
-PST083	doamna e::h [sarebbe] [signora] solo che:
+PST083	doamna @ecat~ e::h [sarebbe] [signora] solo che:
 PST085	[signora]
 PST083	mi viene automatico dirl[o]
 PST083	del lei
@@ -587,36 +590,36 @@ PST083	perché:: in italiano:: suona un po':: strano ((ride))
 PST082	[sì è vero]
 PST083	[esatto]
 PST082	[è vero]
-PST083	cioè noi anche se parliamo italiano è sempre doamna
+PST083	cioè noi anche se parliamo italiano è sempre doamna @ecaterina
 PST082	((ride))
 PST082	in romeno suona meglio
-PST082	signora è un po' troppo::
+PST082	signora @ecaterina è un po' troppo::
 PST083	sì perché tipo in rumeno doamna è anche un po' visto tipo la~ la maestra anche viene viene chiamata doamna signora solo che poi appunto (.) esatto esatto
 PST082	doamna învățătoare
 PST082	[sì]
 PST082	eh no è qua~
 PST083	[tema generale di che cosa si parla in questa scena]
-PST083	doamna che: racconta:: che ne so la storia [del:]
+PST083	doamna @ecaterina che: racconta:: che ne so la storia [del:]
 PST085	[del] centru
 PST083	[la fondazio[ne]],
 PST082	[cioè sono delle parole] collegate
 PST085	[sì]
 PST093	sì=sì
-PST083	sì ho scritto con due ti sarebbe solo una però,
+PST083	sì ho scritto @ecaterina con due ti sarebbe solo una però,
 PST083	vabbè
-PST083	ma da dov'è uscita
+PST083	ma @adela da dov'è uscita
 PST085	[da:: dietro ((ride))]
 PST093	[xxx prima]
-PST083	non l'ho vista [entrare (.) ciao
+PST083	non l'ho vista [entrare (.) ciao @adela]
 PST085	[ti è passata davanti]
 ???	ciao (xxx) non salutare
 PST083	a parte che tu dovresti salutarmi (.) tu sei andata in sala
 PST083	e::h
 PST083	ciao ((ride))
-???	ciao
+???	ciao @anitina
 PST083	ciao
-???	[ciao:
-PST083	[fondazione del
+???	[ciao: @eleonora]?
+PST083	[fondazione del @nomeassociazione]
 PST093	sì
 ???	(xxx)
 PST083	e::h ((legge scrivendo) e dell(a)
@@ -632,11 +635,11 @@ PST083	((legge)) intervistatore,
 PST093	intervista
 PST083	((legge_scrivendo)) °inter (.) vi~ (.) sta (.) tor~°
 PST083	intervista sì, ((ride))
-PST093	doamna
+PST093	doamna @ecaterina
 PST083	e::h ((legge)) chi è coinvolto in quest'attività.
-PST085	doamna
-PST083	[doamna e un: intervistatore a caso?
-PST093	[doamna
+PST085	doamna @ecateri[na]
+PST083	[doamna @ecaterina] e un: intervistatore a caso?
+PST093	[doamna @ecaterina]
 PST093	chi lo >voleva< fa>re<? magari chiediamo [nel gruppo qual~]
 PST083	[io o tu]
 PST083	no chi è che aveva scelto:: [o]
@@ -698,7 +701,7 @@ PST083	teoricamente penso che staremo seduti quindi in realtà lascia solo quest
 PST085	no e sì=sì=sì=sì
 PST083	c(io)è
 PST083	anche perché
-PST093	le puoi fare a:: doamna do~
+PST093	le puoi fare a:: doamna @ecaterina do~
 PST083	sì: brava: le ho scritte sotto,
 PST083	[u::::h]
 PST083	che fastidio

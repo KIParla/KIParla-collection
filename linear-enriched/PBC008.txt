@@ -709,8 +709,8 @@ BOI021	che intenzionalmente facciamo tutti gli a:nni è:
 BOI021	questi due anni no
 BOI021	è un'iniziativa sul due agosto.
 BOI021	chiamandoci
-BOI021	[centro
-BOR005	[>centro<
+BOI021	[centro @nomecentro]
+BOR005	[>centro< @nomeluogo]
 BOR002	mhmh
 BOI021	eh (.) e: siamo partiti qui, questo sì (.) dodic'anni fa lì f~
 BOI021	lì attaccata alla porta c'è la
@@ -958,8 +958,8 @@ BOR002	come mai:? il centro sociale:, è stato chiama[to:]
 BOR002	[e:h]
 BOR002	centro sociale: >insomma<
 ??	((suona_un_telefono))
-BOR002	mh
-BOR002	>come mai è stato scelto
+BOR002	mh @nomeluogo
+BOR002	>come mai è stato scelto [@nomeluogo]<?
 BOI021	[eh è: stato il] suggerimento del sindaco rossi.
 BOR002	ah
 BOI021	quando: ci fu la stra:ge si inaugurava
@@ -979,17 +979,17 @@ BOI021	e:::h
 BOI021	si apriva qua:,
 BOI021	e lu:i eh non era ancora stato:
 BOI021	denominato se non
-BOI021	cioè col nome >della via<
+BOI021	@nomeluogo cioè col nome >della via<
 BOI021	e fu lui
 BOI021	che era sindaco in quel periodo a: (.) suggerire
-BOI021	di: di intitolarlo perché era:
+BOI021	di: di intitolarlo @nomeluogo, perché era:
 BOI021	era quell'anno, (.) °cioè l'anno°
 BOR002	mhmh
 BOI021	°e::h fu accolto insomma°
 BOI021	ce ne sono altri eh di centri a bologna
 BOI021	ce n'è uno a casalecchio,
 BOR002	mh
-BOI021	°sempre lo° m::h intitolato >perché< [quelli] che erano ap[erti in que]ll'epoca:
+BOI021	°sempre lo° m::h intitolato @nomeluogo >perché< [quelli] che erano ap[erti in que]ll'epoca:
 BOR002	[ah]
 BOR005	[m:h]
 BOI021	era NORMA:LE insomma veniva spontaneo

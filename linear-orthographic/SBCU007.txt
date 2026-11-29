@@ -32,8 +32,8 @@ PSB036	xxx
 PSB036	va bene dai va bene
 PSB005	no volevano i guanti sì
 PSB091	x x di un pentolino
-PSB036	vuoi tu il grembiule
-PSB036	vuoi tu il grembiule
+PSB036	@giulia vuoi tu il grembiule
+PSB036	@giulia @giulia vuoi tu il grembiule
 PSB005	sì possiamo anche mettere i guanti
 PSB130	sì
 PSB036	perché tanto
@@ -51,7 +51,7 @@ PSB128	davaj vkazivky
 PSB036	no problem
 PSB128	xxxx
 PSB091	voi
-PSB086	guardate quanto brava è addirittura xxxx
+PSB086	guardate quanto brava è @ala addirittura xxxx
 PSB091	quando già sarà l'impasto pronto comincerei xx facciamo vedere ai ragazzi come si
 PSB129	sì
 PSB091	possiamo chiudere la porta del bagno vabbè grazie
@@ -98,7 +98,7 @@ PSB086	e tutto insieme come si chiama
 PSB129	merletto è un merletto
 PSB086	io ho una striscia
 PSB130	merletto
-PSB091	le uova hai portato le uova
+PSB091	le uova @ale hai portato le uova
 PSB086	merletto
 PSB086	xxx lo giuro
 PSB005	sì sì
@@ -218,7 +218,7 @@ PSB130	giusto
 PSB129	anche da noi si fa così veramente
 PSB091	nado čutočku eščë
 PSB129	soprattutto al sud da dove vengo io
-PSB091	dai un po' di olio
+PSB091	@vika dai un po' di olio
 PSB129	tutto a occhio
 PSB091	un po' di olio
 PSB130	ma voi questo li mangiate tipo
@@ -246,6 +246,7 @@ PSB091	my často robymo taku posypku
 PSB086	avete perso un passaggio
 PSB005	l'olio abbiamo visto quanto olio
 PSB086	abbiamo fatto una voragine e xxx
+PSB128	@nadya
 PSB129	a occhio
 PSB086	olio
 PSB005	e poi ci avete messo dell'olio sì
@@ -589,11 +590,11 @@ PSB091	no
 PSB091	vabbè faccio io prima
 PSB005	ma abbiamo un mattarello
 PSB091	sì
-PSB127	dica xx si è al~ allenata ieri ha fatto boršč per marito
-PSB086	dica xx si è al~ allenata ieri ha fatto boršč per marito
+PSB127	dica xx si è al~ allenata @olena ieri ha fatto boršč per marito
+PSB086	dica xx si è al~ allenata @olena ieri ha fatto boršč per marito
 PSB086	sì tre ore di di di stare dietro dico
 PSB086	perché voglio tanto bene
-PSB091	mi dai un strofinaccio pulito lo copriamo il nostro impasto
+PSB091	@ale mi dai un strofinaccio pulito lo copriamo il nostro impasto
 PSB005	questi sì
 PSB130	okay adesso sono xx
 PSB005	come sono eleganti questi strofinacci
@@ -605,7 +606,7 @@ PSB130	ah okay giusto
 PSB005	sì
 PSB005	facciamo così
 PSB091	poi mentre
-PSB091	tira la sfoglia
+PSB091	@olena tira la sfoglia
 PSB091	io comincio preparare già il condimento così
 PSB130	giusto
 PSB091	andiamo avanti
@@ -639,7 +640,7 @@ PSB130	sì anche là c~
 PSB005	ah eh sì okay allora xx
 PSB129	sì puliamo un attimo l~ le uova le metto in frigo
 PSB129	o ci servono
-PSB128	eh uova non servono più quindi le può portare xx
+PSB128	eh uova non servono più quindi @alessandra le può portare xx
 PSB005	sì metti qua rimettili qui
 PSB129	okay
 PSB005	allora io vi do anche eh la xx
@@ -727,9 +728,11 @@ PSB091	e un po' di cipolla soffritta
 PSB005	okay quindi così la quantità
 PSB091	sì
 PSB128	no no quantità anche
+PSB086	@ala
 PSB036	eh esatto
 PSB128	può essere anche un po' di più
 PSB091	sì anche
+PSB086	@ala
 PSB091	ah
 PSB086	il tavolo con la da pulire
 PSB036	per eh
@@ -792,9 +795,9 @@ PSB130	ognuno ma~ esatto
 PSB129	scegliete in libertà
 PSB091	un eh motivo per essere cattivi
 PSB129	scegliete il vostro target di maledizione
-PSB005	sì infatti eh vai
+PSB005	@daniele sì infatti eh vai
 PSB036	provo a chiuderne uno anch'io
-PSB129	vai
+PSB129	vai @daniele
 PSB127	certo
 PSB036	vediamo
 PSB130	io qua eh c~ sto facendo sto lavoro non so se sono la persona più indicata ma insomma
@@ -828,7 +831,7 @@ PSB005	molto
 PSB129	passatemi un po' di
 PSB005	così ma voi guarda come è bello questo
 PSB005	guarda che brutto il mio
-PSB091	allora io ti
+PSB091	allora @alessandra io ti
 PSB091	consiglio di mettere un altro po' di ripieno
 PSB036	esatto
 PSB086	un po' di farina che così non si attacca
@@ -843,8 +846,8 @@ PSB005	no no
 PSB091	allora
 PSB129	aspetta che ora provo xx
 PSB091	vi do
-PSB005	ridammi questo
-PSB005	io mi metto con
+PSB005	@giulia ridammi questo
+PSB005	io mi metto con @viktoria
 PSB005	che facciamo gossip
 PSB130	così
 PSB005	no
@@ -873,7 +876,7 @@ PSB086	hai trattato bene sta xxx
 PSB129	grazie
 PSB005	allora oggi ti dico cosa ho pranzato ho
 PSB086	xxx la forza
-PSB005	ora ti dico cosa ho pranzato oggi ho mangiato il panettone che aveva portato che è xxx lei
+PSB005	ora ti dico cosa ho pranzato oggi ho mangiato il panettone che aveva portato @letizia che è xxx lei
 PSB128	è una altra vo~
 PSB128	è altro faccio quattro
 PSB129	sì tipo
@@ -920,7 +923,7 @@ PSB130	okay
 PSB086	si è spaccata
 PSB086	guardo nell'armadio di mio figlio
 PSB036	vediamo se
-PSB091	vuoi una mano
+PSB091	vuoi una mano @alessandra
 PSB086	responsabilità
 PSB005	lui ha preso la responabilità
 PSB086	è logico perché colpo finale ha dato lui
@@ -951,7 +954,7 @@ PSB128	io ma sa~ sapete che cosa fanno
 PSB036	buo~ buoni scusate raga io
 PSB130	perché secondo me sono energetici
 PSB128	per emh
-PSB128	no da qualche parte anche eh io aggiungo perché eh perché per mh
+PSB128	no da qualche parte anche eh io aggiungo @ala perché eh perché per mh
 PSB091	vai vai
 PSB128	colazione
 PSB128	si può mettere eh nella padella con un po' di burro con un po' di eh lardo
@@ -990,7 +993,7 @@ PSB091	ha fatto la treccina
 PSB128	sì
 PSB129	sì mi ha insegnato lei
 PSB091	brava
-PSB129	giusto
+PSB129	@olena giusto
 PSB128	sì
 PSB130	adesso ci provo anch'io
 PSB127	c'è c'è le famiglie chi lavorano tanto soprattutto a a terra perciò loro mangiano più pesante eh
@@ -1072,7 +1075,7 @@ PSB036	con che condimento si fanno questi
 PSB036	che sugo
 PSB128	sul sugo
 PSB036	eh
-PSB128	eh non lo so fa
+PSB128	eh non lo so @ala fa
 PSB036	ah
 PSB130	ma di solito si mangiano solo così o no
 PSB128	ah no
@@ -1104,7 +1107,7 @@ PSB005	ma e perché il mattarello è corto
 PSB128	e basta
 PSB036	basta così de~
 PSB128	perché non è dolce
-PSB091	vai guarda vai sia di là che di qua ti faccio vedere
+PSB091	vai guarda @ale vai sia di là che di qua ti faccio vedere
 PSB128	su dolce
 PSB091	sì brava brava
 PSB128	panna mh
@@ -1144,7 +1147,7 @@ PSB091	soprattutto le nonne facevano
 PSB128	grassi
 PSB086	nel brodo eh questa qua
 PSB129	sì sì sì
-PSB128	ho pensato che tu vuoi preparare per queste persone che stanno sedute su
+PSB128	@ala @ala ho pensato che tu vuoi preparare per queste persone che stanno sedute su
 PSB086	magari tu lavori tutta la mattina
 PSB005	di là
 PSB129	ah
@@ -1184,6 +1187,7 @@ PSB128	ma c'è
 PSB128	qualche coltello qua
 PSB091	quando tornate
 PSB036	col~ eh
+PSB128	@ala
 PSB130	ehm
 PSB091	ah
 PSB128	coltello c'è
@@ -1206,7 +1210,7 @@ PSB129	vai tiro io
 PSB005	eh dai
 PSB005	allora prendo questo
 PSB005	allora io riempio
-PSB091	dove hai messo sacchettino con la spazzatura
+PSB091	@vika dove hai messo sacchettino con la spazzatura
 PSB130	qua
 PSB036	qua
 PSB091	di là okay
@@ -1236,7 +1240,7 @@ PSB130	eh sì esatto
 PSB005	ah eh ah così
 PSB129	bene
 PSB129	comunque devi venire anche te a questa cosa di programmazione che facciamo
-PSB129	stamattina a quella dove eh c'era anche stamattina
+PSB129	stamattina a quella dove eh c'era anche @ale stamattina
 PSB036	ah okay okay
 PSB129	facciamo robe di
 PSB129	dati così
@@ -1255,10 +1259,10 @@ PSB005	perché se no non si incolla più
 PSB130	vengo volentieri allora
 PSB129	sì sì sì
 PSB005	e si aprono
-PSB129	viene anche del ficlit
+PSB129	viene anche @giorgia del ficlit
 PSB005	cioè proprio tipo super diretto deve essere
 PSB129	bianco bianchi
-PSB129	una
+PSB129	una @giorgia
 PSB130	mh
 PSB005	sì sì poi viene eh esatto sì
 PSB130	una una dottoranda
@@ -1272,7 +1276,7 @@ PSB130	riccia
 PSB086	e dobbiamo fare qualche giro
 PSB129	mh no
 PSB005	eh ci vuole un sacco sì
-PSB129	però la la conosce
+PSB129	però @ale la la conosce
 PSB129	lavora su universita
 PSB005	sì ci vuol tanto sì
 PSB005	ma infatti io non li faccio
@@ -1373,7 +1377,7 @@ PSB130	vai vai fai fai che io
 PSB130	mi stavo prendendo bene con la figura
 PSB129	eh ma ora
 PSB130	adesso ci ci siamo comunque fra un po' eh cioè un'altra passatina magari ma
-PSB129	ho bisogno di una consulenza
+PSB129	@ala ho bisogno di una consulenza
 PSB091	arrivo arrivo
 PSB036	sono pessimo eh
 PSB036	no ah rompo tutto
@@ -1386,7 +1390,7 @@ PSB091	benissimo un pochino qua
 PSB128	se vuoi raffreddore
 PSB091	raffreddore
 PSB129	inverno
-PSB086	quando terminiamo con questo capolavoro facciamo una fo~ foto unica
+PSB086	@ala quando terminiamo con questo capolavoro facciamo una fo~ foto unica
 PSB091	certo
 PSB086	un ricordo con tutti
 PSB091	se ragazze vogliono io
@@ -1415,16 +1419,17 @@ PSB091	diversamente
 PSB086	ricordo le notizie xxx
 PSB005	sì dicci dicci
 PSB091	okay
-PSB086	dice che non ha un xxx
+PSB086	@ala dice che non ha un xxx
 PSB130	chiediamo solo xxx piacere
 PSB086	ah eh bravissima e dico xxx
 PSB129	tagliamo
 PSB091	sì
 PSB086	perché abbiamo spiegato perché x x x x
-PSB091	facciamo un vi fa vedere come si fa col coltello che voleva
+PSB091	facciamo un @nadya vi fa vedere come si fa col coltello che voleva
 PSB005	ah no
 PSB129	sì
 PSB086	xxxxx non l'hai mai sentito il discorso
+PSB091	@nadya
 PSB005	no
 PSB091	fai una con coltello dai così loro vedono che si fa anche con coltello perché no
 PSB086	ehm

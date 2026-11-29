@@ -1,6 +1,8 @@
 PST211	eccoci
 PST211	ciao mi:
+PST211	@lucia
 PST211	[giusto]?
+PST038	[@lucia]
 PST038	sì=sì=sì
 PST211	e: da quanto tempo tu sei qui in italia?
 PST038	allora io sono arrivata qua in italia e:l
@@ -55,12 +57,12 @@ PST038	[voglia di] conoscere e di interagire co:~ con me che ero: che sono stran
 PST211	ah=ah
 PST038	[tutt'ora]
 PST211	[e in che] quartiere: hai abitato qui a torino?
-PST038	el primo quartiere che ho abitato è stato in santa rita
+PST038	el primo quartiere che ho abitato è stato in @nomeluogo santa rita
 PST211	mh mh
 PST038	in quelle parti lì
 PST211	mh mh
 PST038	poi mi sono trasferita a::::=mh
-PST038	via
+PST038	via @nomeluogo
 PST038	e:::
 PST038	borgo vittoria un borgo un po' più popolare un po' più: un borgo operaio
 PST038	diciamo
@@ -73,7 +75,7 @@ PST038	benestanti ovvia[mente]
 PST211	[m:h]
 PST038	però: sì
 PST038	e::: e bom poi:
-PST038	e di lì: de
+PST038	e di lì: de @nomeluogo
 PST038	poi mi sono sposata e mi sono trasferita a chivasso
 PST211	e in questi anni che sei qui hai notato dei cambiamenti a torino?
 PST211	è: peggiorata è migliorata non so cosa hai notato:
@@ -284,7 +286,7 @@ PST211	[mh mh]
 PST211	[okay]
 PST211	voi [però] non fate corsi di italiano [per:]
 PST038	[mh]
-PST038	[no]? avevamo pensato (con farli
+PST038	[no]? avevamo pensato (con @nomeproprio) farli
 PST038	el corso di italia:no
 PST038	però: non avevamo::
 PST038	ci mancava e:l el posto dove: poterlo fare
@@ -768,7 +770,7 @@ PST211	sapendo che stai: aiuta:ndo una persona che stai facendo: del bene a una 
 PST038	[io sono molto::]
 PST038	[io] sono molto::
 PST038	quando ce riuniamo con i nostri connaziona:li e:: dobbiamo da:re qualche dri::tta orientamento quello o l'altro:
-PST038	di solito quando chie:do que:sto cómo ti va:: que:llo lì en
+PST038	di solito quando chie:do que:sto cómo ti va:: que:llo lì en @nomeassociazione
 PST038	e:: o hanno problema:tiche però::
 PST038	io: le ma:ndo comunque:
 PST038	le (cle~) co:se le dico: che:
@@ -902,7 +904,7 @@ PST038	e:: e devo dire che:
 PST038	lui vedeva queste perso:ne zii che poi sono zii fratelli mie::i:
 PST038	e::
 PST038	un giorno mio figlio mi ha detto questo mamma:
-PST038	io tutta la vita: ho detto: zio zia
+PST038	io tutta la vita: ho detto: zio @paolo zia @elena
 PST038	ma non ave:vo:
 PST038	que:lla:
 PST038	affetto per lo:ro
@@ -942,8 +944,8 @@ PST038	credo che: a:nche forse quello è questione de: scie:nza: e:h?
 PST211	mh
 PST038	che ti nasce pro:prio: (.) automa:tico istintivame:nte quell'amo:re per quel parente che non hai mai vi::sto u~ un fratello mio:
 PST038	ma che è: rimasto el amore mi hai de:tto (.) adesso so chi so:no
-PST038	e: io adesso gli voglio be:ne p(e)rché io a:desso so: in carne e ossa: che c'è:
-PST038	e che c'è zia: che li ho abbraccia:ti e: e tu:tto
+PST038	e: io adesso gli voglio be:ne p(e)rché io a:desso so: in carne e ossa: che c'è: @paolo
+PST038	e che c'è zia: @e:lena che li ho abbraccia:ti e: e tu:tto
 PST038	ta:nto è così che mi ha de:tto che lu:i:
 PST038	pe:nsa a: venir a la università: speria:mo
 PST038	gli ho detto non ade:sso mi ha detto mamma ma quando fini:sco

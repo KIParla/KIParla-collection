@@ -191,7 +191,7 @@ PST200	mh[mhmhmhmh]
 PST002	°la falta°.
 PST001	mh:
 PST200	però, v~ vivere, a torino, com'è.
-PST001	sì:. vivimos in torino, via
+PST001	sì:. vivimos in torino, via @nomeluogo
 PST001	e::h
 PST200	in questa zona? è [vicino]?
 PST001	[sì'. vi]ci[no]: a qui,
@@ -242,7 +242,7 @@ PST001	[mh mh],
 PST002	°mh: (.) no°.
 PST200	no, perché no?
 PST002	((ride))
-PST001	por la zo:na:, via don[de abitamos (.) (dig)amo(s)]
+PST001	por la zo:na:, via @nomeluogo don[de abitamos (.) (dig)amo(s)]
 PST002	[donde (.) abitamos]
 PST200	[mh mh]
 PST001	è molto::::::
@@ -363,7 +363,7 @@ PST200	e:h ((ride)) non ti piace non ti piace l'aereo?
 PST001	((ride))
 PST002	((ride))
 PST001	((ride))
-PST200	eh
+PST200	eh @marcel?
 PST002	°altura°
 PST200	a:h (.) [l' altezza, °anch'io°]
 PST001	[xxx (.) sì].
@@ -649,7 +649,7 @@ PST201	((ride))
 PST001	((ride))
 PST002	margherita
 PST001	((ride))
-PST200	o::h (.) bravo (.) [°grazie°]
+PST200	o::h (.) bravo @marcel (.) [°grazie°]
 PST201	((ride))
 PST001	[il vino] il vino
 PST002	y: mul~ multo: multo grande
@@ -775,7 +775,7 @@ PST200	ma:: mh (.) con quando, e come lo usate l'italiano nell~ nella vostr~ nel
 PST200	tra di voi penso usate lo spagnolo=il castigliano (.) giusto? (.) e:h con chi lo usate. l'italiano
 PST001	((ride))
 PST001	poco:: eh a qui [in scuo:la] °sì° e::hm (.) quando:: andiamo al supermerca::do
-PST200	[°al
+PST200	[°al @nomeassociazione,°]
 PST002	°ospedale°
 PST001	[en l' ospeda:le::]
 PST200	[in ospedale]. (.) è: riuscite:, [(.)] riuscite a capire:, i dottori: i medici in ospedale?
@@ -999,7 +999,7 @@ PST001	salimos (.) [°mh [mh°, sì °mh°]
 PST200	mh mh. [uscite di più] (.) [°sì sì] sì sì°
 PST002	[°mh°]
 PST200	°mhmhmhmh°
-PST200	e::hm volevo chiedere a m~ a: (.) nel: in perù (.) lavoravi no?
+PST200	e::hm volevo chiedere a m~ a: @marcel (.) nel: in perù (.) lavoravi no?
 PST002	mh,
 PST002	eh sì (.) [lavoravo e::::]
 PST200	[che lavoro facevi]?
@@ -1150,12 +1150,12 @@ PST001	[°sì° su][ocera],
 PST201	[°suocera°].
 PST002	[°mh°]
 PST001	un' amica, °de mia:: y::::°
-PST001	por mi: suocera:: (.) conocemos a la:: signora (.) si chiama la s~ la signora
+PST001	por mi: suocera:: (.) conocemos a la:: signora @paola (.) si chiama @paola la s~ la signora
 PST200	mh
 PST200	°mh [mh°]
 PST001	[molto] buena molto genti:l
-PST002	due (.) e:h (.) °ma[rito°] (.)
-PST001	su mari:to: (.)
+PST002	due (.) e:h @elio? (.) °ma[rito°] (.) °@elio°
+PST001	su mari:to: (.) [@elio]
 PST200	[okay]
 PST001	°sì°.
 PST200	°mhmhmhmh°
@@ -1164,7 +1164,7 @@ PST002	[°mh°]
 PST200	[mh:]
 PST001	no qualquiera, te brinda una ayuda así °no?°
 PST200	mh °mhmh°
-PST200	e qui invece: alla scuola di italiano al come: vi trova:te.
+PST200	e qui invece: alla scuola di italiano al @nomeassociazione come: vi trova:te.
 PST200	vi piace,
 PST001	sì? sì sì. (.) e::h
 PST001	sì mi piace:,
@@ -1214,7 +1214,7 @@ PST001	pero así una:: de eh amici: peruvia:nos. c[on quie]n no.
 PST002	[mh],
 PST200	°no (.) [mh]mhmhmhmh°
 PST201	[no]
-PST200	però, in realtà ci sono parecchi peruviani:: i:n~ a torino. [quindi maga]ri se chiedete a qualcuno qui del e::h del riuscite a trovare:
+PST200	però, in realtà ci sono parecchi peruviani:: i:n~ a torino. [quindi maga]ri se chiedete a qualcuno qui del e::h del @nomeassociazione riuscite a trovare:
 PST001	[sì].
 PST200	qualcu[no=perché ci sono] peruviani. [°sì sì sì sì che ci sono] ci sono°
 PST001	[mhmh],
@@ -1236,7 +1236,7 @@ PST001	de belle:::za: °no°? (.) [eh] perrucchie:[:ri::] eh (.) a la pie:l (.) 
 PST201	[°sì°],
 PST201	[°sìsì°]
 PST200	okay, MA eh (.) [°la sc~°]
-PST001	[la scuola e]::s si chia:ma::
+PST001	[la scuola e]::s si chia:ma:: @nomescuola
 PST200	°okay° m[a è una scuo:la:: eh s~]
 PST201	[ma è °una sc~° (.) SU]PERIO::RE:: (.) [okay].
 PST001	[sì,°superiore]. s[uperiore.°]
@@ -1341,7 +1341,7 @@ PST200	((ridendo)) °vuole anda~°
 PST001	[si no]:: si no se acostu:m[bra.]
 PST200	[eh]
 PST002	[mh] mh
-PST001	perché::: (.) quando::: (.) andiamo alla=alla:: alla signora °a su: a su ca:sa,° (.) mio figlio, tranquillo.
+PST001	perché::: (.) quando::: (.) andiamo alla=alla:: alla signora @paola, °a su: a su ca:sa,° (.) mio figlio, tranquillo.
 PST201	°sì°.
 PST001	°e::h lei c'ha:° (.) mirando la televisio::ne °no°? guardando la televisione
 PST201	°mh°
@@ -1377,7 +1377,7 @@ PST200	°mh°
 PST200	e ma per[ché],
 PST002	[ya] (.) cuando:: >empiezo< a lavora:re m~ mh (.) >me imagino< que:: (.) con ami:ci, (.) un sabato (.) o un domenica.
 PST201	°mh°
-PST200	mh: sì sì sì [°ma::° for]se puoi chiedere perché ieri ne parlavo con: (.)
+PST200	mh: sì sì sì [°ma::° for]se puoi chiedere perché ieri ne parlavo con: (.) @mohamed
 PST002	aún no hay tiempo°.]
 PST201	mhmh,
 PST200	che va giocare qui vicino. c'è un campo ha det[to, e lui va a gi]oc[are ogni giove]dì. (.) magari puoi [chiedere],
@@ -1393,7 +1393,7 @@ PST200	ha detto che è forte lui. mo non lo sappiamo (.) v~ v~ vedia~ vediamo ch
 PST001	((ride))
 PST002	((ride))
 PST001	((ride))
-PST002	(qua) è
+PST002	(qua) è @mohammed?
 PST001	°sì°.
 PST201	e ti piace seguire il ca:lcio anche in televisi[o:ne],
 PST002	[e::::h] (.) sì. (.) e:h il milan,
@@ -1463,13 +1463,13 @@ PST002	había vacantes°]
 PST200	a:h.
 PST001	he ido: una l' [oltra s]cuola (.) °no°? cerca:ndo
 PST002	[mh].
-PST001	pero:: e~ encontré uno: (.) cerca? vicino? qui? (.) [e::h] °mh° la [scuola
+PST001	pero:: e~ encontré uno: (.) cerca? vicino? qui? (.) [e::h] °mh° @nomescuola. la [scuola @nomescuola]
 PST200	o[kay],
 PST200	[okay].
-PST001	y ahí e::l e::l maestro, si chiama, (.) está al tanto (.) [de mio fi]glio, °no°?
+PST001	y ahí e::l e::l maestro, @giorgio si chiama, (.) está al tanto (.) [de mio fi]glio, °no°?
 PST200	mh mh,
 PST200	[°okay°].
-PST001	l'amica mia::: °mh° ella está [en comunicazione con el] con el maestro
+PST001	l'amica mia::: @paola, °mh° ella está [en comunicazione con el] con el maestro @giorgio,
 PST200	[okay. °okay=okay=okay°]
 PST200	quindi sapete (.) [dove=che scuola:] (.) [okay].
 PST001	[xxx sì: (.) sì].
@@ -1539,7 +1539,7 @@ PST001	[°mh°. (.) è: diverso sì].
 PST001	[nosotros veni:mo]s::, arrivamos a qui:: qua[ndo::].
 PST002	[°de settembre°].
 PST002	[°octubre°].
-PST001	°ahm° >si chiama< mio figlio, fini~ finis >°como se°<? finito: il=la scu[ola]. (.) [°n]o°?
+PST001	°ahm° @alonso >si chiama< mio figlio, fini~ finis >°como se°<? finito: il=la scu[ola]. (.) [°n]o°?
 PST200	[okay],
 PST201	[°sì°],
 PST001	un mes y antes che finisce la scuola.
@@ -1551,16 +1551,16 @@ PST002	((ride))
 PST001	e::h s[tudiare,] il bamb[ino]. y e::h buscando, scuola, scuola.
 PST002	[°mh°].
 PST201	[°mh°].
-PST001	e::hm. JU:STO::, e:h quando il dottore, para il el intervento mi chiama, (.) el maestro: mi chiama de la scuola que ha[y vaca:nza:]
+PST001	e::hm. JU:STO::, e:h quando il dottore, para il el intervento mi chiama, (.) el maestro: @giorgio mi chiama de la scuola que ha[y vaca:nza:]
 PST002	[°mh::°]
 PST002	°[xxx] [almeno te llaman:=te llama xxx°]
 PST200	[°mhmh°],
 PST001	[e::h (.) ya, e:l el mismo:::]s giorni. (.) e::h.
-PST001	preferisco e:l ((ride)) l'intervento °pués no?° y, le hemos comunicado al maestro che. che no:: (.) no pud~ poteve=poteve, [xxx ir], [che poteva ir], °entonces°.
+PST001	preferisco e:l ((ride)) l'intervento °pués no?° y, le hemos comunicado al maestro @giorgio che. che @alonso no:: (.) no pud~ poteve=poteve, [xxx ir], [che poteva ir], °entonces°.
 PST200	[°poteva, sì].
 PST201	[°mhmh°],
 PST001	tutto:::.
-PST001	tutto claro con [el maestro
+PST001	tutto claro con [el maestro @giorgio]
 PST200	[°mh°].
 PST200	eh. avete tante:: tante cose a cui pensare. [°insomma]°:
 PST001	[sì::] ((ridendo))

@@ -153,10 +153,10 @@ PSB065	mh da quelle maestre
 PSB066	eh eh sì io ha studiato il da tre anni fa
 PSB066	sì
 PSB066	e dop- chi la i-
+PSB065	sì @fatima
+PSB066	@fatima sì
 PSB065	sì
-PSB066	sì
-PSB065	sì
-PSB066	sì prima
+PSB066	sì @fatima prima
 PSB005	ah okay ho capito
 PSB065	sì anche se un po' sì
 PSB066	l'anno scorso e questo anno
@@ -1994,16 +1994,17 @@ PSB065	ah
 PSB066	ma xəddāmāt xəddāmīn āh
 PSB066	lavorano sì
 PSB065	sì
-PSB066	sempre lavorano mia figlia lavora dalle quattro quarantacinque fino alle nove quindici lavora al
+PSB066	sempre lavorano mia figlia lavora dalle quattro quarantacinque fino alle nove quindici lavora al @nomeluogo
 PSB065	perché io xxx
 PSB005	okay
 PSB066	di bologna
 PSB005	okay
 PSB066	eh
 ???	mamma
-PSB066	di bologna conosce
+PSB066	di bologna conosce @nomeluogo
 PSB005	no
 PSB065	xxx
+PSB066	@nomeluogo
 PSB005	ah sì sì ho capito adesso scusami sì sì
 PSB065	dov'è
 PSB066	sì eh dove dove eh eh

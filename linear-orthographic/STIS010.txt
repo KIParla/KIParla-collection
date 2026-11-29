@@ -36,7 +36,7 @@ PST063	sì dopo le~ dopo fare l'a uno ho fatto la terza media
 PST212	okay
 PST063	e la f~ terza media cioè l'ho finito qua a torino
 PST063	sì dopo la terza media
-PST063	ho eh ho iniziato qua a lavorare nel
+PST063	ho eh ho iniziato qua a lavorare nel @nomeristorante
 PST212	okay
 PST063	e mi sto trovando bene
 PST063	solo che non mi piace un po' il clima come lo dicevo prima
@@ -151,7 +151,7 @@ PST212	senza capire di dover uscire
 PST063	salire devi uscire dal la sala dall'aula e andare da un'altra parte
 PST212	sì sì sì sì
 PST212	ehm invece adesso eh che lavoro fai
-PST063	adesso lavoro nel faccio il cameriere qualche volta il barista
+PST063	adesso lavoro nel @nomeristorante faccio il cameriere qualche volta il barista
 PST212	ah okay
 PST212	eh ma cos'è un ristorante o un bar
 PST063	un ristorante
@@ -168,10 +168,10 @@ PST212	sì sì sì sì
 PST063	ma noi dobbiamo dire no aspettate ancora perché prima è arrivato quel cliente dopo e loro qualcuno si incazzava no se arrivavano subito e noi eravamo eh
 PST212	sì sì sì
 PST212	ma è qui in zona questo
-PST063	sì qua in
+PST063	sì qua in @nomeluogo
 PST212	ah okay
 PST212	tu tu abiti anche in questa zona qua
-PST063	s~ no io abito più o meno pa~
+PST063	s~ no io abito più o meno pa~ @nomeluogo
 PST212	okay
 PST063	asì que devo prendere l'undici per arrivare a lavoro
 PST212	okay
@@ -274,16 +274,16 @@ PST063	lì ho potuto iniziare a uscire
 PST212	okay
 PST063	prendevo il pullman oppure andavo a piedi fino a l'escuela perché non era tan~ tan~ molto lontano
 PST212	okay okay okay
-PST212	ehm e invece questa associazione come l'hai conosciuta
+PST212	ehm e invece questa associazione @nomeassociazione come l'hai conosciuta
 PST063	l'ho conosciuto attraverso l~ l'amica de o~ de mia mamma
 PST212	okay
 PST063	e noi eravamo ancora en rivoli ehm mamma di sabato e domenica veniva qua a torino con noi e stavamo en la casa de mia zia
 PST063	eh
-PST063	uscivo qualche volta e lei una un giorno se ha trovato la sua amica la sua amica le ha detto che c'è un'officina chiamato
+PST063	uscivo qualche volta e lei una un giorno se ha trovato la sua amica la sua amica le ha detto che c'è un'officina chiamato @nomeassociazione
 PST063	per aiutare i ragazzi latinoamericano a trovare studio es~ e tra~ lavoro migliorare l'italiano in generale tutto
 PST212	sì sì sì sì
 PST063	siamo venuti qua
-PST063	abbiamo co~ ho conosciuto
+PST063	abbiamo co~ ho conosciuto @pedro @erica @mira
 PST212	quindi eh da quanto tempo la frequenti ci vieni qua
 PST063	quasi due anni
 PST212	ah okay sei uno dei forse i più

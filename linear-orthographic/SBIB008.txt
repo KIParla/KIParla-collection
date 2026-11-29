@@ -213,7 +213,7 @@ PSB028	mhmh
 PSB054	ah fantastico
 PSB054	quanti anni hanno
 ??	voi dove abiti vicino
-PSB028	no io in
+PSB028	no io in @nomeluogo
 PSB028	quindi centro
 ??	xxx
 PSB028	sì confusione pazzesca in questi giorni che fa caldo teniamo le finestre aperte c'è una confusione
@@ -298,7 +298,7 @@ PSB057	ehm quest'anno diventa set~ e otto anni
 PSB054	ah
 PSB028	okay
 PSB054	sempre questa zona o vi siete un po' spostati
-PSB057	e spostato dal vicino qui via
+PSB057	e spostato dal vicino qui via @nomeluogo
 PSB054	ah okay
 PSB028	sì
 PSB054	sì sì sì
@@ -550,7 +550,7 @@ PSB054	eh sì no davvero
 PSB054	no no davvero
 PSB028	sì
 PSB054	e quindi la parrocchia è sempre la stessa qui della zona
-PSB057	no no no uh eh eh eh quando era in
+PSB057	no no no uh eh eh eh quando era in @nomeluogo
 PSB054	ah okay okay
 PSB057	vicino xx
 PSB054	ho capito
@@ -904,7 +904,7 @@ PSB028	sì lo conosc~ io abito proprio dietro u~ perché mi sa che sono due
 PSB028	forse
 PSB057	sì sì sì sì sì due
 PSB028	eh
-PSB028	eh sì dietro casa c'è quello e vicino
+PSB028	eh sì dietro casa c'è quello e vicino @nomeluogo
 PSB057	ah okay okay sì sì
 PSB028	quello però ancora non l'ho provato
 PSB054	no buono buono
@@ -1128,7 +1128,7 @@ PSB028	wow
 PSB054	quindi avete una comunità
 PSB054	musulmana quindi frequentate riuscite
 PSB057	sì sì sì qui
-PSB057	sì quella e mh non so che sai e quella
+PSB057	sì quella e mh non so che sai e quella @nomeassociazione @nomeassociazione
 PSB057	e mio marito è presidente di
 PSB028	ah okay okay
 PSB054	ah okay
@@ -1138,7 +1138,7 @@ PSB054	okay
 PSB054	okay
 PSB028	wow
 PSB054	e lui lavora tuo marito
-PSB057	sì sì lui e lavora in e lui è ingegnere di so~ ehm informatica
+PSB057	sì sì lui e lavora in @nomeluogo e lui è ingegnere di so~ ehm informatica
 PSB054	ah okay
 PSB028	quindi anche lui ingegneria vi siete trovati
 PSB028	sì
@@ -1151,9 +1151,10 @@ PSB028	sì sì sì
 PSB054	sì sì sì
 PSB028	okay
 PSB054	in un'azienda in un
-PSB057	sì sì sai di pi ti
+PSB057	sì sì @nomeazienda sai di pi ti
 PSB028	mh
 PSB054	emh no però xx okay okay
+PSB057	@nomeluogo
 PSB057	sì sì
 PSB028	essendo che noi siamo da tutt'altra parte
 PSB054	eh sì xxx
@@ -1225,9 +1226,9 @@ PSB057	xx
 PSB057	xx
 ??	xx
 PSB028	madonna mia sto facendo una sauna
-PSB028	e e poi ti a proposito di a me sta cosa fa morire perché è la mia via di casa giù
+PSB028	e e poi ti a proposito di @nomeluogo a me sta cosa fa morire perché @nomeluogo è la mia via di casa giù
 PSB054	ah xxx
-PSB028	mi hai de~ mi hai scritto e ho detto uh
+PSB028	mi hai de~ mi hai scritto @nomeluogo e ho detto uh
 PSB054	mi sento a casa hai detto
 PSB028	beh lo proviamo allora eh
 PSB057	sì sì
@@ -1373,9 +1374,9 @@ PSB028	buonissimo veramente
 PSB057	grazie mille
 PSB054	stavo dicendo a michela che mh
 PSB054	oggi la mia anche la mia coinquilina
-PSB054	è venuta qui in perché aveva un impegno
+PSB054	è venuta qui in @nomeluogo perché aveva un impegno
 PSB054	ehm
-PSB054	sta al
+PSB054	sta al @nomeluogo
 PSB054	non so se lo conosci visto che è a cinque minuti da qui a piedi
 PSB054	un bar un caffè
 PSB057	ho visto sì ma non non conosco
@@ -1383,7 +1384,7 @@ PSB054	perché lei fa un corso di recitazione
 PSB057	ah
 PSB054	e dovevano filmare un cortometraggio un film breve
 PSB057	ah okay
-PSB054	e è qui infatti ieri sera mi ha detto ah domani vado in le ho detto anch'io devo andare in e
+PSB054	e è qui infatti ieri sera mi ha detto ah domani vado in @nomeluogo le ho detto anch'io devo andare in @nomeluogo e
 PSB054	quindi è qui qui vicino
 PSB028	ci voleva
 PSB054	ti piace cucinare o lo fai volentieri

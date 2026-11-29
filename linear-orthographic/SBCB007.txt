@@ -163,15 +163,15 @@ PSB093	dice di cantare
 PSB093	allora abbiamo cantato
 PSB093	ieri ha visto mio marito
 PSB093	e chiama con nome
-PSB093	lui si chiama
+PSB093	lui si chiama @masud
 PSB005	okay
-PSB093	lei non riesce pronunciare dice
+PSB093	lei non riesce pronunciare @masud dice @basùd
 PSB005	ma non chiama nonno
 PSB093	prima chiamato nonno
 PSB005	adesso
-PSB093	adesso che imparato nome adesso dice con nome
+PSB093	adesso che imparato nome adesso dice con nome @basùd
 PSB005	nome
-PSB093	dice auguri
+PSB093	dice @basùd auguri
 PSB005	avete fatto una festa una festicciola
 PSB093	sì no solo a casa la sua mamma ha portato una torta io ho fatto uno
 PSB005	ah
@@ -208,7 +208,7 @@ PSB005	ma lo fanno già anche a scuola o gliel'avete insegnato voi
 PSB093	no
 PSB093	no esempio lei piace scrivere
 PSB005	mhmh
-PSB093	allora noi scriviamo mamma
+PSB093	allora noi scriviamo @elena mamma
 PSB005	mhmh
 PSB093	babbo
 PSB005	mhmh
@@ -236,6 +236,7 @@ PSB093	vuole scrivere lei no allora noi scriviamo e poi imparato dei nomi
 PSB005	mhmh
 PSB093	come
 PSB093	tu nonna no l'altra nonna
+PSB093	@daria
 PSB093	inizia con d
 PSB005	mhmh
 PSB093	perciò conosce d
@@ -257,8 +258,8 @@ PSB093	okay arriva tra poco lei andata a casa prendere il documenti
 ??	okay okay va bene
 ??	io mi ero segnata quello che ci avevi detto come si faceva
 PSB093	sì sì con lo spid
-??	l'altro giorno l'ha fatto invece
-PSB093	così vedete anche voi con
+??	l'altro giorno l'ha fatto invece @patrizia
+PSB093	@patrizia così vedete anche voi con
 ??	sì sì sì
 ??	va benissimo
 PSB005	ah ho visto che la mamma
@@ -807,10 +808,10 @@ PSB093	uno questo del subcontinente india e l'altro è cultural shock
 PSB005	giusto
 PSB005	bellissimo
 PSB005	con che scuole state lavorando adesso
-PSB093	abbiamo lavorato diverse scuole adesso stiamo facendo uno in di san lazzaro
+PSB093	abbiamo lavorato diverse scuole adesso stiamo facendo uno in @nomescuola di san lazzaro @nomescuola
 PSB005	mhmh
 PSB005	ah okay
-PSB093	è una un complesso di quattro scuole
+PSB093	@nomescuola è una un complesso di quattro scuole
 PSB093	xx cin~ mh
 PSB005	ah sì
 PSB093	quattro classi

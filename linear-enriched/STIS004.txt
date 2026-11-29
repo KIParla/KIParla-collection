@@ -7,10 +7,11 @@ PST008	((si_schiarisce_la_voce))
 PST201	°allora:°
 PST008	((tossisce))
 PST201	intanto come vi:: chiamate:,
-PST008	a:h mi chiamo:, (.)
-PST007	I:o: mi chiamo
-PST007	sono
-PST201	(.) okay
+PST008	a:h mi chiamo:, @pedro: (.) @sanchez
+PST007	I:o: mi chiamo @pablo
+PST007	sono @pablo
+PST008	@pa:blo,
+PST201	@pa:blo, (.) okay
 PST201	e:: quanti anni avete:?
 PST008	io: venti:quattro:
 PST007	ho ventiquattro, anni:
@@ -44,7 +45,7 @@ PST008	m:h=mh,
 PST007	due anni: capite? (.) non: [(.) non po]sso creder(lo)
 PST008	[du:(e) a:nni]
 PST008	((ride))
-PST201	e:: state qua a torino::: al: o:::
+PST201	e:: state qua a torino::: al: @nomeluogo o:::
 PST007	e::h no, io abito con mio, fratello: è un e:~ (.) è un stanza: e::
 PST007	le due,
 PST201	okay:,
@@ -100,9 +101,10 @@ PST007	ancora
 PST008	adesso:,
 PST007	adesso[: estoy la]vorando e::n u:n ristorante,
 PST008	[sì]
+PST007	@nomeluogo
 PST008	mhmh,
 PST201	ah a:h
-PST007	no si: (.) non lo so si conosce::
+PST007	no si: (.) non lo so si conosce:: @nomeluogo,
 PST201	sì:,
 PST007	[i:o lavoro [lì]
 PST008	[lavora lui], ((ride)) lavora lì [(.)] ((ride))
@@ -746,6 +748,7 @@ PST201	mh
 PST201	e qua a torino:, in che zona vivete:?
 PST007	io., abito in centro: e:: vicino a porta nuova:,
 PST201	m:h
+PST007	@nomeluogo
 PST201	ti piace come zona::
 PST007	sì::,
 PST007	è:: tranquilo: per abitare:, (.) e::hm
@@ -1438,13 +1441,13 @@ PST007	[s::~ s]ì sì [capi]t[e]?
 PST008	[sì:]?
 PST201	[sì] sì:
 PST008	hai intervistato::
-PST008	qualcun altre: di qua:, del o: [di altro:],
-PST201	[sì sì:]: s~ ieri:: e: avantieri: sempre qua al
-PST008	qua[: sempre al
-PST007	[a:
+PST008	qualcun altre: di qua:, del @nomeluogo o: [di altro:],
+PST201	[sì sì:]: s~ ieri:: e: avantieri: sempre qua al @nomeluogo,
+PST008	qua[: sempre al @no]meluogo?
+PST007	[a: @nomeluogo]
 PST201	sì sì:
 PST007	quante volte, deve::
-PST007	°ve[nire] al intervistare:,°
+PST007	°ve[nire] al @nomeluogo intervistare:,°
 PST008	[(a:h)]
 PST201	e::h non lo so forse qualche altra volta: la prossima settimana:
 PST201	s[e c'è: qualcuno],
@@ -1545,7 +1548,7 @@ PST008	so~ es: (.) mia sorella parla meglio:,
 PST201	sì?
 PST007	((ride)) [parla meglio:], (meglio lo) sì:
 PST008	[sì sì: sì]
-PST008	e::h dille a l~ a a dopo: di:: di intervistare a:
+PST008	e::h dille a l~ a @fe~ a @federico dopo: di:: di intervistare a: @helena
 PST201	ma: [viene anche l]ei:, qu[a a scuola]?
 PST008	[ri~ ricorda:],
 PST008	[sì:: e:]n: en la [mia a:]u[la:],
@@ -1587,7 +1590,7 @@ PST007	e:h certo:
 PST201	e qua venite tutti i: giorni?
 PST007	sì: tutti i giorni del lunedì: a:l: vernedì: (.) tutti i giorni
 PST008	no: questa settimana,
-PST008	questo è il primo giorno:, (.) di questa settimana, che io venuto a:l
+PST008	questo è il primo giorno:, (.) di questa settimana, che io venuto a:l @nomeluogo
 PST007	((ride))
 PST007	no: due [gior]ni:
 PST201	[e:h]

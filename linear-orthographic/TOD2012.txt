@@ -639,11 +639,13 @@ TO071	dalle origini finché non te ne sei andata
 TO056	allora sono stata concepita
 TO071	eh
 TO056	in una via dall'orribile nome
+TO056	@nomeluogo
 TO071	eh
+TO071	@nomeluogo
 TO071	che era la un'agenzia del lavoro in abruzzo
 TO071	a palermo evidentemente è qu~ eh è qualcosa di
-TO056	ma no
-TO071	che è
+TO056	ma no @nomeluogo
+TO071	che è @nomeluogo
 TO071	addis abeba quelle cose fasciste lì xx ah okay
 TO056	esatto
 TO056	quelle cose fasciste
@@ -657,7 +659,7 @@ TO056	cioè sono ritornata in questo quartiere dopo altre case esatto
 TO071	dopo tanti giri ah
 TO056	ma ora c'arriveremo
 TO071	mh
-TO056	quindi via
+TO056	quindi via @nomeluogo
 TO056	eh traversa di via con tutti i vari nomi di tutte
 TO056	di tutta la gloriosa storia coloniale italiana
 TO071	delle co~ ex ex colonie

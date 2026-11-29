@@ -46,7 +46,7 @@ BO049	bene bene.
 BO049	e attualmente dove vivi?
 BO051	attualmente vivo con i miei genitori.
 BO049	[okay]
-BO051	[mia madre è] a
+BO051	[mia madre è] a @nomepaese
 BO049	okay e il luogo dove non so vivi in un palazzo [in una villa]
 BO051	[sí, abit]iamo al primo piano di un condominio:
 BO049	okay
@@ -246,7 +246,7 @@ BO051	capita: capita a volte non di vedersi non per non per uscite di coppia, di
 BO049	bene.
 BO049	e la sala in cui fate le prove dove si trova?
 BO051	m.
-BO051	é un:n casolare, in campagna, e::h fuori quindi nella campagna:: corregese.
+BO051	é un:n casolare, in campagna, e::h fuori @nomepaese, quindi nella campagna:: corregese.
 BO051	[e::]
 BO049	[ma é] in una stanza piccola? é in uno studio di piú sale::?
 BO051	no é una grande sala prova.

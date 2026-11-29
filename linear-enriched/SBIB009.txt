@@ -19,7 +19,7 @@ PSB058	no italiano poco poco simpatico poco poco persona bene
 PSB005	okay ma e bologna ti piace per[ò]?
 PSB058	[s]ì: bologna piace
 PSB005	dove abiti in quale zona?
-PSB058	eh
+PSB058	eh @nomeluogo
 PSB005	mh
 PSB005	e la tua zona: ti piace?
 PSB058	sì zona piace xx mo~ (.) molto bene vita.
@@ -78,7 +78,7 @@ PSB005	mh
 PSB058	montaggio operaio mi [piace lavora]re
 PSB005	[mhmh]
 PSB005	hai fatto un corso?
-PSB058	sì eh corso serale corso
+PSB058	sì eh corso serale corso @nomescuola
 PSB005	°ah okay sì°
 PSB005	e hai finito?
 PSB058	non ancora finito ancora studiando
@@ -111,7 +111,7 @@ PSB058	no solo italiano bengalese (.) basta
 PSB005	ma
 PSB005	l'italiano come hai fatto a impararlo?
 PSB058	anche mio ci pi a studiare sei mesi
-PSB058	poi studiare
+PSB058	poi @nomeassociazione studiare
 PSB058	anche meglio
 PSB005	guardi la televisione in italiano[:]?
 PSB058	[sì] io guardare netflix primo
@@ -359,8 +359,8 @@ PSB005	okay
 PSB005	la scuola ti piace?
 PSB058	mh no:
 PSB005	no la sc[uola]
-PSB058	[però] arrivo mio felice
-PSB005	okay sì al sì (.) siam felici °sì°
+PSB058	[però] @nomeassociazione arrivo mio felice
+PSB005	okay @nomeassociazione sì al @nomeassociazione sì (.) siam felici °sì°
 PSB005	e tipo la domenica che cosa fai?
 PSB058	eh domenica amici parlate
 PSB005	mhmh
@@ -435,8 +435,8 @@ PSB005	quale musica ti piace?
 PSB058	eh musica tutti piace
 PSB005	musica italiana?
 PSB058	eh mia amici anche imparare
-PSB058	e:h
-PSB058	aspetta (.) imparare
+PSB058	e:h @giulia
+PSB058	aspetta (.) @giulia imparare
 PSB058	°questo no°
 PSB005	dimmi
 PSB058	E:H
@@ -528,8 +528,8 @@ PSB005	oltre a bologna
 PSB005	mi piace ci sono tante (.) cose da fare no?
 PSB058	sì
 PSB005	tante attività: tante iniziative:
-PSB005	c'è il
-PSB058	tu primo o seconda volta visto tu
+PSB005	c'è il @nomeassociazione
+PSB058	@nomeassociazione tu primo o seconda volta visto tu
 PSB005	sì
 PSB005	ma io ci sono già venuta delle altre volte prima
 PSB005	pe[rò non] ci siamo visti
@@ -613,7 +613,7 @@ PSB058	[dopo]
 PSB005	[non] voglio più studiare ((ride))
 PSB058	otto ore lavorato al giorno
 PSB005	molte ore
-PSB058	poi (stanco) con poi arrivo
+PSB058	poi (stanco) con poi (@nomeassociazione) arrivo
 PSB005	sì
 PSB005	sto (.) s~
 PSB005	ho iniziato alle otto meno un quarto stamattina
@@ -625,14 +625,14 @@ PSB058	°mangiato°
 PSB005	°sì sì sì°
 PSB005	va bene
 PSB005	grazie
-PSB058	intervista di
+PSB058	intervista di @giuseppe
 PSB005	sì sì ma io intervisto tutti (.) state attenti
-??	no ma questa è nella tua intervista
+??	no ma questa è nella tua intervista @karim
 PSB058	mia [intervi~]
 PSB005	[vuoi] raccontare altre cose?
 PSB058	no[::]
-PSB005	[del]
-PSB058	e:h
+PSB005	[del] @nomeassociazione?
+PSB058	@nomeassociazione e:h
 PSB005	ma vai ai giochi antirazzisti domani?
 PSB005	no?
 ??	a vedere le partite ci vai?
@@ -641,7 +641,7 @@ PSB005	e sei (.) esperto di calcio o no?
 PSB058	sì sì sì
 PSB058	c~ sì
 PSB005	quale squadra: ti piace?
-PSB058	e mia: squadra piace di
+PSB058	e mia: squadra piace di @luca
 PSB005	giusto
 PSB005	ma: milan, juventus,
 PSB058	mio piace boloni no perché milano

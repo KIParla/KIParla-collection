@@ -1393,7 +1393,7 @@ PSB028	[sì io] in zamboni diciamo
 PSB005	in via piazza verdi dove si[amo]? (qui)
 PSB028	[sì]
 PSB026	xxxxxx
-PSB026	e::h io avvocato
+PSB026	e::h io avvocato @nomeluogo
 ??	[a:h]
 PSB005	[a:h]
 PSB026	bravo ragazì
@@ -1409,7 +1409,10 @@ PSB028	[°ti ha aiutato°]
 PSB005	[un]
 PSB005	un ragazzo del bangladesh [o: italiano? ah italia]no
 PSB026	[no: italiano italiano]
-PSB005	in via
+PSB026	@nomeluogo
+PSB005	in via [@nomeluogo]?
+PSB026	[@nomeluogo]
+PSB026	[@nomeluo]go
 PSB005	[okay]
 PSB005	ma era una persona: ufficiale o:h [una un amico]?
 PSB026	[no no ist~ stu]dio

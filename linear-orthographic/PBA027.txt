@@ -149,7 +149,7 @@ BOI107	non so anche solo pensare di spostarsi e andare a lavoro
 BOI107	poi adesso lavoro in due ospedali diversi quindi
 BOI107	ehm
 BOI107	se devo andare
-BOI107	per dire al so che ci metterò quaranta minuti se devo andare al
+BOI107	per dire al @nomeluogo so che ci metterò quaranta minuti se devo andare al @nomeluogo
 BOI107	non è pensabile andare
 BOR036	no il bellaria è lontano
 BOI107	eh
@@ -235,12 +235,12 @@ BOI107	e quindi ho continuato a fare in realtà l'attività che facevo
 BOI107	e in un ambulatorio
 BOI107	mh di neuropsichiatria infantile
 BOI107	ehm
-BOI107	adesso col fatto che quest'ambulatorio dal si è spostato al
+BOI107	adesso col fatto che quest'ambulatorio dal @nomeluogo si è spostato al @nomeluogo
 BOI107	e mi hanno splittato su due xxx e quindi da un lato c'è
 BOR036	okay
-BOI107	quest'ambulatorio al
+BOI107	quest'ambulatorio al @nomeluogo
 BOI107	e dall'altro invece ambulatorio obesità mh diabete
-BOI107	eh altre patologie xx sidrome me~ di sindrome metabolica è al
+BOI107	eh altre patologie xx sidrome me~ di sindrome metabolica è al @nomeluogo
 BOI107	quindi sono xx lì da una parte xx dall'altra
 BOI107	ehm motivo per cui mh
 BOI107	adesso sarebbe utile trovare un
@@ -333,7 +333,7 @@ BOI106	sia scriverlo che
 BOR036	io non so proprio cosa fai
 BOI106	io lavoro in un'azienda di macchine automatiche
 BOI106	a rastignano
-BOI106	si chiama
+BOI106	si chiama @nomeazienda
 BOI106	e faccio il tecnico commerciale
 BOR036	ah
 BOI106	da circa due anni

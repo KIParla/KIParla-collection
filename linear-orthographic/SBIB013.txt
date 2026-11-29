@@ -233,19 +233,19 @@ PSB075	cioè
 PSB075	non mi ricordo se proprio in quella giornata comunque
 PSB075	s'erano messe d'accordo che tutti dovevano vestirsi con nello stesso modo e quindi
 PSB075	una persona
-??	ciao
+??	ciao @kari
 PSB076	scusa
 ??	ciao
 PSB076	ciao xxx ciao
 PSB075	ciao
 PSB005	ciao
 PSB005	ciao
-PSB076	ciao
+PSB076	ciao @xx
 PSB076	tutto bene
 ??	tutto a posto voi tutto a posto
 PSB076	sì sì tutto posto tutto posto
 PSB075	bene
-PSB075	hai visto
+PSB075	hai visto @nasir
 PSB076	dove vai
 PSB075	saluta
 ??	facciamo un giro con xxx
@@ -261,7 +261,8 @@ PSB076	ah
 PSB005	mhmh
 PSB076	eh certo
 ??	allora facevamo un giretto sì sì
-??	ah la infatti dopo devo andarla a prendere che ha fatto un pigiama party allora devo passarla a prendere
+PSB076	@sara
+??	ah la @sara infatti dopo devo andarla a prendere che ha fatto un pigiama party allora devo passarla a prendere
 PSB005	xxx
 ??	facciamo il giretto poi andiamo a prenderla là dietro
 PSB076	sì
@@ -284,10 +285,10 @@ PSB076	va bene ciao
 PSB075	ciao
 PSB005	ciao
 PSB075	ciao
-PSB076	ciao ciao
+PSB076	ciao @kari ciao
 ???	ciao
-PSB076	ciao
-PSB075	ciao
+PSB076	ciao @marco
+PSB075	ciao @marco
 PSB005	sono
 PSB005	dei vostri amici
 PSB076	compagno
@@ -683,9 +684,9 @@ PSB075	fino alle medie e poi poi mi son trasferito
 PSB075	a bolo~ cioè
 PSB005	a
 PSB005	a bologna
-PSB075	esatto per il
-PSB076	x
-PSB005	ah hai fatto il okay
+PSB075	esatto per il @nomescuola
+PSB076	x @nomescuola
+PSB005	ah hai fatto il @nomescuola okay
 PSB005	sì sì
 PSB005	conosco sì
 PSB005	sì sì
@@ -807,15 +808,15 @@ PSB075	no scientifico
 PSB005	scientifico okay
 PSB075	ho fatto scientifico tradizionale
 PSB005	mhmh
-PSB005	okay perché al so che c'è anche linguistico
+PSB005	okay perché al @nomescuola so che c'è anche linguistico
 PSB075	eh
 PSB075	sì
 PSB005	sì
 PSB075	te hai fatto il
-PSB005	io ho fatto il
+PSB005	io ho fatto il @nomescuola
 PSB075	ah ah sì
 PSB005	sì
-PSB075	al c'è il linguistico
+PSB075	al @nomescuola c'è il linguistico
 PSB005	no no no
 PSB075	il classico
 PSB005	ho fatto il classico sì
@@ -1356,7 +1357,7 @@ PSB076	però anche io parlav~ un
 PSB076	ah metà ingle~ eh italiano metà bangla però lui quando io dico bangla lui capisce qualcosa qualcosa non capisce dopo io dico subito
 PSB005	okay
 PSB005	mhmh
-PSB076	la v~ fai fai così fai così così
+PSB076	la v~ fai @nasir fai così fai così così
 PSB076	xx xx così così
 PSB005	sì sì sì certo
 PSB005	sì sì ma
@@ -1539,6 +1540,7 @@ PSB076	xx visto visto anche lo sa tante cose
 PSB005	okay
 PSB076	facevo xx
 PSB005	che di ristorante è
+PSB076	@nomeluogo
 PSB005	un ristorante
 PSB076	xx xx
 PSB005	bolognese cioè tipo di
@@ -2125,7 +2127,7 @@ PSB075	beshi lage
 PSB076	x
 PSB076	na chinle ekjon biyar
 PSB076	dekha shona to kore
-PSB076	age bashay duita ar bou bhat tin din
+PSB076	age @kazi @das bashay duita ar bou bhat tin din
 PSB075	tin din na beshi
 PSB076	oi ek shopta
 PSB075	comunque una settimana dura il xxxx

@@ -1,7 +1,8 @@
-PST212	okay io sono
+PST212	okay io sono @bianca
 PST212	piacere
 PST060	piacere
-PST060	sono
+PST060	sono @antonio
+PST212	@antonio
 PST212	va bene
 PST212	eh tu sei nato qui a torino
 PST060	sì
@@ -16,7 +17,7 @@ PST060	barriera di milano
 PST060	vicino a barriera
 PST212	okay
 PST212	sì anch'io abito lì vicino
-PST060	piazza
+PST060	piazza @nomeluogo
 PST212	okay
 PST060	non so se
 PST212	io abito più dalla parte
@@ -33,7 +34,7 @@ PST212	vai anche a scuola lì
 PST212	okay
 PST060	sì certo
 PST060	vado
-PST060	all'
+PST060	all'@nomescuola
 PST212	okay è un liceo
 PST060	in centro
 PST060	un itis
@@ -278,7 +279,7 @@ PST060	non lo so forse poi dopo me ne vado anch'io in romania non lo so
 PST212	mh mh
 PST212	ma dopo la scuola hai hai già qualche idea su cosa vorresti fare
 PST060	sì
-PST060	non ho intenzione di continuare gli studi finisco l' e basta
+PST060	non ho intenzione di continuare gli studi finisco l'@nomescuola e basta
 PST212	okay
 PST060	e vorrei
 PST060	fare l'elettricista o il perito elettrotecnico

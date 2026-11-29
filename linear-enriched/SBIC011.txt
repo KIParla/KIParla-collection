@@ -893,7 +893,7 @@ PSB005	[dove sei anda]to a scuola?
 PSB078	[si impara]
 PSB005	[se vuoi] eh
 PSB078	[e:h]
-PSB078	>no no no no< [a:hm al liceo] allora superiori e:hm all'inizio era:: m:h
+PSB078	>no no no no< [a:hm al liceo] allora superiori e:hm all'inizio era:: m:h @nomescuola
 PSB005	[al liceo sì alle superiori]
 PSB005	okay sì
 PSB078	che era: che che scientifica scuola scienti[fica mol~] diffitisc~ molto difficile
@@ -907,7 +907,7 @@ PSB078	diciamo non nella scuola::
 PSB078	quello::
 PSB078	eh
 PSB078	c(io)è era non era:
-PSB078	proprio una scuola molto considerata ecco era un [professionale] (.) e si chiama
+PSB078	proprio una scuola molto considerata ecco era un [professionale] (.) e si chiama @nomescuola
 PSB005	[okay okay]
 PSB005	ah [sì no] non è [molto considerata no no]
 PSB078	[eh]

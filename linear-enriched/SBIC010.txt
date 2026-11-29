@@ -284,11 +284,11 @@ PSB077	ah ah
 PSB005	molti anni fa
 PSB005	eh[::]
 PSB077	[tu a che] liceo::?
-PSB005	oh io ho fatto il
+PSB005	oh io ho fatto il @nomescuola
 PSB077	a::::h
 PSB005	tu che [cosa hai stu~]
-PSB077	[i:o]
-PSB005	a:::h okay mia sorella andava al
+PSB077	[i:o] @nomescuola
+PSB005	a:::h okay mia sorella andava al @nomescuola
 PSB005	però secondo me
 PSB005	secondo me io sono più grande di te ma mia sorella è più piccola credo perché
 PSB005	tu hai già finito (.) il liceo
@@ -305,6 +305,7 @@ PSB077	sì scentifico scienze applicate
 PSB005	okay
 PSB005	e com~ com'è ti è piaciuto è stato difficile p[erché io] non ho [non]
 PSB077	[no dai]
+PSB077	[@nome]scuola::::
 PSB077	un po' difficile sì
 PSB077	poi adesso secondo me è cambiata la scuola:::[::]
 PSB005	[mh]
@@ -689,7 +690,7 @@ PSB077	s~ rosticceria non so come si [chiama]
 PSB005	[si rosti]cceria [sì]
 PSB077	[ro]sticceria[::]
 PSB005	[questa] qua: vicino
-PSB077	vici: e::h c(io)è: si chiama
+PSB077	vici: e::h c(io)è: si chiama @nomeluogo
 PSB005	si si ho capito sì
 PSB077	okay
 PSB005	sì sì
@@ -1122,7 +1123,7 @@ PSB005	eh le medie le hai fatte nel tuo quartiere invece poi ti sei spostata per
 PSB005	per il liceo giusto?
 PSB077	no e:::h le medie:: l'ho fatto:::: vicino a lame
 PSB005	ah okay
-PSB077	vicino al centro lame che si chiamava
+PSB077	vicino al centro lame che si chiamava @nomescuola
 PSB005	okay okay
 PSB077	c'era una media
 PSB005	ma erano abbastanza lontane da (.) [dalla bolo]gnina

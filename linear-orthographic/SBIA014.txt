@@ -103,10 +103,10 @@ PSB079	così
 PSB079	i tatuaggi
 PSB079	eh i tagli di capelli eccetera ecc~
 PSB005	ma in quale scuola andava qua a bologna
-PSB079	eh lui a
+PSB079	eh lui a @nomeluogo
 PSB005	sì sì sì
 PSB079	sì
-PSB005	sì vicino alle a~ a sì
+PSB005	sì vicino alle a~ a @nomeluogo sì
 PSB079	sì sa~ sa~ vicino al al ponte
 PSB005	sì
 PSB079	lui ha detto no no no
@@ -910,7 +910,7 @@ PSB067	xxxx
 PSB079	sì sì
 PSB005	bellissimo
 PSB079	eh
-PSB005	la volta scorsa eh mi ha regalato un vestito
+PSB005	la volta scorsa eh @miriam mi ha regalato un vestito
 PSB005	e io oggi me lo volevo mettere ma fa troppo caldo non sono abituata
 PSB067	troppo caldo
 PSB005	ha le maniche lunghe qui strette così
@@ -2261,7 +2261,7 @@ PSB005	a bologna questa cosa divertente non succede purtroppo no
 PSB079	eh no non c'è eh
 PSB005	molto meno divertente
 PSB079	in paesini c'è questa cosa
-PSB005	ah io in questa zona circa sono venuta un sac~ un un periodo perché facevo una sc~ eh delle lezioni di inglese alla scuola di
+PSB005	ah io in questa zona circa sono venuta un sac~ un un periodo perché facevo una sc~ eh delle lezioni di inglese alla scuola di @nomeluogo
 PSB005	non so se la conoscete è un paesino vicino a
 PSB005	lugo
 PSB067	ah sì

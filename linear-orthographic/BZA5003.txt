@@ -19,6 +19,7 @@ BZ001	e poi
 BZ001	quando siete ritornati al tuo paese era
 BZ004	poi in temp-
 BZ001	come si chiama
+BZ004	@nomeluogo @nomeluogo
 BZ001	ah ah
 BZ004	perché lì non bombardavano
 BZ004	allora mio papà ci ha portati là
@@ -253,7 +254,7 @@ BZ001	che materie t- c- c'erano che ti ricordi com'era la scuola
 BZ004	eh be' la scuola era una buona eh delle elementari dici
 BZ001	sì sì
 BZ004	era una buona scuola c'era una maestra che anche allo- ah pensa anche allora le maestre erano viaggiavano
-BZ004	perché la mia maestra di veniva dalla toscana
+BZ004	perché la mia maestra di @nomeluogo veniva dalla toscana
 BZ001	ah sì
 BZ001	ah
 BZ001	ma era originaria della toscana e si era trasferita in veneto
@@ -313,7 +314,7 @@ BZ004	e e da lì non mi sono più mossa ho sempre lavorato a casa
 BZ001	quindi anche i clienti erano italiani
 BZ004	tutti italiani sì
 BZ001	e il nonno invece dove lavorava
-BZ004	il nonno ha lavorato in fabbrica sempre alla alla lancia no prima lavorava da
+BZ004	il nonno ha lavorato in fabbrica sempre alla alla lancia no prima lavorava da @nomeazienda
 BZ001	okay
 BZ004	dove facevano le scarpe
 BZ001	ah ah

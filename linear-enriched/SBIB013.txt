@@ -235,19 +235,19 @@ PSB075	c(io)è
 PSB075	non mi ricordo se proprio in quella giornata comunque
 PSB075	s'erano messe d'accordo che tutti dovevano vestirsi con nello stesso modo e quindi
 PSB075	[una persona]
-??	ciao
+??	ciao @kari
 PSB076	[°sc]usa°
 ??	ciao
 PSB076	cia[o xxx] cia[:o]
 PSB075	[ciao]
 PSB005	[ciao]
 PSB005	[cia]o
-PSB076	ciao
+PSB076	ciao @xx
 PSB076	tutto bene?
 ??	tutto a posto voi tutto a posto?
 PSB076	>sì sì tutto [posto] tutto posto< ((ride))
 PSB075	[bene]
-PSB075	hai visto
+PSB075	hai visto @nasir?
 PSB076	dove vai?
 PSB075	salu(ta)
 ??	(fa)cciamo un giro [con xxx]
@@ -263,7 +263,8 @@ PSB076	a:h
 PSB005	[mh]mh
 PSB076	e:h ce:rto
 ??	allora facevamo un giretto sì sì
-??	ah la infatti dopo devo andarla a prendere che ha fatto un pigiama party: allora devo passarla a prendere
+PSB076	@sara?
+??	ah la @sara infatti dopo devo andarla a prendere che ha fatto un pigiama party: allora devo passarla a prendere
 PSB005	x[xx]
 ??	[facci]amo il giretto poi andiamo a prenderla là dietro
 PSB076	sì?
@@ -287,10 +288,10 @@ PSB075	[ci]ao
 PSB076	((ride_e_prende_fiato))
 PSB005	ci[ao]
 PSB075	[ci]a[o]
-PSB076	[ci]ao ci]ao
+PSB076	[ci]ao @k[ari ci]ao
 ???	[ciao]
-PSB076	>ciao
-PSB075	ciao
+PSB076	>ciao @marco<
+PSB075	ciao @marco
 PSB005	sono:
 PSB005	dei vostri [amici]
 PSB076	[>compagno<]
@@ -690,9 +691,9 @@ PSB075	[fino alle medie] e poi poi: (.) mi son trasferito
 PSB075	[a] bolo~ c(io)è
 PSB005	[a]
 PSB005	a bol[ogna]
-PSB075	[esa]tto [per: il
-PSB076	[x
-PSB005	Ah: hai fatto il okay
+PSB075	[esa]tto [per: il @nome]scuola
+PSB076	[x @nomescuola]
+PSB005	Ah: hai fatto il @nomescuola okay
 PSB005	sì sì
 PSB005	conosco sì
 PSB005	°sì sì°
@@ -817,15 +818,15 @@ PSB075	[n]o scientifico
 PSB005	scientifico [okay]
 PSB075	[ho fatto scien]tifico: tradizionale
 PSB005	mhmh
-PSB005	°okay° perché al so che c'è anche linguistico
+PSB005	°okay° perché al [@nome]scuola so che c'è anche linguistico
 PSB075	[eh]
 PSB075	s[ì]
 PSB005	[s]ì
 PSB075	te: hai fatto [il:]
-PSB005	[io ho] fatto il
+PSB005	[io ho] fatto il @nomescuo[la]
 PSB075	[a]:h (.) ah [sì]
 PSB005	[sì]
-PSB075	al c'è il linguistico?
+PSB075	al @nomescuola c'è il linguistico?
 PSB005	>no no n[o]<
 PSB075	[il] cl[assico]?
 PSB005	[ho fatto (il)] clas[sico sì]
@@ -1369,7 +1370,7 @@ PSB076	[però:] anche io parlav~ (un)
 PSB076	a:h metà ingle~ e:h italiano metà bangla [però l]ui quando io dico bangla lui capisce qualcosa qualcosa non capisce dopo io dico subito
 PSB005	[okay]
 PSB005	mhmh
-PSB076	la v~ (.) fai fai così fai (così così)
+PSB076	la v~ (.) fai @nasir fai così fai (così così)
 PSB076	xx [xx (così così)]
 PSB005	[sì sì sì c]erto
 PSB005	sì sì ma
@@ -1557,6 +1558,7 @@ PSB076	xx visto visto anche lo sa tante cose
 PSB005	okay
 PSB076	(facevo) [xx]
 PSB005	[che] di ristorante è?
+PSB076	@nomeluogo
 PSB005	un: risto[rante:]
 PSB076	[xx xx]
 PSB005	bolognese [c(io)è tipo di]
@@ -2150,7 +2152,7 @@ PSB075	beshi lage
 PSB076	[x]
 PSB076	na chinle ekjon biyar
 PSB076	dekha shona to kore
-PSB076	age bashay duita ar bou bhat tin din
+PSB076	age @kazi @das bashay duita ar bou bhat tin din
 PSB075	tin din na beshi
 PSB076	oi ek shopta
 PSB075	comun[que un]a settimana dura il [°xxxx°]

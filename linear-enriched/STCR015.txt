@@ -5,11 +5,11 @@ PST119	ce-ai mai pus aicea?
 PST120	cașcaval
 PST119	ce ai pus tu cașcaval non è vero
 PST119	aspetta dau eu dă și mie una
-PST119	tu mănânci?
+PST119	@antonio tu mănânci?
 PST119	la vuoi?
 PST120	(xxx) cum vorbea românește
 PST119	el da el nu
-PST119	nu nu vorbește
+PST119	nu @antonio nu vorbește
 ??	sono acidi
 PST119	eh?
 PST119	togli
@@ -68,8 +68,11 @@ PST120	oh ma:
 PST119	[eu mâine dimineață (xxx)]
 PST120	[eh e::h tu prietenul tău]
 PST119	dacă e să dorm mă lași să [dorm da?]
-PST120	nu
+PST118	[@massimo]?
+PST120	nu @massimo
 PST120	ăsta
+PST118	@eric
+PST120	@eric
 PST120	cum își permite să-mi trimită mie mesaje pe telefonul tău scuză-mă
 PST118	(ma perché?)
 PST120	ți-o ți-o: luat telefonul din mână și tu i [l-ai dat]
@@ -84,10 +87,10 @@ PST119	că el nu-l lasă
 PST118	da
 PST119	da a scos mașina lui,
 PST118	no:
-PST119	lui
-PST118	di
+PST119	lui @robi
+PST118	di @robi
 PST118	viene male
-PST119	ma e acuma
+PST119	ma @rob e acuma
 PST119	are sesiune de examen sau ce:
 PST118	no no: è a:
 PST118	prin
@@ -100,7 +103,7 @@ PST119	ah ti vedi?
 PST118	mh nu nu nu (.) nu cred
 PST119	mh
 environment	((televisione))
-PST119	ca praticamente nu nu au aceași
+PST119	ca @massimo praticamente nu nu au aceași
 PST118	da da acum am ni~ niște: (.) lecție
 PST119	separate?
 PST118	da
@@ -109,10 +112,10 @@ PST118	nu
 PST119	indirizz~ ah nu?
 PST119	ah no (.) ah
 PST119	pensavo che erano uguali
-PST118	da fac îngenerie dar face
+PST118	da fac îngenerie dar @robi face
 PST118	e:hm elettrica
 PST119	m:h
-PST118	e::
+PST118	e:: @massimo::
 PST119	bon >ti sei dimentica~ [dimentica]ta<
 PST118	[e:h]
 PST120	face?
@@ -222,7 +225,7 @@ PST119	și dupaia dacă capita devi andare in giro a torino che ne so vai a
 PST119	te duci cu cineva (xxx) fai l'abbonamentu
 PST118	e:h già
 PST119	nu?
-PST119	domani dacă am timp mă duc să iau ceva la farmacie să văd
+PST119	@antonio domani dacă am timp mă duc să iau ceva la farmacie să văd
 PST120	mie-mi trebuie sirop de patlagină
 PST119	de?
 PST120	de patlagină
@@ -276,7 +279,7 @@ PST119	trebuie să scot plapumile astea că e tu mai ai încă plapuma am toate 
 PST118	[m:h m:h]
 PST119	xxx
 PST118	no: xxx
-PST119	am scos ăsta că el deja transpiră săracu că moare de cald
+PST119	@massimo am scos ăsta că el deja transpiră săracu că moare de cald
 environment	((telegiornale))
 PST119	xxx
 PST120	tu nu prea vorbești bine românește
@@ -316,6 +319,7 @@ PST119	xx speriamo che non sia
 PST119	xxx xxx o murit un om
 PST119	a are o familie (.) nu iî ăsta
 PST119	ma:
+PST118	@carlo @benedetta,
 PST118	patru copii [are::]
 PST119	[da]
 PST119	a lui din prima:: căsnicie care nu era cu aia
@@ -326,7 +330,7 @@ PST119	[era] mai mare
 PST119	[trei (.)] trei fete și un băiat
 PST118	[și::]
 PST118	da patru
-PST119	care-i în clasă cu
+PST119	@giacomo care-i în clasă cu @massimo
 environment	((telegiornale))
 PST119	da cinci copii are
 PST119	ăsta care (vive da solo)
@@ -372,7 +376,7 @@ PST119	sì:: dacă-l vezi sì
 PST119	dacă-l vezi (.) îl cunoști
 environment	((telegiornale))
 PST119	ma și ăsta băiatul nu
-PST118	m:h
+PST118	m:h @giacomo?
 PST119	da:: ma
 PST119	ma è molto più nella școală cu mine la școală xxx
 PST118	indovina?
@@ -419,27 +423,27 @@ PST120	ăla aicea la petr[onas]
 PST119	[mh mh] vabbè sì okay
 PST119	comunque știi nici băiatul nu prea merge la școală
 PST118	e:h sì
-PST119	nici că anul trecut o fost că a zis că era de bocciatura că avea prea multe absențe
-PST118	e::h fa
+PST119	nici @massimo că anul trecut o fost că a zis că era de bocciatura că avea prea multe absențe
+PST118	@benedetta e::h fa
 PST119	ah sì acolo pe aia o deschis acuma?
 PST118	no c'è:
 PST119	casă
 PST118	da
 PST119	a:h (caspita) ah ah
 PST119	aia mai mare
-PST119	(.) o [acela] mic?
+PST119	[@benedetta] (.) o [acela] mic?
 PST118	[e:h]
 PST118	[da]
-PST118	mai mare (.)
+PST118	mai mare (.) @benedetta
 PST119	și cine-i xxx
-PST119	dopo c~ è in mezzo
+PST119	dopo c~ @carlo è in mezzo
 PST118	da
 PST119	ah și poi mai are una
 PST118	sì:
 PST119	a:h o[kay]
 PST118	[ma] cred că mai
 PST119	ah nu știu nu te-ai mai dus la ăla la:
-PST118	xxx
+PST118	xxx @irene::
 PST119	la xxx nu la sport
 PST118	°a:h (ho capito)°
 PST119	ma tu lì: al museo egizio
@@ -454,10 +458,10 @@ environment	((telegiornale))
 PST118	e:h
 PST119	invece pentru serviciu civile quello non ti han[no mai] xx [non ti hanno mai xx]
 PST118	[no:]
-PST120	[trebuie să-l întreb] pe ăsta pe pe
+PST120	[trebuie să-l întreb] pe ăsta pe @costin pe
 PST119	pe cine chemi
-PST120	pe (.) ăsta
-PST119	xx
+PST120	pe (.) @costin ăsta
+PST119	xx @costin
 PST119	ăla la care lucrai tu
 PST119	a pentru că e acolo
 environment	((telegiornale))
@@ -489,11 +493,11 @@ PST119	rom
 PST118	[da]
 PST118	rom
 PST120	[a::h]
-PST118	rom
-PST119	di
+PST118	rom @mattia
+PST119	di @mattia
 PST118	[d]a::
 PST120	ah unde depozitau ei în partea aia în spate acolo toate
-PST119	(.) perché?
+PST119	@mattia (.) perché?
 PST118	nu se înțelege cu el
 PST119	dar erau amici
 PST118	da da
@@ -512,10 +516,11 @@ PST118	o fost mai mult cu el
 PST120	bă stăteam la masă și am vazut în seara asta la
 PST120	xx xx [xx xx]
 PST118	xxx spune că nu vrea să socializează cu nimeni acolo la universitate
+PST119	@mattia?
 PST118	da
 PST118	cu nimeni
 PST119	da solo?
-PST118	cu și cu și (.) atât în rest nu
+PST118	cu @robi și cu @sandra și (.) atât în rest nu
 PST119	xxx
 PST118	da:: păi normal dar nu::
 PST118	nu vrea
@@ -528,7 +533,7 @@ PST120	o zis că erau ehm în spate acolo niște containere
 PST120	unde depozitează ei tot felul de campioni de astea știi și
 PST120	armadile alea sunt
 PST120	rafturi dinastea de fier știi și o (.) zis că
-PST120	e::h mi-a spus că s-a dus vineri și o făcut pe acolo nu știu ce trebuia să facă și
+PST120	e::h @costi mi-a spus că s-a dus vineri și o făcut pe acolo nu știu ce trebuia să facă și
 PST120	o mai rămas să mute armadile alea
 PST120	azi mâine sau astea și s-a dus ăsta acolo și au cazut armadile peste el
 PST119	mh mh
@@ -547,7 +552,7 @@ PST118	[carabinieri]
 PST119	eh dico no: dico
 PST119	sono indagati: cioè la ditta romeno
 PST120	xx
-PST120	l-am întrebat pe a zis că nu știe
+PST120	l-am întrebat pe @costi a zis că nu știe
 PST119	mamma mia
 environment	((televisione))
 PST119	è pesante ce lucreaza cu el acolo xxx
@@ -600,7 +605,7 @@ PST119	xx xx
 PST119	l-o butat în partea ailaltă
 PST119	n-avea nici o treabă
 environment	((telegiornale))
-PST120	xxx nu mai vine
+PST120	xxx @massimo nu mai vine
 PST120	cazzo fa?
 PST120	eh?
 PST119	((ride))
@@ -655,7 +660,7 @@ PST119	mh (.) te doare gâtul
 PST118	ia o leacă de
 PST118	miere
 PST119	ah
-PST119	are are dreptate (.) un cucchiaino di miele
+PST119	are are dreptate @aurora (.) un cucchiaino di miele
 PST119	aiuta eh
 PST119	dacă nu este siropul ăsta de patlagină care l-am cumpărat eu când mă durea gâtul
 PST119	prendi un cucchiaino
@@ -705,7 +710,7 @@ PST120	ah?
 PST120	(pappa reale?)
 PST118	eh ma:
 PST120	che cazzo ne so io dacă e mai bun sau nu
-PST119	xxx xxx
+PST119	xxx @massimo xxx
 PST120	[(ha) quattro due mila::]
 PST120	venticin(que)
 PST119	eh?
@@ -731,7 +736,7 @@ PST120	xx
 PST118	dar ce-i patlagină
 PST119	plantagină e o plantă
 PST120	patlagină
-PST120	è pomodoro verde
+PST120	è pomodoro verde @aurora
 PST118	a::h
 PST120	pomodoro quando un pomodori sono verdi,
 PST118	sì

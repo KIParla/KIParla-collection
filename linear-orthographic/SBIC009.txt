@@ -49,7 +49,7 @@ PSB046	sì
 PSB046	un po' meno secondo me dopo covid è un po' cambiato
 PSB046	però sì è tranquillo rispetto
 PSB005	e tu vivi anche qui
-PSB046	no abito abito
+PSB046	no abito abito @nomeluogo
 PSB005	okay
 PSB046	però anche lì è tranquillo
 PSB005	sì non è molto lontano
@@ -72,17 +72,17 @@ PSB046	supermercati più piccoli trovi le cose insomma standard due o tre cose
 PSB005	sì perché poi forse sono anche un po' più cari
 PSB046	più cari sì
 PSB046	eh questa zona è molto più cara
-PSB005	sì in via c'è una coop grande no
+PSB005	sì in via @nomeluogo c'è una coop grande no
 PSB046	sì iper coop
 PSB046	no iper conad
 PSB005	sì
 PSB046	quel~
 PSB046	io a~
-PSB005	vicino all'
-PSB046	no io sono die~ più fuori dove c'è la
+PSB005	vicino all'@nomeluogo
+PSB046	no io sono die~ più fuori dove c'è la @nomeluogo
 PSB005	ah più fuori
 PSB005	ah okay
-PSB005	ah sì sì sì a~ l' è comodo stare vicino all'
+PSB005	ah sì sì sì a~ l'@nomeluogo è comodo stare vicino all'@nomeluogo
 PSB046	quella parte lì
 PSB046	eh
 PSB046	sì
@@ -676,7 +676,7 @@ PSB046	un po' sì
 PSB005	e andate in cina riuscite ad andare ogni tanto
 PSB046	sì poco
 PSB046	mia mamma ci va quasi tutti anni
-??	ciao
+??	ciao @giulia
 PSB046	perché ha
 PSB046	ciao
 PSB046	perché ha i suoi parenti e tutto
@@ -1762,8 +1762,8 @@ PSB005	sì sì sì
 PSB046	mia sorella non ha tempo perché anche
 PSB046	anche lei ha un bar quindi non riesce
 PSB005	e dov'è il bar
-PSB046	eh sempre
-PSB005	ah è quello di luogo sì sì
+PSB046	eh sempre @nomeluogo
+PSB005	ah è quello di @nome luogo sì sì
 PSB046	sì sì sì è lì vicino comunque eh
 PSB005	okay
 PSB005	sì sì

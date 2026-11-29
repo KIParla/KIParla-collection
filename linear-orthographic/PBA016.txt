@@ -233,22 +233,22 @@ BOI078	io abito in un eh in un non luogo
 BOI078	eh
 BOI079	ecco
 BOI078	che si chiama
-BOI078	che si chiama
-BOI078	eh fuori
+BOI078	che si chiama @nomeluogo
+BOI078	eh fuori @nomeluogo
 BOR022	ah ho capito
 BOI078	hai capito
 BOR022	sì
-BOI078	eh praticamente da invece di andare al centro vai da vai dalla parte dove ci sono i
+BOI078	eh praticamente da @nomeluogo invece di andare al centro vai da vai dalla parte dove ci sono i
 BOR022	s~
 BOI078	i barili di fieno che rotolano e le xxxxxxx
-BOR020	è famosa comunque c'era la serie tivù
+BOR020	è famosa @nomeluogo comunque c'era la serie tivù
 BOI078	sì sì no ma via
 BOI078	via
-BOI078	c'è la serie tivù su
-BOI078	si chiama
+BOI078	c'è la serie tivù su @nomeluogo
+BOI078	si chiama @nomeluogo
 BOR022	ma quella che ha
 BOI079	ma non è su matteo rossi magari
-BOI078	cioè via c'è una serie tivù
+BOI078	cioè via @nomeluogo c'è una serie tivù
 BOR020	te lo giuro
 BOR022	ma quella trash
 BOR020	è trash è degli anni novanta
@@ -256,22 +256,22 @@ BOI078	ma stai scherzando
 BOR020	cioè tu non la conosci
 BOI078	io non ho la più pallida idea di xxx
 BOI079	davvero ma neanche io l'ho mai sentita
-BOI078	è che ne fanno talmente tanti di serie tivù su devo stare al passo
+BOI078	è che ne fanno talmente tanti di serie tivù su @nomeluogo devo stare al passo
 BOI078	mh
 BOR020	no è degli anni novanta la vedi su youtube
 BOR020	malissimo
-BOR020	però è figo non c'entra niente si chiama solo così
+BOR020	però è figo non c'entra niente @nomeluogo si chiama solo così
 BOI078	xx
-BOI078	cioè non c'è non non ci sono riprese di
+BOI078	cioè non c'è non non ci sono riprese di @nomeluogo
 BOR020	n~ no
 BOR020	io ho cercato di capire
-BOR020	dove fossero le riprese non erano in
+BOR020	dove fossero le riprese non erano in @nomeluogo
 BOI078	sei sicura
 BOR020	s~ cento per cento
-BOI078	ma l'hai vista tutta guarda che è lunga eh
-BOI078	penso sia la via più lunga di bologna
+BOI078	ma l'hai vista tutta @nomeluogo guarda che è lunga eh
+BOI078	@nomeluogo penso sia la via più lunga di bologna
 BOI079	è molto lunga
-BOI078	che va da da fino a mh
+BOI078	che va da da @nomeluogo fino a mh
 BOI078	fino al trebbo fino a trebbo di reno quindi fa almeno cinque chilometri
 BOI079	vabbè sì
 BOI079	sì
@@ -282,7 +282,7 @@ BOI078	un cazzo
 BOI078	eh
 BOI079	passa comunque per bologna
 BOI078	ah no in quel se~ pensavo se escludi nel senso se non consideri la via emilia
-BOI078	come continuum di
+BOI078	come continuum di @nomeluogo
 BOI078	xxxx
 BOI079	ma no no no vabbè
 BOI078	x se escludi eh okay
@@ -307,8 +307,8 @@ BOR020	mh
 BOI078	però è
 BOI078	come dire ha proprio quel toc~ cioè
 BOI078	ti ti innamori
-BOI078	perché se ci vivi ti t'innamori per forza di
-BOI078	poi anche il nome bellissimo
+BOI078	perché se ci vivi ti t'innamori per forza di @nomeluogo
+BOI078	poi anche il nome @nomeluogo bellissimo
 BOR020	no è vero è durissimo
 BOR022	poetico
 BOI078	vera~ molto poetico poi è molto bella perché ci sono queste casette ancora stile villini bolognesi ce ne sono poche ancora
@@ -329,7 +329,7 @@ BOI079	è una delle zone abitate da più tempo di bologna la tua
 BOI079	cioè una delle più chi è
 BOI078	ah eh
 BOI079	una delle zone più storiche di bologna
-BOI078	sì sì sì no è una zona storicis~ cioè perché appunto perché un tempo c'era mh
+BOI078	sì sì sì no è una zona storicis~ cioè perché appunto @nomeluogo perché un tempo c'era mh
 BOI078	come dire una sorta di mh
 BOI078	cioè x ancora scorre il canale navile lì
 BOR020	mhmh
@@ -357,7 +357,7 @@ BOI079	eh sì campi coltivati
 BOI079	sì no vabbè dai ci coltivano
 BOR022	è ancora tutta campagna
 BOI078	no non ci coltivano niente però è bella poi cioè dietro ci sono i
-BOI078	c'è tutta che è una via storica che ancora è rimasta praticamente intatta dai dal eh da~ dall'ottocen~ dal novecento
+BOI078	c'è tutta @nomeluogo che è una via storica che ancora è rimasta praticamente intatta dai dal eh da~ dall'ottocen~ dal novecento
 BOI078	anche le stesse persone non non muoiono mai son sempre le stesse
 BOI078	emh
 BOI078	e basta
@@ -380,7 +380,7 @@ BOR022	no eh
 BOI078	giuro che c'è
 BOI078	eh mh
 BOI078	però sì insomma
-BOI078	via no è bella poi anche di fianco è bell~ vabbè se avete
+BOI078	via no @nomeluogo è bella poi anche @nomeluogo di fianco è bell~ vabbè se avete
 BOR020	ma mh cos'è che ti volev~ no l eh mh
 BOR020	e adesso con le alluvioni
 BOI078	no a noi non n~ lui devi chiedere a l~ noi io con le alluvioni zero
@@ -442,27 +442,27 @@ BOI079	ma ancora n~
 BOR022	io non abito qui quindi
 BOR022	io non frequento ques~
 BOI078	xx abiti xx dove che zona abiti esatto
-BOR022	io abito in eh
+BOR022	io abito in eh @nomeluogo
 BOI078	ah bello
 BOR022	sì sì molto bello
 BOI079	eh beh tra l'altro vai vai
 BOI078	io non ci vado mai
-BOI079	a che altezza
+BOI079	@nomeluogo a che altezza
 BOR022	quaranta
-BOR022	vicino
+BOR022	vicino @nomeluogo
 BOI079	okay okay
 BOI079	bello dai sì bellissima zona
 BOI078	beh porca puttana
-BOI079	bellissimo sei~ cioè vedi il
+BOI079	bellissimo sei~ cioè vedi il @nomeluogo
 BOI078	bello bello bello xxx
 BOR022	sì
 BOI079	ah che figata
-BOI079	il per me è la part~ cioè proprio quell'angolo lì penso sia uno degli angoli più belli del centro
+BOI079	il @nomeluogo per me è la part~ cioè proprio quell'angolo lì penso sia uno degli angoli più belli del centro
 BOR020	l'angolo non i sedili
 BOI079	che c'è
 BOR020	mh no i sedili dai
 BOR020	dove ti siedi tipo
-BOI079	sì cioè a me piace proprio il con la piazza e poi i muretti dove ti puoi sedere lì cioè secondo me proprio
+BOI079	sì cioè a me piace proprio il @nomeluogo con la piazza e poi i muretti dove ti puoi sedere lì cioè secondo me proprio
 BOR020	eh bello
 BOI079	a parte il fatto che ci son le blatte ma
 BOI078	c'è odore di grissino al pomodoro
@@ -546,7 +546,7 @@ BOI078	a trento
 BOR020	no dai scemo
 BOR020	eh prima
 BOI079	eh tra l'altro
-BOI079	buffo perché vivi di fianco a tu che sei di trento cioè non ti allontani x mai da casa alla fine
+BOI079	buffo perché vivi di fianco a @nomeluogo tu che sei di trento cioè non ti allontani x mai da casa alla fine
 BOR020	lo so
 BOI078	no senti xxxxx cani
 BOR020	no è stato subito da subito una gag

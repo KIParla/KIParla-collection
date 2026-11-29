@@ -23,7 +23,7 @@ PSB058	sedici
 PSB005	ehm e tu stai andando a scuola normalmente la mattina
 PSB059	sì
 PSB005	e quale scuola fai
-PSB059	eh faccio quello
+PSB059	eh faccio @nomeluogo @nomeluo~ @nomeluogo quello
 PSB005	mhmh
 PSB005	qual è il tuo corso
 PSB005	come si chiama il tuo indirizzo
@@ -291,7 +291,7 @@ PSB005	mhmh
 PSB005	io sono cresciuta ai giardini margherita la mia scuola era dentro ai giardini margherita sì
 PSB059	ah okay
 PSB005	e qui sei venuto a fare qualche attività
-PSB005	qui al o no
+PSB005	qui al @nomeluogo o no
 PSB005	no
 PSB005	okay perfetto
 PSB005	non hai bisogno della scuola di italiano
@@ -302,7 +302,7 @@ PSB059	non mi aiuta nessuno sono già fatto da solo già parlato con miei amici 
 PSB005	solo parlando con i tuoi amici hai imparato
 PSB059	eh neanche mi aiutano prof della media tantissimo
 PSB005	mhmh
-PSB005	tu adesso sei alle e hai fatto anche le medie qui
+PSB005	tu adesso sei alle @nomescuola e hai fatto anche le medie qui
 PSB059	sì
 PSB059	sì
 PSB005	okay
@@ -362,7 +362,7 @@ PSB005	giusto con l'accento forse così
 PSB059	sì
 PSB059	sì
 PSB005	che bello
-PSB005	il mio nome è puoi scriverlo nei caratteri o o non si può
+PSB005	il mio nome è @alessandra puoi scriverlo nei caratteri o o non si può
 PSB059	sì
 PSB005	vediamo
 PSB005	più o meno

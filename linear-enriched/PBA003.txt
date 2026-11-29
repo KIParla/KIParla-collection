@@ -81,7 +81,7 @@ BOI056	sì
 BOI056	poi mi rilasso quando arrivo
 BOR015	e:h in che area vivi a bologna?
 BOI056	centro
-BOI056	((ride))
+BOI056	@nomeluogo ((ride))
 BOI056	praticamente sono stata sempre al centro
 BOR015	mh[mh]
 BOI056	[son] stata fortunata
@@ -99,7 +99,7 @@ BOI056	ma:: mi son trovata un po':: cioè
 BOI056	è stato un po' d~ complicato all'inizio
 BOI056	quindi ci siamo subito affidati ad una agenzia
 BOI056	e::h niente quindi grazie a quell'agenzia diciamo che ho trovato:
-BOI056	quell'appartamento in che
+BOI056	quell'appartamento in @nomeluogo che
 BOI056	era carino comunque (.) [grande]
 BOR015	[mhmh]
 BOI056	[e~]

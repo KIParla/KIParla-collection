@@ -62,13 +62,13 @@ PSB073	((ride))
 PSB005	certo
 PSB073	[E]
 PSB005	[e dove anda]vate a scuola?
-PSB071	lei ha fatto
-PSB073	[la] io ho fatto e lu[i casale~]
-PSB071	[io ho fatto un] istituto tecnico: il
+PSB071	lei ha fatto @nome[scuola]
+PSB073	[la] io ho fatto @nomescuola e lu[i casale~]
+PSB071	[io ho fatto un] istituto tecnico: il @nomescuola
 PSB005	okay
 PSB071	informati(ca)
 PSB005	quindi hai frequentato la zona:
-PSB005	dell'
+PSB005	dell' @nomescuola?
 PSB073	sì
 PSB005	com'era la zona quando andavi a scuola
 PSB073	primo giorno ero un po' spaventata perché
@@ -78,6 +78,7 @@ PSB073	non dico pochissimo,
 PSB073	avevo passato due anni scuola media
 PSB073	poi improvviso vedere ((ride)) in un mondo che dove
 PSB073	tutti studenti prima di entrare poi
+PSB073	@nomescuola
 PSB073	più o meno tutti fumava anche le canne
 PSB073	e un po' strano era per me perché io:
 PSB073	non ero abituata a vedere
@@ -103,7 +104,7 @@ PSB073	non dico la voglia, <situazione di tutto:>
 PSB073	non sono riuscita
 PSB005	okay
 PSB072	°tutto qua°
-PSB005	e la zona dell' il quartiere lo conosci un po' perché magari dopo scuola uscivate facevate delle pass~ dei gir[i]
+PSB005	e la zona dell'@nomescuola il quartiere lo conosci un po' perché magari dopo scuola uscivate facevate delle pass~ dei gir[i]
 PSB073	[sì] solo fino a giardini margherita
 PSB005	°okay°
 PSB073	sì
@@ -163,15 +164,16 @@ PSB005	okay
 PSB005	e
 PSB005	quindi non abitavi vicino al [a lui no]
 PSB073	[no (.)] lui abitava:
-PSB073	vi[cino a
+PSB073	vi[cino a @nomeluogo]
 PSB071	[io: abitav]o
-PSB071	>invece< lei],
-PSB073	e io inve]ce
+PSB073	@nomeluogo
+PSB071	@nomeluo[go >invece< lei],
+PSB073	[@nomeluogo e io inve]ce [@nomeluogo]
 PSB071	[zona barca]
-PSB071	ma non [eri già in
+PSB071	ma non [eri già in @nomeluogo]?
 PSB073	[no se dopo quello] era prima
 PSB071	ah okay
-PSB073	quando andavo a quando facevo scuola media
+PSB073	quando andavo a @nomeluogo quando facevo scuola media
 PSB073	superiori ero già traferita a zona barca
 PSB005	°mhmh°
 PSB005	quindi hai cambiato un po' di avete cambiato un po' di zo[ne di]
@@ -188,7 +190,7 @@ PSB073	adesso
 PSB073	invece poi s~
 PSB073	weekend sa venerdì sera c'è un casino in centro
 PSB073	meglio non stare
-PSB071	io ho abitato lì zona poi sono andato al pilastro quindi
+PSB071	io ho abitato lì zona @nomeluogo poi sono andato al pilastro quindi
 PSB071	la differenza si s[ente]
 PSB073	[si se]nte
 PSB071	però alle medie già alle medie:
@@ -353,9 +355,9 @@ PSB073	no no perché:
 PSB073	eh zona b~ -ca io non sono proprio
 PSB073	barca barca neanche casteldebole proprio
 PSB073	vicino tra loro due
-PSB072	dove [c'è il
+PSB072	dove [c'è il @nomeluogo]
 PSB071	[c'è lo stradone]
-PSB073	[dove c'è il deposito del
+PSB073	[dove c'è il deposito del @no]meluog[o]
 PSB072	>°come si chiama eh sì eh [sì<°]
 PSB005	[o]kay
 PSB005	[eh] okay sì circa sì sì
@@ -461,7 +463,7 @@ PSB005	[giu]sto?
 PSB071	e:h
 PSB071	nato a roma,
 PSB071	poi i miei genitori si son trasferiti a bologna,
-PSB071	e ho sempre vissuto a bologna quindi zona lame, poi zona pilastro e
+PSB071	e ho sempre vissuto a bologna quindi zona lame, @nomeluogo, poi zona pilastro e
 PSB071	superiori, e poi lavoro adesso vivo (.) a granarolo
 PSB005	ah okay
 PSB071	cioè sono uscito dalla città

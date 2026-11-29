@@ -109,7 +109,7 @@ PST166	ho detto vabbè andiamo facciamo l'università
 PST160	mia figlia me dice così ma mamma allora va a mh liceo va all'università no
 PST161	aspetta xx
 PST166	si può fare
-PST161	no no no
+PST161	no no @lola no
 PST161	no
 PST161	ya ahora xx
 PST160	no le dico
@@ -135,7 +135,7 @@ PST160	mh
 PST166	è quello che diceva lei
 PST160	c'è la grammatica c'è per il parlare
 PST166	sì c'è un c'è proprio un test di lingua italiana
-PST164	signora lei non ha fatto il corso oss
+PST164	signora @analisa lei non ha fatto il corso oss
 PST161	no io ho fatto l'assistenza familiare ed è quello che sto lavorando adesso
 PST164	ah
 PST164	ah okay okay
@@ -430,8 +430,9 @@ PST160	sì per favore
 PST160	sì
 PST166	eh va bene
 PST160	xxx xxxzione devi imparare xx la lingua
-PST166	invece la signora eh io mi chiamo
-PST163	eh
+PST166	invece la signora eh io mi chiamo @giorgia
+PST163	eh @lorenza
+PST166	@lorenza
 PST166	okay
 PST163	sì yo eh adesso vado a inscribirme para el cipia per la
 PST163	voglio la terza media però non so se me l'accettano
@@ -439,7 +440,7 @@ PST166	eh hai già informazioni sai già dove andare
 PST163	eh me ha detto che devo andare a via domodossola
 PST166	perfetto sì
 PST166	quello di questa zona è lì in via domodossola
-PST163	perché io abito
+PST163	perché io abito @nomescuola
 PST166	perfetto
 PST163	per qua i lì è una
 PST166	c'è una c'è proprio una sede lì
@@ -648,7 +649,8 @@ PST166	mh
 PST166	allora in pratica
 PST166	la signora
 PST166	che si chiama
-PST166	la signora
+PST160	@elena
+PST166	la signora @elena
 PST166	cerca un corso qualunque di lingua italiana
 PST160	de lingua italiana
 PST166	in zona porta palazzo o giù di là
@@ -685,7 +687,9 @@ PST166	il corso di eh il corso di preparazione per l'esame
 PST161	per x
 PST161	sì sì
 PST166	e si chiama non mi ricordo
-PST166	la signora
+PST161	@rodriguéz @analisa
+PST166	@analisa
+PST166	la signora @analisa
 PST166	vorrebbe il corso di preparazione alla oss
 PST161	sì
 PST166	per l'esame
@@ -704,7 +708,9 @@ PST161	sì ho la licenza media e anche l'attesta~ eh la qualifica assistenza fam
 PST166	perfetto
 PST166	perfetto
 PST166	invece la signora
-PST166	la signora cerca un corso di lingua italiana
+PST160	@rosa
+PST166	@rosa
+PST166	la signora @rosa cerca un corso di lingua italiana
 PST160	sì sì
 PST166	in orario serale
 PST162	sì
@@ -752,7 +758,9 @@ PST160	per lui non lo so dove po~ pos~
 PST166	guardo qua
 PST160	pue~
 PST160	può andare
-PST160	lui abita en via
+PST160	lui abita en via @nomeluogo
+PST166	@nomeluogo
+PST160	@nomeluogo
 PST166	eh adesso vediamo allora
 PST160	per lui va è iscritto en cipia tre
 PST166	sì perché è torino sud vero
@@ -768,7 +776,7 @@ PST166	ehm devo solo trovarlo
 PST166	drive condiviso
 PST166	sede due
 PST166	ecco qua scuole di lingua italiana
-PST161	no
+PST161	@lola no
 PST161	non si tocca
 PST161	no no no no
 PST161	dammi
@@ -859,12 +867,14 @@ PST166	in barriera di milano dove
 PST160	en como se chiama este luogo
 PST166	mhmh
 PST160	via z~ sc~
-PST160	eh
+PST160	eh @nomeluogo
 PST160	se chiama la via
-PST166	ah non conosco
+PST166	@nomeluogo
+PST160	@nomeluogo
+PST166	ah @nomeluogo non conosco
 PST166	non conosco
-PST160	per
-PST160	vicino de
+PST160	per @nomeluogo
+PST160	vicino de @nomeluogo
 PST166	mh
 PST160	vicino del río aurora credo che si chiama
 PST166	~ci
@@ -915,12 +925,15 @@ PST160	non conosce
 PST166	se vuoi prenderti
 PST166	allora questa è una è un oratorio
 PST166	eh dove fanno i corsi di italiano
+PST161	@lucia
 PST166	ed è diciamo in zona di corso eh di corso giulio cesare
+PST161	@lucia
+PST161	@mari
 PST160	ah okay
 PST161	tu marido no xx pa' fuera
 PST166	e questo se vuoi invece è il centro interculturale
 PST161	vaya para allá
-PST161	ya fueron allá
+PST161	@lucia ya fueron allá
 PST166	che è il posto
 PST166	dove si fa anche eh se ti interessa se ti interessa poi in un futuro
 PST166	eh il bi uno per la cittadinanza
@@ -959,8 +972,9 @@ PST160	ah okay
 PST166	eh
 PST166	lì si fa l'esame bi uno cittadinanza
 PST166	quindi
-PST166	siamo a posto vero
+PST166	@elena siamo a posto vero
 PST160	grazie sì
+PST166	@analisa
 PST166	questo corso dobbiamo forse sentirci magari a settembre per capire se lo fanno quando lo fanno
 PST161	sì porque ho sentito
 PST166	eh
@@ -1013,9 +1027,12 @@ PST161	okay sì sì
 PST166	eh quindi posso provare a scrivere un messaggino a una mia collega per sapere se
 PST166	prossimo anno
 PST161	no no no
+PST161	@lucia @lola
+PST161	@lola
+PST161	@lucia
 PST161	viene il ragno
 PST161	ha paura de~ del ragno e io approfitto io
-PST166	se poi tu vuoi mi lasci il numero di telefono se vuoi dopo
+PST166	@rosa se poi tu vuoi mi lasci il numero di telefono se vuoi dopo
 PST162	sì
 PST166	eh
 PST162	sì sì
@@ -1023,14 +1040,23 @@ PST166	eh e se io so qualche
 PST166	informazione in più
 PST166	mh
 PST166	perché alla sera in effetti siamo noi secondo me solo il cipia fa i corsi alla sera
-PST166	e ha bisogno della sera
+PST166	e @rosa ha bisogno della sera
+PST162	@numerotelefono
+PST162	@numerotelefono
+PST161	@lucia @ro~ @lola
+PST162	@numerotelefono
+PST166	@numerotelefono
+PST162	@numerotelefono
+PST166	@numerotelefono
+PST162	@numerotelefono
+PST166	@numerotelefono
 PST166	va bene d'accordo
 PST162	sì è quello
 PST160	in rivoli si no è la sera poi
 PST162	anche pero quello che rivoli es bastante lontano da me
 PST166	mh
-PST163	no
-PST161	mamma de
+PST163	@analisa no
+PST161	@analisa mamma de @maria
 PST160	che tempo
 PST166	mh
 PST162	eh casi quarantacinque minuti
@@ -1056,13 +1082,13 @@ PST166	eh in tutti i cipia dovrebbe esserci un orario serale proprio per le pers
 PST160	mhmh
 PST166	mentre magari nei corsi così delle associazioni non c'è la sera
 PST160	no non c'è la sera
-PST162	ho bisogno io de sera perché quello che la signora sono lì
+PST162	ho bisogno io de sera perché quello che la signora @sandra sono lì
 PST166	certo
-PST162	y quella mh o a la nonna
+PST162	y quella mh o a @chiara la nonna
 PST162	mh
 PST160	mh può essere mh
 PST166	vediamo se era
-PST166	se io provo a scrivere xx
+PST166	se io provo a scrivere xx @mariella
 PST160	xx un po' difficile
 PST166	per il corso oss
 PST160	perché ogni cipia x otros corso perché xx el italiano
@@ -1086,10 +1112,11 @@ PST162	xxxx
 PST160	xxx
 PST162	pero
 PST162	xxx
-PST166	se tu vuoi lasciarmi o un numero di telefono o una mail
+PST166	@analisa se tu vuoi lasciarmi o un numero di telefono o una mail
 PST161	sì sì sì sì
 PST161	sì eh le do il mio telefono
 PST166	così se so qualche cosa va bene
+PST161	@numerotelefono
 PST161	eh sì
 PST166	quan~ se so qualche cosa per il corso oss te lo scrivo
 PST161	per il corso oss c'è un al~ un altro corso che danno lì che mi può importare
@@ -1139,7 +1166,7 @@ PST161	e quindi l'hanno fermado e non l'ha fatto
 PST161	eh di nuovo andado e ha provato
 PST161	eh quindi ha detto no eh lo hanno trovato xxx devi iniziare la terza media xxxx e quindi non so
 PST161	no non toccare niente per favore
-PST166	eh quello lì è di sai
+PST166	eh quello lì è di @selene sai
 PST161	eh quindi le ha~ le hanno detto
 PST161	le hanno detto di no
 PST166	non è un gioco
@@ -1186,7 +1213,7 @@ PST166	certo ti serve
 PST166	va bene
 PST166	provo a scrivere un messaggino anche a un'altra mia collega vediamo
 PST166	xx vediamo se riesco
-PST166	a
+PST166	a @analisa
 PST166	ma oggi è domen~ è sabato
 PST161	sabato
 PST166	okay no perché dicevo aiuto scrivo alle mie colleghe di domenica non va bene

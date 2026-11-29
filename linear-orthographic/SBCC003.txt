@@ -428,9 +428,9 @@ PSB054	voi
 PSB103	con l'alluvione
 PSB054	in che zona in che zona vivi
 PSB101	sì
-PSB102	eh z~ eh nella
+PSB102	eh z~ eh nella @nomeluogo
 PSB054	ah e in centro proprio ah
-PSB103	qui a bologna in centro esatto
+PSB103	@nomeluogo qui a bologna in centro esatto
 PSB102	sì sì
 PSB054	sì alla fine sì sì sì
 PSB103	e la casa si è allagata

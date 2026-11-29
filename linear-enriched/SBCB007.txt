@@ -169,17 +169,17 @@ PSB093	(dice) di cantare
 PSB093	allora abbiamo cantato
 PSB093	ieri ha visto mio marito
 PSB093	e chiama con nome
-PSB093	lui si chiama
+PSB093	lui si chiama @masud
 PSB005	okay
-PSB093	lei non riesce pronunciare dice ((ride))
+PSB093	lei non riesce pronunciare @masud dice @basùd ((ride))
 PSB005	((ride))
 PSB005	ma non chiama nonno
 PSB093	prima chiamato nonno
 PSB005	a[desso]
-PSB093	[adesso] che imparato [nome] adesso dice con nome ((ride))
+PSB093	[adesso] che imparato [nome] adesso dice con nome @basùd ((ride))
 PSB005	[nome]
 PSB005	((ride))
-PSB093	dice (.) (.) auguri ((ride))
+PSB093	dice (.) @basùd (.) auguri ((ride))
 PSB005	((ride))
 PSB005	avete fatto una festa una festicciola?
 PSB093	sì no solo a ca[sa la] sua mamma ha portato una torta io ho fatto uno
@@ -217,7 +217,7 @@ PSB005	ma lo fanno già anche a scuola o gliel'av[ete insegnato vo]i?
 PSB093	[no:]
 PSB093	no esempio lei piace scrivere
 PSB005	mh[mh]
-PSB093	[allo]ra noi scriviamo [<ma]mma>
+PSB093	[allo]ra noi scriviamo <@elena>, [<ma]mma>
 PSB005	[mhmh]
 PSB093	<bab[bo>]
 PSB005	[mhmh]
@@ -245,6 +245,7 @@ PSB093	vuole scrive[re le]i no (.) allora noi scriviamo e poi (.) imparato dei n
 PSB005	[mhmh]
 PSB093	come
 PSB093	tu nonna no l'altra nonna
+PSB093	@daria
 PSB093	inizia con d
 PSB005	mhmh
 PSB093	perciò conosce d
@@ -267,8 +268,8 @@ PSB093	[okay] arriva tra poco lei andata: a casa prendere il documenti
 ??	okay okay va bene
 ??	io mi ero segnata quello che ci avevi: detto come si faceva
 PSB093	sì sì con [lo spid]
-??	[l'altro gio]rno l'ha fatto invece
-PSB093	così vedete an[che voi] [con]
+??	[l'altro gio]rno l'ha fatto invece @patrizia
+PSB093	@patrizia così vedete an[che voi] [con]
 ??	[sì sì sì]
 ??	[va be]nissimo
 PSB005	ah ho visto che la mamma
@@ -828,10 +829,10 @@ PSB093	uno questo del subcontinente india [e l'alt]ro: è cultural shock
 PSB005	[giusto]
 PSB005	bellissimo
 PSB005	con che scuole state lavorando adesso?
-PSB093	abbiamo lavorato diverse scuole adesso stiamo facendo uno in: di san [laz]zaro
+PSB093	abbiamo lavorato diverse scuole adesso stiamo facendo uno in: @nomescuola di san [laz]zaro @nomescuola
 PSB005	[mhmh]
 PSB005	ah okay
-PSB093	è una un complesso di quattro: scuole,
+PSB093	@nomescuola è una un complesso di quattro: scuole,
 PSB093	xx [cin~] m:h
 PSB005	ah sì?
 PSB093	quattro [classi]

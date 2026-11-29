@@ -189,7 +189,7 @@ PST200	mhmhmhmhmh
 PST002	la falta
 PST001	mh
 PST200	però v~ vivere a torino com'è
-PST001	sì vivimos in torino via
+PST001	sì vivimos in torino via @nomeluogo
 PST001	eh
 PST200	in questa zona è vicino
 PST001	sì' vicino a qui
@@ -239,7 +239,7 @@ PST200	quindi voi rimanete spesso in questa zona qui dove vivete vi piace questa
 PST001	mh mh
 PST002	mh no
 PST200	no perché no
-PST001	por la zona via donde abitamos digamos
+PST001	por la zona via @nomeluogo donde abitamos digamos
 PST002	donde abitamos
 PST200	mh mh
 PST001	è molto
@@ -353,7 +353,7 @@ PST002	turbulencias
 PST001	turbulencia
 PST200	eh
 PST200	eh non ti piace non ti piace l'aereo
-PST200	eh
+PST200	eh @marcel
 PST002	altura
 PST200	ah l' altezza anch'io
 PST001	xxx sì
@@ -612,7 +612,7 @@ PST200	mh
 PST001	mi piace la pizza con
 PST200	è più buona è più buona la pizza con l'ananas o la pizza margherita
 PST002	margherita
-PST200	oh bravo grazie
+PST200	oh bravo @marcel grazie
 PST001	il vino il vino
 PST002	y mul~ multo multo grande
 PST200	è vero
@@ -730,7 +730,7 @@ PST002	mh
 PST200	ma mh con quando e come lo usate l'italiano nell~ nella vostr~ nella vostra giornata nella vostra vita lo usate non lo so
 PST200	tra di voi penso usate lo spagnolo il castigliano giusto eh con chi lo usate l'italiano
 PST001	poco eh a qui in scuola sì ehm quando andiamo al supermercado
-PST200	al
+PST200	al @nomeassociazione
 PST002	ospedale
 PST001	en l' ospedale
 PST200	in ospedale è riuscite riuscite a capire i dottori i medici in ospedale
@@ -952,7 +952,7 @@ PST001	salimos mh mh sì mh
 PST200	mh mh uscite di più sì sì sì sì
 PST002	mh
 PST200	mhmhmhmh
-PST200	ehm volevo chiedere a m~ a nel in perù lavoravi no
+PST200	ehm volevo chiedere a m~ a @marcel nel in perù lavoravi no
 PST002	mh
 PST002	eh sì lavoravo e
 PST200	che lavoro facevi
@@ -1097,12 +1097,12 @@ PST001	sì suocera
 PST201	suocera
 PST002	mh
 PST001	un' amica de mia y
-PST001	por mi suocera conocemos a la signora si chiama la s~ la signora
+PST001	por mi suocera conocemos a la signora @paola si chiama @paola la s~ la signora
 PST200	mh
 PST200	mh mh
 PST001	molto buena molto gentil
-PST002	due eh marito
-PST001	su marito
+PST002	due eh @elio marito @elio
+PST001	su marito @elio
 PST200	okay
 PST001	sì
 PST200	mhmhmhmh
@@ -1111,7 +1111,7 @@ PST002	mh
 PST200	mh
 PST001	no qualquiera te brinda una ayuda así no
 PST200	mh mhmh
-PST200	e qui invece alla scuola di italiano al come vi trovate
+PST200	e qui invece alla scuola di italiano al @nomeassociazione come vi trovate
 PST200	vi piace
 PST001	sì sì sì eh
 PST001	sì mi piace
@@ -1158,7 +1158,7 @@ PST001	pero así una de eh amici peruvianos con quien no
 PST002	mh
 PST200	no mhmhmhmhmh
 PST201	no
-PST200	però in realtà ci sono parecchi peruviani in~ a torino quindi magari se chiedete a qualcuno qui del eh del riuscite a trovare
+PST200	però in realtà ci sono parecchi peruviani in~ a torino quindi magari se chiedete a qualcuno qui del eh del @nomeassociazione riuscite a trovare
 PST001	sì
 PST200	qualcuno perché ci sono peruviani sì sì sì sì che ci sono ci sono
 PST001	mhmh
@@ -1180,7 +1180,7 @@ PST001	de belleza no eh perrucchieri eh a la piel tre anni
 PST201	sì
 PST201	sìsì
 PST200	okay ma eh la sc~
-PST001	la scuola es si chiama
+PST001	la scuola es si chiama @nomescuola
 PST200	okay ma è una scuola eh s~
 PST201	ma è una sc~ superiore okay
 PST001	sìsuperiore superiore
@@ -1277,7 +1277,7 @@ PST200	vuole anda~
 PST001	si no si no se acostumbra
 PST200	eh
 PST002	mh mh
-PST001	perché quando andiamo alla alla alla signora a su a su casa mio figlio tranquillo
+PST001	perché quando andiamo alla alla alla signora @paola a su a su casa mio figlio tranquillo
 PST201	sì
 PST001	eh lei c'ha mirando la televisione no guardando la televisione
 PST201	mh
@@ -1313,7 +1313,7 @@ PST200	mh
 PST200	e ma perché
 PST002	ya cuando empiezo a lavorare m~ mh me imagino que con amici un sabato o un domenica
 PST201	mh
-PST200	mh sì sì sì ma forse puoi chiedere perché ieri ne parlavo con
+PST200	mh sì sì sì ma forse puoi chiedere perché ieri ne parlavo con @mohamed
 PST002	aún no hay tiempo
 PST201	mhmh
 PST200	che va giocare qui vicino c'è un campo ha detto e lui va a giocare ogni giovedì magari puoi chiedere
@@ -1326,7 +1326,7 @@ PST201	va a giocare tutti i giorni
 PST001	sì
 PST002	xxx
 PST200	ha detto che è forte lui mo non lo sappiamo v~ v~ vedia~ vediamo chi dei due poi vengo vengo a chiedervelo
-PST002	qua è
+PST002	qua è @mohammed
 PST001	sì
 PST201	e ti piace seguire il calcio anche in televisione
 PST002	eh sì eh il milan
@@ -1389,13 +1389,13 @@ PST002	había vacantes
 PST200	ah
 PST001	he ido una l' oltra scuola no cercando
 PST002	mh
-PST001	pero e~ encontré uno cerca vicino qui eh mh la scuola
+PST001	pero e~ encontré uno cerca vicino qui eh mh @nomescuola la scuola @nomescuola
 PST200	okay
 PST200	okay
-PST001	y ahí el el maestro si chiama está al tanto de mio figlio no
+PST001	y ahí el el maestro @giorgio si chiama está al tanto de mio figlio no
 PST200	mh mh
 PST200	okay
-PST001	l'amica mia mh ella está en comunicazione con el con el maestro
+PST001	l'amica mia @paola mh ella está en comunicazione con el con el maestro @giorgio
 PST200	okay okay okay okay
 PST200	quindi sapete dove che scuola okay
 PST001	xxx sì sì
@@ -1464,7 +1464,7 @@ PST001	mh è diverso sì
 PST001	nosotros venimos arrivamos a qui quando
 PST002	de settembre
 PST002	octubre
-PST001	ahm si chiama mio figlio fini~ finis como se finito il la scuola no
+PST001	ahm @alonso si chiama mio figlio fini~ finis como se finito il la scuola no
 PST200	okay
 PST201	sì
 PST001	un mes y antes che finisce la scuola
@@ -1475,16 +1475,16 @@ PST201	eh sì
 PST001	eh studiare il bambino y eh buscando scuola scuola
 PST002	mh
 PST201	mh
-PST001	ehm justo eh quando il dottore para il el intervento mi chiama el maestro mi chiama de la scuola que hay vacanza
+PST001	ehm justo eh quando il dottore para il el intervento mi chiama el maestro @giorgio mi chiama de la scuola que hay vacanza
 PST002	mh
 PST002	xxx almeno te llaman te llama xxx
 PST200	mhmh
 PST001	eh ya el el mismos giorni eh
-PST001	preferisco el l'intervento pués no y le hemos comunicado al maestro che che no no pud~ poteve poteve xxx ir che poteva ir entonces
+PST001	preferisco el l'intervento pués no y le hemos comunicado al maestro @giorgio che che @alonso no no pud~ poteve poteve xxx ir che poteva ir entonces
 PST200	poteva sì
 PST201	mhmh
 PST001	tutto
-PST001	tutto claro con el maestro
+PST001	tutto claro con el maestro @giorgio
 PST200	mh
 PST200	eh avete tante tante cose a cui pensare insomma
 PST001	sì

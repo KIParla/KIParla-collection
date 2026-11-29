@@ -33,12 +33,15 @@ PSB049	no ((ride))
 PSB050	vabbè
 PSB050	vabbè su dimmi una cosa
 PSB050	ma tu adesso dove stai?
+PSB049	@nomeluogo
 PSB050	EH?
+PSB049	@nomeluogo
+PSB050	@nomeluogo?
 PSB050	però prima stavi:
 PSB049	e:h borgo panigale
 PSB050	allora
 PSB050	no
-PSB050	prima stavi in
+PSB050	prima stavi in @nomeluogo
 PSB049	prima: quando arrivato bologna
 PSB050	ah
 PSB050	>quindi<
@@ -49,28 +52,29 @@ PSB049	prima
 PSB049	borgo panigale,
 PSB049	poi arrivato::
 PSB049	e:h
-PSB049	dove c'è:
+PSB049	@nomeluogo dove c'è: @nomeluogo
 PSB050	okay
 PSB049	e poi: arrivato:
 PSB049	da me
-PSB049	è sempre: però: cambiato casa
-PSB049	sempre ma vicino a
+PSB049	è sempre: @nomeluogo però: cambiato casa
+PSB049	sempre @nomeluogo ma vicino a @nomeluogo
 PSB049	di bologna
 PSB050	okay
-PSB049	e poi: eh adesso:
+PSB049	e poi: eh adesso: @nomeluogo
 PSB050	e per un PO'
 PSB049	eh?
 PSB050	per un PO' sei stato:
 PSB050	per poco tempo
 PSB050	sei stato vicino casa mia
 PSB049	e:h
+PSB049	@nomeluogo
 PSB050	sì
-PSB050	o san vi~ °dove se~° no
-PSB049	AH sì però qua è senza residenza (era)
+PSB050	o san vi~ °dove se~° no @nomeluogo
+PSB049	AH @nomeluogo sì però qua è senza residenza (era)
 PSB049	tre mesi
 PSB050	ah ok[ay]
 PSB049	[poi do]po: quando trovato residenza:
-PSB049	davanti: a poi andato là
+PSB049	davanti: a @nomeluogo poi andato là
 PSB050	okay
 PSB049	poi stato: tre mesi
 PSB049	perché qua: proprietario non dà residenza
@@ -85,6 +89,8 @@ PSB049	poi: più luce e gas
 PSB049	però: chiesto una residenza il proprietario non dà (loro vivono) in tre persone
 PSB050	ma questo dove?
 PSB049	è quello:
+PSB049	@nomeluogo
+PSB050	@nomeluogo
 PSB049	°sì°
 PSB049	però proprietario non dà
 PSB050	perché?
@@ -129,8 +135,8 @@ PSB049	sì è qua: un esempio
 PSB049	eh angolo xx e così
 PSB049	cu~ cucina, e tu entri, e: tu non riesci a anche muovere
 PSB049	piccolissim(o)
-PSB050	e invece adesso a
-PSB049	qua due camera da letto, una camera xx mono:- e:h xx xx casa di una famiglia
+PSB050	e invece adesso a @nomeluogo?
+PSB049	@nomeluogo qua due camera da letto, una camera xx mono:- e:h xx xx casa di una famiglia
 PSB049	con loro: e:h
 PSB049	loro: (.) lui e sua moglie e con: fi~ e:h figlio
 PSB049	loro una camera
@@ -164,21 +170,21 @@ PSB050	ma chi è?
 PSB050	io l'ho mai conosciuto?
 PSB049	no mai con[osciuto però lui ha un
 PSB049	negozio in negozio non hai conosciuto lui perché: sono arrivato: poco quindi non hai visto lui un negozio di do~ dove tu capi~ conosci
-PSB049	e:h conosci:
-PSB049	ehm quello:: il: mercato di: cinese (da banco)
+PSB049	e:h conosci: @nomeluogo
+PSB049	@nomeluogo ehm quello:: il: mercato di: cinese (da banco)
 PSB050	sì (.) sì sì sì [sì s~]
-PSB049	conosci
+PSB049	[@nomeluogo] @nomeluogo conosci @nomeluogo
 PSB050	mi sa di sì
 PSB049	sì quello
 PSB049	quel dove c'è semaforo altra parte c'è: fermata di bus per entrare tipo in centro
-PSB049	mh mi pare fermata di:
+PSB049	mh mi pare fermata di: @nomeluogo
 PSB050	okay,
-PSB049	non è: quello dentro
+PSB049	non è: @nomeluogo quello dentro
 PSB050	e:h
 PSB049	per entrare: di in centro
-PSB049	eh solo una fermata
+PSB049	eh @nomeluogo solo una fermata
 PSB050	sì
-PSB049	poi un altra fermata se::
+PSB049	poi un altra fermata se:: @nomeluogo
 PSB049	per arrivare mh a centro
 PSB050	okay
 PSB049	e tipo xx di: fermata c'è un
@@ -208,7 +214,7 @@ PSB049	m:h non proprio piccolo piccolo
 PSB049	s:ei anni forse
 PSB050	ah okay va a scuola
 PSB050	ma ti piace stare:
-PSB050	in
+PSB050	in @nomeluogo?
 PSB049	sì perché: mi piace stare: sempre: in centro quindi: per così
 PSB049	ma:
 PSB049	solo che: una camera tre persone è un po' fatica però: almeno eh meglio di niente
@@ -270,16 +276,18 @@ PSB050	°ah°
 PSB050	ah ecco però (.) prima era la mamma?
 PSB049	prima era la mamma sì
 PSB050	come si chiama la mamma?
-PSB049	e:h
-PSB050	ah
-PSB050	sì sì
+PSB049	e:h @aishani @akter
+PSB050	ah @akter
+PSB049	°@aishani @akter°
+PSB050	[@akter @akter] sì sì
+PSB049	°@aishani @akter°
 PSB050	AH lei era la moglie
 PSB049	moglie di: lui di morto
 PSB050	di (.) quello che è morto
 PSB049	°sì sì sì°
 PSB050	e lui come si chiama?
 PSB049	lui e:h
-PSB049	°lui si chiama°
+PSB049	°lui si chiama° @aniket @akter
 PSB050	xx
 PSB049	perché abbiamo fatto una::
 PSB049	ho: mandato mio: (zio) per fare di una: come si chiama abbiamo: (.) per mettere banner come si chiama quello che mettere di qua
@@ -321,7 +329,7 @@ PSB049	e:h sei s~ mh sei dentro a quel negozio guardi quel negozio c'è anche ab
 PSB050	quel negozio quello con la macchinetta del caffè?
 PSB049	sì que~ sì questo: dentro dopo quello macchinetta
 PSB049	dentro muro c'è: dietro di quello macchinetta del mur~ mh il muro c'è: uno quest(o)
-PSB049	e quello: di macchinetta di caffè xx quello che quello [ali]mentari,
+PSB049	e quello: di macchinetta di caffè xx quello che @nomeluogo quello [ali]mentari,
 PSB050	[sì]
 PSB050	sì
 PSB049	anche lì c'è: eh tu vedi da fuori che: sul vetro
@@ -361,7 +369,7 @@ PSB049	eh quello il negozio (.) di governo: partito di governo [(lui)]
 PSB050	[sì] sì
 PSB049	quindi: °è così° (.) xx dentro c'è xx
 PSB050	io
-PSB049	quandi passi li: guardi c'è quel(lo) anche quello: un altro negozio: c'è alimentari quello vicino farmacia
+PSB049	quandi passi li: @nomeluogo guardi c'è quel(lo) anche quello: un altro negozio: c'è alimentari quello vicino farmacia
 PSB049	anche lì: c'è dentro ve~ vetro
 PSB049	anche quello che: (.) conosci un giorno siamo mangiato quello: eh cibo bangalese
 PSB049	quello piccolo[:]
@@ -462,10 +470,10 @@ PSB049	per così questo però per programma di: politica eh paura per così ades
 PSB049	eh di polo foto di: politica non messo questo perché (.) se io messo qua e:h qualcuno diceva a mia mamma diglielo lui non mettere eh non fare queste cose poi non riesce a entrare più paese
 PSB049	questi cose: per così perché lui lei anche malata lei quando questi cose sente lei anche paura più (.) per questi: questo motivo adesso io non messo:
 PSB049	eh di foto
-PSB049	perché anche: (.) e:h °come si° eh tre mesi fa forse ah c'è casino quando arrivato: germania
+PSB049	perché anche: (.) e:h °come si° eh tre mesi fa forse ah c'è casino quando arrivato: germania @nomeluogo
 PSB049	sono: anche andato lì però non messo sul facebook
-PSB050	ah sei andato a
-PSB049	[sì]
+PSB050	ah sei andato a @nomeluogo
+PSB049	@nomeluogo [sì]
 PSB050	[sì]
 PSB049	sì sì sono andato lì quando arrivato lei
 PSB050	lei (.) la:
@@ -573,7 +581,7 @@ PSB050	°milano c'é°
 PSB050	vado un attimo al bagno
 PSB050	chissà dov'è
 PSB050	((registrazione_interrotta))
-PSB050	va bene (.)
+PSB050	va bene (.) @kavi
 PSB050	te lo metto qua
 PSB050	(va bene?)
 PSB049	sì va bene ((ride))
@@ -818,7 +826,7 @@ PSB049	così eh x in bangladesh per religioni non abbiamo (problemi)
 PSB050	e lui adesso è ancora là?
 PSB049	sì
 PSB050	°va bene°
-PSB050	va bene senti ti volevo chiedere un'ultima cosa ma e:h
+PSB050	va bene @kavi senti ti volevo chiedere un'ultima cosa ma e:h
 PSB050	tu ti trovi meglio a bologna o pavia?
 PSB049	eh?
 PSB050	ti trovi megio a bologna o pavia?
@@ -869,7 +877,7 @@ PSB049	per cos[ì]
 PSB050	[a~] anche pavia [(in realtà)]
 PSB049	[MA QUESTE COS]E eh ti dico di no non è parlo italia perché io vedo i xx (.) ti [pa]rlo io xx
 PSB050	[ah]
-PSB049	i marocchini africani e: albania e un exempio ti dico che dove lavoro sono
+PSB049	i marocchini africani e: albania e un exempio ti dico che dove lavoro sono @nomeluogo
 PSB049	e:h io eh mh ma e:hm novanta per cento di rumeni
 PSB049	quindi eh ogni: due tre mesi: eh mh arrestano ladro (.) rumeni (.) tutti rumeni
 PSB050	°ah e ma°
@@ -886,7 +894,7 @@ PSB049	con: oro
 PSB050	°(sai cos'erano?)°
 PSB049	sì (.) quindi: io questi cose sto dicendo fanno però non italiani fanno di fuo~ eh fuori d'italia
 PSB049	non hai visto che >ogni< quando: arrestano qualcuno e: anche arriva giornale di: bologna xx xx xx e:
-PSB049	eh chi arrestato e:h persone chi arrivato (.) questi cose arrivano anche giornali
+PSB049	eh chi arrestato e:h @nomeluogo persone chi arrivato (.) questi cose arrivano anche giornali
 PSB050	°sì sì sì°
 PSB049	°è così°
 PSB050	però anche pavia era tranquilla
@@ -903,8 +911,8 @@ PSB049	[gra:nde] ah io anche quando con mio amici io quando parlavo io dico semp
 PSB050	[gra:nde]
 PSB050	((ride))
 PSB049	sì sì
-PSB050	con con
-PSB049	°sì sì° però tu prima arrivato con:
+PSB050	con @mari::a con @giu:lia
+PSB049	°sì sì° però tu prima arrivato con: @mario @rossi
 PSB049	tu arrivato lì
 PSB050	ah è ver[o]
 PSB049	[tu arri]vato lì e poi tu mi hai detto per venire x xx
@@ -916,17 +924,17 @@ PSB050	mamma mia
 PSB050	che posto (.) tu sa~ sei stato sempre: al sant'andrea?
 PSB049	no
 PSB049	dopo: fatto un anno dopo arrivato xx pavia via: eh
-PSB049	(.) [quarantacinque]
+PSB049	@nomeluogo (.) [quarantacinque]
 PSB050	[sì sì sì sì c]erto certo
-PSB050	stavi con
+PSB050	stavi con @aniket
 PSB049	sì sì
 PSB050	a casa con:
 PSB049	°xx°
-PSB050	con
+PSB050	con @mihir?
 PSB049	((ride)) sì sì
 PSB049	xx
 PSB050	eh certo che hai scritto il messaggio:
-PSB050	A per cambiare:
+PSB050	A @alice per cambiare:
 PSB049	sì sì sì
 PSB050	e non xx
 PSB049	sì
@@ -942,17 +950,17 @@ PSB049	((ride))
 PSB050	bianca (.) oddio vabbè
 PSB049	però eh farai più:
 PSB049	come si chiama più:
-PSB049	xx mamma: ah un po'
+PSB049	xx mamma: ah @donatella un po'
 PSB049	eh (.) se dico qualcosa mamma: questi cose a lei
-PSB049	sì però no tutto no
-PSB050	ah la figlia?
-PSB049	((ride)) la: figlia
+PSB049	sì però @mara no tutto no
+PSB050	ah @mara @mara la figlia?
+PSB049	((ride)) @mara la: figlia
 PSB050	sembrava ma e~ era più dura?
-PSB049	sì sì e:hm mamma e:h
+PSB049	sì sì e:hm @donatella mamma e:h
 PSB049	lei (sta bene) (.) °un giorno: x qualcosa di: raffreddore o qualcosa°
 PSB049	°tu ricord(a)°
 PSB049	°ricorda di questo problema io: andato fare gli xx°
-PSB049	°da lei eh trovato giù ho chiesto: per fare xx x xx xxx xx xx° (.) lei mi lei chiamato:
+PSB049	°da lei eh @mara trovato @mara giù ho chiesto: per fare xx x xx xxx xx xx° (.) lei mi lei chiamato: @donatella
 PSB049	eh lì arrivato: questo cosa devo dare io ho detto sì e poi dato ((ride))
 PSB050	per uno spicchio d'aglio proprio madonna
 PSB050	lì non c'era proprio niente eh
@@ -962,4 +970,4 @@ PSB050	era un paese piccolissimo
 PSB049	°sì°
 PSB049	°esatto°
 PSB050	°mamma mia°
-PSB050	°va bene io (.) qua stoppo
+PSB050	°va bene @kavi° io (.) qua stoppo

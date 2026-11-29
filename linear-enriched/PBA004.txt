@@ -181,9 +181,9 @@ BOR018	hai detto che lavori (.) [o l'ho] inteso che lavoro fai
 BOI060	[sì]
 BOI060	allora
 BOI060	e: faccio:
-BOI060	l'azienda è:
+BOI060	l'azienda è: @nomeazienda
 BOI060	e: sta lì a borgo panigale
-BOI060	non è sempre lì di fianco
+BOI060	non è @nomeazienda sempre lì di fianco
 BOI060	sono: (.) cugini alla lontana definiamoli così
 BOI060	e: hanno solo il nome in comune attualmente all'inizio erano due fratelli
 BOI060	poi: si sono separati
@@ -485,7 +485,7 @@ BOI060	ehm:
 BOI060	per:
 BOI060	conoscenze perché lei ha lavorato fino a poco tempo fa
 BOI060	a un locale lì: in via del pratello
-BOI060	al
+BOI060	al @nomeluogo
 BOR018	>°non lavori più?°<
 BOR018	>°ti hanno spostata°<
 BOI061	no no no ho cambiato: lavoro
@@ -727,7 +727,7 @@ BOI060	lì >ovviamente< si riempie:
 BOR018	>sì [era]< (.) pieno pienissimo in questi gi[orni]
 BOI060	[e:]
 BOI060	[pieni]ssimo
-BOI060	l'unico vantaggio che c'è stato nell'ultimo periodo è stato che pri~ >perché< io faccio l'esempio per esempio da (.) da da lei
+BOI060	l'unico vantaggio che c'è stato nell'ultimo periodo è stato che pri~ >perché< io faccio l'esempio per esempio da (.) da @nomeluogo da lei
 BOI060	ehm:
 BOI060	prima del covid
 BOI060	ehm:
@@ -767,7 +767,7 @@ BOR018	>avere<
 BOR018	a contatto tanta gente
 BOI061	ma (.) bene bene
 BOI061	cioè nel senso: la maggior parte delle~ >vabbè<
-BOI061	è una mh °non riesco più a parlare°
+BOI061	@nomeluogo: è una mh °non riesco più a parlare°
 BOI061	dicevo è un'isola felice ((ride))
 BOI061	è un'isola felice perché comunque
 BOI061	e: no~ non ci~ cioè sì
@@ -1465,7 +1465,7 @@ BOI062	non lo so non: lo conoscevo di: di faccia
 BOI062	mh me l'hanno detto e anche
 BOI061	((ride))
 BOR018	no ma davvero non avete mai incontrato nessuno
-BOI061	no [io sì] io al quelli tutti quelli indie venivano a bere da me
+BOI061	no [io sì] io al @nomeluogo: quelli tutti quelli indie venivano a bere da me
 BOI060	[no]
 BOR018	ah beh
 BOI061	bene (.) cioè nel senso:

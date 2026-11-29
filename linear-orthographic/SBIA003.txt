@@ -59,30 +59,32 @@ PSB023	sì sì
 PSB005	bene e in quale zona della città abiti
 PSB023	eh qua oh c'è eh
 PSB023	santo eh
+PSB023	@nomeluogo
+PSB005	@nomeluogo
 PSB023	sì
 PSB005	sì sì
 PSB023	sì
 PSB005	ed è una zona che ti piace
 PSB023	sì
-PSB023	prima abito in centro via la~ cioè
+PSB023	prima abito in centro via la~ cioè @nomeluogo
 PSB005	okay
 PSB023	dopo sono trasferto sempre la stessa zona sempre centro
 PSB005	mhmh
-PSB005	ma eh e forse è un po' più c'è un po' più di confusione risp~
+PSB005	ma eh @nomeluogo e forse è un po' più c'è un po' più di confusione risp~
 PSB023	no eh
-PSB005	anche in eh
-PSB023	no però dove ci sto io lì cioè si sta bene
+PSB005	anche in @nomeluogo eh
+PSB023	no però dove ci sto io @nomeluogo lì cioè si sta bene
 PSB005	ah
 PSB005	c'è il mercato no
 PSB023	sì sì dove c'è il mercato
 PSB005	mhmh
-PSB023	però non sono proprio a
+PSB023	però non sono proprio a @nomeluogo
 PSB005	sì sì
 PSB023	io quando esco da casa
 PSB023	giro sempre verso al centro
 PSB005	okay
 PSB023	andato a sinistra
-PSB005	eh sono andata un po' di volte al mercato perché alla sera
+PSB005	eh sono andata un po' di volte al mercato @nomeluogo perché alla sera
 PSB005	eh
 PSB023	sì cioè lì ci fanno
 PSB005	esatto
@@ -170,11 +172,11 @@ PSB023	no
 PSB023	perché io
 PSB023	eh
 PSB023	vicino autostazione perché
-PSB023	quando a
+PSB023	quando a @nomeluogo
 PSB005	mhmh
 PSB023	sto facendo quella scuola lì quando trasferto la~ lasciato sempre lì eh
 PSB005	sì sì sì
-PSB023	sì
+PSB023	@nomeluogo sì
 PSB005	ah okay okay
 PSB023	sì sì x
 PSB005	ed è comodo accompagnarli a scuola
@@ -555,7 +557,7 @@ PSB023	sì
 PSB005	okay
 PSB005	e dov'è la scuola araba
 PSB023	è sempre ah vicino
-PSB023	eh vicino vie eh
+PSB023	eh vicino vie @nomeluogo eh
 PSB005	sì sì
 PSB023	quella scuola lì come no
 PSB005	eh cioè sempre in bolognina insomma
@@ -1221,13 +1223,13 @@ PSB023	li c'è treno
 PSB005	eh sì certo sì
 PSB023	comodo per andare a imola sì
 PSB024	lavori a castel san pietro
-PSB023	sì a
-PSB024	ah a avete risolto il problema con la
+PSB023	sì a @nomeazienda
+PSB024	ah a @nomeazienda avete risolto il problema con la
 PSB023	sì
 PSB023	io sono il dipendente non sono nella cooperativa
 PSB024	ah
 PSB024	ah
-PSB023	la cooperativa è quella che ha con la
+PSB023	la cooperativa è quella che ha con la @nomeazienda
 PSB024	sì
 PSB024	perché sentito che ci sono problemi
 PSB023	sì

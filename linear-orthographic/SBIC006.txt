@@ -109,7 +109,7 @@ PSB005	mhmh
 PSB013	no~ s~ ho studiato per eh quattro mesi e poi sono venuto qua
 PSB005	mhmh
 PSB005	mhmh e
-PSB013	con studiare
+PSB013	con @beatrice studiare
 PSB005	okay okay e hai fatto la scuola di italiano qui
 PSB013	sì
 PSB005	e ti è piaciuto
@@ -650,8 +650,8 @@ PSB005	e anche nella tua nel tuo tempo libero
 PSB005	hai amici italiani
 PSB013	non tanto
 PSB005	okay
-PSB013	solo
-PSB005	solo okay okay
+PSB013	solo @beatrice
+PSB005	solo @beatrice okay okay
 PSB005	come hai fatto a imparare l'italiano così bene
 PSB013	boh non lo so
 PSB013	non ho idea
@@ -1153,6 +1153,7 @@ PSB013	sì
 PSB005	del gruppo
 PSB013	sì
 PSB005	ah che bello
+PSB013	@beatrice @beatrice
 PSB013	è venuta
 PSB013	tipo
 PSB013	tante volte
@@ -1481,7 +1482,7 @@ PSB005	mh
 PSB005	non mi piace
 PSB013	non mi piace
 PSB005	okay e hai abitato anche in altre case a bologna o è sempre la stessa
-PSB013	io abitato in eh
+PSB013	io abitato in eh @nomeluogo
 PSB005	mh
 PSB013	molto lontano
 PSB005	okay
@@ -1501,6 +1502,7 @@ PSB013	è proprio vuoto
 PSB013	e non non ci sono tanti supermercati
 PSB013	però bellissimo dov'è
 PSB005	beh non fa niente
+PSB013	@nomeluogo
 PSB005	e poi hai cambiato e sei andato in questo appartamento di adesso
 PSB013	sì
 PSB005	okay e sei mh ti trovi bene

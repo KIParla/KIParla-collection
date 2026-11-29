@@ -51,7 +51,7 @@ PSB082	certo certo certo
 PSB005	sì sì
 PSB005	e i clienti come sono di questo bar
 PSB081	mh i clienti così così
-PSB081	mh qua qua non è come quel bar quartiere è diverso qua trovare gli altri tipi di persone ce sono brutti ce sono cattivi ce sono un po' bravi ce sono anche molto buoni
+PSB081	mh qua qua @nomeluogo non è come quel bar quartiere è diverso qua trovare gli altri tipi di persone ce sono brutti ce sono cattivi ce sono un po' bravi ce sono anche molto buoni
 PSB082	mhmh
 PSB081	anche di qualcuno sp~ fatto consumato dare anche mancia qualcuno ruba
 PSB082	mh
@@ -75,7 +75,7 @@ PSB081	estate lavoro meno perché aste~ estate lo so che la città è vuota eh b
 PSB081	e invece quest'anno la città vuota s~ lo stesso come le altre anni turisti arrivano poco
 PSB082	ah si
 PSB081	eh
-PSB081	adesso adesso la grande xxx perché qua noi qua
+PSB081	adesso adesso la grande xxx perché qua noi qua @nomeluogo
 PSB081	non è lavoro che quello bolognese come viene è poco
 PSB081	lavoro più i turisti vuol dire venti percento bolognesi e ottanta percento turisti
 PSB082	eh certo
@@ -196,18 +196,18 @@ PSB081	sempre a forlì
 PSB082	ma dove
 PSB005	in centro
 PSB081	eh
-PSB081	più o meno in centro bastanza in centro ehm eh via eh
+PSB081	più o meno in centro bastanza in centro ehm eh via eh @nomeluogo
 PSB082	mh e io sai che la mia università è a forlì io ci vado ogni tanto però faccio tipo stazione
 PSB081	sì
 PSB081	stazione dopo ehm piazza vittoria
 PSB082	mh
 PSB005	mhmh
-PSB082	no via non mi ricordo e o
+PSB082	no via @nomeluogo @nomeluogo @nomeluogo non mi ricordo e o @nomeluogo
 PSB081	mh
-PSB081	ah dopo
+PSB081	ah @nomeluogo dopo @nomeluogo
 PSB082	xx
 PSB082	sì esatto
-PSB081	ah lì c'è una università sì via bolo~ viale sa~
+PSB081	ah lì c'è una università sì via bolo~ viale sa~ @nomeluogo
 PSB082	è lontano
 PSB081	xx molto vicino
 PSB082	ah okay
@@ -217,7 +217,7 @@ PSB081	sì
 PSB005	tutto l'anno scorso nel duemilaventitré
 PSB081	ah sì sì
 PSB005	sempre nello stesso posto per quello che s~
-PSB081	sempre quelle due capisce quella via via
+PSB081	sempre quelle due capisce quella via via @nomeluogo
 PSB005	eh ma forse sì
 PSB005	cerco
 PSB081	perché esempio qua è la piazza piazza vittoria
@@ -225,10 +225,10 @@ PSB005	mhmh
 PSB082	dove c'è l'obelisco
 PSB081	sì
 PSB082	okay
-PSB081	dopo c'è un altro via via
+PSB081	dopo c'è un altro via via @nomeluogo
 PSB082	ah ah
 PSB005	ah è da lì quindi
-PSB081	è davanti dritto a via
+PSB081	è davanti dritto a via @nomeluogo
 ??	non capisco il nome della via nelle malle non ci sono nomi simili vicino a via bolognesi
 PSB005	okay
 PSB082	sì
@@ -239,9 +239,9 @@ PSB081	sì
 PSB081	perché la dopo c'è rotonda no rotonda c'è via a così c'è uno fianco subito a fianco c'è una via
 PSB082	sì sì
 PSB005	okay
-PSB081	si chiama
+PSB081	si chiama @nomeluogo
 PSB005	okay
-PSB081	io la~ lavoro lì via per l'incrocio di di ah non mi ricordo bene però lavoro bastanza bene
+PSB081	io la~ lavoro lì via @nomeluogo per l'incrocio di di ah non mi ricordo bene però lavoro bastanza bene
 PSB005	okay
 PSB081	ciao prego
 ??	ciao lattementa xx
@@ -518,7 +518,7 @@ PSB081	dopo io andato anche milano
 PSB005	ah
 PSB082	ah sì
 PSB081	sì anche andato milano modena tutto a cercare controllare
-PSB081	dopo ho trovato qua a bologna in via
+PSB081	dopo ho trovato qua a bologna in via @nomeluogo
 PSB005	eh ma è una buona posizione questa
 PSB082	sì sì
 PSB081	perché qua ho visto bastanza gente quando quando manifestazione
@@ -865,7 +865,7 @@ PSB082	ah non voleva continuare a studiare lei
 PSB081	mh
 PSB082	non gli piace
 PSB081	studia male non piace studia male
-PSB081	e studia un po' difficile eh con con se s~ per imparare gioco sì facile
+PSB081	e studia un po' difficile eh con @paolo con @paolo se s~ per imparare gioco sì facile
 PSB082	è diffic~
 PSB005	sì sì certo mh e
 PSB082	sì è vero mi ricordo
@@ -952,11 +952,11 @@ PSB082	ah ah
 PSB081	per forza devi salutare
 PSB082	alla fine deve xxx
 PSB081	non come qui qua eh
-PSB081	come lui sempre detto tu deve essere buona buona ha detto
+PSB081	come @paolo @paolo lui sempre detto @paolo tu deve essere buona buona ha detto
 PSB081	no io a scuola io già sono molto buono gli altri più casino
 PSB082	è vero mi ricordo
 PSB081	eh
-PSB081	sì sì sempre ti dicono io già molto bravo gli altri tutti cattivo di me
+PSB081	sì sì @paolo sempre ti dicono io già molto bravo gli altri tutti cattivo di me
 PSB082	più buono di così non posso
 PSB081	eh
 PSB082	è vero che a scuola è un problema questa c~ cioè è un problema è una cosa che è cambiata tanto negli anni quello che i genitori per esempio
@@ -971,9 +971,9 @@ PSB081	sì
 PSB082	e si creano molti problemi a scuola per questo anche
 PSB081	sì
 PSB081	e quindi la scuola così come fa studiare
-PSB081	anche io una volta no una volta fatto colloquio con me eh maestra di
+PSB081	anche io una volta no una volta fatto colloquio con me eh maestra di @paolo
 PSB081	eh io penso io io i~ di sempre lei se sempre dice no sua mae~ dice
-PSB081	è così così non va ho detto no vai scuola anche fa sempre insegna male
+PSB081	@paolo è così così non va ho detto no vai scuola anche fa sempre insegna male
 PSB082	eh
 PSB081	tu s~ sempre insegnare mani~ manifestazione non va bene
 PSB082	ah sì
@@ -1143,15 +1143,15 @@ PSB005	ma forse gli italiani sono un po' viziati
 PSB081	no non è
 PSB081	perché italiani è bandonato non manca mai latte
 PSB081	capito non manca mai cibo mangiare è diverso
-PSB081	come noi come già cambiato
-PSB081	perché nato qui è cambiato tanto che non è cervello non è come noi
+PSB081	come noi come @paolo già cambiato
+PSB081	perché @paolo nato qui è cambiato tanto che non è cervello non è come noi
 PSB082	mhmh
 PSB082	mhmh
 PSB081	perché noi passano anni che molta fame
 PSB005	mhmh
 PSB081	perché noi capiscono la loro importanza
 PSB005	mhmh
-PSB081	ho già detto no una volta gli ho spiegato gli dico tu c'hai soldi contento
+PSB081	ho già detto no una volta gli ho spiegato @paolo gli dico @paolo tu c'hai soldi contento
 PSB081	sì certo
 PSB081	soldi dove arrivano non lo so
 PSB081	ho detto soldi quando arrivano lavoro
@@ -1170,22 +1170,23 @@ PSB005	eh
 PSB005	eh sì
 PSB082	non è una magia
 PSB081	se no eh compra un rubinetto e basta
-PSB005	e poi sì certo eh ma quanti anni ha
-PSB081	è quindici anni
+PSB005	e poi sì certo eh ma @paolo quanti anni ha
+PSB081	@paolo è quindici anni
 PSB005	okay e sta studiando lui
-PSB081	no non molto studiato male lui capisce capisce bene
+PSB081	no non molto studiato male lui capisce @andrea capisce bene
 PSB005	non molto
 PSB082	sì lo conosco
 PSB081	eh
 PSB082	beh io noi avevamo lavorato in realtà quando studiavamo insieme però era diverso non era a scuola
 PSB082	so che era difficile a scuola però lui mi ha detto che aveva inziato la scuola alberghiera no
 PSB081	no xx
-PSB081	sei a~ adesso
+PSB081	sei a~ adesso @nomescuola
 PSB082	quella vicino a casa vostra
 PSB081	sì sì vicino alla scuola media
 PSB082	vicino al velodromo
 PSB005	okay
 PSB082	mh
+PSB081	@nomescuola
 PSB082	okay
 PSB081	perché studiare per eh dopo diventa barista come uguale come noi
 PSB005	okay okay
@@ -1390,7 +1391,7 @@ PSB082	ah
 PSB005	mhmh
 PSB082	ah sì
 PSB081	perché molto piccolo
-PSB081	invece parla con con
+PSB081	invece parla con con @paolo
 PSB082	ah ah
 PSB081	parla lingua nazionale cinese
 PSB005	okay okay
@@ -1453,9 +1454,9 @@ PSB081	sì sì no più più amici cinesi
 PSB005	quindi parlano molto cinese tutto il durante il giorno comunque sì sì certo
 PSB081	sì
 PSB081	sì
-PSB082	eh beh mi ricordo che al dopo scuola mi dicevi questa cosa che ti piaceva che venissero e che venissero là perché potevano parla con persone e ragazzi non cinesi
+PSB082	eh beh mi ricordo che al dopo scuola mi dicevi questa cosa che ti piaceva che venissero @chiara e @sara che venissero là perché potevano parla con persone e ragazzi non cinesi
 PSB081	sì il suo prof sempre dice tu devi trovare più
-PSB081	hai italiani amici e invece difficile anche difficile trova trova amici italiani
+PSB081	hai italiani amici e invece difficile @chiara anche @sara difficile trova trova amici italiani
 PSB005	mhmh
 PSB082	e certo
 PSB005	mhmh
@@ -1555,7 +1556,7 @@ PSB082	mhmh
 PSB081	la mia datore di lavoro molto contento
 PSB005	mhmh
 PSB005	beh ci credo si vede
-PSB081	sì lui lu~ sempre dice è come te x x
+PSB081	sì lui lu~ sempre dice @ping è come te x x
 PSB081	io xx non non voglio trovare una persona fuma chiaccherare i io quello niente utile
 PSB005	mhmh
 PSB082	mhmh

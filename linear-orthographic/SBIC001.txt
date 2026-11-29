@@ -134,7 +134,7 @@ PSB005	okay
 PSB005	certo sì sì sì
 PSB005	sì sì sì giusto
 PSB001	mhmh
-PSB005	giusto giusto ma anche una nostra collega
+PSB005	giusto giusto ma anche una nostra collega @caterina
 PSB002	sì
 PSB005	mi ha detto che insegna in una scuola
 PSB002	ah sì ehm qu~ qua a bologna
@@ -144,8 +144,8 @@ PSB005	la tua scuola è qui a bologna
 PSB001	sì
 PSB001	mhmh
 PSB005	eh chissà se è la stessa
-PSB005	conosci una ragazza che si chiama
-PSB001	forse forse conosco
+PSB005	conosci una ragazza che si chiama @caterina @wu
+PSB001	@caterina @wu forse forse conosco
 PSB005	eh forse sì
 PSB001	sì ma eh lei studia le~ letteratura
 PSB001	oppure
@@ -157,10 +157,10 @@ PSB001	adesso
 PSB005	a marzo
 PSB001	mhmh
 PSB005	eh adesso ha iniziato il dottorato
-PSB005	il phd eh ahm a
+PSB005	il phd eh ahm a @nomeluogo
 PSB001	eh
 PSB001	sì
-PSB005	sì al sì
+PSB005	sì al @nomeluogo sì
 PSB002	sì
 PSB001	ah forse forse sì sì
 PSB005	forse è lei
@@ -1429,7 +1429,7 @@ PSB005	mhmh
 PSB005	sì
 PSB005	è famoso sì non ci sono mai andata sì
 PSB002	sì sì
-PSB002	mh poi fanno sì abbastanza piccante cioè sono stata con e i suoi amici per festeggiare
+PSB002	mh poi fanno sì abbastanza piccante cioè sono stata con @daniela e i suoi amici per festeggiare
 PSB002	il capodanno cinese
 PSB005	mhmh
 PSB002	e
@@ -2433,7 +2433,7 @@ PSB001	ah ah
 PSB005	ovviamente
 PSB001	mhmh
 PSB005	ehm
-PSB005	forse posso chiedere a di più che altro
+PSB005	forse posso chiedere a @chen di più che altro
 PSB005	se ehm
 PSB002	sì
 PSB005	perché n~ per esempio lei mi diceva che frequenta molte persone

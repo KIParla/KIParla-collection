@@ -18,8 +18,8 @@ PST098	superiore e loro (.) hanno già fatto francese e io mai
 PST098	e quindi:
 PST203	sì devi recuperarti tutto::[:]
 PST098	[i]nfatti.
-PST203	tu anche vai a scuola no?
-PST072	((al_telefono))
+PST203	@jose tu anche vai a scuola no?
+PST072	((al_telefono)) @nomepersona
 PST203	no?
 PST099	mh mh
 PST072	mi dica
@@ -30,8 +30,9 @@ PST213	mh mh
 PST098	però ancora mi manca.
 PST213	m::h
 PST213	che scuola è?
+PST098	@nomescuola
 PST211	quindi tradotto per chi non è di torino?
-PST203	è un tecnico no?
+PST203	@nomescuola è un tecnico no?
 PST098	[sì: fa]ccio: relazioni internazionali per il marketing
 PST211	[ah okay]
 PST211	mh,
@@ -48,7 +49,7 @@ PST098	oggi ci hanno dato i voti, ho preso sette e mezzo,
 PST213	d[ai]
 PST211	[dai]
 PST213	grande
-PST072	brava
+PST072	brava @florencia
 PST213	e te invece che cosa studi?
 PST090	e::hm
 PST090	economia
@@ -57,16 +58,16 @@ PST090	sì
 PST213	ma andate nella stessa scuola?
 PST090	m:h
 PST213	okay
-PST203	aspettiamo che torna poi
+PST203	aspettiamo @fernando che torna poi
 ??	((ride))
 PST211	((ride))
-PST203	beh dai tanto c'era l'altra volta
+PST203	beh dai tanto @fernando c'era l'altra volta
 PST211	[mh mh]
 PST203	[comincia][mo a] tirare un po' le fila di:::
 PST072	[sì]
 PST203	di quello che stavamo::::
 PST203	facendo
-PST203	glielo racconti tu?
+PST203	@andrea glielo racconti tu?
 PST215	((ride)) sì stiamo preparan~
 PST215	stiamo preparando >diciamo< delle linee guida per (.) un evento
 PST215	che ci sarà
@@ -82,7 +83,7 @@ PST215	da far(e)
 PST211	sì abbiamo già: individuato le: tre tappe,
 PST211	e: non so se le conoscete vabbè con la:
 PST211	con relatar siamo andati da qualcuno di loro
-PST211	da: e:
+PST211	da: @gabriela e:
 PST211	no basta °solo lei in verità°
 PST215	e: riconoscete:
 PST215	i: punti sulla sulla mappa se ci andate spesso?
@@ -97,7 +98,7 @@ PST203	okay
 PST098	settimo
 PST203	settimo
 PST203	okay °quindi° (.) lontano
-PST203	tu?
+PST203	@jose tu?
 PST099	madonna di campagna
 PST203	madonna [okay]
 PST213	[okay]
@@ -105,7 +106,7 @@ PST211	mh mh
 PST203	quindi non siete tanto in
 PST203	allora in realtà
 PST203	perché: siamo: qui
-PST203	è anche il motivo per cui credo perché è qui
+PST203	è anche il motivo per cui credo perché @nomeassociazione è qui
 PST203	perché (.) storicamente nella storia della città
 PST203	il quartiere di borgo san paolo
 PST203	è il quartiere dove c'è (.) più concentrazione di persone che vengono dall'america latina
@@ -121,14 +122,14 @@ PST203	collaborando con l'associazione che è è qui è anche
 PST203	più facile
 PST203	pensarla::
 PST203	pensarla in questo modo
-PST203	e:: appunto come diceva
+PST203	e:: appunto come diceva @andrea,
 PST203	l'idea (.) è di
 PST203	prendere le perso~ dovete proprio imma~ anche se siamo a torino immaginateli come dei turisti che stanno scoprendo delle cose che non conoscono
 PST203	allora li dobbiamo prendere: e accompagnare
 PST203	fare un piccolo::
 PST211	percor[so]
 PST203	[un] piccolo percorso e
-PST203	ovviamente biso~ ciao
+PST203	ovviamente biso~ ciao @er[ica]
 PST211	[ci]ao
 PST203	e quindi bisogna scegliere prima i posti dove andiamo,
 PST203	parlare con le persone dire guarda quel giorno lì veniamo: e ti portiamo:
@@ -153,11 +154,11 @@ PST211	sono una <la cartoleria> che c'è qui vicino,
 PST211	e:: ne abbiamo parlato l'altra volta, (.) su: che do~
 PST211	c(io)è diciamo quello che (.) vorremmo fare oggi in questi incontri è preparare un po' queste tappe quindi decidere insieme a voi far decidere anche a voi
 PST211	che cosa chiedere: e: e che che curiosità far emergere che cosa raccontare a queste persone,
-PST211	e quindi oggi vorremmo lavorare o su eh appunto che è il ristorante che c'è qui vicino,
-PST211	oppure su che è un negozio di empanadas
-PST211	lì co~ diciamo da parleremo direttamente con da alpi empanadas ci sarà un ragazzo il figlio della padrona
+PST211	e quindi oggi vorremmo lavorare o su eh @gabriela appunto che è il ristorante che c'è qui vicino,
+PST211	oppure su @nomeristorante che è un negozio di empanadas
+PST211	lì co~ diciamo da @gabriela parleremo direttamente con @gabriela da alpi empanadas ci sarà un ragazzo il figlio della padrona
 PST211	eh che non so se è nato qui o se è nato in arge[ntina °probabilmen~° eh] forse sì
-PST203	[credo sia nato qui
+PST203	[credo sia nato qui @thiago]
 PST211	e:hm::
 PST211	è un po' più grande di voi fa l'università
 PST211	però appunto secondo me è anche: interessante chiedere: qualcosa a lui
@@ -187,7 +188,7 @@ PST098	[m]h mh
 PST211	poi ci sarà pure una: signora verrà mercoledì prossimo che fa questo di: mestiere che ci racconta un po'
 PST211	magari ci dà qualche dritta su:
 PST211	su come fare meglio il percorso come interagire meglio col pubblico.
-PST211	e: non so magari hai voglia di raccontare a loro cosa ci siamo detti l'altra volta sul su che domande: avevamo pensato di fargli così li:
+PST211	e: non so @ariana magari hai voglia di raccontare a loro cosa ci siamo detti l'altra volta sul su @marcel che domande: avevamo pensato di fargli così li:
 PST211	li aggiorniamo?
 PST090	m::h nos (.) pensábamos decir (.) por qué razón abrir una papelería,
 PST090	como le fue los principio si piensa abrir otro negocio,
@@ -196,7 +197,7 @@ PST090	y: si han estado antes en latinoamérica
 PST098	okay
 PST098	m[:h]
 PST072	[sì]
-PST203	sì che è più o meno la cosa che abbiamo detto: (.) adesso e:: l'abbiamo conosciuto è questo:: signore che lavora qui vicino ha una cartoleria,
+PST203	sì che è più o meno la cosa che abbiamo detto: (.) adesso e:: @marcel l'abbiamo conosciuto è questo:: signore che lavora qui vicino ha una cartoleria,
 PST203	perché l'abbiamo scelto perché è una persona che parla molto volentieri che racconta molto volentieri la sua storia,
 PST203	è una storia
 PST203	normale possiamo dire nel senso che non::: non è che ci dice delle cose (.) tanto strane o tan~ cioè potrebbe essere: la storia di tanti:: di voi
@@ -204,11 +205,11 @@ PST203	e: però lui:: racconta molto volentieri gli fa piacere
 PST203	e quindi l'abbiamo scelto perché è qui vicino quindi è anche comodo ((ride))
 PST203	incastrarlo nel:: nel giro
 PST203	e:::
-PST203	il ristorante di lo conoscete?
+PST203	il ristorante di @gabriela lo conoscete?
 PST098	mh no
 PST203	mh
-PST072	lo conosce
-PST203	seco[ndo me è ve~]
+PST072	@jose lo conosce
+PST203	@jose seco[ndo me è ve~]
 PST099	[que] el de la vuelta verdad
 PST072	è: quello dove sono andati l'altra volta? (.) a intervistare?
 PST203	sì
@@ -221,19 +222,19 @@ PST211	qua
 PST211	[ah sì c'è an]che il cu er code dell'intervista (.) ((ride))
 PST203	[ah ecco x]
 PST215	no questo,
-PST211	è:
+PST211	è: @nomeristoran[te]
 PST203	[passami]
 PST215	ah questo (.) qui
 PST203	[fac]ciamo così
 PST215	xx xx vuoi spulciare un po'
-PST203	questa qui è
+PST203	questa qui è @gabriela
 PST064	((da_un_video)) due anni fa (.) e:: duemilaventidue
 PST064	faremo du anni praticamente a settembre (.) e:[:]
 PST064	non è non è:: il primo ristorante,
 PST064	ya nel duemilasedici aperto uno però io como actividad actividad ho cominciato nel duemilaecinque
-PST064	col minimarket (.) en via
-PST203	((nel_video)) in via
-PST064	via fino al duemilaesei ci~ di lì cambiò tutto a ristorante ho detto a non faccio più minimarket ma faccio adesso il ristorante:
+PST064	col minimarket (.) en via @nomeluogo
+PST203	((nel_video)) in via @nomeluogo
+PST064	via @nomeluogo fino al duemilaesei ci~ di lì cambiò tutto a ristorante ho detto a non faccio più minimarket ma faccio adesso il ristorante:
 PST064	poi (.) adesso di nuovo minimarket e ristorante
 PST064	abbiamo cominciato coi clienti latinoamericani o solo
 PST064	peruviani anche latinoamericani boliviani ecuadoriani:: paraguayos
@@ -242,7 +243,7 @@ PST064	[s]ì ci sono anche
 PST064	però de::: ya:
 PST064	forse: (.) otto nove mesi abbiamo cominciato avere:
 PST064	gli italiani (.) ahora adesso abbiamo:: tanti clienti italian
-PST203	ecco diciamo è questa signora e:
+PST203	ecco diciamo @gabriela è questa signora e:
 PST203	lei ha aperto uno dei primi ristoranti:: di cucina peruviana a torino
 PST203	e quindi è: m::h
 PST203	intanto ha u:na visione:: (.) della::
@@ -256,25 +257,25 @@ PST203	quindi sarà ((schiocca le dita) un po' (.) veloce (.) la visita
 PST203	okay?
 PST098	okay
 PST203	allora quello che farei::: con voi tutti insieme è provare a parlare un po'
-PST203	di (.) ((espira)) cosa facciamo o::
-PST211	ma:h m::h forse sì partiam da e poi nel caso facciamo anche (.) no?
-PST203	allora secondo me se facciamo: magari le telefono e le chiedo se: possiamo andarla a tr~ o vado
+PST203	di (.) ((espira)) cosa facciamo @gabriela o::
+PST211	ma:h m::h forse sì partiam da @gabriela e poi nel caso facciamo anche @nomeristorante (.) no?
+PST203	allora secondo me se facciamo: @gabriela magari le telefono e le chiedo se: possiamo andarla a tr~ o vado
 PST211	s:ì
 PST203	e: le chiedo se possiamo:: andarla a [trovare]
 PST211	[ma in ogni] caso se non è al ristorante sarà:: (.) al minimarket no?
 PST203	sì il ristorante forse è chiuso ades[so]
 PST211	[eh] sì
-PST211	mh in ogni caso anche per dovrei chiedere: a se c'è o [se non] c'è
+PST211	mh in ogni caso anche per @nomeristorante dovrei chiedere: a @thiago se c'è o [se non] c'è
 PST203	[sì]
 PST211	perch[é è presto]
-PST203	[vabbè no io dicevo] perché è qua vicino
+PST203	[vabbè no io dicevo] @gabriela perché è qua vicino
 PST211	[sì sì ma] anche secondo me pos[siamo:]
 PST203	[e::] e c~ ce l'abbiamo un po' di più lei nel senso che ci ha già [detto di sì] che:: [volentie]ri[:]
 PST211	[m:h]
 PST211	[m:h]
 PST211	[sì] sì
 PST203	ehm
-PST203	vieni vieni
+PST203	vieni vieni @fernando
 PST203	e:: cosa facciamo visto che siamo:: tanti::: vado vado io,
 PST203	e:[: poi fate:]
 PST211	[ma: sì o] se no la chiami se vuoi
@@ -284,19 +285,19 @@ PST203	e:: ma posso andare
 PST203	non so con te ser~ se servo qui no
 PST211	no non [non s]o o se no vado io se se: (.) [°è uguale°]
 PST203	[°bo°]
-PST072	[xxx
+PST072	[xxx @fernando]
 PST072	[xxx lì sì]
 PST211	c'[è già la sedia s]ì
 PST072	quella è per te
 PST211	e:::h
 PST211	allora
 PST211	°pos[so°]
-PST203	[da]i vado:[:] vado:: [da
+PST203	[da]i vado:[:] vado:: [da @gabriela]
 PST211	[vabbè]
 PST211	[va bene] noi iniziamo: a chiacchierare un po' su questo
 PST211	okay
-PST211	allora abbiamo fatto un po' un riassunto, (.) della: volta precedente
-PST211	e:hm (.) e oggi volevamo fare la stessa cosa che abbiamo fatto settimana scorsa però sulla seconda tappa quindi il ristorante che c'è qui vicino
+PST211	allora @fernando abbiamo fatto un po' un riassunto, (.) della: volta precedente
+PST211	e:hm (.) e oggi volevamo fare la stessa cosa che abbiamo fatto settimana scorsa però sulla seconda tappa quindi il ristorante @nomeristorante che c'è qui vicino
 PST211	e:hm (.) allora m:h guardiamo un attimo c(io)è diciamo vi abbiamo messo dei punti per guidare un po' la: la discussione quindi l'idea sarebbe
 PST211	cercare di immaginare (.) che cosa succede in questa tappa no?
 PST211	quindi c'è uno una di voi che: o due insomma: a coppie che: presentano dove stiamo andando che raccontano dove stiamo andando,
@@ -304,23 +305,23 @@ PST211	e poi (.) diciamo l'idea è tramite queste domande ricostruire un po:' la
 PST211	quindi m: provate adesso tra di voi a parlare:: m:::h decidere un po' che cosa:
 PST211	eh inserire in questa tappa quindi che cosa si fa in generale qual è il tema diciamo è il il cibo [okay],
 PST098	[°mh mh°]
-PST211	e: pensate confrontatevi chiedetevi che cosa (.) vogliamo chiedere a: in particolare,
+PST211	e: pensate confrontatevi chiedetevi che cosa (.) vogliamo chiedere a: @gabriela in particolare,
 PST211	e: e come diciamo interagire: col pubblico
 PST211	okay quindi facciamo un momento di: diciamo condivisione di idee di spunti,
 PST211	e poi insieme cerchiamo di mettere per iscritto qualcosa così che:: (.) rimanga un po' più:: (.) fissato
 PST098	okay
 PST089	((ride))
-PST211	dai che tu ormai sei ((ride))
+PST211	dai @fernando che tu ormai sei ((ride))
 PST072	sei: l'esperto qua
 PST072	sì digamos chicos l'idea de hoy no es continuar el trabajo que hemos hecho la semana pasada la semana anterior,
-PST072	e: para para (.) e: cómo: les explicaba l'idea es de
+PST072	e: para @jose para @florencia (.) e: cómo: les explicaba @pasquale l'idea es de
 PST072	participar a esta: actividad l'anthropology day
 PST072	e: donde ustedes son un poco los las guías no,
 PST072	as un grupo de italianos no, o (.) quizás si italianos y otras personas qui vengon (to)das partes de el mundo
 PST072	y hacer conocer esos lugares (.) que son los más importantes para la comunidad latinoamericana no,
-PST072	no: vam~ vamos a ver en sí pocas pocos lugares no es que vamos a ver tantos lugares no, vamos a ver que es un restaurante peruano: (.) ciao°
+PST072	no: vam~ vamos a ver en sí pocas pocos lugares no es que vamos a ver tantos lugares no, vamos a ver @nomeristorante que es un restaurante peruano: (.) @fernando: °@fernando ciao°
 PST211	((ride))
-PST072	((ride)) que tiene una papelería, vamos a ir a ver esta una empanaderia que el tie~ esos son argentinos por ejemplo
+PST072	@marcel @marcel ((ride)) que tiene una papelería, vamos a ir a ver esta una empanaderia que @nomeristorante el tie~ esos son argentinos por ejemplo
 PST098	((ride))
 PST072	y: eh basta giust[o]?
 PST211	[m]h mh sì
@@ -334,32 +335,32 @@ PST072	[la] cultura latina exacto no,
 PST072	entonces (.) para cada lugar que vamos a ir a ve~ a a visitar nos gustaría construir en la xxx (.) e::hm
 PST072	como si fuera un guion (.) donde nosotros contamos un poco a este grupo de italianos imaginemos,
 PST072	que es que hace e contar un poco su historia a través de él no,
-PST072	por qué la señora abrió su restaurante,(.) por qué un restaurante de comida, (.) qué tipo de comida
+PST072	por qué la señora @gabriela abrió su restaurante,(.) por qué un restaurante de comida, (.) qué tipo de comida
 PST072	m:: no? entonces e el lo que digo es ese no,
 PST072	e::hm tanto cada (.) etapa cada lugar tiene: (.) durada un siete diez minutos a más tarde xxx que vamos a uf~ contar toda la historia de ese lugar no
 PST072	però m: sì digamos que tenemos que un poco prepararnos porque la idea es que que se gioga a coppia se una pareja de ustedes
-PST072	presenta por ejemplo no, a este grupo de: de italianos,
+PST072	presenta por ejemplo @nomeristorante no, a este grupo de: de italianos,
 PST072	la otra presenta:: la papelería no?
-PST072	y interactuar también con esas personas de esos lugares o sea que: si nosotros vamos a ustedes presentan, (.) y conversan también con la señora no,
+PST072	y interactuar también con esas personas de esos lugares o sea que: si nosotros vamos a @nomeristorante ustedes presentan, (.) y conversan también con la señora @gabriela no,
 PST072	a: ya te me le de~ le da un espacio para contar algo temen que ya le: no le apetecería (.) compartir con: e:h hacer conocer a:: a este grupo mh,
 PST072	e: y bueno esto es un poco (.) e~ el objectivo que queremos alcanzar,
-PST072	y hoy seguramente l'idea como dice es de
-PST072	mh pensar a por ejemplo es un restaurante peruano,
+PST072	y hoy seguramente l'idea como dice @selene es de
+PST072	mh pensar a @nomeristorante por ejemplo es un restaurante peruano,
 PST072	que nos gustaría conocer que les gustaría
 PST072	a hacer conocer a este grupo de italianos no, entonces
 PST072	alguna vez hano probado com~ l~ la comida latinoamericana saben cuál es el plato tradicional de: perú de de colombia
-PST072	e:: interactuar o sea de~ hacer (.) contar algo a la señora respeto a su restaurante no, que puede ser importante útil
+PST072	e:: interactuar o sea de~ hacer (.) contar algo a la señora @gabriela respeto a su restaurante no, que puede ser importante útil
 PST072	interesante más que todo no,
 PST072	y: y nada eso entonces e: l'idea es que e:hm:: no sé las preguntas aquello que les gustaría
 PST072	hacer e: conocer no, así para prepararnos llegar al:
-PST072	porque ya el viern~ el miércoles próximo vemos a va a venir una persona que se llama (.)
+PST072	porque ya el viern~ el miércoles próximo vemos a va a venir una persona que se llama @sil~ (.) @~via
 PST072	que ((ride)) eh l'età
 PST098	((ride))
 PST211	((ride))
 PST211	((ride))
 PST098	((ride))
 PST072	[xx con] l'età io so~ mi sto rincoglionendo
-PST072	va a venir que ella es una persona que:: hace esto de trabajo no, entonces nos va ayudar
+PST072	va a venir @sil~ @silvia que ella es una persona que:: hace esto de trabajo no, entonces nos va ayudar
 PST072	y nos va dar seguramente: una sugerencia sobre:
 PST072	puede ser no que estamos haciendo bien o: si falta algo nos va dar consejos no,
 PST072	entonce:s nada
@@ -368,46 +369,46 @@ PST072	vi chiediamo se (.) appunto fare un po' di brainstorming tutti insieme no
 PST211	immaginate anche che il pubblico sarà un pubblico di persone che non sappiamo se sanno lo spagnolo se lo parlano oppure no,
 PST211	e quindi diciamo m:h provate a pensare alle domande anche in italiano
 PST211	c(io)è il tutto si dovrebbe svolgere in italiano appunto perché non siamo sicuri poi si può anche chiedere,
-PST211	effettivamente e in una tappa che è quella di: di pensavamo proprio di m:h
+PST211	effettivamente e in una tappa che è quella di: di @nomeristorante pensavamo proprio di m:h
 PST211	portare il tema della lingua no del fatto che lo spagnolo argentino non è uguale allo spagnolo peruviano non è uguale allo spagnolo colombiano ad esempio
 PST211	e:hm (.) e niente ad esempio diciamo:: non lo so che cosa vi viene in mente di chiedere a::
-PST211	una persona che ha un ristorante: peruviano a torino l'ha aperto: noi lo sappiamo ma nel duemilaventidue e le persone perché l'abbiamo intervistata ma
+PST211	@gabriela una persona che ha un ristorante: peruviano a torino l'ha aperto: noi lo sappiamo ma nel duemilaventidue e le persone perché l'abbiamo intervistata ma
 PST211	le persone che ci saranno non lo sanno, (.) che cosa secondo voi che cosa può interessare a una persona che entra in un ristorante peruviano sapere mh
 PST211	una persona che non conosce niente di: cucina peruviana non conosce niente di:
 PST211	e:h cucina latina in generale
 PST098	°cioè:° un~ una domanda sarebbe perché ha passato da un negozio a aprire:: un: un ristorante
 PST211	mh mh perfetto sì
-PST211	vai scrivila, scrivi lì domande che cosa vogliamo chiedere a:
+PST211	vai scrivila, scrivi lì domande che cosa vogliamo chiedere a: @gabriela
 PST098	dove lo scrivo qua
 PST211	m::h sì
 PST098	okay
-PST072	tu
+PST072	tu @javi?
 PST072	que le preguntarías que le (.) que lo que te gustaría:
 PST072	compartir con este grupo que desconoce
-PST072	que desconoce la comida: (.) latinoamericana
+PST072	@nomeristorante que desconoce la comida: (.) latinoamericana
 PST099	no estoy pensando a todavía
 PST072	°okay pensaci°
 PST211	((ride))
 PST072	((ride))
-PST072	dacci buone notizie
+PST072	dacci buone notizie @pasquale
 PST203	come?
 PST072	dacci buone notizie
-PST203	allora dice che c'è però alle sei
+PST203	allora @gabriela dice che c'è però alle sei
 PST072	°oka[y]°
 PST203	qu[indi]
 PST211	[okay]
 PST203	se vogliamo quando abbiamo finito: tutto quanto possiam passare un attimo così chi non la conosce[:]
 PST211	[mh mh]
 PST203	e:: la vede,
-PST203	e: volendo possiam provare (.) prima
+PST203	e: volendo possiam provare @alpi (.) prima
 PST211	okay (.) [posso sen]tirlo io
 PST203	[se::]
 PST203	sì come vuoi
 PST211	sì sì (.) e:hm
 PST211	okay qui abbiamo iniziato a:
-PST211	pensare alle domande da fare a eventualmen[te]
+PST211	pensare alle domande da fare a @gabriela eventualmen[te]
 PST203	[o]kay
-PST072	tu (.) tu que no sabes nada:, tu che sei colombiano
+PST072	tu @fernando? (.) tu que no sabes nada:, tu che sei colombiano
 PST089	tipo: e:: que producto:s utilizan
 PST072	o[kay]
 PST203	que pro[ductos utilizan]
@@ -417,7 +418,7 @@ PST072	interesante
 PST098	un'altra domanda: può essere: che piatti ti piacerebbe farli assia~ assaggiare: agli altri: c(io)è a quelli che non sono latini, a quelli che li piacerebbono:
 PST203	bello
 PST203	molto bello
-PST072	tu
+PST072	tu @ariana?
 PST090	m::h (.) que platillo: consumen más? (.) o:
 PST072	consumen que comen?
 PST090	eh que consumen más
@@ -439,7 +440,7 @@ PST072	scrivila in [xxx]
 PST211	[xx (.)] qua
 PST203	sì sì io sto parlando in italiano però è:: è uguale
 PST203	fate come volete ((ride))
-PST203	e::h anche la cosa che hai detto::: tu
+PST203	e::h @fernando anche la cosa che hai detto::: tu
 PST203	e::h (.) tu puoi anche
 PST203	fare un dialogo (.) pensare dire in colombia mangiamo questa cosa
 PST203	la fai tu? esiste anche in perù? la conoscete? si si usa?
@@ -457,12 +458,12 @@ PST098	((ride))
 PST089	no (.) veramente non lo so
 PST203	oppure anche (.) questo vale per colombiano peruano (.) dire a casa mia si mangia questa cosa e:h la fate qui?
 PST203	potrebbe essere una cosa:: (.) dire a me piace questo piatto lo trovo da te se vengo?
-PST072	dinos ce l'ho ho visto questo so che ce l'hai vuoi dire [qualcos'altro? ((ride)) xxx]
+PST072	dinos @fernando ce l'ho ho visto questo so che ce l'hai vuoi dire [qualcos'altro? ((ride)) xxx]
 PST211	((ride))
 PST203	((ride)) vai vai sin vergüenza
 PST072	sin vergüenza (.) dilo en español si te sientes más cómodo
 PST089	e::h ((ride))
-PST072	tu te viene in mente qualcosa?
+PST072	tu @jose te viene in mente qualcosa?
 PST072	tu por ejemplo cuando vas a comer a un restaurante (.) peruano (.) o latino
 PST072	tienes alguna preferencia:, alguna comida, vas allí para algún moti:vo, porque cocinan mejor una cosa que otra,
 PST099	pues (.) siempre voy por lo mismo (.) por la misma comida
@@ -477,9 +478,10 @@ PST099	y l'unico que no cocina xx en casa
 PST099	y: es por ese motivo voy al restaurante
 PST072	quale?
 PST099	ah
-PST099	creo que al
+PST099	creo que al @nomeristorante
+PST072	@nomeristorante
 PST099	mh quel[lo in stazione]
-PST072	[quindi tu vai] [tu vai da]
+PST072	[quindi tu vai] [tu vai da] @nomeristorante
 PST090	[sì]
 PST099	[sì]
 PST072	[spes]so (.) °okay°
@@ -491,6 +493,7 @@ PST099	o::
 PST099	m::h (.) algo (.) está como creo que a pie son quince minutos
 PST203	ah
 PST099	no anche no sé (.) pero esta cerca
+PST099	@pe~ @pedro?
 PST072	dime
 PST099	como se llama la xxx?
 PST072	eh ((ride))
@@ -516,7 +519,7 @@ PST072	[no]
 PST099	con la trenta y tres creo o cuarenta y dos
 PST203	piazza sabotin[o (.) puede ser]?
 PST099	[sì (.) °sì°]
-PST072	[m::] (.) okay (.) perché allora (.) parli di un altro posto [perché res]taurante sta adesso l'ho googlato
+PST072	[m::] (.) okay (.) perché allora (.) parli di un altro posto [perché @nomeristorante res]taurante @nomeristorante sta adesso l'ho googlato
 PST099	[°sabotino°]
 PST099	[a yo empiez~]
 PST099	en porta nuova
@@ -524,11 +527,11 @@ PST072	zona (.) po~ porta nuova
 PST099	a entonces me xxx vengo a este xxx
 PST072	tu vieni qua allora
 PST099	sì ya [xx xx]
-PST072	[e: quello via] barge? (.)
+PST072	[e: quello via] barge? (.) @nomeristorante?
 PST099	es que no sé su nombre (.) e ya me lleva mi abuela
 PST072	[°okay°]
 PST211	[mh]
-PST072	è vero c'è il non siete andati in via b[arge]?
+PST072	è vero c'è il @nomeristorante non siete andati in via b[arge]?
 PST211	[no] non siamo andati [lì da le]i
 PST203	[no]
 PST072	e:h lei è:: xx c(io)è
@@ -540,7 +543,8 @@ PST213	e dicevi che prendi sempre una cosa che: a casa non riesci a mangiare no?
 PST099	sì
 PST213	che cos'è (.) questa cosa
 PST099	come:
-PST099	°cioè° (.) tipo un pollo che: (.) como se dice pollo a la brasa?
+PST099	°cioè° (.) tipo un pollo che: (.) @pedro como se dice pollo a la brasa?
+PST072	@
 PST072	pollo [a la brasa]
 PST213	[alla brace]
 PST098	pollo al[la braccia]
@@ -548,9 +552,10 @@ PST211	((ride))
 ??	((ride))
 PST072	((ride))
 PST099	sì quello
-PST072	se llama el restaurante acá
+PST072	@nomeristorante se llama el restaurante acá
 PST203	[a::h]
 PST211	[a::h sì] ((ride))
+PST072	@nomeristorante
 PST203	[quello a fianco] al pick up
 PST072	sì
 PST211	eh [((ride)) (.) ci abbiamo provato]
@@ -572,7 +577,7 @@ PST203	[a::h]
 PST213	mh mh
 PST098	mettono i wurstel e:: mettono anche i m:h pezzettini di pollo,
 PST213	mh mh
-PST098	e:: poi che mettono? (.)
+PST098	e:: poi che mettono? (.) @pedro
 PST072	ehm xx ((ride))
 PST098	((ride)) [io no so]
 PST213	((ride))
@@ -613,7 +618,7 @@ PST203	sì sì scrivete tutto
 PST203	causa dice xx che è tipo: un quartiere no? mi son confuso
 PST072	[sì sì sì come una causa]
 PST072	sì sì
-PST072	vai stavi parlando scusami ti ho [interro]tto
+PST072	vai @jose stavi parlando scusami ti ho [interro]tto
 PST213	((ride))
 PST099	e::h (.) de qué?
 PST072	°scusa° stavi raccontando
@@ -628,7 +633,7 @@ PST099	por qué?
 PST072	que es (.) por ejemplo no te gustaría contar (.) a las personas que van a la xx
 PST072	que es el pollo a la brasa para los peruanos no?
 PST072	porque no crees esto esa es una pregunta pa~ para todos
-PST072	excepto che mi spiace ma lui
+PST072	excepto @fernando che mi spiace ma lui
 PST211	((ride))
 PST072	non è: non condivide con noi il pollo,
 PST072	e::h que (.) no es (.) algo identitario el pollo a la brasa para: los peruanos
@@ -695,7 +700,7 @@ PST203	e:h questa cosa degli ingredien[ti che dicevi] tu
 PST213	[m:h]
 PST203	quindi appunto c(io)è che cosa non si può fare perché non: magari c'è un::a salsa o una pianta o qualcosa che non arriva in italia
 PST098	mh mh
-PST203	e poi anche questo aspetto che diceva il fatto che alcuni piatti sono un po':: fusion
+PST203	e poi anche questo aspetto che diceva @pedro il fatto che alcuni piatti sono un po':: fusion
 PST203	e quindi: sono cose:: locali peruviane ma anche cose: asiatiche
 PST203	appunto il riso la soia:
 PST213	ma il ceviche anche ha: delle origini: [(.)] giapponesi o son[o è: peruv]iano proprio?
@@ -705,7 +710,7 @@ PST072	[non pe~ (.) non non] penso sai non [so non saprei] non sono ferrato su
 PST213	[°okay°]
 PST213	°okay°
 PST072	°so°
-PST072	posso far vedere cos'è il mostrito?
+PST072	posso far vedere @jose cos'è il mostrito?
 PST072	così facciamo venir l'acquolina in bocca
 PST213	((ride))
 PST211	((ride))
@@ -761,7 +766,7 @@ PST072	quindi no (.) interessante raccontare a chi non conosce che ci sono quest
 PST072	questi ingredienti che sono proprio peruviani latinoamericani nella: in questo piatto
 PST203	queste domande che vi facciamo noi (.) sono le domande che vi farà il pubblico quando c'è (.) c(io)è o che vi potrà fare il pubblico c(io)è sono tutte cose che:: (.) noi italiani non sappiamo
 PST203	e magari uno ha una curiosità saper xx xx questo sapore che sento con cosa si::: (.) prepara c(io)è da dove:: da dove viene che:: (.) che ingredienti ci sono e:::
-PST203	è molto brava perché ti porta nel negozio e ti fa vedere
+PST203	@gabriela è molto brava perché ti porta nel negozio e ti fa vedere
 PST203	prima ti fa vedere il piatto poi ti dice guarda questo lo faccio con questa patata qui con questo peperone qui e te li fa proprio vedere
 PST203	poi io le chiedo sempre questo dove lo ordini dove lo prendi: alcuni li va a prendere a milano perché arrivano a milano
 PST213	m:h
@@ -873,7 +878,7 @@ PST203	era tanto piccante: ((ride)) non avete
 ??	((ride))
 PST203	non siete riusciti a fini:rlo: ((ride))
 PST211	sì sì
-PST211	sì perché c'era:: nell'intervista che diceva che spesso le porzioni sono:::
+PST211	sì perché c'era:: @gabriela nell'intervista che diceva che spesso le porzioni sono:::
 PST211	abbondanti per noi cioè m:::h
 PST211	gli italiani fanno fatica a fini:rle mentre: [(.)] lei ne mangerebbe anco:ra [magari].
 PST098	[sì]
@@ -895,12 +900,12 @@ PST211	((ride))
 ??	((ride))
 PST211	eh sì
 PST211	sì sì
-PST203	c'è anche il qua vicino è bello::: abbondante
+PST203	c'è anche il @nomeristorante qua vicino è bello::: abbondante
 PST072	sí creo que es (.) puede ser buon~ bonito: no,
 PST072	jugar sobre de estas diferencias tra comida perua:na:::, latinoamericana:::
 PST072	y: la (.) comida italiana
-PST072	okay sí es cierto no, por ejemplo que en perù:: e in latinoamerica:: no sé en colombia:
-PST072	confirma nos ahora
+PST072	okay sí @florencia es cierto no, por ejemplo que en perù:: e in latinoamerica:: no sé en colombia:
+PST072	confirma nos ahora @fernando
 PST072	el desayuno:: es mas salado que dulce
 PST213	m:h
 PST072	in italia, xx lo contrario
@@ -908,14 +913,14 @@ PST211	mh mh
 PST072	casi siempre dulce, no?
 PST072	entonce:s es algo que:: no?
 PST072	el el ese día, se puede ocupar no con esa diferencias no?
-PST072	o tambien decía no?
+PST072	o @pasquale tambien decía no?
 PST072	para (.) la comida latinoamericana::,
 PST072	no existe mucho la diferencia entre antipasto, entrada:, prime:ro::, segun~ es un plato unico, no?
 PST072	su arroz su carne su ensala:~ todo junto
 PST072	no?
 PST072	bueno no es otra diferencias que podemos usar que pueden hacer notar (.) a este grupo de
 PST072	personas que van a venir
-PST072	confermaci se è vero quello che ho detto ((ride))
+PST072	@fernando confermaci se è vero quello che ho detto ((ride))
 PST089	sì sì
 PST072	colazio:ne colazione è così gi[usto]?
 PST089	[sì]
@@ -977,7 +982,7 @@ PST203	e xxx xxx ((ride))
 PST203	perché non aveva idea di cosa darmi da mangiare se io non mangiavo la carne
 PST072	eh è un problema
 PST211	eh sì
-PST211	chissà se da:: va qualche vegetariano effettivamente che cosa gli fa
+PST211	chissà se da:: @gabriela va qualche vegetariano effettivamente che cosa gli fa
 PST072	secondo me:: (.) questo:: (.) perché (.) io l'ho notato,
 PST072	i ristoranti:: sudamericani, sono attenti anche a:: questa clientela
 PST211	mh mh
@@ -1001,14 +1006,14 @@ PST211	mh mh
 PST072	o anche riso:: tipo cantone:se però:: senza la car[ne]
 PST203	[mh]
 PST211	mh
-PST072	tu xx xx (.) en la cabeza otras idea::s pregunta:s,
+PST072	tu @ariana xx xx (.) en la cabeza otras idea::s pregunta:s,
 PST072	tu eres de lima verdad?
 PST090	sì
 PST072	okay
 PST072	ad esempio un'altra domanda che potrebbe essere che piatto xx mangiavate:?
 PST072	in perù (.) a li:ma, a colombia, in colombia
 PST072	ci sono dei piatti che riuscite a ritrovare in questi ristoranti?
-PST072	non ancora che non ha ancora trovato un ristorante
+PST072	@fernando non ancora che non ha ancora trovato un ristorante
 PST203	((ride))
 PST098	((ride))
 PST211	((ride))
@@ -1052,7 +1057,7 @@ PST203	[a]:h un deliv~
 PST098	e no::n non so il nome [della::]
 PST211	[ah okay]
 PST203	allora io una volta son stato in un posto qui (.) non dico il nome,
-PST203	n~ no [no non è] da una bomba ((ride) (una porzione di)
+PST203	n~ no [no non è] @gabriela da @gabriela:: una bomba ((ride) (una porzione di)
 PST072	[e:h]
 PST098	((ride))
 PST203	e::::h abbiamo preso il ceviche costava: abbastanza ca:ro tipo venti euro costava:,
@@ -1121,7 +1126,7 @@ PST203	croissa::nt trovi:: tutte queste anche nei bar,
 PST203	però c'è anche::: son stato un po' a casa delle persone: trovi: queste cose qui a tavola
 PST203	pane col bu:rro:, zucchero::
 PST211	beh però abbiamo effettivamente la tappa da::
-PST211	che è argenti:no e qua si pos~
+PST211	@thiago che è argenti:no e qua si pos~
 PST211	cioè qui, anche voi, >adesso< qual[cosa magari in più] di no:i dell'argentina conoscerete però,
 PST203	[e:h]
 PST211	però anche vo:i potreste essere dal lato::
@@ -1142,14 +1147,15 @@ PST214	°dolce°
 PST214	voi?
 PST099	salato
 PST211	salato
+PST213	@fernando?
 PST089	dolce
 PST213	dolce
-PST211	dolce o salato?
+PST211	@ariana dolce o salato?
 PST090	dolce xx ((ride))
 PST211	dolce (.) bravi anch'io sono per il team dolce
 PST213	((ride))
 PST090	((ride))
-PST072	che cosa te:::
+PST072	@fernando che cosa te:::
 PST214	la colazione [dolce o salato]
 PST213	[la colazione:]
 PST072	[no:::: (.) salata]
@@ -1211,7 +1217,7 @@ PST203	e non hai fame tutto il [giorno poi].
 PST215	[sì infatti]
 PST098	fino a:::ll'intervallo mangio qualcosa ((ride))
 PST203	a::h ti porti qualcosa mangi dopo okay.
-PST072	vo:i ((sospira)) .
+PST072	vo:i @fernando, @jose, @ariana ((sospira)) .
 PST072	la vostra colazione è:: italiana o sudamericana
 PST089	m::h
 PST089	italiana
@@ -1235,19 +1241,19 @@ PST099	co:n come si chiama la (.) la cipolla.
 PST099	e il pomodoro
 PST214	articolato io la mattina (.) non ce la potrei fare a fare ((ride))
 PST214	((ride)) lo devo già preparare
-PST214	tu invece? (.) cosa mangi di solito?
+PST214	tu @ariana invece? (.) cosa mangi di solito?
 PST090	e:::h
 PST098	((ride))
 PST090	(latte)
 PST090	(creo)
 PST203	vogliamo::
-PST203	provare il giro e arriviamo da alla [fine]?
+PST203	provare il giro e arriviamo da @gabriela alla [fine]?
 PST211	[sì]
 PST211	sì
 PST203	così:: (.) [xxx] ci almeno ((schiocca_le_dita)) ci:: movimentiamo [un po' che dite]
 PST211	[mh mh (.) mh sì sì]
 PST203	okay io direi allora,
-PST203	ci aspetta alle sei. quindi tra una mezz'oretta,
+PST203	@gabriela ci aspetta alle sei. quindi tra una mezz'oretta,
 PST203	in questa mezz'ora possiamo con calma farci il giro, così vedete (.) dove partiamo::
 PST203	che dici::?
 PST072	sì (.) sì sì sì sì
@@ -1255,7 +1261,7 @@ PST203	e:::h
 PST203	è una passeggiata non ci fermiamo da nessuna parte vediamo [solo i posti dove::] dove sono,
 PST072	[va bene (.) sì]
 PST203	e::::h
-PST203	niente poi passiamo a trovare così::: appunto vede i ragazzi: [si] ri[cono]scono così e::
+PST203	niente poi passiamo a trovare @gabriela così::: appunto vede i ragazzi: [si] ri[cono]scono così e::
 PST072	[va b(e)n]
 PST072	[sì]
 PST203	le ricordo anche che dobbiamo fare sta cosa venerdì
