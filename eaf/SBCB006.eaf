@@ -4253,58 +4253,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB093" PARENT_REF="ref@PSB093">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a58" ANNOTATION_REF="a57">
-                <ANNOTATION_VALUE>no oh bene vuoi andare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a65" ANNOTATION_REF="a64">
-                <ANNOTATION_VALUE>va bene ma signore ci vorrà molto tempo se ci vado io si sprecherà tanto tempo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a72" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>bisognerà prendere molta verdura per domenica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a409" ANNOTATION_REF="a408">
-                <ANNOTATION_VALUE>cioè non deve necessariamente essere super perfetto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a828" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>nessun computer?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a951" ANNOTATION_REF="a950">
-                <ANNOTATION_VALUE>dobbiamo controllare oggi tesoro okay?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>presso la vostra eh?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1289" ANNOTATION_REF="a1288">
-                <ANNOTATION_VALUE>totale delle pagine</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1296" ANNOTATION_REF="a1295">
-                <ANNOTATION_VALUE>un certo numero di pagine che tu puoi fare fotocopie oppure stampa dal computer</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1892" ANNOTATION_REF="a1891">
-                <ANNOTATION_VALUE>perché è così pesante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB093" PARENT_REF="ref@PSB093">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4338,7 +4286,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a18" ANNOTATION_REF="a17">
-                <ANNOTATION_VALUE>tra parentesi scrivi il [numero] di [(#rules)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tra parentesi scrivi il [numero] di [(rules)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4398,7 +4346,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a59" ANNOTATION_REF="a57">
-                <ANNOTATION_VALUE>#_ ((parla_al_telefono)) na o accha jete chaccho e hummm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((parla_al_telefono)) na o accha jete chaccho e hummm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4408,7 +4356,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a66" ANNOTATION_REF="a64">
-                <ANNOTATION_VALUE>#_ ((parla_al_telefono)) onk shomoy chole jabe to sir ami gele shomoy noshto hoy jabe onk</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((parla_al_telefono)) onk shomoy chole jabe to sir ami gele shomoy noshto hoy jabe onk</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4423,7 +4371,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a73" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>((parla_al_telefono)) #_ shobji nite hobe onk robbar er jonno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((parla_al_telefono)) shobji nite hobe onk robbar er jonno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4903,7 +4851,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a410" ANNOTATION_REF="a408">
-                <ANNOTATION_VALUE>#_ i mean it's not necessary that i-it has to be very perfect</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i mean it's not necessary that i-it has to be very perfect</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5373,7 +5321,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a829" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>#_ no computer?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no computer?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5538,7 +5486,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a952" ANNOTATION_REF="a950">
-                <ANNOTATION_VALUE>#_ we have to check sweetheart today okay?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>we have to check sweetheart today okay?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5713,7 +5661,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1087" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>#_ [at your] eh?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[at your] eh?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5923,7 +5871,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1290" ANNOTATION_REF="a1288">
-                <ANNOTATION_VALUE>#_ total page</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>total page</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5938,7 +5886,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1297" ANNOTATION_REF="a1295">
-                <ANNOTATION_VALUE># #certain #number #of #page che tu puoi fare fotocopie oppure stampa dal computer</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>certain number of page che tu puoi fare fotocopie oppure stampa dal computer</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6503,7 +6451,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1893" ANNOTATION_REF="a1891">
-                <ANNOTATION_VALUE>#_ why it is so heavy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>why it is so heavy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7517,7 +7465,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB094" PARENT_REF="ref@PSB094">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
-                <ANNOTATION_VALUE>[cambio a]teco in (#rules)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cambio a]teco in (rules)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9698,13 +9646,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB005" PARENT_REF="ref@PSB005">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1855" ANNOTATION_REF="a1854">
-                <ANNOTATION_VALUE>cioè apprendimento integrato di lingua e contenuti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB005" PARENT_REF="ref@PSB005">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a32" ANNOTATION_REF="a31">
@@ -10633,7 +10574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1647" ANNOTATION_REF="a1646">
-                <ANNOTATION_VALUE># [perché devo consegnare] il mio libro e mi sono arrivate delle #review non tanto: &gt;positive&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perché devo consegnare] il mio libro e mi sono arrivate delle review non tanto: &gt;positive&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10888,7 +10829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1856" ANNOTATION_REF="a1854">
-                <ANNOTATION_VALUE># c(io)è &gt;#content #integrated #language #learning okay&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è &gt;content integrated language learning okay&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

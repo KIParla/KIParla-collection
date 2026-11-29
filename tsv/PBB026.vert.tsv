@@ -70,7 +70,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 11-0	BOR031	11	0	[in	in	_	_	_	_	_	linguistic	_	_	_	Begin=23.59	_	_	_	0-2(4)
 11-1	BOR031	11	1	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(4)
 11-2	BOR031	11	2	casa]?	casa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=24.492	_	_	_	0-4(4)
-12-0	BOR031	12	0	# osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=25.53|End=26.104	_	_	_	_
+12-0	BOR031	12	0	osta	osta	_	_	_	_	_	linguistic	_	_	_	Begin=25.53|End=26.104	_	_	_	_
 13-0	BOR032	13	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=26.2	_	_	_	0-2(5)
 13-1	BOR032	13	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(5)
 13-2	BOR032	13	2	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(5)
@@ -336,8 +336,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 57-0	BOR031	57	0	[okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=104.67	_	_	_	0-4(26)
 57-1	BOR031	57	1	okay]	okay	_	_	_	_	_	linguistic	_	_	_	End=105.41	_	_	_	0-4(26)
 58-0	BOR031	58	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=107.395|End=108.394	_	_	_	_
-59-0	BOR031	59	0	# ah	ah	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=110.32	_	_	_	_
-59-1	BOR031	59	1	osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=110.93	_	_	_	_
+59-0	BOR031	59	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=110.32	_	_	_	_
+59-1	BOR031	59	1	osta	osta	_	_	_	_	_	linguistic	_	_	_	End=110.93	_	_	_	_
 60-0	BOR032	60	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=110.97	_	_	_	_
 60-1	BOR032	60	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=111.29	_	_	_	_
 61-0	BOI094	61	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=111.4	_	_	_	_
@@ -400,8 +400,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 68-8	BOI094	68	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 68-9	BOI094	68	9	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 68-10	BOI094	68	10	chiusa	chiusa	_	_	_	_	_	linguistic	_	_	_	End=132.74	_	_	_	_
-69-0	BOR031	69	0	# osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=133.1	_	_	_	_
-69-1	BOR031	69	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	ContainsVariation=Yes	_	End=134.204	_	_	_	_
+69-0	BOR031	69	0	osta	osta	_	_	_	_	_	linguistic	_	_	_	Begin=133.1	_	_	_	_
+69-1	BOR031	69	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=134.204	_	_	_	_
 70-0	BOI093	70	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=134.242	_	_	_	_
 70-1	BOI093	70	1	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 70-2	BOI093	70	2	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -443,7 +443,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 81-0	BOR031	81	0	[oh]	oh	_	_	_	_	_	linguistic	_	_	_	Begin=148.71|End=149.17	_	_	_	0-2(30)
 82-0	BOI093	82	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=148.71	0x1	_	_	0-2(30)
 82-1	BOI093	82	1	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	End=149.6	_	_	_	_
-83-0	BOR031	83	0	# osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=149.66|End=150.04	_	_	_	_
+83-0	BOR031	83	0	osta	osta	_	_	_	_	_	linguistic	_	_	_	Begin=149.66|End=150.04	_	_	_	_
 84-0	BOI093	84	0	faceva	faceva	_	_	_	_	_	linguistic	_	_	_	Begin=150.1	_	_	_	_
 84-1	BOI093	84	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 84-2	BOI093	84	2	muratore	muratore	_	_	_	_	_	linguistic	_	_	_	End=151.109	_	_	_	_
@@ -485,9 +485,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 89-11	BOI093	89	11	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 89-12	BOI093	89	12	professionale	professionale	_	_	_	_	_	linguistic	_	_	_	End=162.935	_	_	_	_
 90-0	BOR031	90	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=163.527	_	_	_	_
-90-1	BOR031	90	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-90-2	BOR031	90	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-90-3	BOR031	90	3	okay<	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+90-1	BOR031	90	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+90-2	BOR031	90	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+90-3	BOR031	90	3	okay<	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 90-4	BOR031	90	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 90-5	BOR031	90	5	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-6	BOR031	90	6	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1530,7 +1530,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 257-8	BOI094	257	8	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 257-9	BOI094	257	9	extra	extra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 257-10	BOI094	257	10	[comunitari]	comunitari	_	_	_	_	_	linguistic	_	_	_	End=509.17	_	_	_	0-10(106)
-258-0	BOR031	258	0	# [osta]	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=508.713|End=509.169	_	_	_	0-4(106)
+258-0	BOR031	258	0	[osta]	osta	_	_	_	_	_	linguistic	_	_	_	Begin=508.713|End=509.169	_	_	_	0-4(106)
 259-0	BOR031	259	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=509.395	_	_	_	_
 259-1	BOR031	259	1	[a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(107)
 259-2	BOR031	259	2	massa	massa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(107)
@@ -3777,17 +3777,17 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 620-4	BOI094	620	4	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-5	BOI094	620	5	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 620-6	BOI094	620	6	è	è	_	_	_	_	_	linguistic	_	_	_	End=1284.16	_	_	_	_
-621-0	BOI094	621	0	# e:h	eh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1286.44	0x1	_	_	_
-621-1	BOI094	621	1	quella	quella	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-2	BOI094	621	2	che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-3	BOI094	621	3	viene	viene	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-4	BOI094	621	4	chiamata	chiamata	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-5	BOI094	621	5	la	la	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-6	BOI094	621	6	la	la	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-621-7	BOI094	621	7	(caursa	caursa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	0-6(0)	_
-621-8	BOI094	621	8	dal	dal	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	0-3(0)	_
-621-9	BOI094	621	9	doge	doge	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	0-4(0)	_
-621-10	BOI094	621	10	tri)	tri	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1290.32	_	_	0-3(0)	_
+621-0	BOI094	621	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1286.44	0x1	_	_	_
+621-1	BOI094	621	1	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-2	BOI094	621	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-3	BOI094	621	3	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-4	BOI094	621	4	chiamata	chiamata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-5	BOI094	621	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-6	BOI094	621	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+621-7	BOI094	621	7	(caursa	caursa	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
+621-8	BOI094	621	8	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
+621-9	BOI094	621	9	doge	doge	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
+621-10	BOI094	621	10	tri)	tri	_	_	_	_	_	linguistic	_	_	_	End=1290.32	_	_	0-3(0)	_
 622-0	BOR031	622	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1290.795|End=1291.186	_	_	_	_
 623-0	BOI094	623	0	te	te	_	_	_	_	_	linguistic	_	_	_	Begin=1291.23	_	_	_	_
 623-1	BOI094	623	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4124,13 +4124,13 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 675-10	BOR031	675	10	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-11	BOR031	675	11	[incuriosito]	incuriosito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(251)
 675-12	BOR031	675	12	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1399.82	_	_	_	_
-676-0	BOI094	676	0	# [perché]	perché	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1399.39	_	_	_	0-6(251)
-676-1	BOI094	676	1	dove	dove	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-676-2	BOI094	676	2	sarai?	sarai	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Intonation=Rising	_	_	_	_	_
-676-3	BOI094	676	3	du	du	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-676-4	BOI094	676	4	è	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-676-5	BOI094	676	5	da	da	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-676-6	BOI094	676	6	ander?	ander	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Intonation=Rising	End=1401.305	_	_	_	_
+676-0	BOI094	676	0	[perché]	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1399.39	_	_	_	0-6(251)
+676-1	BOI094	676	1	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+676-2	BOI094	676	2	sarai?	sarai	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
+676-3	BOI094	676	3	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+676-4	BOI094	676	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+676-5	BOI094	676	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+676-6	BOI094	676	6	ander?	ander	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1401.305	_	_	_	_
 677-0	BOR031	677	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1401.579	0x1	_	_	_
 677-1	BOR031	677	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 677-2	BOR031	677	2	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6857,7 +6857,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1124-13	BOI094	1124	13	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1124-14	BOI094	1124	14	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1124-15	BOI094	1124	15	panama	panama	_	_	_	_	_	linguistic	_	_	_	End=2284.815	_	_	_	_
-1125-0	BOR031	1125	0	# [osta]	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2279.87|End=2280.353	_	_	_	0-4(728)
+1125-0	BOR031	1125	0	[osta]	osta	_	_	_	_	_	linguistic	_	_	_	Begin=2279.87|End=2280.353	_	_	_	0-4(728)
 1126-0	BOI093	1126	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2279.87|End=2280.353	_	_	_	0-2(728)
 1127-0	BOR031	1127	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2282.99|End=2283.22	_	_	_	0-2(464)
 1128-0	BOR031	1128	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2284.87	_	_	_	_
@@ -7545,9 +7545,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1265-6	BOI094	1265	6	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1265-7	BOI094	1265	7	propria	propria	_	_	_	_	_	linguistic	_	_	_	End=2533.561	_	_	_	_
 1266-0	BOR031	1266	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2533.78	_	_	_	_
-1266-1	BOR031	1266	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1266-2	BOR031	1266	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1266-3	BOR031	1266	3	okay<	okay	_	_	_	_	_	linguistic	_	_	_	End=2534.591	_	Fast=0-4(0)	_	_
+1266-1	BOR031	1266	1	>okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1266-2	BOR031	1266	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1266-3	BOR031	1266	3	okay<	okay	_	_	_	_	_	linguistic	_	_	_	End=2534.591	_	Fast=0-4	_	_
 1267-0	BOI094	1267	0	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	Begin=2535.1	_	_	_	_
 1267-1	BOI094	1267	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1267-2	BOI094	1267	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8031,7 +8031,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1351-18	BOI094	1351	18	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1351-19	BOI094	1351	19	nuovo	nuovo	_	_	_	_	_	linguistic	_	_	_	End=2707.437	_	_	_	_
 1352-0	BOR031	1352	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2703.708|End=2704.098	_	_	_	0-2(530)
-1353-0	BOR031	1353	0	# osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2707.658|End=2708.152	_	_	_	_
+1353-0	BOR031	1353	0	osta	osta	_	_	_	_	_	linguistic	_	_	_	Begin=2707.658|End=2708.152	_	_	_	_
 1354-0	BOI094	1354	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2708.63|End=2708.86	_	_	_	_
 1355-0	BOR031	1355	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=2709.61	_	_	_	_
 1355-1	BOR031	1355	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9585,7 +9585,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1631-4	BOR032	1631	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1631-5	BOR032	1631	5	tradizione	tradizione	_	_	_	_	_	linguistic	_	_	_	End=3220.93	_	_	_	_
 1632-0	BOR031	1632	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3219.44|End=3219.82	_	_	_	0-2(631)
-1633-0	BOR031	1633	0	# osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=3220.97|End=3221.376	_	_	_	_
+1633-0	BOR031	1633	0	osta	osta	_	_	_	_	_	linguistic	_	_	_	Begin=3220.97|End=3221.376	_	_	_	_
 1634-0	BOR031	1634	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3221.91	_	_	_	_
 1634-1	BOR031	1634	1	com'	com'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1634-2	BOR031	1634	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9878,8 +9878,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1683-27	BOR032	1683	27	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1683-28	BOR032	1683	28	volta	volta	_	_	_	_	_	linguistic	_	_	_	End=3312.31	_	_	_	_
 1684-0	BOR031	1684	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=3311.07|End=3311.44	_	_	_	0-2(651)
-1685-0	BOR031	1685	0	# ah	ah	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=3312.36	_	_	_	_
-1685-1	BOR031	1685	1	osta	osta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=3312.959	_	_	_	_
+1685-0	BOR031	1685	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3312.36	_	_	_	_
+1685-1	BOR031	1685	1	osta	osta	_	_	_	_	_	linguistic	_	_	_	End=3312.959	_	_	_	_
 1686-0	BOR032	1686	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3313.23	0x1	_	_	_
 1686-1	BOR032	1686	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1686-2	BOR032	1686	2	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

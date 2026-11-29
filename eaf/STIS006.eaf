@@ -2506,7 +2506,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a180" ANNOTATION_REF="a179">
-                <ANNOTATION_VALUE>&gt;cioè&lt; riesci a separare (.) ambienti in cui:: effettivamente anche da piccolo:: sei stato esposto all'#esp~ allo spagnolo piuttosto che:: (.) all'italiano,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;cioè&lt; riesci a separare (.) ambienti in cui:: effettivamente anche da piccolo:: sei stato esposto all'esp~ allo spagnolo piuttosto che:: (.) all'italiano,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5012,18 +5012,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST043" PARENT_REF="ref@PST043">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a510" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>qualche frase massì una frase due peperoni bagnati nell' olio e basta finito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1085" ANNOTATION_REF="a1084">
-                <ANNOTATION_VALUE>va bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST043" PARENT_REF="ref@PST043">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -5692,7 +5680,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a511" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>[qua~ qualche frase] massì una fr[ase #do]i #povron #bagnà #ant #l' #euli e basta finito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[qua~ qualche frase] massì una fr[ase do]i povron bagnà ant l' euli e basta finito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5717,7 +5705,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a535" ANNOTATION_REF="a534">
-                <ANNOTATION_VALUE>[no no è] [un #trash #talking] dicia[mo:::] (.) molto:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no no è] [un trash talking] dicia[mo:::] (.) molto:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5797,7 +5785,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a607" ANNOTATION_REF="a606">
-                <ANNOTATION_VALUE>[sì sì a volte a vol]te sul pullman eh non lo so magari mi dice: guarda questa che scarpe ha mi fa::: #mira #esta #zapatilla no capito, ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì sì a volte a vol]te sul pullman eh non lo so magari mi dice: guarda questa che scarpe ha mi fa::: mira esta zapatilla no capito, ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5807,7 +5795,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a615" ANNOTATION_REF="a614">
-                <ANNOTATION_VALUE>e::::h però sì dai diciamo: per ri~ per rimanere un po:::' come si dice #sneaky eh [un po': in s]egreto un [po':]::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::h però sì dai diciamo: per ri~ per rimanere un po:::' come si dice sneaky eh [un po': in s]egreto un [po':]::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6302,7 +6290,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a969" ANNOTATION_REF="a968">
-                <ANNOTATION_VALUE>e quindi comunque ho dovuto imparare:: tipo alcuni termini che ne so: (.) le mosse dei pokémon ho imparato un sacco di di termini tipo: lanciafiamme che è #flamethrower</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi comunque ho dovuto imparare:: tipo alcuni termini che ne so: (.) le mosse dei pokémon ho imparato un sacco di di termini tipo: lanciafiamme che è flamethrower</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6312,7 +6300,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a977" ANNOTATION_REF="a976">
-                <ANNOTATION_VALUE>e ho ho collegato #flame fiamma e::: #thro~ #thrower e::h lanciare [°come° qui]ndi:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e ho ho collegato flame fiamma e::: thro~ thrower e::h lanciare [°come° qui]ndi:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6457,7 +6445,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1084">
-                <ANNOTATION_VALUE>(#va #bin)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(va bin)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

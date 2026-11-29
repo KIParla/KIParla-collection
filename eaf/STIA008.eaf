@@ -8732,33 +8732,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST016" PARENT_REF="ref@PST016">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a788" ANNOTATION_REF="a787">
-                <ANNOTATION_VALUE>e la e gli europei, soprattutto i francesi i belgi eh i tedeschi dicono che è la svizzera del marocco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1279" ANNOTATION_REF="a1278">
-                <ANNOTATION_VALUE>le scuole, i mezzi di trasporto, in qualsiasi posto trovi i mezzi di trasporto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1394" ANNOTATION_REF="a1393">
-                <ANNOTATION_VALUE>e problemi dell'inquinamento, e problemi anche di mezzi di trasporto dopo le otto non trovi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1401" ANNOTATION_REF="a1400">
-                <ANNOTATION_VALUE>l~ i mezzi da trasporto e così non</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1410" ANNOTATION_REF="a1409">
-                <ANNOTATION_VALUE>c'è c'è i mezzi di trasporto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST016" PARENT_REF="ref@PST016">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -8817,7 +8790,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a28" ANNOTATION_REF="a27">
-                <ANNOTATION_VALUE>poi linguistica italiana, didattica di $lingui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi linguistica italiana, didattica di lingui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9092,17 +9065,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a164" ANNOTATION_REF="a163">
-                <ANNOTATION_VALUE>prima (.) era mediazione linguistica poi $lingui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prima (.) era mediazione linguistica poi lingui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a166" ANNOTATION_REF="a165">
-                <ANNOTATION_VALUE>$lingui e letterature moderne $lingui e letterature straniere poi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lingui e letterature moderne lingui e letterature straniere poi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a168" ANNOTATION_REF="a167">
-                <ANNOTATION_VALUE>$lingui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lingui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9212,22 +9185,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a222" ANNOTATION_REF="a221">
-                <ANNOTATION_VALUE>dialetti ci sono:: in marocco ci sono tre $dialette</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dialetti ci sono:: in marocco ci sono tre dialette</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a224" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>tre $dialette tranni l'arabo tranni la lingua araba standard c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tre dialette tranni l'arabo tranni la lingua araba standard c'è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a226" ANNOTATION_REF="a225">
-                <ANNOTATION_VALUE>berbero c'è di #amazigh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>berbero c'è di amazigh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a228" ANNOTATION_REF="a227">
-                <ANNOTATION_VALUE>e: #tachelhit e #tarifit il #tarifit è del sud</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: tachelhit e tarifit il tarifit è del sud</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9242,7 +9215,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a234" ANNOTATION_REF="a233">
-                <ANNOTATION_VALUE>e: e nel sud del marocco ci sono due berber e t~ #tashelhit e #tamazigh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: e nel sud del marocco ci sono due berber e t~ tashelhit e tamazigh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9257,7 +9230,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a240" ANNOTATION_REF="a239">
-                <ANNOTATION_VALUE>ma ma e l=e:h se chiama la scri~ il tipo di scrittura si chiama #tifinagh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma ma e l=e:h se chiama la scri~ il tipo di scrittura si chiama tifinagh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9522,7 +9495,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a384" ANNOTATION_REF="a383">
-                <ANNOTATION_VALUE>mh be~ per un mestiere, si $saldatora, si falegname, si pizzaiolo, qualsiasi cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh be~ per un mestiere, si saldatora, si falegname, si pizzaiolo, qualsiasi cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9752,7 +9725,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a504" ANNOTATION_REF="a503">
-                <ANNOTATION_VALUE>ho l'ho aiutato, ho parlato col poliziotto per l'appuntamento perché lui ha un permesso per $asoli politico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho l'ho aiutato, ho parlato col poliziotto per l'appuntamento perché lui ha un permesso per asoli politico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10307,7 +10280,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a789" ANNOTATION_REF="a787">
-                <ANNOTATION_VALUE>#e la~ e gl~ e gli #european soprattutto i francesi belgi eh l~ tedeschi dicono che è la svizzera del marocco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e la~ e gl~ e gli european soprattutto i francesi belgi eh l~ tedeschi dicono che è la svizzera del marocco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10722,7 +10695,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a995" ANNOTATION_REF="a994">
-                <ANNOTATION_VALUE>$normante serve</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>normante serve</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11067,7 +11040,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1159" ANNOTATION_REF="a1158">
-                <ANNOTATION_VALUE>fa in viaggio va al medio $orianto cerca nuovi mercato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fa in viaggio va al medio orianto cerca nuovi mercato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11112,7 +11085,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1177" ANNOTATION_REF="a1176">
-                <ANNOTATION_VALUE>è molto $conosciata la roba italiana si(a) le macchine, si(a) l'abbigliament~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è molto conosciata la roba italiana si(a) le macchine, si(a) l'abbigliament~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11352,7 +11325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1280" ANNOTATION_REF="a1278">
-                <ANNOTATION_VALUE>le scuole, i mezzi di #transport in qualsiasi posto trovi i mezzi di #transport</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le scuole, i mezzi di transport in qualsiasi posto trovi i mezzi di transport</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11577,7 +11550,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1395" ANNOTATION_REF="a1393">
-                <ANNOTATION_VALUE>e problemi dell'inquinamento, e problemi anche di mezzi di #transport dopo le otto non trovi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e problemi dell'inquinamento, e problemi anche di mezzi di transport dopo le otto non trovi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11592,7 +11565,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1402" ANNOTATION_REF="a1400">
-                <ANNOTATION_VALUE>l~ i mezzi da #transport e così non</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l~ i mezzi da transport e così non</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11612,7 +11585,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1411" ANNOTATION_REF="a1409">
-                <ANNOTATION_VALUE>c'è c'è i mezzi di #transport</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è c'è i mezzi di transport</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12932,7 +12905,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2011" ANNOTATION_REF="a2010">
-                <ANNOTATION_VALUE>per tu~ tutta la cucina marocchina sia per #ṭājīn, sia per cuscus</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per tu~ tutta la cucina marocchina sia per ṭājīn, sia per cuscus</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12957,7 +12930,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2021" ANNOTATION_REF="a2020">
-                <ANNOTATION_VALUE>e #ṭājīn cinque tipi di #ṭājīn anche il tè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e ṭājīn cinque tipi di ṭājīn anche il tè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12977,7 +12950,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2029" ANNOTATION_REF="a2028">
-                <ANNOTATION_VALUE>è tutto delizioso sia cuscus sia #ṭājīn sia tè e tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è tutto delizioso sia cuscus sia ṭājīn sia tè e tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13017,7 +12990,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2049" ANNOTATION_REF="a2048">
-                <ANNOTATION_VALUE>e per gli altri piatti come #ṭājīn sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e per gli altri piatti come ṭājīn sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13077,7 +13050,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2073" ANNOTATION_REF="a2072">
-                <ANNOTATION_VALUE>hanno i problemi di di le $globine rossi, bianchi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hanno i problemi di di le globine rossi, bianchi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13112,7 +13085,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2091" ANNOTATION_REF="a2090">
-                <ANNOTATION_VALUE>sì #ṭājīn, sì cuscus</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì ṭājīn, sì cuscus</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13122,7 +13095,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2095" ANNOTATION_REF="a2094">
-                <ANNOTATION_VALUE>trovi il #ṭājīn con la verdura</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>trovi il ṭājīn con la verdura</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

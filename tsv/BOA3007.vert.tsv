@@ -204,7 +204,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 31-0	BO071	31	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=69.259|End=70.023	_	_	_	_
 32-0	BO072	32	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=75.366	_	_	_	_
 32-1	BO072	32	1	skatearo	skatearo	_	_	_	_	_	linguistic	_	_	_	End=77.069	_	_	_	_
-33-0	BO071	33	0	<skatearo>	skatearo	_	_	_	_	_	linguistic	_	_	_	Begin=77.242	_	Slow=0-8(0)	_	_
+33-0	BO071	33	0	<skatearo>	skatearo	_	_	_	_	_	linguistic	_	_	_	Begin=77.242	_	Slow=0-8	_	_
 33-1	BO071	33	1	bellissimo	bellissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 33-2	BO071	33	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=79.542	_	_	_	_
 34-0	BO071	34	0	skatearo	skatearo	_	_	_	_	_	linguistic	_	_	_	Begin=79.662	_	_	_	_

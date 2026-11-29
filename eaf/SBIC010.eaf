@@ -15407,7 +15407,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1512" ANNOTATION_REF="a1511">
-                <ANNOTATION_VALUE>al~ $allieva</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>al~ allieva</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15682,7 +15682,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1720" ANNOTATION_REF="a1719">
-                <ANNOTATION_VALUE>#guide</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guide</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16957,7 +16957,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2710" ANNOTATION_REF="a2709">
-                <ANNOTATION_VALUE>qua c'è scritto #&lt;nì&gt; #&lt;hao&gt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qua c'è scritto &lt;nì&gt; &lt;hao&gt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

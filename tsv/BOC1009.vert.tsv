@@ -107,8 +107,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 21-0	BO142	21	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=63.352	0x1	_	_	_
 21-1	BO142	21	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-2	BO142	21	2	parlato	parlato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-21-3	BO142	21	3	<usa	usa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-21-4	BO142	21	4	comunque>	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
+21-3	BO142	21	3	<usa	usa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+21-4	BO142	21	4	comunque>	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
 21-5	BO142	21	5	molte	molte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-6	BO142	21	6	tecniche	tecniche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-7	BO142	21	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -201,7 +201,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 41-1	BO142	41	1	quindi,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=117.83	_	_	_	_
 42-0	BO142	42	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=118.294	0x2	_	_	_
 42-1	BO142	42	1	voghera	voghera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-42-2	BO142	42	2	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+42-2	BO142	42	2	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 42-3	BO142	42	3	pone	pone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 42-4	BO142	42	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 42-5	BO142	42	5	attenzione	attenzione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -323,10 +323,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 57-3	BO142	57	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-4	BO142	57	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-5	BO142	57	5	parlato,	parlato	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=181.639	_	_	_	_
-58-0	BO142	58	0	<è	è	_	_	_	_	_	linguistic	_	_	_	Begin=182.962	_	Slow=0-1(0)	_	_
-58-1	BO142	58	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
-58-2	BO142	58	2	una:	una	_	_	_	_	_	linguistic	_	_	_	_	2x1	Slow=0-3(0)	_	_
-58-3	BO142	58	3	dimensione>,	dimensione	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=185.668	_	Slow=0-10(0)	_	_
+58-0	BO142	58	0	<è	è	_	_	_	_	_	linguistic	_	_	_	Begin=182.962	_	Slow=0-1	_	_
+58-1	BO142	58	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
+58-2	BO142	58	2	una:	una	_	_	_	_	_	linguistic	_	_	_	_	2x1	Slow=0-3	_	_
+58-3	BO142	58	3	dimensione>,	dimensione	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=185.668	_	Slow=0-10	_	_
 59-0	BO142	59	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=186.021	0x2	_	_	_
 59-1	BO142	59	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 59-2	BO142	59	2	regolata	regolata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1240,9 +1240,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 206-3	BO142	206	3	teoria	teoria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-4	BO142	206	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-5	BO142	206	5	goffman,	goffman	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=633.889	_	_	_	_
-207-0	BO142	207	0	<che	che	_	_	_	_	_	linguistic	_	_	_	Begin=634.211	_	Slow=0-3(0)	_	_
-207-1	BO142	207	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-207-2	BO142	207	2	fonda>	fonda	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+207-0	BO142	207	0	<che	che	_	_	_	_	_	linguistic	_	_	_	Begin=634.211	_	Slow=0-3	_	_
+207-1	BO142	207	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+207-2	BO142	207	2	fonda>	fonda	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 207-3	BO142	207	3	soprattutto	soprattutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 207-4	BO142	207	4	sulla	sulla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 207-5	BO142	207	5	nozione	nozione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

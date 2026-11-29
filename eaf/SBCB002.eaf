@@ -3758,18 +3758,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB094" PARENT_REF="ref@PSB094">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a879" ANNOTATION_REF="a878">
-                <ANNOTATION_VALUE>the sylhet</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1412" ANNOTATION_REF="a1411">
-                <ANNOTATION_VALUE>fatto divertente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB094" PARENT_REF="ref@PSB094">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4508,7 +4496,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a880" ANNOTATION_REF="a878">
-                <ANNOTATION_VALUE>#_ sylhet tea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sylhet tea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4918,7 +4906,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1413" ANNOTATION_REF="a1411">
-                <ANNOTATION_VALUE>#_ [fu]n fact</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[fu]n fact</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7619,38 +7607,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB093" PARENT_REF="ref@PSB093">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a144" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>questo non si perde se lo metti di là io non saprò mai e non capirò mai l'ha lasciato lì devo prenderlo o cosa devo fare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a156" ANNOTATION_REF="a155">
-                <ANNOTATION_VALUE>d'accordo va bene io allora tra un po' parlerò con maria giulia scusa scusa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a181" ANNOTATION_REF="a180">
-                <ANNOTATION_VALUE>ora io ho preso fammi sapere io vedo io sì io vedo io devo prendere le stampelle io</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a874" ANNOTATION_REF="a873">
-                <ANNOTATION_VALUE>the sylhet</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a882" ANNOTATION_REF="a881">
-                <ANNOTATION_VALUE>the sylhet</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1141" ANNOTATION_REF="a1140">
-                <ANNOTATION_VALUE>persino loro quando presenta con i bengalesi loro dicono loro sono bengalesi loro sono del sylhet</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB093" PARENT_REF="ref@PSB093">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -7789,17 +7745,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a140" ANNOTATION_REF="a139">
-                <ANNOTATION_VALUE>#_ there's no problem</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>there's no problem</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a145" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>#_ eita haray jabena oikhane rekhegele ami [to konodin j]ante par[bona bhujteo pa]rbona (.) oikhane rekegese ami ki niashbo naki khor[bo]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eita haray jabena oikhane rekhegele ami [to konodin j]ante par[bona bhujteo pa]rbona (.) oikhane rekegese ami ki niashbo naki khor[bo]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a157" ANNOTATION_REF="a155">
-                <ANNOTATION_VALUE>BANGLA #acha #thikache #ami #thaole #ektu #pore #thike @maria @giulia #shater #kotha #boli #sorry [scusa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>BANGLA acha thikache ami thaole ektu pore thike @maria @giulia shater kotha boli sorry [scusa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7809,7 +7765,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a182" ANNOTATION_REF="a180">
-                <ANNOTATION_VALUE>#[ekhn] ami #nilam (.) #amake #janio (.) #oke [#ami #dekhi] #ami (.) #hae ami dekhi #ami stampelle #nhite #hobe #amake</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ekhn] ami nilam (.) amake janio (.) oke [ami dekhi] ami (.) hae ami dekhi ami stampelle nhite hobe amake</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8499,12 +8455,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a875" ANNOTATION_REF="a873">
-                <ANNOTATION_VALUE>#_ sylhet tea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sylhet tea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a883" ANNOTATION_REF="a881">
-                <ANNOTATION_VALUE>#tea sylhet</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tea sylhet</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8734,7 +8690,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1142" ANNOTATION_REF="a1140">
-                <ANNOTATION_VALUE>persino loro:, quando presenta con i bengalesi loro dicono loro sono bengalesi loro sono #sylheti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>persino loro:, quando presenta con i bengalesi loro dicono loro sono bengalesi loro sono sylheti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8884,12 +8840,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1250" ANNOTATION_REF="a1249">
-                <ANNOTATION_VALUE>[matri]monio ha successo proprio:, poco fa [che adesso] ha fatto $&gt;raccongiungimento familiare&lt; che la: moglie è arrivata qui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[matri]monio ha successo proprio:, poco fa [che adesso] ha fatto &gt;raccongiungimento familiare&lt; che la: moglie è arrivata qui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1256" ANNOTATION_REF="a1255">
-                <ANNOTATION_VALUE>[in] bangladesh, non avendo:, un registrazione del matri~ e::, nascita, proprio $&gt;spontani perché&lt; &lt;ancora:&gt; ci sono del parto a casa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[in] bangladesh, non avendo:, un registrazione del matri~ e::, nascita, proprio &gt;spontani perché&lt; &lt;ancora:&gt; ci sono del parto a casa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12542,7 +12498,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a142" ANNOTATION_REF="a141">
-                <ANNOTATION_VALUE>#_ xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12583,13 +12539,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@???" PARENT_REF="ref@???">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a151" ANNOTATION_REF="a150">
-                <ANNOTATION_VALUE>la porta era aperta io ero andato a prendere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@???" PARENT_REF="ref@???">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a149" ANNOTATION_REF="a148">
@@ -12598,17 +12547,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a152" ANNOTATION_REF="a150">
-                <ANNOTATION_VALUE>#_ [dorja] khola ami to ante [gechilam]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dorja] khola ami to ante [gechilam]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a179" ANNOTATION_REF="a178">
-                <ANNOTATION_VALUE>#_ [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>#_ [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

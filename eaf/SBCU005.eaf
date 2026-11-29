@@ -2279,28 +2279,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB107" PARENT_REF="ref@PSB107">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a178" ANNOTATION_REF="a177">
-                <ANNOTATION_VALUE>hey micina entra dai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a187" ANNOTATION_REF="a186">
-                <ANNOTATION_VALUE>micia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>vieni micia vieni un pochino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a243" ANNOTATION_REF="a242">
-                <ANNOTATION_VALUE>mangia bella mangia micina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB107" PARENT_REF="ref@PSB107">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2469,7 +2447,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a179" ANNOTATION_REF="a177">
-                <ANNOTATION_VALUE>hey [#kyziunia] entra (.) da:i</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hey [kyziunia] entra (.) da:i</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2484,7 +2462,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a188" ANNOTATION_REF="a186">
-                <ANNOTATION_VALUE>#_ kisia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kisia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2494,7 +2472,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a193">
-                <ANNOTATION_VALUE>vieni #kyziunia [dai] (.) vieni a mangiare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vieni kyziunia [dai] (.) vieni a mangiare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2504,7 +2482,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a200" ANNOTATION_REF="a199">
-                <ANNOTATION_VALUE>&lt;#kyziunia&gt; (.) allora ci prov[a]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;kyziunia&gt; (.) allora ci prov[a]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2519,7 +2497,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a213" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>[vieni #kyziunia vieni #malenko]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vieni kyziunia vieni malenko]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2559,7 +2537,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a242">
-                <ANNOTATION_VALUE>[mangia bell(a) mangia #kyziunia]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mangia bell(a) mangia kyziunia]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3029,7 +3007,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a726" ANNOTATION_REF="a725">
-                <ANNOTATION_VALUE>$palmabile pal~ [pal~ pal~] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>palmabile pal~ [pal~ pal~] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6188,12 +6166,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a724" ANNOTATION_REF="a723">
-                <ANNOTATION_VALUE>sia i portatili sia ehm: come si chiamano #planshet °come si chiamano°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sia i portatili sia ehm: come si chiamano planshet °come si chiamano°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a728" ANNOTATION_REF="a727">
-                <ANNOTATION_VALUE>[$palmabile? spalmabile]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[palmabile? spalmabile]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

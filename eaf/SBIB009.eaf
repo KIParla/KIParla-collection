@@ -6697,13 +6697,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB058" PARENT_REF="ref@PSB058">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1362" ANNOTATION_REF="a1361">
-                <ANNOTATION_VALUE>mazza</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB058" PARENT_REF="ref@PSB058">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -6807,7 +6800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>piove (.) mhmhmh $cumigampa conosci $cumigampa un po'?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>piove (.) mhmhmh cumigampa conosci cumigampa un po'?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6827,7 +6820,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a104" ANNOTATION_REF="a103">
-                <ANNOTATION_VALUE>se $cumigampa [bu:::m]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se cumigampa [bu:::m]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6862,7 +6855,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>non è tanti $poveru (.) poco poco: persone affitto? poco poco persone lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è tanti poveru (.) poco poco: persone affitto? poco poco persone lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7197,7 +7190,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a406" ANNOTATION_REF="a405">
-                <ANNOTATION_VALUE>sott~ sud #italy non è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sott~ sud italy non è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7252,7 +7245,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a460" ANNOTATION_REF="a459">
-                <ANNOTATION_VALUE>[a:h tra]ffico non è tanto però $bastanza traffico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a:h tra]ffico non è tanto però bastanza traffico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7297,12 +7290,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a498" ANNOTATION_REF="a497">
-                <ANNOTATION_VALUE>#_ biryani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>biryani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a500" ANNOTATION_REF="a499">
-                <ANNOTATION_VALUE>#_ dahl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dahl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7327,7 +7320,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a512" ANNOTATION_REF="a511">
-                <ANNOTATION_VALUE>#_ puishak</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>puishak</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7447,7 +7440,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a620" ANNOTATION_REF="a619">
-                <ANNOTATION_VALUE>troppo caldo non piace $bastanza più o meno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>troppo caldo non piace bastanza più o meno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7477,7 +7470,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a646" ANNOTATION_REF="a645">
-                <ANNOTATION_VALUE>sì però bangladesh xx (.) troppo no caldo troppo freddo $bastanza più o meno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì però bangladesh xx (.) troppo no caldo troppo freddo bastanza più o meno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7967,7 +7960,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1088" ANNOTATION_REF="a1087">
-                <ANNOTATION_VALUE>#italy molto grande mia città anche così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>italy molto grande mia città anche così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8017,7 +8010,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1114" ANNOTATION_REF="a1113">
-                <ANNOTATION_VALUE>un po' piccolo #italy grande io paese molto piccolo se così #italy è molto qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' piccolo italy grande io paese molto piccolo se così italy è molto qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8222,7 +8215,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1294" ANNOTATION_REF="a1293">
-                <ANNOTATION_VALUE>mio piace $boloni no perché milano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mio piace boloni no perché milano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8277,7 +8270,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1356" ANNOTATION_REF="a1355">
-                <ANNOTATION_VALUE>ce l'hai uno (.) #stump</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ce l'hai uno (.) stump</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8287,7 +8280,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1363" ANNOTATION_REF="a1361">
-                <ANNOTATION_VALUE>#_ bat</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bat</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8312,7 +8305,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1385" ANNOTATION_REF="a1384">
-                <ANNOTATION_VALUE>sì un po' $ficile</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì un po' ficile</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8322,7 +8315,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1391" ANNOTATION_REF="a1390">
-                <ANNOTATION_VALUE>no: $bastanza forte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: bastanza forte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8342,7 +8335,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1417" ANNOTATION_REF="a1416">
-                <ANNOTATION_VALUE>perché non c'è #italy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché non c'è italy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8352,17 +8345,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1423" ANNOTATION_REF="a1422">
-                <ANNOTATION_VALUE>(dirigere) il #match</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(dirigere) il match</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1429" ANNOTATION_REF="a1428">
-                <ANNOTATION_VALUE>un po' non ha tanto $bastanza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' non ha tanto bastanza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1433" ANNOTATION_REF="a1432">
-                <ANNOTATION_VALUE>mi piace anche inglese però non parlo inglese mia piace a #italy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi piace anche inglese però non parlo inglese mia piace a italy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

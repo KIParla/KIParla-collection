@@ -1110,7 +1110,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 201-5	BOI019	201	5	però	però	_	_	_	_	_	linguistic	_	_	_	End=526.84	_	_	_	_
 202-0	BOI019	202	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=527.62	_	_	_	_
 202-1	BOI019	202	1	amavo	amavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-202-2	BOI019	202	2	<molto>	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+202-2	BOI019	202	2	<molto>	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 202-3	BOI019	202	3	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 202-4	BOI019	202	4	libri	libri	_	_	_	_	_	linguistic	_	_	_	End=529.35	_	_	_	_
 203-0	BOI019	203	0	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	Begin=529.5	_	_	_	_
@@ -1382,7 +1382,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 247-1	BOI019	247	1	libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-2	BOI019	247	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-3	BOI019	247	3	domicilio	domicilio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-247-4	BOI019	247	4	<gratuitamente>	gratuitamente	_	_	_	_	_	linguistic	_	_	_	End=667.18	_	Slow=0-13(0)	_	_
+247-4	BOI019	247	4	<gratuitamente>	gratuitamente	_	_	_	_	_	linguistic	_	_	_	End=667.18	_	Slow=0-13	_	_
 248-0	BOI019	248	0	tant'	tant'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=668.34	_	_	_	_
 248-1	BOI019	248	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-2	BOI019	248	2	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1486,9 +1486,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 267-4	BOI019	267	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 267-5	BOI019	267	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 267-6	BOI019	267	6	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-267-7	BOI019	267	7	>è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-267-8	BOI019	267	8	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-267-9	BOI019	267	9	importan~<	importan~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=720.65	_	Fast=0-9(0)	_	_
+267-7	BOI019	267	7	>è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+267-8	BOI019	267	8	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+267-9	BOI019	267	9	importan~<	importan~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=720.65	_	Fast=0-9	_	_
 268-0	BOI019	268	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=721.13	_	_	_	_
 268-1	BOI019	268	1	vi~	vi~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 268-2	BOI019	268	2	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2084,7 +2084,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 384-1	BOI019	384	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-2	BOI019	384	2	testimonianze	testimonianze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-3	BOI019	384	3	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-384-4	BOI019	384	4	<pittori>	pittori	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+384-4	BOI019	384	4	<pittori>	pittori	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 384-5	BOI019	384	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-6	BOI019	384	6	bolognesi	bolognesi	_	_	_	_	_	linguistic	_	_	_	End=1006.129	_	_	_	_
 385-0	BOI019	385	0	della	della	_	_	_	_	_	linguistic	_	_	_	Begin=1006.46	_	_	_	_
@@ -2592,8 +2592,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 482-3	BOI019	482	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 482-4	BOI019	482	4	monumento	monumento	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 482-5	BOI019	482	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-482-6	BOI019	482	6	>delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-482-7	BOI019	482	7	donne<	donne	_	_	_	_	_	linguistic	_	_	_	End=1261.71	_	Fast=0-5(0)	_	_
+482-6	BOI019	482	6	>delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+482-7	BOI019	482	7	donne<	donne	_	_	_	_	_	linguistic	_	_	_	End=1261.71	_	Fast=0-5	_	_
 483-0	BOI019	483	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1262.24	_	_	_	_
 483-1	BOI019	483	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 483-2	BOI019	483	2	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2868,7 +2868,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 521-9	BOI019	521	9	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 521-10	BOI019	521	10	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 521-11	BOI019	521	11	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-521-12	BOI019	521	12	>mani<	mani	_	_	_	_	_	linguistic	_	_	_	End=1377.29	_	Fast=0-4(0)	_	_
+521-12	BOI019	521	12	>mani<	mani	_	_	_	_	_	linguistic	_	_	_	End=1377.29	_	Fast=0-4	_	_
 522-0	BOI019	522	0	((sospira))	((sospira))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1377.43	_	_	_	_
 522-1	BOI019	522	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 522-2	BOI019	522	2	concorso	concorso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3114,8 +3114,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 564-9	BOI019	564	9	stava	stava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 564-10	BOI019	564	10	lavando	lavando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 564-11	BOI019	564	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-564-12	BOI019	564	12	<piangeva>	piangeva	_	_	_	_	_	linguistic	_	_	_	End=1495.088	_	Slow=0-8(0)	_	_
-565-0	BOI019	565	0	<piangeva>	piangeva	_	_	_	_	_	linguistic	_	_	_	Begin=1495.59|End=1496.77	_	Slow=0-8(0)	_	_
+564-12	BOI019	564	12	<piangeva>	piangeva	_	_	_	_	_	linguistic	_	_	_	End=1495.088	_	Slow=0-8	_	_
+565-0	BOI019	565	0	<piangeva>	piangeva	_	_	_	_	_	linguistic	_	_	_	Begin=1495.59|End=1496.77	_	Slow=0-8	_	_
 566-0	BOI019	566	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1497.64	_	_	_	_
 566-1	BOI019	566	1	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 566-2	BOI019	566	2	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3296,7 +3296,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 595-3	BOI019	595	3	avuto	avuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 595-4	BOI019	595	4	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 595-5	BOI019	595	5	parenti	parenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-595-6	BOI019	595	6	<morti>	morti	_	_	_	_	_	linguistic	_	_	_	End=1579.51	_	Slow=0-5(0)	_	_
+595-6	BOI019	595	6	<morti>	morti	_	_	_	_	_	linguistic	_	_	_	End=1579.51	_	Slow=0-5	_	_
 596-0	BOI019	596	0	nella	nella	_	_	_	_	_	linguistic	_	_	_	Begin=1580.38	_	_	_	_
 596-1	BOI019	596	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 596-2	BOI019	596	2	guerra	guerra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4870,8 +4870,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 846-4	BOI019	846	4	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 846-5	BOI019	846	5	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 846-6	BOI019	846	6	bambine	bambine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-846-7	BOI019	846	7	>tredici	tredici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-846-8	BOI019	846	8	quattordici<	quattordici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11(0)	_	_
+846-7	BOI019	846	7	>tredici	tredici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+846-8	BOI019	846	8	quattordici<	quattordici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11	_	_
 846-9	BOI019	846	9	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 846-10	BOI019	846	10	bambine	bambine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 846-11	BOI019	846	11	però	però	_	_	_	_	_	linguistic	_	_	_	End=2323.5	_	_	_	_
@@ -5176,7 +5176,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 886-5	BOI019	886	5	fame	fame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 886-6	BOI019	886	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 886-7	BOI019	886	7	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	End=2462.39	_	_	_	_
-887-0	BOI019	887	0	>ecco<	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=2463.16	_	Fast=0-4(0)	_	_
+887-0	BOI019	887	0	>ecco<	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=2463.16	_	Fast=0-4	_	_
 887-1	BOI019	887	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 887-2	BOI019	887	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 887-3	BOI019	887	3	racconto	racconto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6800,9 +6800,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1120-2	BOI019	1120	2	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1120-3	BOI019	1120	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1120-4	BOI019	1120	4	superiori	superiori	_	_	_	_	_	linguistic	_	_	_	End=3163.07	_	_	_	_
-1121-0	BOI019	1121	0	<non	non	_	_	_	_	_	linguistic	_	_	_	Begin=3164.1	_	Slow=0-3(0)	_	_
-1121-1	BOI019	1121	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-1121-2	BOI019	1121	2	sapevamo>	sapevamo	_	_	_	_	_	linguistic	_	_	_	End=3165.84	_	Slow=0-8(0)	_	_
+1121-0	BOI019	1121	0	<non	non	_	_	_	_	_	linguistic	_	_	_	Begin=3164.1	_	Slow=0-3	_	_
+1121-1	BOI019	1121	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+1121-2	BOI019	1121	2	sapevamo>	sapevamo	_	_	_	_	_	linguistic	_	_	_	End=3165.84	_	Slow=0-8	_	_
 1122-0	BOI019	1122	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3169.36	_	_	_	_
 1122-1	BOI019	1122	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1122-2	BOI019	1122	2	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7684,8 +7684,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1265-1	BOI019	1265	1	stad	stad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1265-2	BOI019	1265	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1265-3	BOI019	1265	3	chiama	chiama	_	_	_	_	_	linguistic	_	_	_	End=3561.865	_	_	_	_
-1266-0	BOI019	1266	0	>era	era	_	_	_	_	_	linguistic	_	_	_	Begin=3562.47	_	Fast=0-3(0)	_	_
-1266-1	BOI019	1266	1	come<	come	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+1266-0	BOI019	1266	0	>era	era	_	_	_	_	_	linguistic	_	_	_	Begin=3562.47	_	Fast=0-3	_	_
+1266-1	BOI019	1266	1	come<	come	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 1266-2	BOI019	1266	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1266-3	BOI019	1266	3	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1266-4	BOI019	1266	4	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

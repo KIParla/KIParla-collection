@@ -2656,13 +2656,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST044" PARENT_REF="ref@PST044">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a388" ANNOTATION_REF="a387">
-                <ANNOTATION_VALUE>questo momento no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST044" PARENT_REF="ref@PST044">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -2701,7 +2694,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a26" ANNOTATION_REF="a25">
-                <ANNOTATION_VALUE>poi:: ormai sono dodici anni di quando abito in questo m:h questo $circuzione qua:ttro quindi:.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi:: ormai sono dodici anni di quando abito in questo m:h questo circuzione qua:ttro quindi:.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2716,7 +2709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a34" ANNOTATION_REF="a33">
-                <ANNOTATION_VALUE>la $pereli:na sì uno e anche la tesoriera: e questi parchi che frequento sì.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la pereli:na sì uno e anche la tesoriera: e questi parchi che frequento sì.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3076,7 +3069,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a304" ANNOTATION_REF="a303">
-                <ANNOTATION_VALUE>e:h se non ha~ hanno capito poi: e:h mi chiedono ma cosa ha de:tto cosa ha fa:tto quindi:: devo farlo un po' di: #translator p[erò:],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h se non ha~ hanno capito poi: e:h mi chiedono ma cosa ha de:tto cosa ha fa:tto quindi:: devo farlo un po' di: translator p[erò:],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3191,7 +3184,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a389" ANNOTATION_REF="a387">
-                <ANNOTATION_VALUE>#moment #ăsta no ((al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>moment ăsta no ((al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3221,7 +3214,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a407" ANNOTATION_REF="a406">
-                <ANNOTATION_VALUE>[(es) c'è un $miscuilio sì sì c'è c'è]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(es) c'è un miscuilio sì sì c'è c'è]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3361,7 +3354,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a531" ANNOTATION_REF="a530">
-                <ANNOTATION_VALUE>perché di solito vado alla $perellina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché di solito vado alla perellina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

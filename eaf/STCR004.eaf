@@ -1618,7 +1618,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a390" ANNOTATION_REF="a389">
-                <ANNOTATION_VALUE>#yes: c(io)è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yes: c(io)è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1884,18 +1884,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a118" ANNOTATION_REF="a117">
-                <ANNOTATION_VALUE>magari quando siamo già con la camicia mentre ci mettiamo xx fare la ripresa là</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a217" ANNOTATION_REF="a216">
-                <ANNOTATION_VALUE>parlano di ricordi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a16" ANNOTATION_REF="a15">
@@ -1919,7 +1907,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a108" ANNOTATION_REF="a107">
-                <ANNOTATION_VALUE>@michi una ragazza del #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@michi una ragazza del centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1929,12 +1917,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a119" ANNOTATION_REF="a117">
-                <ANNOTATION_VALUE>magari quando siamo già #cu:: #cu xxx #cămașa mentre ci mettiamo xx fare la ripresa là</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari quando siamo già cu:: cu xxx cămașa mentre ci mettiamo xx fare la ripresa là</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a121" ANNOTATION_REF="a120">
-                <ANNOTATION_VALUE>mentre per: la seconda scena pensavamo di fare #taraful e canto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre per: la seconda scena pensavamo di fare taraful e canto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1954,7 +1942,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a129" ANNOTATION_REF="a128">
-                <ANNOTATION_VALUE>ehm e #taraful chiamare @iacob</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm e taraful chiamare @iacob</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1969,7 +1957,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a187" ANNOTATION_REF="a186">
-                <ANNOTATION_VALUE>((ride)) #wait aspetta (.) me la devo ricordare aspetta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) wait aspetta (.) me la devo ricordare aspetta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1984,7 +1972,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a216">
-                <ANNOTATION_VALUE>#_ [vorbesc de amintiri]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vorbesc de amintiri]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2312,7 +2300,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a161" ANNOTATION_REF="a160">
-                <ANNOTATION_VALUE>uno dei balli che diciamo (.) può intrattenere di più per esempio #ruginoasă oppure #bacău oppure un ballo: più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uno dei balli che diciamo (.) può intrattenere di più per esempio ruginoasă oppure bacău oppure un ballo: più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2337,7 +2325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a173" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>e poi:: ne abbiamo scelto un'altra: con: un'intervista a #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi:: ne abbiamo scelto un'altra: con: un'intervista a doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2680,7 +2668,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a189" ANNOTATION_REF="a188">
-                <ANNOTATION_VALUE>eh no (canti di gruppo) #taraf e ballo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh no (canti di gruppo) taraf e ballo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

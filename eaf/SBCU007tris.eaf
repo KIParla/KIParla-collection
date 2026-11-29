@@ -2070,18 +2070,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB128" PARENT_REF="ref@PSB128">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a264" ANNOTATION_REF="a263">
-                <ANNOTATION_VALUE>ma aspetta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a294" ANNOTATION_REF="a293">
-                <ANNOTATION_VALUE>che bello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB128" PARENT_REF="ref@PSB128">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2130,7 +2118,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a265" ANNOTATION_REF="a263">
-                <ANNOTATION_VALUE>#_ ta počekaj</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ta počekaj</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2150,7 +2138,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a295" ANNOTATION_REF="a293">
-                <ANNOTATION_VALUE>((ride)) #_ ce harno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) ce harno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2175,7 +2163,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a890" ANNOTATION_REF="a889">
-                <ANNOTATION_VALUE>#_ blinčiki</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>blinčiki</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2220,7 +2208,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1549" ANNOTATION_REF="a1548">
-                <ANNOTATION_VALUE>[$pizzoccoli è verdi]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pizzoccoli è verdi]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2245,12 +2233,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1689" ANNOTATION_REF="a1688">
-                <ANNOTATION_VALUE>eh tutto insieme e [poi si $rimpie]ni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh tutto insieme e [poi si rimpie]ni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1693" ANNOTATION_REF="a1692">
-                <ANNOTATION_VALUE>$rimpiene:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rimpiene:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6147,7 +6135,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1561" ANNOTATION_REF="a1560">
-                <ANNOTATION_VALUE>allora si mangia con la carne [cioè co~ brasa]ti, coi allora da me si fa tanto polenta e #osei che è con gli uccellini:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora si mangia con la carne [cioè co~ brasa]ti, coi allora da me si fa tanto polenta e osei che è con gli uccellini:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7931,7 +7919,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a896" ANNOTATION_REF="a895">
-                <ANNOTATION_VALUE>#_ blinchiki [eh anche io avevo sentito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>blinchiki [eh anche io avevo sentito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7956,7 +7944,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a918" ANNOTATION_REF="a917">
-                <ANNOTATION_VALUE>[eh #blin]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh blin]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7991,12 +7979,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1018" ANNOTATION_REF="a1017">
-                <ANNOTATION_VALUE>no fanno anche una cosa che si chiama crespelle #'mbusse</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no fanno anche una cosa che si chiama crespelle 'mbusse</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1022" ANNOTATION_REF="a1021">
-                <ANNOTATION_VALUE>[è un pia~] è stranissimo #'mbusse si chiamano ma è:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è un pia~] è stranissimo 'mbusse si chiamano ma è:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8006,7 +7994,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1032" ANNOTATION_REF="a1031">
-                <ANNOTATION_VALUE>n~ no quello è [#musso]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>n~ no quello è [musso]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8016,7 +8004,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1038" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>#'mbusse vuol dire bagna[to (.) in dialetto]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>'mbusse vuol dire bagna[to (.) in dialetto]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8810,7 +8798,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a898" ANNOTATION_REF="a897">
-                <ANNOTATION_VALUE>#_ [blinčik blin]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[blinčik blin]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8845,17 +8833,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1028" ANNOTATION_REF="a1027">
-                <ANNOTATION_VALUE>[#mus tipo la la trippa la lingua e giusto]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mus tipo la la trippa la lingua e giusto]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1030" ANNOTATION_REF="a1029">
-                <ANNOTATION_VALUE>le #mus?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le mus?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>[non è non è quello] [#mus]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[non è non è quello] [mus]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8950,7 +8938,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1447" ANNOTATION_REF="a1446">
-                <ANNOTATION_VALUE>#_ xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9356,18 +9344,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB091" PARENT_REF="ref@PSB091">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a291" ANNOTATION_REF="a290">
-                <ANNOTATION_VALUE>formaggio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a299" ANNOTATION_REF="a298">
-                <ANNOTATION_VALUE>dai dai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB091" PARENT_REF="ref@PSB091">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a34" ANNOTATION_REF="a33">
@@ -9471,12 +9447,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a292" ANNOTATION_REF="a290">
-                <ANNOTATION_VALUE>#_ syr</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>syr</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a300" ANNOTATION_REF="a298">
-                <ANNOTATION_VALUE>#_ [davaj davaj]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[davaj davaj]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9686,22 +9662,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a886" ANNOTATION_REF="a885">
-                <ANNOTATION_VALUE>#nalystnyky #mlynci chi chiama #nalystnyky #mlynci chi chiama:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nalystnyky mlynci chi chiama nalystnyky mlynci chi chiama:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a888" ANNOTATION_REF="a887">
-                <ANNOTATION_VALUE>com'è altro modo#nalystnyky #mlynci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è altro modonalystnyky mlynci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a892" ANNOTATION_REF="a891">
-                <ANNOTATION_VALUE>#_ [blinčiki]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[blinčiki]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a930" ANNOTATION_REF="a929">
-                <ANNOTATION_VALUE>#_ [nalystnyk]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[nalystnyk]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10577,23 +10553,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB086" PARENT_REF="ref@PSB086">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a438" ANNOTATION_REF="a437">
-                <ANNOTATION_VALUE>assomiglia a un tridente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a771" ANNOTATION_REF="a770">
-                <ANNOTATION_VALUE>ti ho spezzato io</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1444" ANNOTATION_REF="a1443">
-                <ANNOTATION_VALUE>mettiamo le patate e il cavolo cappuccio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB086" PARENT_REF="ref@PSB086">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a37">
@@ -10727,7 +10686,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a439" ANNOTATION_REF="a437">
-                <ANNOTATION_VALUE>#_ [tryzub nahaduje]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tryzub nahaduje]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10782,7 +10741,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a772" ANNOTATION_REF="a770">
-                <ANNOTATION_VALUE>#_ ja otlomala tobi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja otlomala tobi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10812,22 +10771,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a916" ANNOTATION_REF="a915">
-                <ANNOTATION_VALUE>in russo #blin</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in russo blin</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a920" ANNOTATION_REF="a919">
-                <ANNOTATION_VALUE>#_ [blinchik blin]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[blinchik blin]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a926" ANNOTATION_REF="a925">
-                <ANNOTATION_VALUE>[in (.) ucraino #nalystnyk]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[in (.) ucraino nalystnyk]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a928" ANNOTATION_REF="a927">
-                <ANNOTATION_VALUE>#nalystnyk [e:h cre~ crêpes in italiano]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nalystnyk [e:h cre~ crêpes in italiano]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11092,12 +11051,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1440" ANNOTATION_REF="a1439">
-                <ANNOTATION_VALUE>#_ [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1445" ANNOTATION_REF="a1443">
-                <ANNOTATION_VALUE>#_ xx klademo kartopliu i kapustu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx klademo kartopliu i kapustu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11227,7 +11186,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1615" ANNOTATION_REF="a1614">
-                <ANNOTATION_VALUE>[da noi si può fare cosa simili però eh] si chiama #kapusnjak</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[da noi si può fare cosa simili però eh] si chiama kapusnjak</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

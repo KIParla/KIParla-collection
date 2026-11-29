@@ -1287,7 +1287,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 231-3	BOI105	231	3	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-4	BOI105	231	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-5	BOI105	231	5	meter~	meter~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-231-6	BOI105	231	6	<meterologia>	meterologia	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-11(0)	_	_
+231-6	BOI105	231	6	<meterologia>	meterologia	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-11	_	_
 231-7	BOI105	231	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-8	BOI105	231	8	abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-9	BOI105	231	9	studiato	studiato	_	_	_	_	_	linguistic	_	_	_	End=556.002	_	_	_	_
@@ -2156,10 +2156,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 375-7	BOI105	375	7	okay	okay	_	_	_	_	_	linguistic	_	_	_	End=955.29	_	_	_	_
 376-0	BOI105	376	0	questa:	questa	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=955.67	5x1	_	_	_
 376-1	BOI105	376	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-376-2	BOI105	376	2	<ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-376-3	BOI105	376	3	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-376-4	BOI105	376	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-376-5	BOI105	376	5	pacchi>	pacchi	_	_	_	_	_	linguistic	_	_	_	End=957.822	_	Slow=0-6(0)	_	_
+376-2	BOI105	376	2	<ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+376-3	BOI105	376	3	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+376-4	BOI105	376	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1	_	_
+376-5	BOI105	376	5	pacchi>	pacchi	_	_	_	_	_	linguistic	_	_	_	End=957.822	_	Slow=0-6	_	_
 377-0	BOI105	377	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=958.824	_	_	_	_
 377-1	BOI105	377	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 377-2	BOI105	377	2	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5905,14 +5905,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1044-5	BOR034	1044	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1044-6	BOR034	1044	6	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1044-7	BOR034	1044	7	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=2650.385	_	_	_	_
-1045-0	BOI105	1045	0	# e::	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2650.4	0x2	_	_	_
-1045-1	BOI105	1045	1	e	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1045-2	BOI105	1045	2	bona	bona	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1045-3	BOI105	1045	3	e:	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	0x1	_	_	_
-1045-4	BOI105	1045	4	no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1045-5	BOI105	1045	5	anche	anche	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1045-6	BOI105	1045	6	il	il	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1045-7	BOI105	1045	7	bollito	bollito	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=2654.932	_	_	_	_
+1045-0	BOI105	1045	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=2650.4	0x2	_	_	_
+1045-1	BOI105	1045	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1045-2	BOI105	1045	2	bona	bona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1045-3	BOI105	1045	3	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
+1045-4	BOI105	1045	4	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1045-5	BOI105	1045	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1045-6	BOI105	1045	6	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1045-7	BOI105	1045	7	bollito	bollito	_	_	_	_	_	linguistic	_	_	_	End=2654.932	_	_	_	_
 1046-0	BOR034	1046	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2654.953|End=2655.18	_	_	_	_
 1047-0	BOI105	1047	0	mangiava[mo	mangiavamo	_	_	_	_	_	linguistic	_	_	_	Begin=2655.187	_	_	_	8-10(7)
 1047-1	BOI105	1047	1	il]	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(7)
@@ -6085,9 +6085,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1072-0	BOR034	1072	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2721.743	_	_	_	0-2(18)
 1072-1	BOR034	1072	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(18)
 1072-2	BOR034	1072	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=2722.427	_	_	_	0-2(18)
-1073-0	BOI105	1073	0	# e:	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2725.031	0x1	_	_	_
-1073-1	BOI105	1073	1	bona	bona	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1073-2	BOI105	1073	2	dolce	dolce	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=2726.76	_	_	_	_
+1073-0	BOI105	1073	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=2725.031	0x1	_	_	_
+1073-1	BOI105	1073	1	bona	bona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1073-2	BOI105	1073	2	dolce	dolce	_	_	_	_	_	linguistic	_	_	_	End=2726.76	_	_	_	_
 1074-0	BOI105	1074	0	dol[ce]	dolce	_	_	_	_	_	linguistic	_	_	_	Begin=2726.967	_	_	_	3-5(23)
 1074-1	BOI105	1074	1	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1074-2	BOI105	1074	2	dolce	dolce	_	_	_	_	_	linguistic	_	_	_	End=2728.44	_	_	_	_
@@ -6659,9 +6659,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1185-14	BOI105	1185	14	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1185-15	BOI105	1185	15	amici	amici	_	_	_	_	_	linguistic	_	_	_	End=2962.763	_	_	_	_
 1186-0	BOR034	1186	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=2962.741|End=2963.222	_	_	_	_
-1187-0	BOI105	1187	0	# e:	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2963.434	0x1	_	_	_
-1187-1	BOI105	1187	1	e	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-1187-2	BOI105	1187	2	bona	bona	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=2964.752	_	_	_	_
+1187-0	BOI105	1187	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=2963.434	0x1	_	_	_
+1187-1	BOI105	1187	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1187-2	BOI105	1187	2	bona	bona	_	_	_	_	_	linguistic	_	_	_	End=2964.752	_	_	_	_
 1188-0	BOI105	1188	0	ehm:	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=2965.159	2x1	_	_	_
 1188-1	BOI105	1188	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1188-2	BOI105	1188	2	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

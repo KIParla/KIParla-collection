@@ -1105,18 +1105,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST032" PARENT_REF="ref@PST032">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a168" ANNOTATION_REF="a167">
-                <ANNOTATION_VALUE>vengo anch'io</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a173" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>sì andiamo certo quanto manca per finire?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST032" PARENT_REF="ref@PST032">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -1225,7 +1213,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a94" ANNOTATION_REF="a93">
-                <ANNOTATION_VALUE>parlo #*el arabo e italiano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>parlo el arabo e italiano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1325,12 +1313,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a169" ANNOTATION_REF="a167">
-                <ANNOTATION_VALUE>#_ ḥtta āna nmshi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḥtta āna nmshi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a174" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>((rivolta_a_??)) #āh #wāh (.) #ṛāh #ghādīn eh quanto manca per finire?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((rivolta_a_??)) āh wāh (.) ṛāh ghādīn eh quanto manca per finire?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1355,7 +1343,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a192" ANNOTATION_REF="a191">
-                <ANNOTATION_VALUE>[però quando vanno] in marocco dimenticano l'italia[no diventano vera]mente $uni che sono::: grandi a parlare l'arabo come non sono neanche nati in italia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però quando vanno] in marocco dimenticano l'italia[no diventano vera]mente uni che sono::: grandi a parlare l'arabo come non sono neanche nati in italia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1523,7 +1511,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a171" ANNOTATION_REF="a170">
-                <ANNOTATION_VALUE>#_ xx xx xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx xx xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

@@ -8042,138 +8042,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST203" PARENT_REF="ref@PST203">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a126" ANNOTATION_REF="a125">
-                <ANNOTATION_VALUE>magari se ha magari qualche modo di dire tipioc argentino qual è</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a131" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>la gamba non si dice la gamba si dice la gamba in argentina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1537" ANNOTATION_REF="a1536">
-                <ANNOTATION_VALUE>eh con riso non tanto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2922" ANNOTATION_REF="a2921">
-                <ANNOTATION_VALUE>il motivo per il quale aprì una cartoleria</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2925" ANNOTATION_REF="a2924">
-                <ANNOTATION_VALUE>come gli parve all'inizio?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2928" ANNOTATION_REF="a2927">
-                <ANNOTATION_VALUE>e se ha in mente di aprire un altro negozio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3007" ANNOTATION_REF="a3006">
-                <ANNOTATION_VALUE>come si è adattato alla cultura</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3010" ANNOTATION_REF="a3009">
-                <ANNOTATION_VALUE>come ebbe inizio la cartoleria?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3015" ANNOTATION_REF="a3014">
-                <ANNOTATION_VALUE>come ebbe inizio la cartoleria?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3018" ANNOTATION_REF="a3017">
-                <ANNOTATION_VALUE>pensa di ritornare nel suo paese?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3027" ANNOTATION_REF="a3026">
-                <ANNOTATION_VALUE>non le facciamo dentro la cartoleria</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3065" ANNOTATION_REF="a3064">
-                <ANNOTATION_VALUE>come le parve all'inizio?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3071" ANNOTATION_REF="a3070">
-                <ANNOTATION_VALUE>come le parve all'inizio quando aprì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3074" ANNOTATION_REF="a3073">
-                <ANNOTATION_VALUE>come le parve all'inizio quando aprì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3147" ANNOTATION_REF="a3146">
-                <ANNOTATION_VALUE>pensa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3503" ANNOTATION_REF="a3502">
-                <ANNOTATION_VALUE>se sono stati in qualche paese dell'america latina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3523" ANNOTATION_REF="a3522">
-                <ANNOTATION_VALUE>quali sono</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3526" ANNOTATION_REF="a3525">
-                <ANNOTATION_VALUE>le sue</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3529" ANNOTATION_REF="a3528">
-                <ANNOTATION_VALUE>prime</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3532" ANNOTATION_REF="a3531">
-                <ANNOTATION_VALUE>impressioni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3535" ANNOTATION_REF="a3534">
-                <ANNOTATION_VALUE>a</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3538" ANNOTATION_REF="a3537">
-                <ANNOTATION_VALUE>provare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3541" ANNOTATION_REF="a3540">
-                <ANNOTATION_VALUE>il</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3544" ANNOTATION_REF="a3543">
-                <ANNOTATION_VALUE>cibo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3547" ANNOTATION_REF="a3546">
-                <ANNOTATION_VALUE>latino?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3698" ANNOTATION_REF="a3697">
-                <ANNOTATION_VALUE>fate una foto di questo con il cellulare nel dubbio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST203" PARENT_REF="ref@PST203">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -8387,12 +8255,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>la gamba: non si dice la #pierna si dice la gamba in argentina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la gamba: non si dice la pierna si dice la gamba in argentina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a134" ANNOTATION_REF="a133">
-                <ANNOTATION_VALUE>non si dice la #cerveza si dice [la birra::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non si dice la cerveza si dice [la birra::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8407,7 +8275,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a148" ANNOTATION_REF="a147">
-                <ANNOTATION_VALUE>non so se ci fa assaggiare le #empanadas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non so se ci fa assaggiare le empanadas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8792,7 +8660,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a456" ANNOTATION_REF="a455">
-                <ANNOTATION_VALUE>un po' gente che ha visto il programma del #world #anthropology #day</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' gente che ha visto il programma del world anthropology day</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8942,7 +8810,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a558" ANNOTATION_REF="a557">
-                <ANNOTATION_VALUE>non puoi nemmeno un'#empanada a quattro euro c(io)è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non puoi nemmeno un'empanada a quattro euro c(io)è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8967,7 +8835,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a582" ANNOTATION_REF="a581">
-                <ANNOTATION_VALUE>in perù non si usano le #empanadas,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in perù non si usano le empanadas,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9007,7 +8875,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a632" ANNOTATION_REF="a631">
-                <ANNOTATION_VALUE>e com'è l'#empanada peruviana?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e com'è l'empanada peruviana?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9747,7 +9615,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1258" ANNOTATION_REF="a1257">
-                <ANNOTATION_VALUE>però tipo vedi #alfajores</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però tipo vedi alfajores</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9757,12 +9625,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1266" ANNOTATION_REF="a1265">
-                <ANNOTATION_VALUE>[#dulce] #de #leche,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dulce] de leche,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1270" ANNOTATION_REF="a1269">
-                <ANNOTATION_VALUE>come si (.) #manjar?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come si (.) manjar?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9917,7 +9785,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1484" ANNOTATION_REF="a1483">
-                <ANNOTATION_VALUE>allora c'è il flan de #dulce #de #leche,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora c'è il flan de dulce de leche,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9947,12 +9815,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1500" ANNOTATION_REF="a1499">
-                <ANNOTATION_VALUE>poi fanno una roba che si chiama: #dulce #de #mamón</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi fanno una roba che si chiama: dulce de mamón</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1502" ANNOTATION_REF="a1501">
-                <ANNOTATION_VALUE>che è (.) #mamón è tipo: un::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che è (.) mamón è tipo: un::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9972,7 +9840,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1516" ANNOTATION_REF="a1515">
-                <ANNOTATION_VALUE>e in argentina si chiama #mamón e lo fanno:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e in argentina si chiama mamón e lo fanno:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9987,7 +9855,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1528" ANNOTATION_REF="a1527">
-                <ANNOTATION_VALUE>sì::: #milanesa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì::: milanesa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9997,7 +9865,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1538" ANNOTATION_REF="a1536">
-                <ANNOTATION_VALUE>eh con #arroz non [tanto]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh con arroz non [tanto]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10072,7 +9940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1588" ANNOTATION_REF="a1587">
-                <ANNOTATION_VALUE>sì (.) #asado [tantissimo]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì (.) asado [tantissimo]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10117,7 +9985,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1636" ANNOTATION_REF="a1635">
-                <ANNOTATION_VALUE>la pasta tipo #tajarines,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la pasta tipo tajarines,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10402,12 +10270,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1846" ANNOTATION_REF="a1845">
-                <ANNOTATION_VALUE>fa:: una cosa sola le #empanadas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fa:: una cosa sola le empanadas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1848" ANNOTATION_REF="a1847">
-                <ANNOTATION_VALUE>quindi lo facciamo parlare un po' di che cosa sono le #empanadas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi lo facciamo parlare un po' di che cosa sono le empanadas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10452,7 +10320,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1866" ANNOTATION_REF="a1865">
-                <ANNOTATION_VALUE>magari appunto anche il #dulce #de #leche che lei diceva ce lo abbiamo anche in perù però lo chiamiamo con un altro nome,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari appunto anche il dulce de leche che lei diceva ce lo abbiamo anche in perù però lo chiamiamo con un altro nome,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11447,17 +11315,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2923" ANNOTATION_REF="a2921">
-                <ANNOTATION_VALUE>#_ la razón por que abrió una papeleria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la razón por que abrió una papeleria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2926" ANNOTATION_REF="a2924">
-                <ANNOTATION_VALUE>#_ como le fué a los principios,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como le fué a los principios,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2929" ANNOTATION_REF="a2927">
-                <ANNOTATION_VALUE>#_ y se piensa abrir otro negocio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y se piensa abrir otro negocio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11622,12 +11490,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3008" ANNOTATION_REF="a3006">
-                <ANNOTATION_VALUE>#_ como se acostumbrò (.) a la cultura.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como se acostumbrò (.) a la cultura.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3011" ANNOTATION_REF="a3009">
-                <ANNOTATION_VALUE>#_ como fue el inicio de la papeleria?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como fue el inicio de la papeleria?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11637,12 +11505,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3016" ANNOTATION_REF="a3014">
-                <ANNOTATION_VALUE>#_ como fue el inicio de la papeleria?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como fue el inicio de la papeleria?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3019" ANNOTATION_REF="a3017">
-                <ANNOTATION_VALUE>#_ piensas retornar (.) a su país de origen?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>piensas retornar (.) a su país de origen?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11662,7 +11530,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3028" ANNOTATION_REF="a3026">
-                <ANNOTATION_VALUE>non le facciamo dentro la #papelerÍa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non le facciamo dentro la papelerÍa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11737,17 +11605,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3066" ANNOTATION_REF="a3064">
-                <ANNOTATION_VALUE>#_ [como] le fue al inicio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[como] le fue al inicio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3072" ANNOTATION_REF="a3070">
-                <ANNOTATION_VALUE>#_ como le fue al inicio cuando abrió.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como le fue al inicio cuando abrió.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3075" ANNOTATION_REF="a3073">
-                <ANNOTATION_VALUE>#_ como le fue al inicio cuando abrió,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como le fue al inicio cuando abrió,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11872,7 +11740,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3148" ANNOTATION_REF="a3146">
-                <ANNOTATION_VALUE>#_ piensas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>piensas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12382,7 +12250,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3504" ANNOTATION_REF="a3502">
-                <ANNOTATION_VALUE>#_ si fueron a algun paísde latino america</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si fueron a algun paísde latino america</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12417,47 +12285,47 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3524" ANNOTATION_REF="a3522">
-                <ANNOTATION_VALUE>#_ cuales (.) son</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuales (.) son</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3527" ANNOTATION_REF="a3525">
-                <ANNOTATION_VALUE>#sus</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sus</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3530" ANNOTATION_REF="a3528">
-                <ANNOTATION_VALUE>#primeras</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>primeras</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3533" ANNOTATION_REF="a3531">
-                <ANNOTATION_VALUE>#impresiones:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>impresiones:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3536" ANNOTATION_REF="a3534">
-                <ANNOTATION_VALUE>#a</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3539" ANNOTATION_REF="a3537">
-                <ANNOTATION_VALUE>#pro:bar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pro:bar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3542" ANNOTATION_REF="a3540">
-                <ANNOTATION_VALUE>#la</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3545" ANNOTATION_REF="a3543">
-                <ANNOTATION_VALUE>#comida</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>comida</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3548" ANNOTATION_REF="a3546">
-                <ANNOTATION_VALUE>#latina?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>latina?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12732,7 +12600,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3699" ANNOTATION_REF="a3697">
-                <ANNOTATION_VALUE>#_ saquenes una foto de eso con el celular por la duda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>saquenes una foto de eso con el celular por la duda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -13126,7 +12994,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1380" ANNOTATION_REF="a1379">
-                <ANNOTATION_VALUE>ma significa qualcosa in spagnolo #alfajores?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma significa qualcosa in spagnolo alfajores?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13702,28 +13570,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST090" PARENT_REF="ref@PST090">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1532" ANNOTATION_REF="a1531">
-                <ANNOTATION_VALUE>la milanesa con riso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3062" ANNOTATION_REF="a3061">
-                <ANNOTATION_VALUE>come le parve all'inizio la</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3068" ANNOTATION_REF="a3067">
-                <ANNOTATION_VALUE>quando aprì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3500" ANNOTATION_REF="a3499">
-                <ANNOTATION_VALUE>se sono stati in qualche paese dell'america latina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST090" PARENT_REF="ref@PST090">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
@@ -13797,7 +13643,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1490" ANNOTATION_REF="a1489">
-                <ANNOTATION_VALUE>m:h noi i flan [sì però] di:: #dulce [#de #leche] no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h noi i flan [sì però] di:: dulce [de leche] no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13817,7 +13663,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1533" ANNOTATION_REF="a1531">
-                <ANNOTATION_VALUE>_#la milanesa con: arroz</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>_la milanesa con: arroz</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14057,12 +13903,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3063" ANNOTATION_REF="a3061">
-                <ANNOTATION_VALUE>#_ como le fue al inicio °[de la]°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como le fue al inicio °[de la]°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3069" ANNOTATION_REF="a3067">
-                <ANNOTATION_VALUE>#_ cuando abrió</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando abrió</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14087,7 +13933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3501" ANNOTATION_REF="a3499">
-                <ANNOTATION_VALUE>#_ si fueron a algun paísde latino america</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si fueron a algun paísde latino america</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15658,13 +15504,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST098" PARENT_REF="ref@PST098">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3518" ANNOTATION_REF="a3517">
-                <ANNOTATION_VALUE>quali sono le prime impressioni quando si assaggia il cibo latino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST098" PARENT_REF="ref@PST098">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a29">
@@ -15888,7 +15727,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a592" ANNOTATION_REF="a591">
-                <ANNOTATION_VALUE>[non ho mai assaggiato un'#empanada argenti]na</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[non ho mai assaggiato un'empanada argenti]na</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15903,7 +15742,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a608" ANNOTATION_REF="a607">
-                <ANNOTATION_VALUE>(#creo) sia restata lì per:: (.) due mesi [mi sa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(creo) sia restata lì per:: (.) due mesi [mi sa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16023,7 +15862,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a706" ANNOTATION_REF="a705">
-                <ANNOTATION_VALUE>non so se in argentina::: (.) hanno tanti tipi di:: #empanada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non so se in argentina::: (.) hanno tanti tipi di:: empanada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16048,12 +15887,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a782" ANNOTATION_REF="a781">
-                <ANNOTATION_VALUE>ho messo anche come (.) cosa è l'#empanada e come si fa.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho messo anche come (.) cosa è l'empanada e come si fa.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a792" ANNOTATION_REF="a791">
-                <ANNOTATION_VALUE>[quanti] tipi di #empanadas ci [sono]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[quanti] tipi di empanadas ci [sono]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16083,7 +15922,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a896" ANNOTATION_REF="a895">
-                <ANNOTATION_VALUE>qual è stata l'impa- l'#empanada,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qual è stata l'impa- l'empanada,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16133,7 +15972,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1062" ANNOTATION_REF="a1061">
-                <ANNOTATION_VALUE>hai::: (.) mai assaggiato le al #los #alfajores</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hai::: (.) mai assaggiato le al los alfajores</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16143,7 +15982,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1070" ANNOTATION_REF="a1069">
-                <ANNOTATION_VALUE>anch'io ho assaggiato l- #los #alfajores</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anch'io ho assaggiato l- los alfajores</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16163,7 +16002,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>#alfajores</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>alfajores</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16203,22 +16042,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1262" ANNOTATION_REF="a1261">
-                <ANNOTATION_VALUE>e:::h anche il #manjar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h anche il manjar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1264" ANNOTATION_REF="a1263">
-                <ANNOTATION_VALUE>cioè #eh dulc- dolc- #dulce #de [#leche]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè eh dulc- dolc- dulce de [leche]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1268" ANNOTATION_REF="a1267">
-                <ANNOTATION_VALUE>#en perù si chiama #manjar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en perù si chiama manjar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1272" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>#manjar.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>manjar.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16238,7 +16077,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1286" ANNOTATION_REF="a1285">
-                <ANNOTATION_VALUE>#manjar me- pero è dolce (.) [du- #dulce #de #leche]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>manjar me- pero è dolce (.) [du- dulce de leche]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16293,7 +16132,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1334" ANNOTATION_REF="a1333">
-                <ANNOTATION_VALUE>il vero: do- #dulce #de #leche però</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il vero: do- dulce de leche però</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16338,7 +16177,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1376" ANNOTATION_REF="a1375">
-                <ANNOTATION_VALUE>sì al- alf- #alfajores</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì al- alf- alfajores</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16363,7 +16202,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1394" ANNOTATION_REF="a1393">
-                <ANNOTATION_VALUE>hanno il #manjar (.) il dol- [#dulce #de #leche]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hanno il manjar (.) il dol- [dulce de leche]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16403,7 +16242,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1474" ANNOTATION_REF="a1473">
-                <ANNOTATION_VALUE>e questo è il #dulce #de #leche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e questo è il dulce de leche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16418,7 +16257,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1526" ANNOTATION_REF="a1525">
-                <ANNOTATION_VALUE>la #milanesa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la milanesa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16428,22 +16267,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1590" ANNOTATION_REF="a1589">
-                <ANNOTATION_VALUE>[#asado]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[asado]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1594" ANNOTATION_REF="a1593">
-                <ANNOTATION_VALUE>sì la mia mamma diceva che l'#asado è molto buono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì la mia mamma diceva che l'asado è molto buono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1644" ANNOTATION_REF="a1643">
-                <ANNOTATION_VALUE>c'è pure ta:- #tallarines</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è pure ta:- tallarines</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1646" ANNOTATION_REF="a1645">
-                <ANNOTATION_VALUE>#tallarines #saltado si chia[ma]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tallarines saltado si chia[ma]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16958,7 +16797,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3115" ANNOTATION_REF="a3114">
-                <ANNOTATION_VALUE>stavo #leyendo [la:::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stavo leyendo [la:::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17158,7 +16997,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3432" ANNOTATION_REF="a3431">
-                <ANNOTATION_VALUE>e::h che cosa è l'#empanada e come si fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h che cosa è l'empanada e come si fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17188,12 +17027,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3454" ANNOTATION_REF="a3453">
-                <ANNOTATION_VALUE>qual è l'em- (.) la #empanada più richiesta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qual è l'em- (.) la empanada più richiesta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3460" ANNOTATION_REF="a3459">
-                <ANNOTATION_VALUE>e quanti tipi di #empanadas ci sono in argentina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quanti tipi di empanadas ci sono in argentina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17203,7 +17042,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3519" ANNOTATION_REF="a3517">
-                <ANNOTATION_VALUE>#_ mh cuales son las primeras impresiones a probar la comida latina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh cuales son las primeras impresiones a probar la comida latina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18416,7 +18255,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a58" ANNOTATION_REF="a57">
-                <ANNOTATION_VALUE>ma lo conosci questo posto:: delle #empanadas tu?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma lo conosci questo posto:: delle empanadas tu?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19455,7 +19294,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a566" ANNOTATION_REF="a565">
-                <ANNOTATION_VALUE>ma cos'è un'#empanada?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma cos'è un'empanada?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19560,7 +19399,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1328" ANNOTATION_REF="a1327">
-                <ANNOTATION_VALUE>invece:: #el #dulce #de #leche cos'è?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece:: el dulce de leche cos'è?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20844,7 +20683,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a402" ANNOTATION_REF="a401">
-                <ANNOTATION_VALUE>io non ho mai mangiato un'#empanada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io non ho mai mangiato un'empanada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20859,7 +20698,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a414" ANNOTATION_REF="a413">
-                <ANNOTATION_VALUE>avrò un po' di domande sulle #empanadas no sche- ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>avrò un po' di domande sulle empanadas no sche- ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21704,7 +21543,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3135" ANNOTATION_REF="a3134">
-                <ANNOTATION_VALUE>[#jo]ven</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[jo]ven</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -10703,7 +10703,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>[il] #phd eh a:hm: a @nomeluogo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il] phd eh a:hm: a @nomeluogo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13533,7 +13533,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3426" ANNOTATION_REF="a3425">
-                <ANNOTATION_VALUE>c'è un dolce inglese, che si chiama #trifle</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è un dolce inglese, che si chiama trifle</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20849,158 +20849,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB001" PARENT_REF="ref@PSB001">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a786" ANNOTATION_REF="a785">
-                <ANNOTATION_VALUE>come si dice astronomia?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1917" ANNOTATION_REF="a1916">
-                <ANNOTATION_VALUE>quella geografica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1920" ANNOTATION_REF="a1919">
-                <ANNOTATION_VALUE>l'indirizzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1947" ANNOTATION_REF="a1946">
-                <ANNOTATION_VALUE>rete ha una rete</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1952" ANNOTATION_REF="a1951">
-                <ANNOTATION_VALUE>ragnatela</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1981" ANNOTATION_REF="a1980">
-                <ANNOTATION_VALUE>un circo a cerchio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1989" ANNOTATION_REF="a1988">
-                <ANNOTATION_VALUE>un cerchio di fiume e poi un altro cerchio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1997" ANNOTATION_REF="a1996">
-                <ANNOTATION_VALUE>non so come si dice</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2000" ANNOTATION_REF="a1999">
-                <ANNOTATION_VALUE>cioè la ragnatela</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2012" ANNOTATION_REF="a2011">
-                <ANNOTATION_VALUE>cioè cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2015" ANNOTATION_REF="a2014">
-                <ANNOTATION_VALUE>cioè terra e poi intorno c'è un cerchio di fiume</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2020" ANNOTATION_REF="a2019">
-                <ANNOTATION_VALUE>poi c'è un altro anello di terra seguito da un altro anello di fiume</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2541" ANNOTATION_REF="a2540">
-                <ANNOTATION_VALUE>si conta? otto modi di fare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2550" ANNOTATION_REF="a2549">
-                <ANNOTATION_VALUE>giusto voglio dire cucina ma non so come tradurlo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2560" ANNOTATION_REF="a2559">
-                <ANNOTATION_VALUE>otto modi di fare le cose probabilmente non sono nemmeno modi di fare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2719" ANNOTATION_REF="a2718">
-                <ANNOTATION_VALUE>testa di pesce con peperoncino tritato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2847" ANNOTATION_REF="a2846">
-                <ANNOTATION_VALUE>sì ingredienti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3218" ANNOTATION_REF="a3217">
-                <ANNOTATION_VALUE>no esa~ dove cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3235" ANNOTATION_REF="a3234">
-                <ANNOTATION_VALUE>come si dice est?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3278" ANNOTATION_REF="a3277">
-                <ANNOTATION_VALUE>no cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3281" ANNOTATION_REF="a3280">
-                <ANNOTATION_VALUE>è proprio in centro sai dov'era jasmine prima?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3287" ANNOTATION_REF="a3286">
-                <ANNOTATION_VALUE>adesso è già fallita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3295" ANNOTATION_REF="a3294">
-                <ANNOTATION_VALUE>ah qua qua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4547" ANNOTATION_REF="a4546">
-                <ANNOTATION_VALUE>capo posso dire quello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4550" ANNOTATION_REF="a4549">
-                <ANNOTATION_VALUE>di hunan</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4553" ANNOTATION_REF="a4552">
-                <ANNOTATION_VALUE>capoluogo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4688" ANNOTATION_REF="a4687">
-                <ANNOTATION_VALUE>cioè liaison</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4696" ANNOTATION_REF="a4695">
-                <ANNOTATION_VALUE>cioè quando pronunciano due parole velocemente non si capisce niente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4926" ANNOTATION_REF="a4925">
-                <ANNOTATION_VALUE>sembra</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5325" ANNOTATION_REF="a5324">
-                <ANNOTATION_VALUE>è imbarazzante imbarazzante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB001" PARENT_REF="ref@PSB001">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -21594,7 +21442,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a642" ANNOTATION_REF="a641">
-                <ANNOTATION_VALUE>mi sono, $trasfermata:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi sono, trasfermata:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21849,7 +21697,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>ma voi, sap~ sapete:, quella: la fac~ la fa~ la $faticoltà, si chiama:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma voi, sap~ sapete:, quella: la fac~ la fa~ la faticoltà, si chiama:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21864,7 +21712,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a787" ANNOTATION_REF="a785">
-                <ANNOTATION_VALUE>#_ tiān wén xué (.) zǎ shuō de a</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tiān wén xué (.) zǎ shuō de a</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22049,7 +21897,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a961" ANNOTATION_REF="a960">
-                <ANNOTATION_VALUE>io volevo, sì (.) $[trasferm]armi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io volevo, sì (.) [trasferm]armi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22119,7 +21967,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a997" ANNOTATION_REF="a996">
-                <ANNOTATION_VALUE>con~ conten~ conten~ $contentare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con~ conten~ conten~ contentare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22684,7 +22532,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1421" ANNOTATION_REF="a1420">
-                <ANNOTATION_VALUE>la parte, #part #time #job</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la parte, part time job</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23164,7 +23012,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1887" ANNOTATION_REF="a1886">
-                <ANNOTATION_VALUE>((ride)) [$cosi] di sesso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) [cosi] di sesso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23219,12 +23067,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1918" ANNOTATION_REF="a1916">
-                <ANNOTATION_VALUE>#_ zhè gè dì li</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>zhè gè dì li</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1921" ANNOTATION_REF="a1919">
-                <ANNOTATION_VALUE>#_ wèi zhì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wèi zhì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23244,22 +23092,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1941" ANNOTATION_REF="a1940">
-                <ANNOTATION_VALUE>come, [$nete],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come, [nete],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1948" ANNOTATION_REF="a1946">
-                <ANNOTATION_VALUE>$nete, #yǒu #wǎng</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nete, yǒu wǎng</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1953" ANNOTATION_REF="a1951">
-                <ANNOTATION_VALUE>#_ [zhī zhū wǎng]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[zhī zhū wǎng]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1965" ANNOTATION_REF="a1964">
-                <ANNOTATION_VALUE>&gt;[rete, s]ì [non $nete], sì&lt; rete,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;[rete, s]ì [non nete], sì&lt; rete,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23289,7 +23137,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1982" ANNOTATION_REF="a1980">
-                <ANNOTATION_VALUE>un ci~ ci circo #yī #quān</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un ci~ ci circo yī quān</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23299,7 +23147,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1990" ANNOTATION_REF="a1988">
-                <ANNOTATION_VALUE>#_ yī quān hé yī quān</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yī quān hé yī quān</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23309,12 +23157,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1998" ANNOTATION_REF="a1996">
-                <ANNOTATION_VALUE>#_ wǒ bù zhī dào zěn me shuō</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wǒ bù zhī dào zěn me shuō</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2001" ANNOTATION_REF="a1999">
-                <ANNOTATION_VALUE>#_ jiù shì tā nèi gè zhī zhū wǎng</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jiù shì tā nèi gè zhī zhū wǎng</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23324,17 +23172,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2013" ANNOTATION_REF="a2011">
-                <ANNOTATION_VALUE>#_ jiù shì (.) jiù shì tā</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jiù shì (.) jiù shì tā</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2016" ANNOTATION_REF="a2014">
-                <ANNOTATION_VALUE>#_ jiù shì lù dì (.) rán hòu wài miàn yǒu yī quān hé yǒu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jiù shì lù dì (.) rán hòu wài miàn yǒu yī quān hé yǒu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2021" ANNOTATION_REF="a2019">
-                <ANNOTATION_VALUE>#_ rán hòu yòu yī quān lù dì rán hòu yòu yī quān hé yǒu.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rán hòu yòu yī quān lù dì rán hòu yòu yī quān hé yǒu.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23789,12 +23637,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2542" ANNOTATION_REF="a2540">
-                <ANNOTATION_VALUE>#_ suàn ma (.) bā zhǒng zuò fǎ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>suàn ma (.) bā zhǒng zuò fǎ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2551" ANNOTATION_REF="a2549">
-                <ANNOTATION_VALUE>#_ °duì a°cài xì wǒ xiǎng shuō [cài xì] dàn wǒ bù zhī dào zěn me qù fān yì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°duì a°cài xì wǒ xiǎng shuō [cài xì] dàn wǒ bù zhī dào zěn me qù fān yì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23804,7 +23652,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2561" ANNOTATION_REF="a2559">
-                <ANNOTATION_VALUE>#_ bā zhǒng zuò fǎ (.) yīng gāi yě bù shì zuòfǎ.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bā zhǒng zuò fǎ (.) yīng gāi yě bù shì zuòfǎ.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23989,7 +23837,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2720" ANNOTATION_REF="a2718">
-                <ANNOTATION_VALUE>#_ [duò jiāo] yú tóu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[duò jiāo] yú tóu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24129,7 +23977,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2848" ANNOTATION_REF="a2846">
-                <ANNOTATION_VALUE>[sì] #tiáo #wèi #liào</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì] tiáo wèi liào</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24424,7 +24272,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3219" ANNOTATION_REF="a3217">
-                <ANNOTATION_VALUE>°no° (.) no esa~ dove #jiù #shì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°no° (.) no esa~ dove jiù shì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24439,7 +24287,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3236" ANNOTATION_REF="a3234">
-                <ANNOTATION_VALUE>#_ ((ride)) dōng shì shén me lái zhe?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) dōng shì shén me lái zhe?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24479,22 +24327,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3279" ANNOTATION_REF="a3277">
-                <ANNOTATION_VALUE>#_ [bú shì] jiù shì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bú shì] jiù shì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3282" ANNOTATION_REF="a3280">
-                <ANNOTATION_VALUE>#_ tā jiù zài shì zhōngxīn, nǐ zhīdào yǐqián Mòlìhuā zài nǎ ma?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tā jiù zài shì zhōngxīn, nǐ zhīdào yǐqián Mòlìhuā zài nǎ ma?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3288" ANNOTATION_REF="a3286">
-                <ANNOTATION_VALUE>#_ jiù hen xiàn zài yǐ jīng [dǎo bì le]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jiù hen xiàn zài yǐ jīng [dǎo bì le]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3296" ANNOTATION_REF="a3294">
-                <ANNOTATION_VALUE>#_ a [zhè er zhè er]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a [zhè er zhè er]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24609,7 +24457,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3454" ANNOTATION_REF="a3453">
-                <ANNOTATION_VALUE>#_ zuppa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>zuppa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25619,17 +25467,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4548" ANNOTATION_REF="a4546">
-                <ANNOTATION_VALUE>capo #wǒ #kě #yǐ #shuō #nèi #gè (.) #wǒ #men</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>capo wǒ kě yǐ shuō nèi gè (.) wǒ men</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4551" ANNOTATION_REF="a4549">
-                <ANNOTATION_VALUE>#_ hú nán de</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hú nán de</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4554" ANNOTATION_REF="a4552">
-                <ANNOTATION_VALUE>#_ shěng huì chéng shì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shěng huì chéng shì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25789,12 +25637,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4689" ANNOTATION_REF="a4687">
-                <ANNOTATION_VALUE>#_ jiù lián yīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jiù lián yīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4697" ANNOTATION_REF="a4695">
-                <ANNOTATION_VALUE>#_ ah bǐ rú shuō yī qǐ shuō de hěn kuài yí xià jiù tīng bù dǒng</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah bǐ rú shuō yī qǐ shuō de hěn kuài yí xià jiù tīng bù dǒng</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25969,7 +25817,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4817" ANNOTATION_REF="a4816">
-                <ANNOTATION_VALUE>è molto $limito,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è molto limito,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26104,7 +25952,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4927" ANNOTATION_REF="a4925">
-                <ANNOTATION_VALUE>#_ hǎo xiàng</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hǎo xiàng</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26224,7 +26072,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5326" ANNOTATION_REF="a5324">
-                <ANNOTATION_VALUE>&gt;°imbara[zzante°&lt; è] imbarazzante #gān #gà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;°imbara[zzante°&lt; è] imbarazzante gān gà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -29575,78 +29423,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB002" PARENT_REF="ref@PSB002">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1986" ANNOTATION_REF="a1985">
-                <ANNOTATION_VALUE>cosa a cerchio?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1992" ANNOTATION_REF="a1991">
-                <ANNOTATION_VALUE>un cerchio di fiume?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2009" ANNOTATION_REF="a2008">
-                <ANNOTATION_VALUE>parla parla</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2544" ANNOTATION_REF="a2543">
-                <ANNOTATION_VALUE>ah otto tipi? pensavo che stessi parlando di</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2547" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>cucine</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2553" ANNOTATION_REF="a2552">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2730" ANNOTATION_REF="a2729">
-                <ANNOTATION_VALUE>sì testa di pesce con peperoncino tritato sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3272" ANNOTATION_REF="a3271">
-                <ANNOTATION_VALUE>sud e e est est est</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3275" ANNOTATION_REF="a3274">
-                <ANNOTATION_VALUE>no cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3284" ANNOTATION_REF="a3283">
-                <ANNOTATION_VALUE>non lo so</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3290" ANNOTATION_REF="a3289">
-                <ANNOTATION_VALUE>non conosco questo jasmine</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3472" ANNOTATION_REF="a3471">
-                <ANNOTATION_VALUE>inzuppato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4693" ANNOTATION_REF="a4692">
-                <ANNOTATION_VALUE>liaison?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4923" ANNOTATION_REF="a4922">
-                <ANNOTATION_VALUE>leggere i giornali o telegiornali</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB002" PARENT_REF="ref@PSB002">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a62" ANNOTATION_REF="a61">
@@ -30340,12 +30116,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1987" ANNOTATION_REF="a1985">
-                <ANNOTATION_VALUE>#_ yī quān shén me</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yī quān shén me</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1993" ANNOTATION_REF="a1991">
-                <ANNOTATION_VALUE>#_ yī quān hé</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yī quān hé</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -30355,7 +30131,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2010" ANNOTATION_REF="a2008">
-                <ANNOTATION_VALUE>#_ [xx] nǐ shuō</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xx] nǐ shuō</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -30670,17 +30446,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2545" ANNOTATION_REF="a2543">
-                <ANNOTATION_VALUE>#_ a, bā zhǒng? wǒ yǐ wéi nǐ shuō</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a, bā zhǒng? wǒ yǐ wéi nǐ shuō</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2548" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>#_ cài xì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cài xì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2554" ANNOTATION_REF="a2552">
-                <ANNOTATION_VALUE>#_ [duì a]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[duì a]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -30805,7 +30581,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2731" ANNOTATION_REF="a2729">
-                <ANNOTATION_VALUE>#_ duò jiāo yú tóu [sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>duò jiāo yú tóu [sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31240,22 +31016,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3273" ANNOTATION_REF="a3271">
-                <ANNOTATION_VALUE>#_ [dōng dōng-dōng] nán biān</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dōng dōng-dōng] nán biān</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3276" ANNOTATION_REF="a3274">
-                <ANNOTATION_VALUE>#_ bú shì[°xx°]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bú shì[°xx°]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3285" ANNOTATION_REF="a3283">
-                <ANNOTATION_VALUE>#_ bù zhī dào</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bù zhī dào</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3291" ANNOTATION_REF="a3289">
-                <ANNOTATION_VALUE>#_ [mò lì] - mò lì huā bù zhī dào</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mò lì] - mò lì huā bù zhī dào</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31365,7 +31141,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3473" ANNOTATION_REF="a3471">
-                <ANNOTATION_VALUE>#_ jìn shī de</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jìn shī de</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31875,7 +31651,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4251" ANNOTATION_REF="a4250">
-                <ANNOTATION_VALUE>#_ nán jīng huà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nán jīng huà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32215,7 +31991,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4694" ANNOTATION_REF="a4692">
-                <ANNOTATION_VALUE>#_ lián-lián yīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lián-lián yīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32285,7 +32061,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4924" ANNOTATION_REF="a4922">
-                <ANNOTATION_VALUE>#_ kàn bào zhǐ zhī lèi de (.) xīn wén</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kàn bào zhǐ zhī lèi de (.) xīn wén</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

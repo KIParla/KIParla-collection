@@ -3735,137 +3735,15 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB118" PARENT_REF="ref@PSB118">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>amo questo nuovo maglione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5" ANNOTATION_REF="a4">
-                <ANNOTATION_VALUE>questo vestito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a377" ANNOTATION_REF="a376">
-                <ANNOTATION_VALUE>facevi questi fermagli per capelli</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>molto rilassato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a493" ANNOTATION_REF="a492">
-                <ANNOTATION_VALUE>laurea a breve</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a744" ANNOTATION_REF="a743">
-                <ANNOTATION_VALUE>passaporto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a749" ANNOTATION_REF="a748">
-                <ANNOTATION_VALUE>ovviamente il passaporto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a782" ANNOTATION_REF="a781">
-                <ANNOTATION_VALUE>bene quello fallimento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a811" ANNOTATION_REF="a810">
-                <ANNOTATION_VALUE>infatti sono in una posizione molto grato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a870" ANNOTATION_REF="a869">
-                <ANNOTATION_VALUE>???</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a946" ANNOTATION_REF="a945">
-                <ANNOTATION_VALUE>perché a volte tipo con giada esce fuori questo argomento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a995" ANNOTATION_REF="a994">
-                <ANNOTATION_VALUE>io apple ( ) ad ogni costo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1030" ANNOTATION_REF="a1029">
-                <ANNOTATION_VALUE>io le ho detto aspetta un secondo fammici pensare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1132" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>no è un po' più l'ambiente ecco l'ambiente t d l</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1232" ANNOTATION_REF="a1231">
-                <ANNOTATION_VALUE>sono solo un ragazzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1381" ANNOTATION_REF="a1380">
-                <ANNOTATION_VALUE>vuoi delle patatine?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1386" ANNOTATION_REF="a1385">
-                <ANNOTATION_VALUE>delle patatine</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1409" ANNOTATION_REF="a1408">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1414" ANNOTATION_REF="a1413">
-                <ANNOTATION_VALUE>sei americana?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1419" ANNOTATION_REF="a1418">
-                <ANNOTATION_VALUE>intelligentona</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1434" ANNOTATION_REF="a1433">
-                <ANNOTATION_VALUE>un commento più spinto no non più spinto però tipo uno erano i primi giorni ad anversa che ero andato in un festival musicale</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1481" ANNOTATION_REF="a1480">
-                <ANNOTATION_VALUE>no poi è vero che molte persone del sud sembrano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1502" ANNOTATION_REF="a1501">
-                <ANNOTATION_VALUE>orgoglioso di essere xxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1603" ANNOTATION_REF="a1602">
-                <ANNOTATION_VALUE>cavolo sta bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB118" PARENT_REF="ref@PSB118">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>amo questo nuovo #sweater</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>amo questo nuovo sweater</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a4">
-                <ANNOTATION_VALUE>questo #dress:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo dress:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4490,7 +4368,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a378" ANNOTATION_REF="a376">
-                <ANNOTATION_VALUE>faceva questi #hairclip</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>faceva questi hairclip</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4600,7 +4478,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a431" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>molto #chill</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>molto chill</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4635,7 +4513,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a453" ANNOTATION_REF="a452">
-                <ANNOTATION_VALUE>devi fare una ricerca su questo argomento fai un #moodboard tipo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>devi fare una ricerca su questo argomento fai un moodboard tipo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4690,7 +4568,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a494" ANNOTATION_REF="a492">
-                <ANNOTATION_VALUE>#_ soon to be graduated</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>soon to be graduated</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4955,12 +4833,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a745" ANNOTATION_REF="a743">
-                <ANNOTATION_VALUE>#_ your passport</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>your passport</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a748">
-                <ANNOTATION_VALUE>#_ ((ride)) of course your passport</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) of course your passport</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4970,7 +4848,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a754" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>quello #vibe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello vibe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5025,7 +4903,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a783" ANNOTATION_REF="a781">
-                <ANNOTATION_VALUE>#right quello fallimento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>right quello fallimento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5055,7 +4933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a812" ANNOTATION_REF="a810">
-                <ANNOTATION_VALUE>infatti sono in una posizione molto #grateful</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>infatti sono in una posizione molto grateful</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5210,7 +5088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a947" ANNOTATION_REF="a945">
-                <ANNOTATION_VALUE>perché a volte tipo con @giada esce fuori questo #topic</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché a volte tipo con @giada esce fuori questo topic</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5290,7 +5168,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a996" ANNOTATION_REF="a994">
-                <ANNOTATION_VALUE>[io apple (#header) #through #and #through</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io apple (header) through and through</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5355,7 +5233,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1031" ANNOTATION_REF="a1029">
-                <ANNOTATION_VALUE>io le ho detto #hold #on [#a #second] #let #me #think #about #that</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io le ho detto hold on [a second] let me think about that</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5525,7 +5403,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1133" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>no è un po' più il li~ l'ambienten ecco l' #environment t d l</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no è un po' più il li~ l'ambienten ecco l' environment t d l</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5615,7 +5493,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1233" ANNOTATION_REF="a1231">
-                <ANNOTATION_VALUE>#_ i'm just a bro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i'm just a bro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5775,12 +5653,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1382" ANNOTATION_REF="a1380">
-                <ANNOTATION_VALUE>#_ &gt;would you like some chips&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;would you like some chips&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1387" ANNOTATION_REF="a1385">
-                <ANNOTATION_VALUE>#_ some chips</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>some chips</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5795,17 +5673,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1410" ANNOTATION_REF="a1408">
-                <ANNOTATION_VALUE>#_ y[e:s]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y[e:s]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1415" ANNOTATION_REF="a1413">
-                <ANNOTATION_VALUE>#_ [are] you an american?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[are] you an american?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1420" ANNOTATION_REF="a1418">
-                <ANNOTATION_VALUE>[#smart]box</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[smart]box</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5815,7 +5693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1435" ANNOTATION_REF="a1433">
-                <ANNOTATION_VALUE>un commento più #wild no non più #wild però tipo uno x erano i primi giorni ad anversa che ero andato in un festival musicale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un commento più wild no non più wild però tipo uno x erano i primi giorni ad anversa che ero andato in un festival musicale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5880,7 +5758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1482" ANNOTATION_REF="a1480">
-                <ANNOTATION_VALUE>no poi è #real che molte persone del sud [sembrano]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no poi è real che molte persone del sud [sembrano]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5900,7 +5778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1503" ANNOTATION_REF="a1501">
-                <ANNOTATION_VALUE>#_ proud to be xxxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>proud to be xxxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6015,7 +5893,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1604" ANNOTATION_REF="a1602">
-                <ANNOTATION_VALUE>#_ damn she okay</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>damn she okay</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7806,68 +7684,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB095" PARENT_REF="ref@PSB095">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>costoso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a931" ANNOTATION_REF="a930">
-                <ANNOTATION_VALUE>perché mi sento in imbarazzo a non saper typare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1033" ANNOTATION_REF="a1032">
-                <ANNOTATION_VALUE>aspetta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1139" ANNOTATION_REF="a1138">
-                <ANNOTATION_VALUE>però imbarazzante veramente perché tipo lei</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1162" ANNOTATION_REF="a1161">
-                <ANNOTATION_VALUE>okay ti hanno fatto il lavaggio del cervello ma non a questo punto cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1211" ANNOTATION_REF="a1210">
-                <ANNOTATION_VALUE>no mega imbarazzante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1235" ANNOTATION_REF="a1234">
-                <ANNOTATION_VALUE>sono solo una ragazza</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1352" ANNOTATION_REF="a1351">
-                <ANNOTATION_VALUE>imbarazzante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1389" ANNOTATION_REF="a1388">
-                <ANNOTATION_VALUE>vuoi delle patatine?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1392" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>oh grazie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1397" ANNOTATION_REF="a1396">
-                <ANNOTATION_VALUE>perché sei così carina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1400" ANNOTATION_REF="a1399">
-                <ANNOTATION_VALUE>oh sei americana?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB095" PARENT_REF="ref@PSB095">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -8076,7 +7892,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a251" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>#_ pricy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pricy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8541,7 +8357,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a684" ANNOTATION_REF="a683">
-                <ANNOTATION_VALUE>xxx #shocking</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx shocking</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8571,7 +8387,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a698" ANNOTATION_REF="a697">
-                <ANNOTATION_VALUE>un: una lezione di legge e: e robe di diritto tipo okay #cool</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un: una lezione di legge e: e robe di diritto tipo okay cool</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8586,7 +8402,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a716" ANNOTATION_REF="a715">
-                <ANNOTATION_VALUE>oh mio dio questo (#sh[ame) a tua sorell~] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh mio dio questo (sh[ame) a tua sorell~] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8611,7 +8427,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a734" ANNOTATION_REF="a733">
-                <ANNOTATION_VALUE>un po' (alla #host)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' (alla host)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8686,7 +8502,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a832" ANNOTATION_REF="a831">
-                <ANNOTATION_VALUE>è molto #real</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è molto real</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8841,7 +8657,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a932" ANNOTATION_REF="a930">
-                <ANNOTATION_VALUE>perché mi sento #cringe a non saper: [(.) typare]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché mi sento cringe a non saper: [(.) typare]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8911,7 +8727,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1032">
-                <ANNOTATION_VALUE>#_ [hold on]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[hold on]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8966,12 +8782,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1108" ANNOTATION_REF="a1107">
-                <ANNOTATION_VALUE>[no #cringe no] lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no cringe no] lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1112" ANNOTATION_REF="a1111">
-                <ANNOTATION_VALUE>cioè no #cringe poi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè no cringe poi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9001,7 +8817,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1140" ANNOTATION_REF="a1138">
-                <ANNOTATION_VALUE>però #cringe veramente perché tipo lei:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però cringe veramente perché tipo lei:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9046,7 +8862,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1163" ANNOTATION_REF="a1161">
-                <ANNOTATION_VALUE>okay #brainwashed ma non a questo ((ride)) punto cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay brainwashed ma non a questo ((ride)) punto cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9096,7 +8912,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1212" ANNOTATION_REF="a1210">
-                <ANNOTATION_VALUE>no mega #cringe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no mega cringe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9136,12 +8952,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1230" ANNOTATION_REF="a1229">
-                <ANNOTATION_VALUE>e io stavo usando il mousepad un po' come una #boomer ((ride)) e lei tipo sai che puoi fare ci tri elle e io tipo sì che lo so però cioè dammi un seco-</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e io stavo usando il mousepad un po' come una boomer ((ride)) e lei tipo sai che puoi fare ci tri elle e io tipo sì che lo so però cioè dammi un seco-</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1236" ANNOTATION_REF="a1234">
-                <ANNOTATION_VALUE>#_ i'm just a girl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i'm just a girl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9291,7 +9107,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1353" ANNOTATION_REF="a1351">
-                <ANNOTATION_VALUE>#_ cringe e:hm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cringe e:hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9351,22 +9167,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1390" ANNOTATION_REF="a1388">
-                <ANNOTATION_VALUE>#_ you want some chi:ps</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>you want some chi:ps</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1393" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>#_ oh thank you ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh thank you ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1398" ANNOTATION_REF="a1396">
-                <ANNOTATION_VALUE>#_ why you so sweet</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>why you so sweet</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1401" ANNOTATION_REF="a1399">
-                <ANNOTATION_VALUE>#_ oh are you american?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh are you american?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

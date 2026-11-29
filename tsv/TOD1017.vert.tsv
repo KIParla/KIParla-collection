@@ -96,7 +96,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 14-8	TO077	14	8	anticipo	anticipo	_	_	_	_	_	linguistic	_	_	_	End=65.107	_	_	_	_
 15-0	TO077	15	0	riguarda	riguarda	_	_	_	_	_	linguistic	_	_	_	Begin=65.474	_	_	_	_
 15-1	TO077	15	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-15-2	TO077	15	2	<disponibilità>	disponibilità	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-13(0)	_	_
+15-2	TO077	15	2	<disponibilità>	disponibilità	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-13	_	_
 15-3	TO077	15	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 15-4	TO077	15	4	questi:::	questi	_	_	_	_	_	linguistic	_	_	_	_	5x3	_	_	_
 15-5	TO077	15	5	volumi.	volumi	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=70.107	_	_	_	_
@@ -2109,7 +2109,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 295-4	TO077	295	4	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 295-5	TO077	295	5	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 295-6	TO077	295	6	rinu~	rinu~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1250.439	_	_	_	_
-296-0	TO077	296	0	>rinuncia<	rinuncia	_	_	_	_	_	linguistic	_	_	_	Begin=1250.911	_	Fast=0-8(0)	_	_
+296-0	TO077	296	0	>rinuncia<	rinuncia	_	_	_	_	_	linguistic	_	_	_	Begin=1250.911	_	Fast=0-8	_	_
 296-1	TO077	296	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 296-2	TO077	296	2	rinunciare	rinunciare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 296-3	TO077	296	3	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2128,7 +2128,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 298-0	TO077	298	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1259.182	_	_	_	_
 298-1	TO077	298	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 298-2	TO077	298	2	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-298-3	TO077	298	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+298-3	TO077	298	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 298-4	TO077	298	4	erano	erano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 298-5	TO077	298	5	bravissimi	bravissimi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 298-6	TO077	298	6	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2139,7 +2139,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 299-1	TO077	299	1	mettiamola	mettiamola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 299-2	TO077	299	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 299-3	TO077	299	3	vogliamo	vogliamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-299-4	TO077	299	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=1267.133	_	Fast=0-4(0)	_	_
+299-4	TO077	299	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=1267.133	_	Fast=0-4	_	_
 300-0	TO077	300	0	erano	erano	_	_	_	_	_	linguistic	_	_	_	Begin=1267.22	_	_	_	_
 300-1	TO077	300	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 300-2	TO077	300	2	rinunciatari	rinunciatari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2286,7 +2286,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 322-0	TO077	322	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1365.542	_	_	_	_
 322-1	TO077	322	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 322-2	TO077	322	2	socialisti	socialisti	_	_	_	_	_	linguistic	_	_	_	End=1367.954	_	_	_	_
-323-0	TO077	323	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1368.147	_	Fast=0-4(0)	_	_
+323-0	TO077	323	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1368.147	_	Fast=0-4	_	_
 323-1	TO077	323	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 323-2	TO077	323	2	unica	unica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-3	TO077	323	3	forza	forza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2301,7 +2301,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 323-12	TO077	323	12	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-13	TO077	323	13	stata	stata	_	_	_	_	_	linguistic	_	_	_	End=1373.318	_	_	_	_
 324-0	TO077	324	0	contraria,	contraria	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1373.581	_	_	_	_
-324-1	TO077	324	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+324-1	TO077	324	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 324-2	TO077	324	2	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 324-3	TO077	324	3	intenderci	intenderci	_	_	_	_	_	linguistic	_	_	_	End=1375.885	_	_	_	_
 325-0	TO077	325	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=1376.267	_	_	_	_
@@ -2956,7 +2956,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 424-1	TO077	424	1	base	base	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 424-2	TO077	424	2	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 424-3	TO077	424	3	quale	quale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-424-4	TO077	424	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+424-4	TO077	424	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 424-5	TO077	424	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 424-6	TO077	424	6	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 424-7	TO077	424	7	chiaramente	chiaramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3876,7 +3876,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 576-0	TO077	576	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=2412.911	_	_	_	_
 576-1	TO077	576	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 576-2	TO077	576	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-576-3	TO077	576	3	>beh<	beh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+576-3	TO077	576	3	>beh<	beh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 576-4	TO077	576	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 576-5	TO077	576	5	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 576-6	TO077	576	6	espulso	espulso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4017,8 +4017,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 596-1	TO077	596	1	indicazione::	indicazione	_	_	_	_	_	linguistic	_	_	_	_	10x2	_	_	_
 596-2	TO077	596	2	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 596-3	TO077	596	3	violenza	violenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-596-4	TO077	596	4	>(tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	0-5(0)	_
-596-5	TO077	596	5	que~)<	que~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2497.58	_	Fast=0-4(0)	0-4(0)	_
+596-4	TO077	596	4	>(tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	0-5(0)	_
+596-5	TO077	596	5	que~)<	que~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2497.58	_	Fast=0-4	0-4(0)	_
 597-0	TO077	597	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=2497.832	_	_	_	_
 597-1	TO077	597	1	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 597-2	TO077	597	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4119,7 +4119,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 612-12	TO077	612	12	cento	cento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 612-13	TO077	612	13	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 612-14	TO077	612	14	voti	voti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-612-15	TO077	612	15	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=2557.546	_	Fast=0-4(0)	_	_
+612-15	TO077	612	15	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=2557.546	_	Fast=0-4	_	_
 613-0	TO077	613	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=2558.235	_	_	_	_
 613-1	TO077	613	1	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 613-2	TO077	613	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4174,7 +4174,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 619-4	TO077	619	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 619-5	TO077	619	5	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 619-6	TO077	619	6	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-619-7	TO077	619	7	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	End=2591.934	_	Fast=0-7(0)	_	_
+619-7	TO077	619	7	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	End=2591.934	_	Fast=0-7	_	_
 620-0	TO077	620	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=2592.285	_	_	_	_
 620-1	TO077	620	1	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-2	TO077	620	2	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4899,7 +4899,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 732-11	TO077	732	11	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 732-12	TO077	732	12	capiva	capiva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 732-13	TO077	732	13	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-732-14	TO077	732	14	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=3070.393	_	Fast=0-4(0)	_	_
+732-14	TO077	732	14	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=3070.393	_	Fast=0-4	_	_
 733-0	TO077	733	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=3070.442	_	_	_	_
 733-1	TO077	733	1	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 733-2	TO077	733	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5789,7 +5789,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 883-8	TO077	883	8	giorni	giorni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 883-9	TO077	883	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 883-10	TO077	883	10	anticipo	anticipo	_	_	_	_	_	linguistic	_	_	_	End=3680.491	_	_	_	_
-884-0	TO077	884	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3680.541	_	Fast=0-4(0)	_	_
+884-0	TO077	884	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3680.541	_	Fast=0-4	_	_
 884-1	TO077	884	1	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 884-2	TO077	884	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 884-3	TO077	884	3	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5881,7 +5881,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 895-4	TO077	895	4	migliaia	migliaia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 895-5	TO077	895	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 895-6	TO077	895	6	migliaia	migliaia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-895-7	TO077	895	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+895-7	TO077	895	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 895-8	TO077	895	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 895-9	TO077	895	9	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 895-10	TO077	895	10	significativa	significativa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5978,7 +5978,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 907-12	TO077	907	12	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 907-13	TO077	907	13	andavano	andavano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 907-14	TO077	907	14	male,	male	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3782.923	_	_	_	_
-908-0	TO077	908	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3782.956	_	Fast=0-4(0)	_	_
+908-0	TO077	908	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3782.956	_	Fast=0-4	_	_
 908-1	TO077	908	1	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 908-2	TO077	908	2	fargliene	fargliene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 908-3	TO077	908	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6013,7 +6013,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 910-8	TO077	910	8	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 910-9	TO077	910	9	andate	andate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 910-10	TO077	910	10	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-910-11	TO077	910	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+910-11	TO077	910	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 910-12	TO077	910	12	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 910-13	TO077	910	13	faceva	faceva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 910-14	TO077	910	14	capo	capo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6231,7 +6231,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 940-6	TO077	940	6	cruciali	cruciali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 940-7	TO077	940	7	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 940-8	TO077	940	8	storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-940-9	TO077	940	9	>bisognerà<	bisognerà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
+940-9	TO077	940	9	>bisognerà<	bisognerà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
 940-10	TO077	940	10	rifletterci	rifletterci	_	_	_	_	_	linguistic	_	_	_	End=3928.021	_	_	_	_
 941-0	TO077	941	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3928.429|End=3929.531	0x2	_	_	_
 942-0	TO077	942	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=3930.936	_	_	_	_
@@ -6572,7 +6572,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 990-14	TO077	990	14	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 990-15	TO077	990	15	nuovo	nuovo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 990-16	TO077	990	16	governo	governo	_	_	_	_	_	linguistic	_	_	_	End=4128.359	_	_	_	_
-991-0	TO077	991	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=4128.587	_	Fast=0-6(0)	_	_
+991-0	TO077	991	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=4128.587	_	Fast=0-6	_	_
 991-1	TO077	991	1	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 991-2	TO077	991	2	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 991-3	TO077	991	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6831,7 +6831,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1032-8	TO077	1032	8	resoconti	resoconti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1032-9	TO077	1032	9	(che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
 1032-10	TO077	1032	10	fece)	fece	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
-1032-11	TO077	1032	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=4285.097	_	Fast=0-4(0)	_	_
+1032-11	TO077	1032	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=4285.097	_	Fast=0-4	_	_
 1033-0	TO077	1033	0	mussolini	mussolini	_	_	_	_	_	linguistic	_	_	_	Begin=4285.829	_	_	_	_
 1033-1	TO077	1033	1	arrivò	arrivò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1033-2	TO077	1033	2	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9393,7 +9393,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1399-8	TO077	1399	8	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1399-9	TO077	1399	9	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1399-10	TO077	1399	10	terzi	terzi	_	_	_	_	_	linguistic	_	_	_	End=5843.16	_	_	_	_
-1400-0	TO077	1400	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=5843.615	_	Fast=0-4(0)	_	_
+1400-0	TO077	1400	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=5843.615	_	Fast=0-4	_	_
 1400-1	TO077	1400	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1400-2	TO077	1400	2	leggi	leggi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1400-3	TO077	1400	3	maggioritarie	maggioritarie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9664,7 +9664,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1433-0	TO077	1433	0	fare	fare	_	_	_	_	_	linguistic	_	_	_	Begin=5985.384	_	_	_	_
 1433-1	TO077	1433	1	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-2	TO077	1433	2	ragionamenti	ragionamenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1433-3	TO077	1433	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+1433-3	TO077	1433	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 1433-4	TO077	1433	4	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-5	TO077	1433	5	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-6	TO077	1433	6	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -243,7 +243,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 25-10	TO999	25	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 25-11	TO999	25	11	@nomepaese?	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Rising|Anonymized=Yes	End=90.125	_	_	_	_
 26-0	BO014	26	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=90.209|End=90.499	_	_	_	_
-27-0	BO014	27	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=90.571|End=91.401	_	Fast=0-6(0)	_	_
+27-0	BO014	27	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=90.571|End=91.401	_	Fast=0-6	_	_
 28-0	BO014	28	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=91.636|End=92.476	0x2	_	_	_
 29-0	BO014	29	0	io,	io	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=92.865|End=93.356	_	_	_	_
 30-0	BO014	30	0	vado,	vado	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=93.63	_	_	_	_
@@ -333,9 +333,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 37-10	BO014	37	10	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-11	BO014	37	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-12	BO014	37	12	sono:	sono	_	_	_	_	_	linguistic	_	_	_	End=126.891	3x1	_	_	_
-38-0	BO014	38	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=126.995|End=127.258	_	Fast=0-4(0)	_	_
+38-0	BO014	38	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=126.995|End=127.258	_	Fast=0-4	_	_
 39-0	BO014	39	0	forse	forse	_	_	_	_	_	linguistic	_	_	_	Begin=127.855	_	_	_	_
-39-1	BO014	39	1	>(diciamo)<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	0-7(0)	_
+39-1	BO014	39	1	>(diciamo)<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	0-7(0)	_
 39-2	BO014	39	2	se	se	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 39-3	BO014	39	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 39-4	BO014	39	4	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1828,7 +1828,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 132-7	BO014	132	7	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 132-8	BO014	132	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 132-9	BO014	132	9	macchietta	macchietta	_	_	_	_	_	linguistic	_	_	_	End=663.83	_	_	_	_
-133-0	BO014	133	0	>quindi<	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=663.986	_	Fast=0-6(0)	_	_
+133-0	BO014	133	0	>quindi<	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=663.986	_	Fast=0-6	_	_
 133-1	BO014	133	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 133-2	BO014	133	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 133-3	BO014	133	3	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2326,11 +2326,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 161-1	BO014	161	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 161-2	BO014	161	2	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 161-3	BO014	161	3	ovunque	ovunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-161-4	BO014	161	4	>in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-161-5	BO014	161	5	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-161-6	BO014	161	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-161-7	BO014	161	7	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10(0)	_	_
-161-8	BO014	161	8	andare<	andare	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-6(0)	_	_
+161-4	BO014	161	4	>in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+161-5	BO014	161	5	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+161-6	BO014	161	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+161-7	BO014	161	7	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10	_	_
+161-8	BO014	161	8	andare<	andare	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-6	_	_
 161-9	BO014	161	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 161-10	BO014	161	10	forse	forse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 161-11	BO014	161	11	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

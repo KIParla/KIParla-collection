@@ -5066,8 +5066,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 908-0	TOI001	908	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1551.22	_	_	_	_
 908-1	TOI001	908	1	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	End=1551.553	_	_	_	_
 909-0	TOI001	909	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1551.626	_	_	_	_
-909-1	TOI001	909	1	[(>allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	0-6(0)	0-6(219)
-909-2	TOI001	909	2	vabbè<)]	vabbè	_	_	_	_	_	linguistic	_	_	_	End=1552.053	_	Fast=0-5(0)	0-5(0)	0-5(219)
+909-1	TOI001	909	1	[(>allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	0-6(0)	0-6(219)
+909-2	TOI001	909	2	vabbè<)]	vabbè	_	_	_	_	_	linguistic	_	_	_	End=1552.053	_	Fast=0-5	0-5(0)	0-5(219)
 910-0	TOI015	910	0	[per	per	_	_	_	_	_	linguistic	_	_	_	Begin=1551.748	_	_	_	0-3(219)
 910-1	TOI015	910	1	c]apire	capire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(219)
 910-2	TOI015	910	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

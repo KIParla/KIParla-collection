@@ -4495,148 +4495,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB113" PARENT_REF="ref@PSB113">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1054" ANNOTATION_REF="a1053">
-                <ANNOTATION_VALUE>okay la sorella del marito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1057" ANNOTATION_REF="a1056">
-                <ANNOTATION_VALUE>cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1070" ANNOTATION_REF="a1069">
-                <ANNOTATION_VALUE>cognato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1079" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>il padre della moglie no parenti di sangue del coniuge</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1082" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>coniuge di un consanguineo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1089" ANNOTATION_REF="a1088">
-                <ANNOTATION_VALUE>la sorella della madre il xx marito della sorella della madre</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1102" ANNOTATION_REF="a1101">
-                <ANNOTATION_VALUE>i fratelli zio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1105" ANNOTATION_REF="a1104">
-                <ANNOTATION_VALUE>okay zio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1108" ANNOTATION_REF="a1107">
-                <ANNOTATION_VALUE>non si chiama zio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1115" ANNOTATION_REF="a1114">
-                <ANNOTATION_VALUE>cognata grande cognata piccola</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1120" ANNOTATION_REF="a1119">
-                <ANNOTATION_VALUE>fratello della moglie cognato maggiore cognato minore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1123" ANNOTATION_REF="a1122">
-                <ANNOTATION_VALUE>sorelle della moglie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1126" ANNOTATION_REF="a1125">
-                <ANNOTATION_VALUE>zia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1129" ANNOTATION_REF="a1128">
-                <ANNOTATION_VALUE>sorella maggiore zia zia minore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1132" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1137" ANNOTATION_REF="a1136">
-                <ANNOTATION_VALUE>fratello maggiore e il marito fratelli della moglie e marito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1171" ANNOTATION_REF="a1170">
-                <ANNOTATION_VALUE>io cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1174" ANNOTATION_REF="a1173">
-                <ANNOTATION_VALUE>se tu hai fratello maggiore cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1187" ANNOTATION_REF="a1186">
-                <ANNOTATION_VALUE>cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1190" ANNOTATION_REF="a1189">
-                <ANNOTATION_VALUE>cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1195" ANNOTATION_REF="a1194">
-                <ANNOTATION_VALUE>cognata cognata fratello piccolo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1202" ANNOTATION_REF="a1201">
-                <ANNOTATION_VALUE>@vittorio è per te cognato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1207" ANNOTATION_REF="a1206">
-                <ANNOTATION_VALUE>qualcuno di @caterina sarebbe cognato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1224" ANNOTATION_REF="a1223">
-                <ANNOTATION_VALUE>devo dire cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1275" ANNOTATION_REF="a1274">
-                <ANNOTATION_VALUE>a moglie di mio fratello maggiore è cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1284" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>cognata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1299" ANNOTATION_REF="a1298">
-                <ANNOTATION_VALUE>è cognato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1302" ANNOTATION_REF="a1301">
-                <ANNOTATION_VALUE>infatti cognato chiamerà cognato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB113" PARENT_REF="ref@PSB113">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4905,7 +4763,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a144" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>$probiamente a roma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>probiamente a roma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5825,7 +5683,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a662" ANNOTATION_REF="a661">
-                <ANNOTATION_VALUE>$esplicemente perché è nero (.) di brasile</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esplicemente perché è nero (.) di brasile</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6455,7 +6313,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>#_ xí jìn píng mi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xí jìn píng mi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6485,12 +6343,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1055" ANNOTATION_REF="a1053">
-                <ANNOTATION_VALUE>okay #zhàng #fū #de #mèi #mèi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay zhàng fū de mèi mèi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1058" ANNOTATION_REF="a1056">
-                <ANNOTATION_VALUE>#_ xiǎo gū zi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xiǎo gū zi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6510,7 +6368,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1071" ANNOTATION_REF="a1069">
-                <ANNOTATION_VALUE>#_ dà jiù zi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dà jiù zi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6530,12 +6388,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1080" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>#_ qī zǐ de fù qīn no pèi ǒu zhī xuè qīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qī zǐ de fù qīn no pèi ǒu zhī xuè qīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1083" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>#_ xuè qīn zhī pèi ǒu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xuè qīn zhī pèi ǒu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6550,7 +6408,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1090" ANNOTATION_REF="a1088">
-                <ANNOTATION_VALUE>#_ mǔ qīn zhī jiě mèi mǔ qīn de jiě jiě °xx° de zhàng fū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mǔ qīn zhī jiě mèi mǔ qīn de jiě jiě °xx° de zhàng fū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6580,17 +6438,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1103" ANNOTATION_REF="a1101">
-                <ANNOTATION_VALUE>i fratelli (.) #dà #bó</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i fratelli (.) dà bó</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1106" ANNOTATION_REF="a1104">
-                <ANNOTATION_VALUE>okay (.) #dà #bó e:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay (.) dà bó e:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1109" ANNOTATION_REF="a1107">
-                <ANNOTATION_VALUE>#_ (°bú jiào shū°)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(°bú jiào shū°)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6600,7 +6458,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1116" ANNOTATION_REF="a1114">
-                <ANNOTATION_VALUE>#_ dà gū zǐ xiǎo gū zǐ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dà gū zǐ xiǎo gū zǐ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6610,27 +6468,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1121" ANNOTATION_REF="a1119">
-                <ANNOTATION_VALUE>#_ qī zǐ xiōng zhǎng dà jiù zǐ xiǎo jiù zǐ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qī zǐ xiōng zhǎng dà jiù zǐ xiǎo jiù zǐ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1124" ANNOTATION_REF="a1122">
-                <ANNOTATION_VALUE>#_ qī zǐ jiě mèi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qī zǐ jiě mèi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1127" ANNOTATION_REF="a1125">
-                <ANNOTATION_VALUE>#_ yí jiě</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yí jiě</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1130" ANNOTATION_REF="a1128">
-                <ANNOTATION_VALUE>#_ dà jiě yí mèi yí xiǎo yí zǐ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dà jiě yí mèi yí xiǎo yí zǐ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1133" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>#_ xiǎo gū zǐ xiǎo yí zǐ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xiǎo gū zǐ xiǎo yí zǐ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6640,7 +6498,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1138" ANNOTATION_REF="a1136">
-                <ANNOTATION_VALUE>#_ xiōng yǔ [fū:] (.) qī yǔ fū zhī dì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xiōng yǔ [fū:] (.) qī yǔ fū zhī dì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6705,12 +6563,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1172" ANNOTATION_REF="a1170">
-                <ANNOTATION_VALUE>io #dà #sǎo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io dà sǎo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1175" ANNOTATION_REF="a1173">
-                <ANNOTATION_VALUE>se tu hai fratello maggiore #dà #sǎo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se tu hai fratello maggiore dà sǎo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6735,12 +6593,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1188" ANNOTATION_REF="a1186">
-                <ANNOTATION_VALUE>#_ dì mèi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dì mèi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1191" ANNOTATION_REF="a1189">
-                <ANNOTATION_VALUE>#_ dì mèi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dì mèi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6750,7 +6608,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1196" ANNOTATION_REF="a1194">
-                <ANNOTATION_VALUE>#_ dì mèi dì xí dì~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dì mèi dì xí dì~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6765,7 +6623,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1203" ANNOTATION_REF="a1201">
-                <ANNOTATION_VALUE>@vittorio è per te #jiě #fū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@vittorio è per te jiě fū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6775,7 +6633,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1208" ANNOTATION_REF="a1206">
-                <ANNOTATION_VALUE>qualcuno di @caterina &gt;sarebbe&lt; #mèi #fū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qualcuno di @caterina &gt;sarebbe&lt; mèi fū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6815,7 +6673,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1225" ANNOTATION_REF="a1223">
-                <ANNOTATION_VALUE>devo dire #dà #sǎo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>devo dire dà sǎo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6920,7 +6778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1276" ANNOTATION_REF="a1274">
-                <ANNOTATION_VALUE>la moglie di mio fratello maggiore è #dà #sǎo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la moglie di mio fratello maggiore è dà sǎo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6940,7 +6798,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1285" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>#_ dì mèi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dì mèi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6960,12 +6818,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1300" ANNOTATION_REF="a1298">
-                <ANNOTATION_VALUE>è #jiě #fū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è jiě fū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1303" ANNOTATION_REF="a1301">
-                <ANNOTATION_VALUE>eh infatti #wáng #fán chiamerà #jiě #fū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh infatti wáng fán chiamerà jiě fū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6975,7 +6833,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1309" ANNOTATION_REF="a1308">
-                <ANNOTATION_VALUE>bisogna aggiungere #biǎo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bisogna aggiungere biǎo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8611,13 +8469,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB114" PARENT_REF="ref@PSB114">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1140" ANNOTATION_REF="a1139">
-                <ANNOTATION_VALUE>cosa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB114" PARENT_REF="ref@PSB114">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -8971,7 +8822,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a458" ANNOTATION_REF="a457">
-                <ANNOTATION_VALUE>#_ if you want to play</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>if you want to play</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9376,7 +9227,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1038" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>#_ °xxx° xí jìn píng?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°xxx° xí jìn píng?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9406,7 +9257,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1141" ANNOTATION_REF="a1139">
-                <ANNOTATION_VALUE>#_ [shén me]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[shén me]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

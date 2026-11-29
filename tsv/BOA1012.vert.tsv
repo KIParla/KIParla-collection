@@ -8,12 +8,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-2	BO042	2	2	frequentante	frequentante	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 2-3	BO042	2	3	di::°	di	_	_	_	_	_	linguistic	_	_	Volume=Low	End=11.13	1x2	_	_	_
 3-0	BO042	3	0	di::	di	_	_	_	_	_	linguistic	_	_	_	Begin=11.86	1x2	_	_	_
-3-1	BO042	3	1	>lingua	lingua	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-3-2	BO042	3	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-3-3	BO042	3	3	cultura	cultura	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-3-4	BO042	3	4	italiana	italiana	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
-3-5	BO042	3	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-3-6	BO042	3	6	s[tranie]ri<	stranieri	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	1-7(0)
+3-1	BO042	3	1	>lingua	lingua	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+3-2	BO042	3	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+3-3	BO042	3	3	cultura	cultura	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+3-4	BO042	3	4	italiana	italiana	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
+3-5	BO042	3	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+3-6	BO042	3	6	s[tranie]ri<	stranieri	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	1-7(0)
 3-7	BO042	3	7	e::	e	_	_	_	_	_	linguistic	_	_	_	End=14.04	0x2	_	_	_
 4-0	BO026	4	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=13.065|End=13.38	_	_	_	0-2(0)
 5-0	BO042	5	0	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	Begin=14.565	_	_	_	_
@@ -223,7 +223,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 42-8	BO026	42	8	suo	suo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 42-9	BO026	42	9	nome:	nome	_	_	_	_	_	linguistic	_	_	_	End=95.95	3x1	_	_	_
 43-0	BO042	43	0	[certo].	certo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=94.21|End=94.773	_	_	_	0-5(13)
-44-0	BO042	44	0	<q[uindi]>,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=96.3|End=96.88	_	Slow=0-6(0)	_	1-6(14)
+44-0	BO042	44	0	<q[uindi]>,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=96.3|End=96.88	_	Slow=0-6	_	1-6(14)
 45-0	BO026	45	0	[se	se	_	_	_	_	_	linguistic	_	_	_	Begin=96.52	_	_	_	0-2(14)
 45-1	BO026	45	1	pro]prio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(14)
 45-2	BO026	45	2	vuole	vuole	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -336,7 +336,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 59-3	BO042	59	3	iniziano	iniziano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-4	BO042	59	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-5	BO042	59	5	dodici.	dodici	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=136.26	_	_	_	_
-60-0	BO042	60	0	<q[uindi>],	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=138.09|End=139.298	_	Slow=0-6(0)	_	1-6(19)
+60-0	BO042	60	0	<q[uindi>],	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=138.09|End=139.298	_	Slow=0-6	_	1-6(19)
 61-0	BO026	61	0	[e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=138.243	0x1	_	_	0-1(19)
 61-1	BO026	61	1	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
 61-2	BO026	61	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)

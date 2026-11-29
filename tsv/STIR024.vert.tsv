@@ -1325,7 +1325,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 215-15	PST211	215	15	preferisci	preferisci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 215-16	PST211	215	16	farlo	farlo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 215-17	PST211	215	17	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-215-18	PST211	215	18	>riesce<	riesce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+215-18	PST211	215	18	>riesce<	riesce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 215-19	PST211	215	19	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 215-20	PST211	215	20	più:,	più	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=412.319	2x1	_	_	_
 216-0	PST058	216	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=412.618	_	_	_	_

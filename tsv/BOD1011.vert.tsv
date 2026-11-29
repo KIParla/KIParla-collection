@@ -4,7 +4,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1-0	BO112	1	0	incominciamo,	incominciamo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5.21|End=5.91	_	_	_	_
 2-0	BO112	2	0	ragazzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	Begin=9.121	_	_	_	_
 2-1	BO112	2	1	oggi,	oggi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=11.465	_	_	_	_
-3-0	BO112	3	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=15.06	_	Fast=0-6(0)	_	_
+3-0	BO112	3	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=15.06	_	Fast=0-6	_	_
 3-1	BO112	3	1	oggi	oggi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 3-2	BO112	3	2	io	io	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 3-3	BO112	3	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -784,7 +784,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 89-8	BO112	89	8	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 89-9	BO112	89	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 89-10	BO112	89	10	rimasto,	rimasto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=329.935	_	_	_	_
-90-0	BO112	90	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=330.578	_	Fast=0-6(0)	_	_
+90-0	BO112	90	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=330.578	_	Fast=0-6	_	_
 90-1	BO112	90	1	esibizioni	esibizioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-2	BO112	90	2	etnologiche,	etnologiche	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 90-3	BO112	90	3	sappiamo	sappiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -802,8 +802,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 92-4	BO112	92	4	volta	volta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-5	BO112	92	5	venivano	venivano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-6	BO112	92	6	chiamati	chiamati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-92-7	BO112	92	7	<zoo	zoo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-92-8	BO112	92	8	umani>.	umani	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=338.74	_	Slow=0-5(0)	_	_
+92-7	BO112	92	7	<zoo	zoo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+92-8	BO112	92	8	umani>.	umani	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=338.74	_	Slow=0-5	_	_
 93-0	BO112	93	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=338.84	_	_	_	_
 93-1	BO112	93	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 93-2	BO112	93	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1955,7 +1955,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 242-4	BO112	242	4	bravo.	bravo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=859.141	_	_	_	_
 243-0	??	243	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=860.475	_	_	_	_
 243-1	??	243	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-243-2	??	243	2	>presume<	presume	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+243-2	??	243	2	>presume<	presume	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 243-3	??	243	3	che::	che	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 243-4	??	243	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 243-5	??	243	5	evoluzionismo	evoluzionismo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2220,7 +2220,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 276-7	BO112	276	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 276-8	BO112	276	8	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 276-9	BO112	276	9	fratelli,	fratelli	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=983.253	_	_	_	_
-277-0	BO112	277	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=983.293	_	Fast=0-4(0)	_	_
+277-0	BO112	277	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=983.293	_	Fast=0-4	_	_
 277-1	BO112	277	1	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-2	BO112	277	2	uomini	uomini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-3	BO112	277	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2296,7 +2296,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 284-5	BO112	284	5	quest'	quest'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 284-6	BO112	284	6	idea	idea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 284-7	BO112	284	7	centrale.	centrale	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1010.85	_	_	_	_
-285-0	BO112	285	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1010.991	_	Fast=0-4(0)	_	_
+285-0	BO112	285	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1010.991	_	Fast=0-4	_	_
 285-1	BO112	285	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 285-2	BO112	285	2	unitpa	unitpa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 285-3	BO112	285	3	psichica	psichica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2352,7 +2352,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 292-10	BO112	292	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-11	BO112	292	11	persona	persona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-12	BO112	292	12	colta,	colta	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-292-13	BO112	292	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+292-13	BO112	292	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 292-14	BO112	292	14	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-15	BO112	292	15	cultura,	cultura	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 292-16	BO112	292	16	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2530,7 +2530,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 310-17	BO112	310	17	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-18	BO112	310	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-19	BO112	310	19	familiare?	familiare	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1101.52	_	_	_	_
-311-0	BO112	311	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1102.176	_	Fast=0-6(0)	_	_
+311-0	BO112	311	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1102.176	_	Fast=0-6	_	_
 311-1	BO112	311	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 311-2	BO112	311	2	concetto	concetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 311-3	BO112	311	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3447,7 +3447,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 427-0	BO112	427	0	uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1499.74	_	_	_	_
 427-1	BO112	427	1	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 427-2	BO112	427	2	esempi,	esempi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1500.7	_	_	_	_
-428-0	BO112	428	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1500.82	_	Fast=0-6(0)	_	_
+428-0	BO112	428	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1500.82	_	Fast=0-6	_	_
 428-1	BO112	428	1	m::	m	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 428-2	BO112	428	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-3	BO112	428	3	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4625,9 +4625,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 581-3	BO112	581	3	importanza.	importanza	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 581-4	BO112	581	4	insomma	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 581-5	BO112	581	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-581-6	BO112	581	6	>la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-581-7	BO112	581	7	cultura	cultura	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-581-8	BO112	581	8	stratificata<,	stratificata	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2009.211	_	Fast=0-12(0)	_	_
+581-6	BO112	581	6	>la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+581-7	BO112	581	7	cultura	cultura	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+581-8	BO112	581	8	stratificata<,	stratificata	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2009.211	_	Fast=0-12	_	_
 582-0	BO112	582	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=2009.34	_	_	_	_
 582-1	BO112	582	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-2	BO112	582	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5631,9 +5631,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 711-0	BO112	711	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=2391.8	_	_	_	_
 711-1	BO112	711	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 711-2	BO112	711	2	no,	no	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-711-3	BO112	711	3	<lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-711-4	BO112	711	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-711-5	BO112	711	5	entra>	entra	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+711-3	BO112	711	3	<lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+711-4	BO112	711	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+711-5	BO112	711	5	entra>	entra	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 711-6	BO112	711	6	nelle	nelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 711-7	BO112	711	7	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 711-8	BO112	711	8	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5729,7 +5729,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 725-0	BO112	725	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=2427.735	_	_	_	_
 725-1	BO112	725	1	a:::hm	ahm	_	_	_	_	_	linguistic	_	_	_	End=2428.815	0x3	_	_	_
 726-0	BO112	726	0	ero	ero	_	_	_	_	_	linguistic	_	_	_	Begin=2428.958|End=2429.425	_	_	_	_
-727-0	BO112	727	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2430.253	_	Fast=0-4(0)	_	_
+727-0	BO112	727	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2430.253	_	Fast=0-4	_	_
 727-1	BO112	727	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 727-2	BO112	727	2	pratica	pratica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 727-3	BO112	727	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5901,7 +5901,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 751-3	BO112	751	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 751-4	BO112	751	4	dimensione,	dimensione	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2496.283	_	_	_	_
 752-0	BO112	752	0	invisibile.	invisibile	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=2496.426|End=2497.34	_	_	_	_
-753-0	BO112	753	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2498.408	_	Fast=0-4(0)	_	_
+753-0	BO112	753	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2498.408	_	Fast=0-4	_	_
 753-1	BO112	753	1	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 753-2	BO112	753	2	momento	momento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 753-3	BO112	753	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6091,7 +6091,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 776-8	BO112	776	8	ragiona	ragiona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 776-9	BO112	776	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 776-10	BO112	776	10	antropologo.	antropologo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2604.325	_	_	_	_
-777-0	BO112	777	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2604.633	_	Fast=0-4(0)	_	_
+777-0	BO112	777	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2604.633	_	Fast=0-4	_	_
 777-1	BO112	777	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 777-2	BO112	777	2	funziona	funziona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 777-3	BO112	777	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6529,7 +6529,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 844-16	BO112	844	16	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 844-17	BO112	844	17	questo	questo	_	_	_	_	_	linguistic	_	_	_	End=2811.975	_	_	_	_
 845-0	BO112	845	0	ecco.	ecco	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=2812.07	_	_	_	_
-845-1	BO112	845	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+845-1	BO112	845	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 845-2	BO112	845	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 845-3	BO112	845	3	idea	idea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 845-4	BO112	845	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6763,7 +6763,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 880-5	BO112	880	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 880-6	BO112	880	6	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 880-7	BO112	880	7	tecnico	tecnico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-880-8	BO112	880	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+880-8	BO112	880	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 880-9	BO112	880	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 880-10	BO112	880	10	matrimoni	matrimoni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 880-11	BO112	880	11	obbligati.	obbligati	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2919.313	_	_	_	_
@@ -6809,7 +6809,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 888-4	BO112	888	4	questo:	questo	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 888-5	BO112	888	5	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 888-6	BO112	888	6	conoscenza,	conoscenza	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2936.13	_	_	_	_
-889-0	BO112	889	0	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=2936.321	_	Fast=0-7(0)	_	_
+889-0	BO112	889	0	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=2936.321	_	Fast=0-7	_	_
 889-1	BO112	889	1	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 889-2	BO112	889	2	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 889-3	BO112	889	3	riscontri	riscontri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7534,7 +7534,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 997-0	BO112	997	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=3244.621	_	_	_	_
 997-1	BO112	997	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 997-2	BO112	997	2	raccomando,	raccomando	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-997-3	BO112	997	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+997-3	BO112	997	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 997-4	BO112	997	4	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 997-5	BO112	997	5	facciam	facciam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 997-6	BO112	997	6	finta	finta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7733,10 +7733,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1031-8	BO112	1031	8	donne	donne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1031-9	BO112	1031	9	abruzzesi	abruzzesi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1031-10	BO112	1031	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1031-11	BO112	1031	11	>vennero	vennero	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-1031-12	BO112	1031	12	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1031-13	BO112	1031	13	emilia	emilia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-1031-14	BO112	1031	14	romagna<,	romagna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Fast=0-7(0)	_	_
+1031-11	BO112	1031	11	>vennero	vennero	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+1031-12	BO112	1031	12	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1031-13	BO112	1031	13	emilia	emilia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+1031-14	BO112	1031	14	romagna<,	romagna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Fast=0-7	_	_
 1031-15	BO112	1031	15	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1031-16	BO112	1031	16	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1031-17	BO112	1031	17	venute	venute	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8025,7 +8025,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1066-8	??	1066	8	perché::	perché	_	_	_	_	_	linguistic	_	_	_	End=3464.478	5x2	_	_	_
 1067-0	??	1067	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=3464.678|End=3465.878	0x2	_	_	_
 1068-0	??	1068	0	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	Begin=3466.243	_	_	_	_
-1068-1	??	1068	1	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+1068-1	??	1068	1	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 1068-2	??	1068	2	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1068-3	??	1068	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1068-4	??	1068	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8522,7 +8522,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1138-3	??	1138	3	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-4	??	1138	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-5	??	1138	5	occasionale	occasionale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1138-6	??	1138	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+1138-6	??	1138	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 1138-7	??	1138	7	erano	erano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-8	??	1138	8	quasi	quasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-9	??	1138	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8953,8 +8953,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1206-0	??	1206	0	ambivalente.	ambivalente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=3855.753|End=3856.417	_	_	_	_
 1207-0	BO112	1207	0	ambivale~	ambivale~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=3856.417	_	_	_	_
 1207-1	BO112	1207	1	ambivalente.	ambivalente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3857.616	_	_	_	_
-1208-0	BO112	1208	0	>politicamente	politicamente	_	_	_	_	_	linguistic	_	_	_	Begin=3857.865	_	Fast=0-13(0)	_	_
-1208-1	BO112	1208	1	utile<.	utile	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	Fast=0-5(0)	_	_
+1208-0	BO112	1208	0	>politicamente	politicamente	_	_	_	_	_	linguistic	_	_	_	Begin=3857.865	_	Fast=0-13	_	_
+1208-1	BO112	1208	1	utile<.	utile	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	Fast=0-5	_	_
 1208-2	BO112	1208	2	instabile	instabile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1208-3	BO112	1208	3	imprevedibile,	imprevedibile	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 1208-4	BO112	1208	4	moderno,	moderno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3861.31	_	_	_	_
@@ -9052,7 +9052,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1227-6	??	1227	6	attivamente	attivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1227-7	??	1227	7	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1227-8	??	1227	8	matrimonio.	matrimonio	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
-1227-9	??	1227	9	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+1227-9	??	1227	9	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 1227-10	??	1227	10	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1227-11	??	1227	11	due	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 1227-12	??	1227	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

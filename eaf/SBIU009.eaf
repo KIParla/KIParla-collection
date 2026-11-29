@@ -5906,198 +5906,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB039" PARENT_REF="ref@PSB039">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a94" ANNOTATION_REF="a93">
-                <ANNOTATION_VALUE>fiumi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a135" ANNOTATION_REF="a134">
-                <ANNOTATION_VALUE>camminare in giro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>quando saprò</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a241" ANNOTATION_REF="a240">
-                <ANNOTATION_VALUE>qualcosa in più</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>magari un business o qualcosa però in europe è molto costoso come posso?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a289" ANNOTATION_REF="a288">
-                <ANNOTATION_VALUE>se non hai successo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a306" ANNOTATION_REF="a305">
-                <ANNOTATION_VALUE>pellet di legno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a309" ANNOTATION_REF="a308">
-                <ANNOTATION_VALUE>tipo un combustibile</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>interessate</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a361" ANNOTATION_REF="a360">
-                <ANNOTATION_VALUE>di istruzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a406" ANNOTATION_REF="a405">
-                <ANNOTATION_VALUE>ucraino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a465" ANNOTATION_REF="a464">
-                <ANNOTATION_VALUE>e anche film</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a470" ANNOTATION_REF="a469">
-                <ANNOTATION_VALUE>film in cinema</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a475" ANNOTATION_REF="a474">
-                <ANNOTATION_VALUE>nel</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a486" ANNOTATION_REF="a485">
-                <ANNOTATION_VALUE>specialmente quando io ero più piccolo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a511" ANNOTATION_REF="a510">
-                <ANNOTATION_VALUE>hanno vinto l'eurovision</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a550" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE>sono stati più è stato più famoso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a573" ANNOTATION_REF="a572">
-                <ANNOTATION_VALUE>ho un testo oppure ad esempio google translate</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a582" ANNOTATION_REF="a581">
-                <ANNOTATION_VALUE>sì se provi a tradurre dall'ucraino all'italiano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a589" ANNOTATION_REF="a588">
-                <ANNOTATION_VALUE>va abbastanza male</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a594" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>ma se provi a tradurre dall'inglese all'italiano va molto meglio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a651" ANNOTATION_REF="a650">
-                <ANNOTATION_VALUE>vicino al benzinaio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a716" ANNOTATION_REF="a715">
-                <ANNOTATION_VALUE>sapeva già</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a755" ANNOTATION_REF="a754">
-                <ANNOTATION_VALUE>devi avere tonnellate di documenti per qualsiasi cosa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a764" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>quindi noi abbiamo problemi però noi abbiamo anche i nostri lati positivi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a785" ANNOTATION_REF="a784">
-                <ANNOTATION_VALUE>magari che i vostri negozi non sono aperti dopo le undici di sera</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a812" ANNOTATION_REF="a811">
-                <ANNOTATION_VALUE>vivevo in una città piccola</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a867" ANNOTATION_REF="a866">
-                <ANNOTATION_VALUE>dipende quando tempo devi trascorrere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a874" ANNOTATION_REF="a873">
-                <ANNOTATION_VALUE>se è poco o periodi di tempo più lunghi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a879" ANNOTATION_REF="a878">
-                <ANNOTATION_VALUE>se più brevi allora spiaggia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a954" ANNOTATION_REF="a953">
-                <ANNOTATION_VALUE>da voi piace parlare di cibo come hai mangiato oggi e così via</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a957" ANNOTATION_REF="a956">
-                <ANNOTATION_VALUE>da noi non parliamo quasi per niente di cibo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a992" ANNOTATION_REF="a991">
-                <ANNOTATION_VALUE>tipi di pasta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1109" ANNOTATION_REF="a1108">
-                <ANNOTATION_VALUE>questo paese ad esempio mettere molti soldi per migliorare ad esempio progra~</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1114" ANNOTATION_REF="a1113">
-                <ANNOTATION_VALUE>programmi l'istruzione e così via non è un paese per aprire una start up o qualcosa del genere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1121" ANNOTATION_REF="a1120">
-                <ANNOTATION_VALUE>purtroppo però</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1132" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE>da settembre ques~ l'anno scorso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1237" ANNOTATION_REF="a1236">
-                <ANNOTATION_VALUE>grazie al contesto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB039" PARENT_REF="ref@PSB039">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
@@ -6201,12 +6009,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a95" ANNOTATION_REF="a93">
-                <ANNOTATION_VALUE>#_ rivers</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rivers</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a99" ANNOTATION_REF="a98">
-                <ANNOTATION_VALUE># [#yeah] can~ canali e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[yeah] can~ canali e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6246,7 +6054,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a134">
-                <ANNOTATION_VALUE>#_ e:h just walk around</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h just walk around</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6351,7 +6159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a229">
-                <ANNOTATION_VALUE># a:::h ancora niente studio le lingue e:: ancora studio il mio (.) #college in ucraina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:::h ancora niente studio le lingue e:: ancora studio il mio (.) college in ucraina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6361,12 +6169,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a237" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>#_ when i will (.) know</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>when i will (.) know</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a242" ANNOTATION_REF="a240">
-                <ANNOTATION_VALUE>#_ a bit more</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a bit more</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6386,7 +6194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a259" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE># magari: eh (.) un business o qualcosa però: (.) in in europa mol~ molto: (.) #expensive come come posso:?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari: eh (.) un business o qualcosa però: (.) in in europa mol~ molto: (.) expensive come come posso:?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6416,7 +6224,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a290" ANNOTATION_REF="a288">
-                <ANNOTATION_VALUE>#_ if you not success</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>if you not success</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6441,12 +6249,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a307" ANNOTATION_REF="a305">
-                <ANNOTATION_VALUE>#_ a:h wooden pellets</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:h wooden pellets</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a310" ANNOTATION_REF="a308">
-                <ANNOTATION_VALUE>#_ e:hm it's like fool [fuel]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm it's like fool [fuel]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6471,7 +6279,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a323" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>#_ interested</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>interested</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6506,7 +6314,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a353" ANNOTATION_REF="a352">
-                <ANNOTATION_VALUE># in ucraina ancora no #college</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in ucraina ancora no college</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6516,7 +6324,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a362" ANNOTATION_REF="a360">
-                <ANNOTATION_VALUE># di: e::h edu~ #educatio[n]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di: e::h edu~ educatio[n]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6531,7 +6339,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a370" ANNOTATION_REF="a369">
-                <ANNOTATION_VALUE># e:h per e:h il mio #college in ucraina e: dopo non so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h per e:h il mio college in ucraina e: dopo non so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6566,7 +6374,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a407" ANNOTATION_REF="a405">
-                <ANNOTATION_VALUE>#_ ehm: ukrainian</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm: ukrainian</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6636,17 +6444,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a466" ANNOTATION_REF="a464">
-                <ANNOTATION_VALUE># e:hm (.) e anche:: (.) e:hm (.) #movies</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm (.) e anche:: (.) e:hm (.) movies</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a471" ANNOTATION_REF="a469">
-                <ANNOTATION_VALUE># #movies in:: (.) cinema</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>movies in:: (.) cinema</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a476" ANNOTATION_REF="a474">
-                <ANNOTATION_VALUE>#_ in the:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in the:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6661,7 +6469,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a487" ANNOTATION_REF="a485">
-                <ANNOTATION_VALUE># e:hm (.) #especially quando io ero: (.) m:h ero più piccolo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm (.) especially quando io ero: (.) m:h ero più piccolo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6701,7 +6509,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a512" ANNOTATION_REF="a510">
-                <ANNOTATION_VALUE>#_ won e:h eurovisio[n]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>won e:h eurovisio[n]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6746,7 +6554,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a551" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE># [s~ eh] sono stati più: (.) è stat(o) più (.) #popular</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[s~ eh] sono stati più: (.) è stat(o) più (.) popular</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6776,7 +6584,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a574" ANNOTATION_REF="a572">
-                <ANNOTATION_VALUE># ehm: ho:: un #text (.) #or ehm: (.) ehm: #like google translate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm: ho:: un text (.) or ehm: (.) ehm: like google translate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6786,22 +6594,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a583" ANNOTATION_REF="a581">
-                <ANNOTATION_VALUE># [sì s~] s~ se: se provi: a: (.) #to #translate (.) #from #ukrainian #to #italia[n]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì s~] s~ se: se provi: a: (.) to translate (.) from ukrainian to italia[n]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a590" ANNOTATION_REF="a588">
-                <ANNOTATION_VALUE>#_ [i]t's kinda bad</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[i]t's kinda bad</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a595" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>#_ [but if you] try to translate (.) from english to italian i[s (.) much better]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[but if you] try to translate (.) from english to italian i[s (.) much better]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a603" ANNOTATION_REF="a602">
-                <ANNOTATION_VALUE>#_ yeah</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yeah</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6871,7 +6679,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a652" ANNOTATION_REF="a650">
-                <ANNOTATION_VALUE># e:hm vicino a: #fuel #station</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm vicino a: fuel station</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6951,7 +6759,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a717" ANNOTATION_REF="a715">
-                <ANNOTATION_VALUE>#_ already (.) already knew</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>already (.) already knew</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6971,7 +6779,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a727" ANNOTATION_REF="a726">
-                <ANNOTATION_VALUE>tipo $qualchi giorni: prima</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo qualchi giorni: prima</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7016,7 +6824,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a756" ANNOTATION_REF="a754">
-                <ANNOTATION_VALUE>#_ you have to e:hm (.) have to have like e:hm tons of documents per: for everyth[ing]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>you have to e:hm (.) have to have like e:hm tons of documents per: for everyth[ing]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7031,7 +6839,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a765" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE># °quindi° noi abbiamo problemi però: noi abbiamo anche: (.) nostre: (.) #strong #sides</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°quindi° noi abbiamo problemi però: noi abbiamo anche: (.) nostre: (.) strong sides</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7061,7 +6869,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a786" ANNOTATION_REF="a784">
-                <ANNOTATION_VALUE># m~ magari: che ehm #your #stores #doesn't #work ehm: #like #after #eleven [#pm]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m~ magari: che ehm your stores doesn't work ehm: like after eleven [pm]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7091,7 +6899,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a813" ANNOTATION_REF="a811">
-                <ANNOTATION_VALUE>#_ lived in a: small ci[ty]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lived in a: small ci[ty]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7151,12 +6959,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a868" ANNOTATION_REF="a866">
-                <ANNOTATION_VALUE># dipende: #how #many #time (.) [#you #have #t]o #spend</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dipende: how many time (.) [you have t]o spend</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a875" ANNOTATION_REF="a873">
-                <ANNOTATION_VALUE>#_ e:hm if it's a bit e:hm (.) larger period(s) of time</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm if it's a bit e:hm (.) larger period(s) of time</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7166,7 +6974,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a880" ANNOTATION_REF="a878">
-                <ANNOTATION_VALUE># se: (.) #shorter [(.)] e:hm #then: (.) e:hm spiagg(e)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se: (.) shorter [(.)] e:hm then: (.) e:hm spiagg(e)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7206,12 +7014,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a918" ANNOTATION_REF="a917">
-                <ANNOTATION_VALUE>na~ non è e:hm una grande $difrezione però::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>na~ non è e:hm una grande difrezione però::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a920" ANNOTATION_REF="a919">
-                <ANNOTATION_VALUE># però: vostra: (.) #area</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però: vostra: (.) area</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7251,12 +7059,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a955" ANNOTATION_REF="a953">
-                <ANNOTATION_VALUE>e:hm (.) da voi piace parlare: e:hm #about #food #how #did #you: #how #did #you #eat #today #and #stuff</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm (.) da voi piace parlare: e:hm about food how did you: how did you eat today and stuff</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a958" ANNOTATION_REF="a956">
-                <ANNOTATION_VALUE># noi: (.) m:h non (.) #we #we #don't #talk #about #it #almost (.) #almost #nothing</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>noi: (.) m:h non (.) we we don't talk about it almost (.) almost nothing</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7301,7 +7109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a993" ANNOTATION_REF="a991">
-                <ANNOTATION_VALUE>#_ kinds of: of pasta:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kinds of: of pasta:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7431,17 +7239,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1110" ANNOTATION_REF="a1108">
-                <ANNOTATION_VALUE>#_ this country: which is: (.) like to put a lot of money to:: improve e:hm like progra~ m:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>this country: which is: (.) like to put a lot of money to:: improve e:hm like progra~ m:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1115" ANNOTATION_REF="a1113">
-                <ANNOTATION_VALUE>#_ pro~ program education and stuff it'[s n~] it's not country for start-up or something</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pro~ program education and stuff it'[s n~] it's not country for start-up or something</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1122" ANNOTATION_REF="a1120">
-                <ANNOTATION_VALUE>#_ unfortunately (th[ough])</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>unfortunately (th[ough])</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7456,7 +7264,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1133" ANNOTATION_REF="a1131">
-                <ANNOTATION_VALUE># e:hm da: settembre: ques~ e:hm #last #year</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:hm da: settembre: ques~ e:hm last year</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7581,7 +7389,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1238" ANNOTATION_REF="a1236">
-                <ANNOTATION_VALUE>#_ m:h because of e:hm context</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h because of e:hm context</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

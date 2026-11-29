@@ -3903,7 +3903,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 456-20	PST042	456	20	f:~	f~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1473.096	0x1	_	_	_
 457-0	PST042	457	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=1473.235	_	_	_	_
 457-1	PST042	457	1	capire	capire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-457-2	PST042	457	2	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+457-2	PST042	457	2	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 457-3	PST042	457	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 457-4	PST042	457	4	stava	stava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 457-5	PST042	457	5	facendo::	facendo	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
@@ -7416,7 +7416,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 882-0	PST212	882	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=2836.657	_	_	_	_
 882-1	PST212	882	1	be:ne	bene	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
 882-2	PST212	882	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-882-3	PST212	882	3	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
+882-3	PST212	882	3	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 882-4	PST212	882	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 882-5	PST212	882	5	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 882-6	PST212	882	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

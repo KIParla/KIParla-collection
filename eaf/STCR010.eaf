@@ -2674,18 +2674,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST203" PARENT_REF="ref@PST203">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1309" ANNOTATION_REF="a1308">
-                <ANNOTATION_VALUE>questa qua prende la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1501" ANNOTATION_REF="a1500">
-                <ANNOTATION_VALUE>ah bisogna dire signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST203" PARENT_REF="ref@PST203">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -3229,7 +3217,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1310" ANNOTATION_REF="a1308">
-                <ANNOTATION_VALUE>[questa] qua prende #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[questa] qua prende doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3439,7 +3427,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1502" ANNOTATION_REF="a1500">
-                <ANNOTATION_VALUE>ah bisogna dire (.) #doamna @ecaterina,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah bisogna dire (.) doamna @ecaterina,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5105,118 +5093,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a121" ANNOTATION_REF="a120">
-                <ANNOTATION_VALUE>ma se io devo fare la signora @ecaterina non ((ride)) dammi il tuo cellulare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a124" ANNOTATION_REF="a123">
-                <ANNOTATION_VALUE>dio mi perdoni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a145" ANNOTATION_REF="a144">
-                <ANNOTATION_VALUE>e la signora @ecaterina la mettiamo qua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a150" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>io dicevo invece spostiamo questo e mettiamo la signora @ecaterina proprio qua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a183" ANNOTATION_REF="a182">
-                <ANNOTATION_VALUE>sì perché @noemi sarà qua la signora @ecaterina sarà qua con le cose a fianco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>sai cosa possiamo fare per coprire questo sacchetto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a215" ANNOTATION_REF="a214">
-                <ANNOTATION_VALUE>la spostiamo li</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a463" ANNOTATION_REF="a462">
-                <ANNOTATION_VALUE>immaginati due ore in piedi così muore la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a488" ANNOTATION_REF="a487">
-                <ANNOTATION_VALUE>eh ragazza</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a689" ANNOTATION_REF="a688">
-                <ANNOTATION_VALUE>accidenti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a694" ANNOTATION_REF="a693">
-                <ANNOTATION_VALUE>accidenti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a737" ANNOTATION_REF="a736">
-                <ANNOTATION_VALUE>quindi tu dici la signora @ecaterina così?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a754" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>eh se si sposta con la sedia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1234" ANNOTATION_REF="a1233">
-                <ANNOTATION_VALUE>chie~ chiedo alla signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1246" ANNOTATION_REF="a1245">
-                <ANNOTATION_VALUE>perché?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1464" ANNOTATION_REF="a1463">
-                <ANNOTATION_VALUE>di fare le domande alla signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1510" ANNOTATION_REF="a1509">
-                <ANNOTATION_VALUE>è da dire alla signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1613" ANNOTATION_REF="a1612">
-                <ANNOTATION_VALUE>no se è se no però cioè la signora @ecaterina ci uccide</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1722" ANNOTATION_REF="a1721">
-                <ANNOTATION_VALUE>oh mio dio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1737" ANNOTATION_REF="a1736">
-                <ANNOTATION_VALUE>il principe di dubai come va con il principe di dubai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1823" ANNOTATION_REF="a1822">
-                <ANNOTATION_VALUE>io ho detto alla signora @ecaterina che noi siamo a posto quando finisce di a</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1840" ANNOTATION_REF="a1839">
-                <ANNOTATION_VALUE>ah okay no no galleria è off limits ma tanto serve la password per la galleria</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -5315,12 +5191,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a122" ANNOTATION_REF="a120">
-                <ANNOTATION_VALUE>ma se io devo fare #doamna @ecaterina non ((ride)) da:mmi il tuo cellula:~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma se io devo fare doamna @ecaterina non ((ride)) da:mmi il tuo cellula:~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a125" ANNOTATION_REF="a123">
-                <ANNOTATION_VALUE>#_ doamne iartămă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>doamne iartămă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5340,12 +5216,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a144">
-                <ANNOTATION_VALUE>e #doamna @ecaterina la mettiamo qua:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e doamna @ecaterina la mettiamo qua:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a151" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>io dicevo invece spostiamo questo e mettiamo #doamna @ecaterina porprio qua:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io dicevo invece spostiamo questo e mettiamo doamna @ecaterina porprio qua:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5395,7 +5271,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a182">
-                <ANNOTATION_VALUE>[sì perché] @noemi sarà qua: #doamna @ecaterina sarà qua: con le cose a fianco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì perché] @noemi sarà qua: doamna @ecaterina sarà qua: con le cose a fianco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5430,12 +5306,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a213" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>sai cosa possiamo fare per (.) coprire questo #trăistuța</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai cosa possiamo fare per (.) coprire questo trăistuța</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a216" ANNOTATION_REF="a214">
-                <ANNOTATION_VALUE>#_ o mutăm acolo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o mutăm acolo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5625,7 +5501,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a464" ANNOTATION_REF="a462">
-                <ANNOTATION_VALUE>[&gt;immaginati&lt; due ore in pie]di così: muore #doamna @eca[terina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;immaginati&lt; due ore in pie]di così: muore doamna @eca[terina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5650,7 +5526,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a489" ANNOTATION_REF="a487">
-                <ANNOTATION_VALUE>[e:h #girl]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h girl]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5835,12 +5711,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a690" ANNOTATION_REF="a688">
-                <ANNOTATION_VALUE>#valeleu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>valeleu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a695" ANNOTATION_REF="a693">
-                <ANNOTATION_VALUE>[#valele:u],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[valele:u],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5875,7 +5751,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a738" ANNOTATION_REF="a736">
-                <ANNOTATION_VALUE>quindi tu dici #doamna @ecaterina [così:]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi tu dici doamna @ecaterina [così:]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5885,7 +5761,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a755" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>[e:h #_ dar] dacă se dă cu scaunul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h dar] dacă se dă cu scaunul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6100,12 +5976,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1235" ANNOTATION_REF="a1233">
-                <ANNOTATION_VALUE>[°chie~ chiedo a #doamna @ecaterina xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[°chie~ chiedo a doamna @ecaterina xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1247" ANNOTATION_REF="a1245">
-                <ANNOTATION_VALUE>#_ [de ce?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[de ce?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6225,7 +6101,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1465" ANNOTATION_REF="a1463">
-                <ANNOTATION_VALUE>[di fare le domande a #doamna @ecaterina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[di fare le domande a doamna @ecaterina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6245,7 +6121,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1511" ANNOTATION_REF="a1509">
-                <ANNOTATION_VALUE>è da dire a #doamna [@ecaterina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è da dire a doamna [@ecaterina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6340,7 +6216,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1614" ANNOTATION_REF="a1612">
-                <ANNOTATION_VALUE>[no] (.) se è:: (.) se è no però &gt;cioè&lt; #doamna @ecaterina ci uccide</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no] (.) se è:: (.) se è no però &gt;cioè&lt; doamna @ecaterina ci uccide</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6440,7 +6316,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1723" ANNOTATION_REF="a1721">
-                <ANNOTATION_VALUE>#_ oh my go:d</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh my go:d</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6460,7 +6336,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1738" ANNOTATION_REF="a1736">
-                <ANNOTATION_VALUE>(#prinț #de dubai) come va con (#prinț #de dubai)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(prinț de dubai) come va con (prinț de dubai)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6515,7 +6391,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1824" ANNOTATION_REF="a1822">
-                <ANNOTATION_VALUE>[io ho detto] a #doamna @ecaterina che noi siamo a posto quando finisce di a~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io ho detto] a doamna @ecaterina che noi siamo a posto quando finisce di a~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6530,7 +6406,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1841" ANNOTATION_REF="a1839">
-                <ANNOTATION_VALUE>[A:H OKAY no no] no galleria #is off li~ a:h ma tanto serve la password per la galleria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[A:H OKAY no no] no galleria is off li~ a:h ma tanto serve la password per la galleria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7406,102 +7282,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST085" PARENT_REF="ref@PST085">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>io dicevo tipo la signora @ecaterina di là cioè tipo con la sedia qua e rivolta verso di là</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a87" ANNOTATION_REF="a86">
-                <ANNOTATION_VALUE>no io dicevo la signora @ecaterina là</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>no se no la sposti più in qua la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a309" ANNOTATION_REF="a308">
-                <ANNOTATION_VALUE>fidati di me</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>fidati di me</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a325" ANNOTATION_REF="a324">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a438" ANNOTATION_REF="a437">
-                <ANNOTATION_VALUE>aspetta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1231" ANNOTATION_REF="a1230">
-                <ANNOTATION_VALUE>ancora lavora ancora lavora con</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1241" ANNOTATION_REF="a1240">
-                <ANNOTATION_VALUE>devo venire a stare dalle nove fino alle sei devo stare qui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1253" ANNOTATION_REF="a1252">
-                <ANNOTATION_VALUE>perché alle nove volevo fare matematica con la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1260" ANNOTATION_REF="a1259">
-                <ANNOTATION_VALUE>perché le ho detto dalle cinque di oggi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1269" ANNOTATION_REF="a1268">
-                <ANNOTATION_VALUE>perchè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1740" ANNOTATION_REF="a1739">
-                <ANNOTATION_VALUE>principe di dubai guarda qua mi sta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1805" ANNOTATION_REF="a1804">
-                <ANNOTATION_VALUE>caspita sembra che sei scappata di casa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1812" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>scappata di casa sembri</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1861" ANNOTATION_REF="a1860">
-                <ANNOTATION_VALUE>non giocare più a calcio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1932" ANNOTATION_REF="a1931">
-                <ANNOTATION_VALUE>mamma mia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1967" ANNOTATION_REF="a1966">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST085" PARENT_REF="ref@PST085">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a7" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>io dicevo tipo:: #doamna @ecaterina di là (.) cioè tipo con la sedia qua (.) e rivolta verso di là</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io dicevo tipo:: doamna @ecaterina di là (.) cioè tipo con la sedia qua (.) e rivolta verso di là</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7546,7 +7330,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a88" ANNOTATION_REF="a86">
-                <ANNOTATION_VALUE>no io dicevo: (.) #doamna @ecaterina là,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no io dicevo: (.) doamna @ecaterina là,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7616,7 +7400,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a219" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>no: se no la sposti più in qua (.) #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: se no la sposti più in qua (.) doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7666,12 +7450,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a310" ANNOTATION_REF="a308">
-                <ANNOTATION_VALUE>#_ [trust me]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[trust me]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a313" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>#_ trust me</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>trust me</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7681,12 +7465,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a326" ANNOTATION_REF="a324">
-                <ANNOTATION_VALUE>#ye:[s:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ye:[s:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a330" ANNOTATION_REF="a329">
-                <ANNOTATION_VALUE>vai #guy:s]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vai guy:s]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7746,7 +7530,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a439" ANNOTATION_REF="a437">
-                <ANNOTATION_VALUE>#wa:i:t</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa:i:t</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8006,7 +7790,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1232" ANNOTATION_REF="a1230">
-                <ANNOTATION_VALUE>#_ [încă lucreaza (.) încă lucr]eaza cu:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[încă lucreaza (.) încă lucr]eaza cu:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8016,22 +7800,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1240">
-                <ANNOTATION_VALUE>#_ [trebuie să] vin de [la nouă până la șase să stau] aici</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[trebuie să] vin de [la nouă până la șase să stau] aici</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1254" ANNOTATION_REF="a1252">
-                <ANNOTATION_VALUE>[perché alle nove volevo fare] (.) &lt;matematica con #doamna @ecaterina&gt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perché alle nove volevo fare] (.) &lt;matematica con doamna @ecaterina&gt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1261" ANNOTATION_REF="a1259">
-                <ANNOTATION_VALUE>#_ pentru că i-am spus de la [cinci azi]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pentru că i-am spus de la [cinci azi]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1270" ANNOTATION_REF="a1268">
-                <ANNOTATION_VALUE>#_ [de ce?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[de ce?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8116,7 +7900,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1741" ANNOTATION_REF="a1739">
-                <ANNOTATION_VALUE>(#prinț #de dubai) gua:rda qua mi sta:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(prinț de dubai) gua:rda qua mi sta:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8176,12 +7960,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1806" ANNOTATION_REF="a1804">
-                <ANNOTATION_VALUE>#aoleu #parcă #ești scappata di #casă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>aoleu parcă ești scappata di casă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1813" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>scappata di #casă sembri</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>scappata di casă sembri</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8216,7 +8000,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1862" ANNOTATION_REF="a1860">
-                <ANNOTATION_VALUE>#_ nu mai juca fotbal</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nu mai juca fotbal</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8246,7 +8030,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1933" ANNOTATION_REF="a1931">
-                <ANNOTATION_VALUE>#mamă:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mamă:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8256,7 +8040,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1968" ANNOTATION_REF="a1966">
-                <ANNOTATION_VALUE>#da</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9342,28 +9126,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST087" PARENT_REF="ref@PST087">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a36" ANNOTATION_REF="a35">
-                <ANNOTATION_VALUE>la signora @ecaterina lì e la riprendi mentre parla che c'è anche tutta la roba dietro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a98" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>no metti metti metti la signora @ecaterina qui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a895" ANNOTATION_REF="a894">
-                <ANNOTATION_VALUE>quindi non è tanto da inquadrare @ilaria ma più la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1018" ANNOTATION_REF="a1017">
-                <ANNOTATION_VALUE>e poi man mano che la signora @ecaterina inizia a parlare inquadriamo solo su di lei</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST087" PARENT_REF="ref@PST087">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a17" ANNOTATION_REF="a16">
@@ -9382,7 +9144,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a37" ANNOTATION_REF="a35">
-                <ANNOTATION_VALUE>#doamna @ecaterina lì: e la riprendi mentre parla che c'è anche tutta la roba die:tro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>doamna @ecaterina lì: e la riprendi mentre parla che c'è anche tutta la roba die:tro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9412,7 +9174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a99" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>[no metti (.) metti metti #doamna] @ecaterina qui:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no metti (.) metti metti doamna] @ecaterina qui:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10007,7 +9769,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a896" ANNOTATION_REF="a894">
-                <ANNOTATION_VALUE>quindi non è tanto da inquadrare @ilaria ma più #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi non è tanto da inquadrare @ilaria ma più doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10112,7 +9874,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1019" ANNOTATION_REF="a1017">
-                <ANNOTATION_VALUE>e poi man mano che:: #doamna @ecaterina inizia a parlare inquadriamo solo su di le:i.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi man mano che:: doamna @ecaterina inizia a parlare inquadriamo solo su di le:i.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10448,17 +10210,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST094" PARENT_REF="ref@PST094">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a19" ANNOTATION_REF="a18">
-                <ANNOTATION_VALUE>[del campeggio]</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST094" PARENT_REF="ref@PST094">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a20" ANNOTATION_REF="a18">
-                <ANNOTATION_VALUE>#_ [pentru tabără]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pentru tabără]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -11402,13 +11157,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST086" PARENT_REF="ref@PST086">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1272" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>eh sapevo che dovrebbe essere intervistata la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST086" PARENT_REF="ref@PST086">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1193" ANNOTATION_REF="a1192">
@@ -11437,7 +11185,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1273" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>e:::h sapevo [che:: dovrebbe essere inter]vistata #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h sapevo [che:: dovrebbe essere inter]vistata doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

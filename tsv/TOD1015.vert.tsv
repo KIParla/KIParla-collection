@@ -7,7 +7,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 0-5	TO069	0	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 0-6	TO069	0	6	medias	medias	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 0-7	TO069	0	7	res	res	_	_	_	_	_	linguistic	_	_	_	End=4.53	_	_	_	_
-1-0	TO069	1	0	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=4.57	_	Fast=0-7(0)	_	_
+1-0	TO069	1	0	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=4.57	_	Fast=0-7	_	_
 1-1	TO069	1	1	entriamo	entriamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-2	TO069	1	2	negli	negli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-3	TO069	1	3	argomenti	argomenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -548,7 +548,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 51-18	TO069	51	18	idee	idee	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-19	TO069	51	19	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-20	TO069	51	20	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-51-21	TO069	51	21	<coerenza>	coerenza	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
+51-21	TO069	51	21	<coerenza>	coerenza	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
 51-22	TO069	51	22	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-23	TO069	51	23	quelle	quelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-24	TO069	51	24	idee	idee	_	_	_	_	_	linguistic	_	_	_	End=242.213	_	_	_	_
@@ -2318,8 +2318,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 236-6	TO069	236	6	tempo	tempo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-7	TO069	236	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-8	TO069	236	8	parigi,	parigi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1057.649	_	_	_	_
-237-0	TO069	237	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1057.767	_	Fast=0-1(0)	_	_
-237-1	TO069	237	1	allora<	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+237-0	TO069	237	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1057.767	_	Fast=0-1	_	_
+237-1	TO069	237	1	allora<	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 237-2	TO069	237	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-3	TO069	237	3	francesi	francesi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-4	TO069	237	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5683,7 +5683,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 585-2	TO069	585	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 585-3	TO069	585	3	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 585-4	TO069	585	4	stesso,	stesso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2585.54	_	_	_	_
-586-0	TO069	586	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2587.025	_	Fast=0-4(0)	_	_
+586-0	TO069	586	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2587.025	_	Fast=0-4	_	_
 586-1	TO069	586	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 586-2	TO069	586	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 586-3	TO069	586	3	individuo,	individuo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2588.553	_	_	_	_

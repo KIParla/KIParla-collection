@@ -10,9 +10,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-5	PSB140	2	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-6	PSB140	2	6	zucchine	zucchine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-7	PSB140	2	7	ripiene	ripiene	_	_	_	_	_	linguistic	_	_	_	End=7.877	_	_	_	_
-3-0	PSB141	3	0	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=11.408	_	Fast=0-4(0)	_	_
-3-1	PSB141	3	1	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-3-2	PSB141	3	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=12.112	_	Fast=0-4(0)	_	_
+3-0	PSB141	3	0	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=11.408	_	Fast=0-4	_	_
+3-1	PSB141	3	1	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+3-2	PSB141	3	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=12.112	_	Fast=0-4	_	_
 4-0	PSB140	4	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=12.112	_	_	_	_
 4-1	PSB140	4	1	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 4-2	PSB140	4	2	dare	dare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -89,7 +89,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 26-2	PSB141	26	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 26-3	PSB141	26	3	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	End=76.565	_	_	_	_
 27-0	PSB141	27	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=77.408	_	_	_	_
-27-1	PSB141	27	1	[$moment]a	momenta	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=78.194	_	_	_	0-7(7)
+27-1	PSB141	27	1	[moment]a	momenta	_	_	_	_	_	linguistic	_	_	_	End=78.194	_	_	_	0-7(7)
 28-0	PSB140	28	0	[(ques~)]	ques~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=77.608|End=78.006	_	_	0-5(0)	0-5(7)
 29-0	PSB140	29	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=78.388	_	_	_	_
 29-1	PSB140	29	1	[sì]	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-2(8)
@@ -547,11 +547,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 155-1	PSB141	155	1	attimino	attimino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 155-2	PSB141	155	2	cara	cara	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 155-3	PSB141	155	3	mia	mia	_	_	_	_	_	linguistic	_	_	_	End=352.675	_	_	_	_
-156-0	??	156	0	#_ wa:	wa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=353.398	1x1	_	_	_
-156-1	??	156	1	@yussef	@yussef	_	_	_	_	_	anonymized	_	ContainsVariation=Yes	Anonymized=Yes	End=354.611	_	_	_	_
-158-0	??	158	0	#_ @yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	Begin=356.398|End=357.12	_	_	_	_
-159-0	??	159	0	#_ @yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	Begin=358.806|End=359.67	_	_	_	_
-160-0	??	160	0	#_ xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=364.582|End=367.806	_	_	_	_
+156-0	??	156	0	wa:	wa	_	_	_	_	_	linguistic	_	_	_	Begin=353.398	1x1	_	_	_
+156-1	??	156	1	@yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=354.611	_	_	_	_
+158-0	??	158	0	@yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	Begin=356.398|End=357.12	_	_	_	_
+159-0	??	159	0	@yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	Begin=358.806|End=359.67	_	_	_	_
+160-0	??	160	0	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=364.582|End=367.806	_	_	_	_
 161-0	PSB141	161	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=368.98	_	_	_	_
 161-1	PSB141	161	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 161-2	PSB141	161	2	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -565,10 +565,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 163-0	PSB141	163	0	mhmh,	mhmh	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=375.01|End=375.418	_	_	_	_
 164-0	PSB140	164	0	mettine	mettine	_	_	_	_	_	linguistic	_	_	_	Begin=376.194	_	_	_	_
 164-1	PSB140	164	1	metà,	metà	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=377.472	_	_	_	_
-165-0	PSB141	165	0	#_ l-ʕrūbiyya	l-ʕrūbiyya	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=379.408	_	_	_	_
-165-1	PSB141	165	1	ʕrūbi	ʕrūbi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=380.689	_	_	_	_
-167-0	??	167	0	#_ āsh	āsh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=381.0	_	_	_	_
-167-1	??	167	1	ka-ddīr	ka-ddīr	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=381.772	_	_	_	_
+165-0	PSB141	165	0	l-ʕrūbiyya	l-ʕrūbiyya	_	_	_	_	_	linguistic	_	_	_	Begin=379.408	_	_	_	_
+165-1	PSB141	165	1	ʕrūbi	ʕrūbi	_	_	_	_	_	linguistic	_	_	_	End=380.689	_	_	_	_
+167-0	??	167	0	āsh	āsh	_	_	_	_	_	linguistic	_	_	_	Begin=381.0	_	_	_	_
+167-1	??	167	1	ka-ddīr	ka-ddīr	_	_	_	_	_	linguistic	_	_	_	End=381.772	_	_	_	_
 169-0	PSB141	169	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=382.796|End=383.656	_	_	_	2-4(52)
 170-0	PSB140	170	0	[altra	altra	_	_	_	_	_	linguistic	_	_	_	Begin=383.204	_	_	_	0-5(52)
 170-1	PSB140	170	1	me]tà	metà	_	_	_	_	_	linguistic	_	_	_	End=384.204	_	_	_	0-2(52)
@@ -1242,8 +1242,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 335-4	PSB140	335	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-5	PSB140	335	5	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-6	PSB140	335	6	parti	parti	_	_	_	_	_	linguistic	_	_	_	End=811.979	_	_	_	_
-336-0	PSB141	336	0	>va	va	_	_	_	_	_	linguistic	_	_	_	Begin=812.783	_	Fast=0-2(0)	_	_
-336-1	PSB141	336	1	bene<	bene	_	_	_	_	_	linguistic	_	_	_	End=813.216	_	Fast=0-4(0)	_	_
+336-0	PSB141	336	0	>va	va	_	_	_	_	_	linguistic	_	_	_	Begin=812.783	_	Fast=0-2	_	_
+336-1	PSB141	336	1	bene<	bene	_	_	_	_	_	linguistic	_	_	_	End=813.216	_	Fast=0-4	_	_
 337-0	PSB140	337	0	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	Begin=813.216	_	_	_	_
 337-1	PSB140	337	1	parti	parti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 337-2	PSB140	337	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1417,7 +1417,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 382-6	PSB140	382	6	po'	po'	_	_	_	_	_	linguistic	_	_	_	End=898.392	_	_	_	_
 383-0	PSB141	383	0	[mentre	mentre	_	_	_	_	_	linguistic	_	_	_	Begin=897.021	_	_	_	0-6(114)
 383-1	PSB141	383	1	tocchi]	tocchi	_	_	_	_	_	linguistic	_	_	_	End=898.015	_	_	_	0-6(114)
-384-0	PSB140	384	0	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=898.598	_	Fast=0-6(0)	_	_
+384-0	PSB140	384	0	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=898.598	_	Fast=0-6	_	_
 384-1	PSB140	384	1	comincia	comincia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-2	PSB140	384	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-3	PSB140	384	3	mettere	mettere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2328,32 +2328,32 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 592-1	PSB140	592	1	sì:	sì	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 592-2	PSB140	592	2	sì:	sì	_	_	_	_	_	linguistic	_	_	_	End=1373.948	1x1	_	_	_
 593-0	??	593	0	@yussef	@yussef	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	Begin=1376.608|End=1377.0	_	_	_	_
-594-0	PSB141	594	0	lascialo	lascialo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=1377.392	_	_	_	_
-594-1	PSB141	594	1	#ʕa	ʕa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-594-2	PSB141	594	2	#xallī-h	xallī-h	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-594-3	PSB141	594	3	#hāk	hāk	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-594-4	PSB141	594	4	xx	xx	_	_	_	_	_	unknown	_	ContainsVariation=Yes	Syllables=2	End=1379.227	_	_	_	_
+594-0	PSB141	594	0	lascialo	lascialo	_	_	_	_	_	linguistic	_	_	_	Begin=1377.392	_	_	_	_
+594-1	PSB141	594	1	ʕa	ʕa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+594-2	PSB141	594	2	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+594-3	PSB141	594	3	hāk	hāk	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+594-4	PSB141	594	4	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=1379.227	_	_	_	_
 596-0	PSB141	596	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1379.412|End=1379.814	_	_	_	_
-597-0	PSB141	597	0	#_ xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1380.021|End=1380.608	_	_	_	_
-598-0	??	598	0	#_ xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1380.608|End=1381.206	_	_	_	_
-599-0	PSB141	599	0	#_ xallī-h	xallī-h	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1381.206	_	_	_	_
-599-1	PSB141	599	1	drūk	drūk	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-599-2	PSB141	599	2	xx	xx	_	_	_	_	_	unknown	_	ContainsVariation=Yes	Syllables=2	_	_	_	_	_
-599-3	PSB141	599	3	ma-msālī-sh.	ma-msālī-sh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Falling	_	_	_	_	_
-599-4	PSB141	599	4	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1382.77	_	_	_	_
-601-0	??	601	0	#_ xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1382.804|End=1383.423	_	_	_	_
-602-0	PSB141	602	0	#_ wa	wa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1384.0	_	_	_	_
-602-1	PSB141	602	1	ʕa:	ʕa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	1x1	_	_	_
-602-2	PSB141	602	2	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1385.021	_	_	_	_
-604-0	PSB141	604	0	#_ xallī	xallī	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1386.078	_	_	_	_
-604-1	PSB141	604	1	dīrī	dīrī	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-604-2	PSB141	604	2	ytsārreḥ	ytsārreḥ	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1387.227	_	_	_	_
-606-0	??	606	0	#xxx	xxx	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1387.588|End=1388.247	_	_	_	_
-607-0	??	607	0	#_ xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1388.814	_	_	_	_
+597-0	PSB141	597	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1380.021|End=1380.608	_	_	_	_
+598-0	??	598	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1380.608|End=1381.206	_	_	_	_
+599-0	PSB141	599	0	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	_	_	Begin=1381.206	_	_	_	_
+599-1	PSB141	599	1	drūk	drūk	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+599-2	PSB141	599	2	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
+599-3	PSB141	599	3	ma-msālī-sh.	ma-msālī-sh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
+599-4	PSB141	599	4	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	_	_	End=1382.77	_	_	_	_
+601-0	??	601	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1382.804|End=1383.423	_	_	_	_
+602-0	PSB141	602	0	wa	wa	_	_	_	_	_	linguistic	_	_	_	Begin=1384.0	_	_	_	_
+602-1	PSB141	602	1	ʕa:	ʕa	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+602-2	PSB141	602	2	xallī-h	xallī-h	_	_	_	_	_	linguistic	_	_	_	End=1385.021	_	_	_	_
+604-0	PSB141	604	0	xallī	xallī	_	_	_	_	_	linguistic	_	_	_	Begin=1386.078	_	_	_	_
+604-1	PSB141	604	1	dīrī	dīrī	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+604-2	PSB141	604	2	ytsārreḥ	ytsārreḥ	_	_	_	_	_	linguistic	_	_	_	End=1387.227	_	_	_	_
+606-0	??	606	0	xxx	xxx	_	_	_	_	_	linguistic	_	_	_	Begin=1387.588|End=1388.247	_	_	_	_
+607-0	??	607	0	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1388.814	_	_	_	_
 607-1	??	607	1	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=1390.216	_	_	_	_
-608-0	PSB141	608	0	#_ wāsh	wāsh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1390.598	_	_	_	_
-608-1	PSB141	608	1	(bghīti)	bghīti	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-608-2	PSB141	608	2	tfāyq-u?	tfāyq-u	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Rising	End=1391.825	_	_	_	_
+608-0	PSB141	608	0	wāsh	wāsh	_	_	_	_	_	linguistic	_	_	_	Begin=1390.598	_	_	_	_
+608-1	PSB141	608	1	(bghīti)	bghīti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+608-2	PSB141	608	2	tfāyq-u?	tfāyq-u	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1391.825	_	_	_	_
 610-0	PSB140	610	0	e:cco	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=1393.402|End=1394.619	0x1	_	_	_
 611-0	PSB141	611	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1395.402|End=1395.99	_	_	_	_
 612-0	PSB141	612	0	mhmh,	mhmh	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1396.206|End=1396.608	_	_	_	_
@@ -2409,21 +2409,21 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 626-0	PSB140	626	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=1432.794	_	_	_	_
 626-1	PSB140	626	1	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 626-2	PSB140	626	2	dai	dai	_	_	_	_	_	linguistic	_	_	_	End=1434.01	_	_	_	_
-627-0	??	627	0	#_ xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1434.01|End=1434.814	_	_	_	_
+627-0	??	627	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1434.01|End=1434.814	_	_	_	_
 628-0	PSB140	628	0	metti	metti	_	_	_	_	_	linguistic	_	_	_	Begin=1437.783	_	_	_	_
 628-1	PSB140	628	1	[via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(37)
 628-2	PSB140	628	2	quello]	quello	_	_	_	_	_	linguistic	_	_	_	End=1439.412	_	_	_	0-6(37)
-629-0	??	629	0	#_ [xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1438.402|End=1439.423	_	_	_	0-3(37)
+629-0	??	629	0	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1438.402|End=1439.423	_	_	_	0-3(37)
 630-0	PSB141	630	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1440.0	0x1	_	_	_
 630-1	PSB141	630	1	okay	okay	_	_	_	_	_	linguistic	_	_	_	End=1441.227	_	_	_	_
-631-0	??	631	0	#_ xx	xx	_	_	_	_	_	unknown	_	ContainsVariation=Yes	Syllables=2	Begin=1442.794	_	_	_	_
-631-1	??	631	1	wa-shrīt-u	wa-shrīt-u	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-631-2	??	631	2	xxx	xxx	_	_	_	_	_	unknown	_	ContainsVariation=Yes	Syllables=3	End=1444.914	_	_	_	_
-633-0	PSB141	633	0	#_ shūf	shūf	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1445.049	_	_	_	_
-633-1	PSB141	633	1	īla	īla	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-633-2	PSB141	633	2	kāyn	kāyn	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-633-3	PSB141	633	3	ḥda	ḥda	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-633-4	PSB141	633	4	nāmūsiyya	nāmūsiyya	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1446.725	_	_	_	_
+631-0	??	631	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1442.794	_	_	_	_
+631-1	??	631	1	wa-shrīt-u	wa-shrīt-u	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+631-2	??	631	2	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=1444.914	_	_	_	_
+633-0	PSB141	633	0	shūf	shūf	_	_	_	_	_	linguistic	_	_	_	Begin=1445.049	_	_	_	_
+633-1	PSB141	633	1	īla	īla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+633-2	PSB141	633	2	kāyn	kāyn	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+633-3	PSB141	633	3	ḥda	ḥda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+633-4	PSB141	633	4	nāmūsiyya	nāmūsiyya	_	_	_	_	_	linguistic	_	_	_	End=1446.725	_	_	_	_
 635-0	PSB141	635	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1454.0	0x1	_	_	_
 635-1	PSB141	635	1	allora	allora	_	_	_	_	_	linguistic	_	_	_	End=1455.01	_	_	_	_
 636-0	PSB141	636	0	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	Begin=1455.216	_	_	_	_
@@ -2477,7 +2477,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 649-9	PSB141	649	9	forte	forte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 649-10	PSB141	649	10	[è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(42)
 649-11	PSB141	649	11	abituata]	abituata	_	_	_	_	_	linguistic	_	_	_	End=1482.598	_	_	_	0-8(42)
-650-0	PSB140	650	0	[<brucio>]	brucio	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1481.402	_	Slow=0-6(0)	_	0-6(42)
+650-0	PSB140	650	0	[<brucio>]	brucio	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1481.402	_	Slow=0-6	_	0-6(42)
 650-1	PSB140	650	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 650-2	PSB140	650	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 650-3	PSB140	650	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2510,7 +2510,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 655-1	PSB140	655	1	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-2	PSB140	655	2	vuol	vuol	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-3	PSB140	655	3	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-655-4	PSB140	655	4	<rosolarle>	rosolarle	_	_	_	_	_	linguistic	_	_	_	End=1500.598	_	Slow=0-9(0)	_	_
+655-4	PSB140	655	4	<rosolarle>	rosolarle	_	_	_	_	_	linguistic	_	_	_	End=1500.598	_	Slow=0-9	_	_
 656-0	PSB141	656	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1500.598|End=1501.239	_	_	_	2-4(48)
 657-0	PSB140	657	0	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1500.804	_	_	_	0-2(48)
 657-1	PSB140	657	1	eh?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1502.0	_	_	_	_
@@ -2522,7 +2522,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 660-1	PSB141	660	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 660-2	PSB141	660	2	riso:-	riso-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	3x1	_	_	_
 660-3	PSB141	660	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-660-4	PSB141	660	4	$risolare	risolare	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+660-4	PSB141	660	4	risolare	risolare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 660-5	PSB141	660	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 660-6	PSB141	660	6	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 660-7	PSB141	660	7	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2548,7 +2548,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 665-4	PSB140	665	4	pizzette	pizzette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 665-5	PSB140	665	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 665-6	PSB140	665	6	intanto	intanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-665-7	PSB140	665	7	<rosolo>	rosolo	_	_	_	_	_	linguistic	_	_	_	End=1515.629	_	Slow=0-6(0)	_	_
+665-7	PSB140	665	7	<rosolo>	rosolo	_	_	_	_	_	linguistic	_	_	_	End=1515.629	_	Slow=0-6	_	_
 666-0	PSB141	666	0	rosolo	rosolo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1515.629	_	_	_	_
 666-1	PSB141	666	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 666-2	PSB141	666	2	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2957,7 +2957,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 746-1	PSB141	746	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(81)
 746-2	PSB141	746	2	abi~]	abi~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-4(81)
 746-3	PSB141	746	3	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1698.804	_	_	_	_
-747-0	PSB141	747	0	$natano	natano	_	_	_	_	_	linguistic	_	Nonce=Yes	_	Begin=1699.196	_	_	_	_
+747-0	PSB141	747	0	natano	natano	_	_	_	_	_	linguistic	_	_	_	Begin=1699.196	_	_	_	_
 747-1	PSB141	747	1	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 747-2	PSB141	747	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1700.433	_	_	_	_
 748-0	PSB140	748	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1700.196	_	_	_	_

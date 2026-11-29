@@ -153,7 +153,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 25-0	BO053	25	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=72.195	_	_	_	_
 25-1	BO053	25	1	basta	basta	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 25-2	BO053	25	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-25-3	BO053	25	3	>insomma<::	insomma	_	_	_	_	_	linguistic	_	_	_	End=73.476	6x2	Fast=0-7(0)	_	_
+25-3	BO053	25	3	>insomma<::	insomma	_	_	_	_	_	linguistic	_	_	_	End=73.476	6x2	Fast=0-7	_	_
 26-0	BO049	26	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=74.137	_	_	_	_
 26-1	BO049	26	1	vivi	vivi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 26-2	BO049	26	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1605,7 +1605,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 160-11	BO053	160	11	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 160-12	BO053	160	12	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 160-13	BO053	160	13	stato::	stato	_	_	_	_	_	linguistic	_	_	_	End=670.878	4x2	_	_	_
-161-0	BO053	161	0	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=671.742	_	Fast=0-7(0)	_	_
+161-0	BO053	161	0	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=671.742	_	Fast=0-7	_	_
 161-1	BO053	161	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 161-2	BO053	161	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 161-3	BO053	161	3	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2960,7 +2960,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 321-4	BO049	321	4	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 321-5	BO049	321	5	casa?	casa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1166.811	_	_	_	_
 322-0	BO053	322	0	[xxx]xx	xxxxx	_	_	_	_	_	unknown	_	_	Syllables=5	Begin=1166.387|End=1167.35	_	_	_	0-3(85)
-323-0	BO053	323	0	>problema<	problema	_	_	_	_	_	linguistic	_	_	_	Begin=1167.612	_	Fast=0-8(0)	_	_
+323-0	BO053	323	0	>problema<	problema	_	_	_	_	_	linguistic	_	_	_	Begin=1167.612	_	Fast=0-8	_	_
 323-1	BO053	323	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-2	BO053	323	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-3	BO053	323	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3534,7 +3534,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 390-2	BO049	390	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(107)
 390-3	BO049	390	3	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(107)
 390-4	BO049	390	4	ospita:re],	ospitare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1342.366	5x1	_	_	0-8(107)
-391-0	BO053	391	0	>pazzesco<,	pazzesco	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1342.642|End=1343.272	_	Fast=0-8(0)	_	_
+391-0	BO053	391	0	>pazzesco<,	pazzesco	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1342.642|End=1343.272	_	Fast=0-8	_	_
 392-0	BO049	392	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1343.56	_	_	_	_
 392-1	BO049	392	1	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-2	BO049	392	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1344.165	_	_	_	_
@@ -4048,7 +4048,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 446-7	BO049	446	7	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-8	BO049	446	8	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-9	BO049	446	9	giorni::,	giorni	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	5x2	_	_	_
-446-10	BO049	446	10	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+446-10	BO049	446	10	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 446-11	BO049	446	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-12	BO049	446	12	impossibile	impossibile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-13	BO049	446	13	studia::re	studiare	_	_	_	_	_	linguistic	_	_	_	End=1539.651	5x2	_	_	_
@@ -4431,7 +4431,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 488-0	BO053	488	0	mai	mai	_	_	_	_	_	linguistic	_	_	_	Begin=1677.712	_	_	_	_
 488-1	BO053	488	1	esagera::te	esagerate	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
 488-2	BO053	488	2	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-488-3	BO053	488	3	>(insomma)<	insomma	_	_	_	_	_	linguistic	_	_	_	End=1679.624	_	Fast=0-7(0)	0-7(0)	_
+488-3	BO053	488	3	>(insomma)<	insomma	_	_	_	_	_	linguistic	_	_	_	End=1679.624	_	Fast=0-7	0-7(0)	_
 489-0	BO053	489	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1680.334	_	_	_	_
 489-1	BO053	489	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 489-2	BO053	489	2	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

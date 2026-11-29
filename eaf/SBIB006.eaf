@@ -4808,33 +4808,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB049" PARENT_REF="ref@PSB049">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a687" ANNOTATION_REF="a686">
-                <ANNOTATION_VALUE>quello che ti ho fatto vedere è questo è la striscione solo per mettere al muro che il giorno di otto quando facciamo noi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1602" ANNOTATION_REF="a1601">
-                <ANNOTATION_VALUE>no c'è anche induisti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1631" ANNOTATION_REF="a1630">
-                <ANNOTATION_VALUE>però in bangladesh per religione per induista musulmana questi cose non abbiamo niente di</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1636" ANNOTATION_REF="a1635">
-                <ANNOTATION_VALUE>per anche mio un amico induista</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1641" ANNOTATION_REF="a1640">
-                <ANNOTATION_VALUE>e lui induista però l'induista non manda mangia carne di mucca</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB049" PARENT_REF="ref@PSB049">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -5198,12 +5171,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>$ingegnerio ingegneri o come si chiama ingegnerio? chi fa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ingegnerio ingegneri o come si chiama ingegnerio? chi fa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>io pensato $ingegnerio cosa è fatto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io pensato ingegnerio cosa è fatto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5293,7 +5266,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>due tre mesi forse sì (.) oppure quattro mesi, (.) però: un $example tu non mi conosci,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>due tre mesi forse sì (.) oppure quattro mesi, (.) però: un example tu non mi conosci,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5683,7 +5656,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a586" ANNOTATION_REF="a585">
-                <ANNOTATION_VALUE>ho: mandato mio: (zio) per fare di una: come si chiama abbiamo: (.) per mettere #banner come si chiama quello che mettere di qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho: mandato mio: (zio) per fare di una: come si chiama abbiamo: (.) per mettere banner come si chiama quello che mettere di qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5833,7 +5806,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a688" ANNOTATION_REF="a686">
-                <ANNOTATION_VALUE>quello che: ti ho fatto vedere: è questo è la: (.) #banner solo per mettere: al muro che il giorno di otto quando facciamo noi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello che: ti ho fatto vedere: è questo è la: (.) banner solo per mettere: al muro che il giorno di otto quando facciamo noi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5913,7 +5886,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>anche quello che: (.) conosci un giorno siamo mangiato quello: eh cibo $bangalese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche quello che: (.) conosci un giorno siamo mangiato quello: eh cibo bangalese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5933,12 +5906,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a762" ANNOTATION_REF="a761">
-                <ANNOTATION_VALUE>abbiamo messo: negozio di nostro: $bangalese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abbiamo messo: negozio di nostro: bangalese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a764" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>°negozio di $bangales(e)°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°negozio di bangales(e)°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6058,7 +6031,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a848" ANNOTATION_REF="a847">
-                <ANNOTATION_VALUE>no siamo: e:h mh tranne altre $sitte noi siamo pochi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no siamo: e:h mh tranne altre sitte noi siamo pochi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6138,17 +6111,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a892" ANNOTATION_REF="a891">
-                <ANNOTATION_VALUE>sì questo x festa perché (.) eh perché se tu sei tanti però non conosci nessu:no non capisci chi è lui di mio $sitta se così: questo xx abbiamo fatto come: co~ questo festa abbiamo fatto come: conoscere come:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì questo x festa perché (.) eh perché se tu sei tanti però non conosci nessu:no non capisci chi è lui di mio sitta se così: questo xx abbiamo fatto come: co~ questo festa abbiamo fatto come: conoscere come:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a894" ANNOTATION_REF="a893">
-                <ANNOTATION_VALUE>un $exemplo tu $sitta di noacali</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un exemplo tu sitta di noacali</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a896" ANNOTATION_REF="a895">
-                <ANNOTATION_VALUE>però tu non mi conosci che anche io sono $sitta di noacali per così &gt;un esempio&lt; io ti chiamato questo giorno abbiamo (&gt;questa&lt;) festa venga (.) io chiamato un altro lui chiamato per così abbiamo organizzato questo fest(a)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però tu non mi conosci che anche io sono sitta di noacali per così &gt;un esempio&lt; io ti chiamato questo giorno abbiamo (&gt;questa&lt;) festa venga (.) io chiamato un altro lui chiamato per così abbiamo organizzato questo fest(a)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6163,7 +6136,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a912" ANNOTATION_REF="a911">
-                <ANNOTATION_VALUE>no questo: non per: l'altra mia attività xx x due questo una: comunità come organizzato per noi solo di $sitta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no questo: non per: l'altra mia attività xx x due questo una: comunità come organizzato per noi solo di sitta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6243,12 +6216,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a966" ANNOTATION_REF="a965">
-                <ANNOTATION_VALUE>sì sì arrivato: e:h #*conferenze di: sicurezza come si chiama</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì sì arrivato: e:h conferenze di: sicurezza come si chiama</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a968" ANNOTATION_REF="a967">
-                <ANNOTATION_VALUE>una: #*conferenze di venticinque e:h presidente forse arrivato lì dal il mondo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una: conferenze di venticinque e:h presidente forse arrivato lì dal il mondo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6423,12 +6396,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1078" ANNOTATION_REF="a1077">
-                <ANNOTATION_VALUE>solo messo che quello che: sono andato: eh (.) #museum di bi em vu ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>solo messo che quello che: sono andato: eh (.) museum di bi em vu ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1082" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>eh #museum di: bi em vu bi em #doble #u</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh museum di: bi em vu bi em doble u</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6478,7 +6451,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1112" ANNOTATION_REF="a1111">
-                <ANNOTATION_VALUE>mio: $sitta (.) però un po' lontano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mio: sitta (.) però un po' lontano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6493,7 +6466,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1120" ANNOTATION_REF="a1119">
-                <ANNOTATION_VALUE>no no lui stava italia però un'altr(o) $sitta [non lo] so quale $sitta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no lui stava italia però un'altr(o) sitta [non lo] so quale sitta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6538,7 +6511,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1152" ANNOTATION_REF="a1151">
-                <ANNOTATION_VALUE>perché pavia $sitta piccolo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché pavia sitta piccolo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6598,7 +6571,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1220" ANNOTATION_REF="a1219">
-                <ANNOTATION_VALUE>quale $sitta?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quale sitta?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6633,12 +6606,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1240" ANNOTATION_REF="a1239">
-                <ANNOTATION_VALUE>non è di: tanto di sì un po': fanno quelli (che) però loro fanno di festa di: loro $sitta come:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è di: tanto di sì un po': fanno quelli (che) però loro fanno di festa di: loro sitta come:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1241">
-                <ANNOTATION_VALUE>°sì loro festa di $sitta quindi:°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°sì loro festa di sitta quindi:°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6738,12 +6711,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1298" ANNOTATION_REF="a1297">
-                <ANNOTATION_VALUE>perché: un $exemplo tu (avessi) il nostro un esempio di partito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché: un exemplo tu (avessi) il nostro un esempio di partito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1300" ANNOTATION_REF="a1299">
-                <ANNOTATION_VALUE>il nostro (.) è che non possono mettere tutto: i: un $exemplo non eh °come si chiama° news</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il nostro (.) è che non possono mettere tutto: i: un exemplo non eh °come si chiama° news</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6813,7 +6786,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1344" ANNOTATION_REF="a1343">
-                <ANNOTATION_VALUE>ti vu fanno anche giornale eh $exemplo, alle: otto di sera °un $exemplo° c'è anche: giornale (&gt;dove&lt;) fanno: eh inglese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti vu fanno anche giornale eh exemplo, alle: otto di sera °un exemplo° c'è anche: giornale (&gt;dove&lt;) fanno: eh inglese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6823,12 +6796,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1354" ANNOTATION_REF="a1353">
-                <ANNOTATION_VALUE>ogni: mh o~ ogni ora non fanno inglese qualche ore: un $exemplo (.) dodici fanno inglese alle due fanno bangla così eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ogni: mh o~ ogni ora non fanno inglese qualche ore: un exemplo (.) dodici fanno inglese alle due fanno bangla così eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1360" ANNOTATION_REF="a1359">
-                <ANNOTATION_VALUE>perché: un $exemplo tu: in europa guardano qualcuno quindi: guardano: eh gli italiani un $exemplo che cosa succede guardo per così quindi: per capire cosa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché: un exemplo tu: in europa guardano qualcuno quindi: guardano: eh gli italiani un exemplo che cosa succede guardo per così quindi: per capire cosa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6848,7 +6821,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1370" ANNOTATION_REF="a1369">
-                <ANNOTATION_VALUE>per $exemplo xx fatto questi cose e:h (.) eh quello di: come si chiama:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per exemplo xx fatto questi cose e:h (.) eh quello di: come si chiama:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6868,7 +6841,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1390" ANNOTATION_REF="a1389">
-                <ANNOTATION_VALUE>no italiano no perché eh no quando facciamo un $exempio facciamo manifestazione,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no italiano no perché eh no quando facciamo un exempio facciamo manifestazione,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6923,7 +6896,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1420" ANNOTATION_REF="a1419">
-                <ANNOTATION_VALUE>risposta sempre governo: come si: vediamo ((ride)) (ti $rispostano) politici</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>risposta sempre governo: come si: vediamo ((ride)) (ti rispostano) politici</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6943,7 +6916,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1436" ANNOTATION_REF="a1435">
-                <ANNOTATION_VALUE>come: $sitta xx dhaka (.) xxx xx sono xxx loro:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come: sitta xx dhaka (.) xxx xx sono xxx loro:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6993,7 +6966,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1478" ANNOTATION_REF="a1477">
-                <ANNOTATION_VALUE>e:h se: un $exampio in italia è: paese (.) mio più amici di politic(a)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h se: un exampio in italia è: paese (.) mio più amici di politic(a)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7003,7 +6976,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1484" ANNOTATION_REF="a1483">
-                <ANNOTATION_VALUE>un $exempio che: sono adesso faccio politica in: in italia prima arrivato roma non non conosco prima però conosciuto oggi da oggi preso numero da a~ ade~ da inzio adesso: inizio a comunicare co':</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un exempio che: sono adesso faccio politica in: in italia prima arrivato roma non non conosco prima però conosciuto oggi da oggi preso numero da a~ ade~ da inzio adesso: inizio a comunicare co':</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7018,7 +6991,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1492" ANNOTATION_REF="a1491">
-                <ANNOTATION_VALUE>e:h un $exempio ti faccio vedere una: persona, °mamma mia qua non c'è connessione° (.) non posso: anche vedere sul facebook (.) eh lui abita ancona,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h un exempio ti faccio vedere una: persona, °mamma mia qua non c'è connessione° (.) non posso: anche vedere sul facebook (.) eh lui abita ancona,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7083,7 +7056,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1534" ANNOTATION_REF="a1533">
-                <ANNOTATION_VALUE>un $exempio che noi solo facciamo: organizziamo: un exempio (.) adesso facciamo una:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un exempio che noi solo facciamo: organizziamo: un exempio (.) adesso facciamo una:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7103,7 +7076,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1542" ANNOTATION_REF="a1541">
-                <ANNOTATION_VALUE>e:h così che non xx quando (.) prenota e:h perché anche pi di detto che quando prenoti non è: dici che: programma di politico dici che programma di: amici xx programma di e:h $sitta comunità così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h così che non xx quando (.) prenota e:h perché anche pi di detto che quando prenoti non è: dici che: programma di politico dici che programma di: amici xx programma di e:h sitta comunità così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7173,7 +7146,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1603" ANNOTATION_REF="a1601">
-                <ANNOTATION_VALUE>no c'è anche: #hindu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no c'è anche: hindu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7208,7 +7181,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1632" ANNOTATION_REF="a1630">
-                <ANNOTATION_VALUE>però in bangladesh eh per: religione per #hindu musulman(a) questi cose non abbiamo: niente di:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però in bangladesh eh per: religione per hindu musulman(a) questi cose non abbiamo: niente di:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7218,7 +7191,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1637" ANNOTATION_REF="a1635">
-                <ANNOTATION_VALUE>per: anche mio un amico: #hindu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per: anche mio un amico: hindu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7228,7 +7201,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1642" ANNOTATION_REF="a1640">
-                <ANNOTATION_VALUE>e lui: #hindu però l'#hindu non manda mangia carne di: mucca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui: hindu però l'hindu non manda mangia carne di: mucca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7243,7 +7216,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1648" ANNOTATION_REF="a1647">
-                <ANNOTATION_VALUE>un $exempio oggi andato in: a casa di un: amico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un exempio oggi andato in: a casa di un: amico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7298,17 +7271,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1688" ANNOTATION_REF="a1687">
-                <ANNOTATION_VALUE>perché: è una $sitta: grande pulito e:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché: è una sitta: grande pulito e:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1690" ANNOTATION_REF="a1689">
-                <ANNOTATION_VALUE>io girato: lo sai che tante $sitte girato in italia [io]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io girato: lo sai che tante sitte girato in italia [io]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1694" ANNOTATION_REF="a1693">
-                <ANNOTATION_VALUE>quindi: ho visto un: una cosa che per sicurezza per: pulito: di anche di documenti in: bologna io visto diverso di altre $sitte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi: ho visto un: una cosa che per sicurezza per: pulito: di anche di documenti in: bologna io visto diverso di altre sitte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7318,12 +7291,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1700" ANNOTATION_REF="a1699">
-                <ANNOTATION_VALUE>perché bologna: un po' più: più eh diversa di come altre $sitte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché bologna: un po' più: più eh diversa di come altre sitte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1704" ANNOTATION_REF="a1703">
-                <ANNOTATION_VALUE>perché un $exempio che:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché un exempio che:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7333,7 +7306,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1708" ANNOTATION_REF="a1707">
-                <ANNOTATION_VALUE>una $sitta: non xx non lo so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una sitta: non xx non lo so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7348,7 +7321,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1714" ANNOTATION_REF="a1713">
-                <ANNOTATION_VALUE>come si chiama sicilia un $exempio mio amici dice che portafoglio prendi davanti che: forse: tua cammini xx quindi xx portafoglio anche roma un $exempio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come si chiama sicilia un exempio mio amici dice che portafoglio prendi davanti che: forse: tua cammini xx quindi xx portafoglio anche roma un exempio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7363,7 +7336,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1720" ANNOTATION_REF="a1719">
-                <ANNOTATION_VALUE>quindi quando andato qualche $sitta anche per questi cose sicurezza anche visto che e:h tanti: però una cosa non è problema di italian(i) problema di:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi quando andato qualche sitta anche per questi cose sicurezza anche visto che e:h tanti: però una cosa non è problema di italian(i) problema di:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7403,7 +7376,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1738" ANNOTATION_REF="a1737">
-                <ANNOTATION_VALUE>e:h un $exemplo non è pe::r dire te un $exemplo io detto prima detto non italia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h un exemplo non è pe::r dire te un exemplo io detto prima detto non italia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7453,7 +7426,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1768" ANNOTATION_REF="a1767">
-                <ANNOTATION_VALUE>i marocchini africani e: albania e un $exempio ti dico che dove lavoro sono @nomeluogo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i marocchini africani e: albania e un exempio ti dico che dove lavoro sono @nomeluogo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7533,7 +7506,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1812" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>pavia era è tranquilla però anche pavia un $exempio pavia e:h non è come bologna grande quindi:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pavia era è tranquilla però anche pavia un exempio pavia e:h non è come bologna grande quindi:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9704,23 +9677,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB050" PARENT_REF="ref@PSB050">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a588" ANNOTATION_REF="a587">
-                <ANNOTATION_VALUE>ah sì striscione il</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a900" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>che grande insomma quindi sei un organizzatore di feste</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a905" ANNOTATION_REF="a904">
-                <ANNOTATION_VALUE>sei un organizzatore di feste</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB050" PARENT_REF="ref@PSB050">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -10339,7 +10295,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a589" ANNOTATION_REF="a587">
-                <ANNOTATION_VALUE>AH sì #banner il</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>AH sì banner il</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10649,12 +10605,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a901" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>che grande insomma quindi sei un #party #planner</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che grande insomma quindi sei un party planner</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a906" ANNOTATION_REF="a904">
-                <ANNOTATION_VALUE>SEI UN #PARTY #PLANNER</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>SEI UN PARTY PLANNER</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

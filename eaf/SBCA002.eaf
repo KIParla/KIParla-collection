@@ -5865,28 +5865,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB084" PARENT_REF="ref@PSB084">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>attento a non sporcarti i pantaloni con il sugo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1303" ANNOTATION_REF="a1302">
-                <ANNOTATION_VALUE>ti giuro che non me lo ricordo non ricordo più bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1306" ANNOTATION_REF="a1305">
-                <ANNOTATION_VALUE>non lo so</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1449" ANNOTATION_REF="a1448">
-                <ANNOTATION_VALUE>la je di jennifer a~ quell'altra che ce l'ha</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB084" PARENT_REF="ref@PSB084">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -5970,7 +5948,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a75" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>#ʕand-ək #twassəx #sirwāl-ək #b-l #b~ sugo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʕand-ək twassəx sirwāl-ək b-l b~ sugo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6715,7 +6693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a805" ANNOTATION_REF="a804">
-                <ANNOTATION_VALUE>[un] mal di testa poi dopo il dolo~ cos'è quel lavoro #lé</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[un] mal di testa poi dopo il dolo~ cos'è quel lavoro lé</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7030,7 +7008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1043" ANNOTATION_REF="a1042">
-                <ANNOTATION_VALUE>sì #ḥammām da noi però questo è un bagno [turco]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì ḥammām da noi però questo è un bagno [turco]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7350,12 +7328,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1304" ANNOTATION_REF="a1302">
-                <ANNOTATION_VALUE>#_ waḷḷāh ma-ʕqalt ma-bqā-sh ʕand-i l-ʕqal</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>waḷḷāh ma-ʕqalt ma-bqā-sh ʕand-i l-ʕqal</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1307" ANNOTATION_REF="a1305">
-                <ANNOTATION_VALUE>#_ ma-ʕart</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma-ʕart</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7495,7 +7473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1450" ANNOTATION_REF="a1448">
-                <ANNOTATION_VALUE>[la je] di jennifer a~ #l-uxra #lli #dāyra-ha</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[la je] di jennifer a~ l-uxra lli dāyra-ha</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7510,7 +7488,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1460" ANNOTATION_REF="a1459">
-                <ANNOTATION_VALUE>#xxx qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7585,7 +7563,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1542" ANNOTATION_REF="a1541">
-                <ANNOTATION_VALUE>#nawal el moutawakel</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nawal el moutawakel</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11164,12 +11142,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1035" ANNOTATION_REF="a1034">
-                <ANNOTATION_VALUE>proprio da #hammam proprio [#hamman ha la spa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>proprio da hammam proprio [hamman ha la spa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1039" ANNOTATION_REF="a1038">
-                <ANNOTATION_VALUE>però è tipo [#ḥammām]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però è tipo [ḥammām]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11314,7 +11292,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1309" ANNOTATION_REF="a1308">
-                <ANNOTATION_VALUE>non è #hmed?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è hmed?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

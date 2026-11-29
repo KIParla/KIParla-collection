@@ -5808,18 +5808,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST039" PARENT_REF="ref@PST039">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1160" ANNOTATION_REF="a1159">
-                <ANNOTATION_VALUE>mh dovevo parlargli in italiano ma io sono partita in automatico in rumeno perciò ho dovuto rendermi conto ehm insomma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1173" ANNOTATION_REF="a1172">
-                <ANNOTATION_VALUE>era proprio cambio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST039" PARENT_REF="ref@PST039">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -7313,7 +7301,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1146" ANNOTATION_REF="a1145">
-                <ANNOTATION_VALUE>però: devo $conștientizzare di più: rispetto a prima:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però: devo conștientizzare di più: rispetto a prima:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7338,12 +7326,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1161" ANNOTATION_REF="a1159">
-                <ANNOTATION_VALUE>mh dovevo parlargli in italiano ma io sono partita: in automatico in rumeno perciò ho dovuto #conștient~ ehm insomma,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh dovevo parlargli in italiano ma io sono partita: in automatico in rumeno perciò ho dovuto conștient~ ehm insomma,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1165" ANNOTATION_REF="a1164">
-                <ANNOTATION_VALUE>questo proce:sso di $conștientizzare la lingua,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo proce:sso di conștientizzare la lingua,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7353,7 +7341,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1174" ANNOTATION_REF="a1172">
-                <ANNOTATION_VALUE>era proprio:: [(.) #swi]tch</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era proprio:: [(.) swi]tch</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

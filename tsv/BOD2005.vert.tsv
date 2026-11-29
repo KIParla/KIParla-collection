@@ -91,7 +91,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 14-4	BO021	14	4	tuo	tuo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-5	BO021	14	5	cuore	cuore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-6	BO021	14	6	des~	des~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-14-7	BO021	14	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+14-7	BO021	14	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 14-8	BO021	14	8	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-9	BO021	14	9	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-10	BO021	14	10	chiedo	chiedo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -310,7 +310,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 47-0	BO073	47	0	boh	boh	_	_	_	_	_	linguistic	_	_	_	Begin=113.392	_	_	_	_
 47-1	BO073	47	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 47-2	BO073	47	2	boh	boh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-47-3	BO073	47	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+47-3	BO073	47	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 47-4	BO073	47	4	mattia	mattia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 47-5	BO073	47	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 47-6	BO073	47	6	tranquillo:	tranquillo	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	_
@@ -614,10 +614,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 87-3	BO073	87	3	u	u	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 87-4	BO073	87	4	u	u	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 87-5	BO073	87	5	bronx	bronx	_	_	_	_	_	linguistic	_	_	_	End=221.01	_	_	_	_
-88-0	BO021	88	0	[>ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=218.987	_	Fast=0-2(0)	_	0-2(29)
-88-1	BO021	88	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	0-3(29)
-88-2	BO021	88	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(29)
-88-3	BO021	88	3	sapevo<]	sapevo	_	_	_	_	_	linguistic	_	_	_	End=219.667	_	Fast=0-6(0)	_	0-6(29)
+88-0	BO021	88	0	[>ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=218.987	_	Fast=0-2	_	0-2(29)
+88-1	BO021	88	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	0-3(29)
+88-2	BO021	88	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(29)
+88-3	BO021	88	3	sapevo<]	sapevo	_	_	_	_	_	linguistic	_	_	_	End=219.667	_	Fast=0-6	_	0-6(29)
 89-0	BO021	89	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=220.906|End=221.564	_	_	_	_
 90-0	BO073	90	0	u	u	_	_	_	_	_	linguistic	_	_	_	Begin=221.417	_	_	_	_
 90-1	BO073	90	1	bronx	bronx	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -921,7 +921,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 123-1	BO073	123	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-2	BO073	123	2	seguiva	seguiva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-3	BO073	123	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-123-4	BO073	123	4	<niente>	niente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+123-4	BO073	123	4	<niente>	niente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 123-5	BO073	123	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-6	BO073	123	6	regolamento	regolamento	_	_	_	_	_	linguistic	_	_	_	End=322.8	_	_	_	_
 124-0	BO073	124	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=323.28	_	_	_	_
@@ -1428,7 +1428,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 195-0	BO021	195	0	ciao	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=492.396|End=492.891	_	_	_	_
 196-0	BO073	196	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=493.28|End=494.219	0x2	_	_	_
 197-0	BO073	197	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=496.628	_	_	_	_
-197-1	BO073	197	1	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
+197-1	BO073	197	1	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 197-2	BO073	197	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-3	BO073	197	3	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-4	BO073	197	4	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4214,7 +4214,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 577-6	BO073	577	6	(avanzi)	avanzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
 577-7	BO073	577	7	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=1446.009	_	_	_	0-3(22)
 578-0	BO021	578	0	[davve]ro?	davvero	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1445.411|End=1446.171	_	_	_	0-5(22)
-579-0	BO073	579	0	>xx<	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1446.326	_	Fast=0-2(0)	_	_
+579-0	BO073	579	0	>xx<	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1446.326	_	Fast=0-2	_	_
 579-1	BO073	579	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 579-2	BO073	579	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 579-3	BO073	579	3	terribile	terribile	_	_	_	_	_	linguistic	_	_	_	End=1447.778	_	_	_	_

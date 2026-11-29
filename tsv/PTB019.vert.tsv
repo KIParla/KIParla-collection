@@ -948,7 +948,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 211-1	TOI080	211	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 211-2	TOI080	211	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 211-3	TOI080	211	3	vigile,	vigile	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-211-4	TOI080	211	4	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	End=351.12	_	Fast=0-6(0)	_	_
+211-4	TOI080	211	4	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	End=351.12	_	Fast=0-6	_	_
 212-0	TOI080	212	0	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	Begin=351.78	_	_	_	_
 212-1	TOI080	212	1	nascosti,	nascosti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 212-2	TOI080	212	2	tutti:::	tutti	_	_	_	_	_	linguistic	_	_	_	End=353.37	4x3	_	_	_
@@ -3185,7 +3185,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 647-3	TOI071	647	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 647-4	TOI071	647	4	almeno	almeno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 647-5	TOI071	647	5	buongiorno,	buongiorno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1194.216	_	_	_	_
-648-0	TOI071	648	0	>°(buongiorno)°<	buongiorno	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1194.351	_	Fast=0-10(0)	0-10(0)	_
+648-0	TOI071	648	0	>°(buongiorno)°<	buongiorno	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1194.351	_	Fast=0-10	0-10(0)	_
 648-1	TOI071	648	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 648-2	TOI071	648	2	diceva,	diceva	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1195.421	_	_	_	_
 649-0	TOI071	649	0	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=1195.677	_	_	_	_
@@ -6038,7 +6038,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1231-0	TOI080	1231	0	no:::	no	_	_	_	_	_	linguistic	_	_	_	Begin=2178.587	1x3	_	_	_
 1231-1	TOI080	1231	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1231-2	TOI080	1231	2	[no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(305)
-1231-3	TOI080	1231	3	>hanno<],	hanno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2179.666	_	Fast=0-5(0)	_	0-5(305)
+1231-3	TOI080	1231	3	>hanno<],	hanno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2179.666	_	Fast=0-5	_	0-5(305)
 1232-0	TOI071	1232	0	[no:::]	no	_	_	_	_	_	linguistic	_	_	_	Begin=2179.252	1x3	_	_	0-2(305)
 1232-1	TOI071	1232	1	pur~	pur~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2180.063	_	_	_	_
 1233-0	TOI080	1233	0	fino	fino	_	_	_	_	_	linguistic	_	_	_	Begin=2180.298	_	_	_	_
@@ -6602,7 +6602,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1360-0	TOI071	1360	0	[io,	io	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=2359.707	_	_	_	0-2(349)
 1360-1	TOI071	1360	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	0-1(349)
 1360-2	TOI071	1360	2	xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=2360.459	_	_	_	0-2(349)
-1361-0	TOI080	1361	0	# [che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2359.719	_	_	_	0-3(349)
+1361-0	TOI080	1361	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2359.719	_	_	_	0-3(349)
 1361-1	TOI080	1361	1	agge	agge	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(349)
 1361-2	TOI080	1361	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(349)
 1361-3	TOI080	1361	3	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(349)

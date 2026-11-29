@@ -64,8 +64,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 21-0	TOR009	21	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=17.589	_	_	_	_
 21-1	TOR009	21	1	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	End=18.654	_	_	_	_
 22-0	TOR009	22	0	oggi	oggi	_	_	_	_	_	linguistic	_	_	_	Begin=18.806	_	_	_	_
-22-1	TOR009	22	1	>parlavo	parlavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-22-2	TOR009	22	2	proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+22-1	TOR009	22	1	>parlavo	parlavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+22-2	TOR009	22	2	proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 22-3	TOR009	22	3	coi	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 22-4	TOR009	22	4	tuoi	tuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 22-5	TOR009	22	5	di:	di	_	_	_	_	_	linguistic	_	_	_	End=20.188	1x1	_	_	_
@@ -202,9 +202,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 62-1	TOI066	62	1	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 62-2	TOI066	62	2	andavo	andavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 62-3	TOI066	62	3	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-62-4	TOI066	62	4	>ricordi	ricordi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-62-5	TOI066	62	5	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-5(0)	_	_
-62-6	TOI066	62	6	asilo<	asilo	_	_	_	_	_	linguistic	_	_	_	End=69.011	_	Fast=0-5(0)	_	_
+62-4	TOI066	62	4	>ricordi	ricordi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+62-5	TOI066	62	5	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-5	_	_
+62-6	TOI066	62	6	asilo<	asilo	_	_	_	_	_	linguistic	_	_	_	End=69.011	_	Fast=0-5	_	_
 63-0	TOI066	63	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=69.829	_	_	_	_
 63-1	TOI066	63	1	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-2	TOI066	63	2	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -425,8 +425,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 134-4	TOI066	134	4	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-5	TOI066	134	5	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-6	TOI066	134	6	piccola:	piccola	_	_	_	_	_	linguistic	_	_	_	End=163.087	6x1	_	_	_
-135-0	TOI066	135	0	>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=163.406	_	Fast=0-2(0)	_	_
-135-1	TOI066	135	1	ricordavo<	ricordavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
+135-0	TOI066	135	0	>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=163.406	_	Fast=0-2	_	_
+135-1	TOI066	135	1	ricordavo<	ricordavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
 135-2	TOI066	135	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 135-3	TOI066	135	3	siringhe	siringhe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 135-4	TOI066	135	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1438,9 +1438,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 413-4	TOR009	413	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 413-5	TOR009	413	5	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=523.784	_	_	_	0-3(96)
 414-0	TOI066	414	0	[no:]	no	_	_	_	_	_	linguistic	_	_	_	Begin=523.311	1x1	_	_	0-2(96)
-414-1	TOI066	414	1	>no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-414-2	TOI066	414	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-414-3	TOI066	414	3	no<	no	_	_	_	_	_	linguistic	_	_	_	End=524.207	_	Fast=0-2(0)	_	_
+414-1	TOI066	414	1	>no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+414-2	TOI066	414	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+414-3	TOI066	414	3	no<	no	_	_	_	_	_	linguistic	_	_	_	End=524.207	_	Fast=0-2	_	_
 415-0	TOR009	415	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=524.207	_	_	_	_
 415-1	TOR009	415	1	sarebbe	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 415-2	TOR009	415	2	piaciuto	piaciuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -5410,13 +5410,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB086" PARENT_REF="ref@PSB086">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a733" ANNOTATION_REF="a732">
-                <ANNOTATION_VALUE>mattarello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB086" PARENT_REF="ref@PSB086">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -6125,7 +6118,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a734" ANNOTATION_REF="a732">
-                <ANNOTATION_VALUE>#_ kačalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kačalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6135,7 +6128,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a752" ANNOTATION_REF="a751">
-                <ANNOTATION_VALUE>basta che una ma~ da marzabotto altra da san lazzaro [una #kačalka] altra #tačalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>basta che una ma~ da marzabotto altra da san lazzaro [una kačalka] altra tačalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11398,7 +11391,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a708" ANNOTATION_REF="a707">
-                <ANNOTATION_VALUE>#skalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>skalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12743,7 +12736,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2839" ANNOTATION_REF="a2838">
-                <ANNOTATION_VALUE>[vado] a fare un #visiting,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vado] a fare un visiting,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15302,7 +15295,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a709">
-                <ANNOTATION_VALUE>#skalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>skalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16367,7 +16360,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2301" ANNOTATION_REF="a2300">
-                <ANNOTATION_VALUE>ma perché [in una frase ha detto] [#balotta]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma perché [in una frase ha detto] [balotta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16377,12 +16370,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2313" ANNOTATION_REF="a2312">
-                <ANNOTATION_VALUE>[ho detto &lt;#balocca&gt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ho detto &lt;balocca&gt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2317" ANNOTATION_REF="a2316">
-                <ANNOTATION_VALUE>[#balo]cca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[balo]cca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16622,7 +16615,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2787" ANNOTATION_REF="a2786">
-                <ANNOTATION_VALUE>[#it's #a #thing eh in india]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[it's a thing eh in india]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16692,7 +16685,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2937" ANNOTATION_REF="a2936">
-                <ANNOTATION_VALUE>[tipo] #cottage #cheese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tipo] cottage cheese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16707,7 +16700,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2955" ANNOTATION_REF="a2954">
-                <ANNOTATION_VALUE>#cottage [#cheese]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cottage [cheese]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16772,7 +16765,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3002" ANNOTATION_REF="a3001">
-                <ANNOTATION_VALUE>eh op[pure con] tipo #cottage #cheese che però non</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh op[pure con] tipo cottage cheese che però non</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18056,7 +18049,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2837" ANNOTATION_REF="a2836">
-                <ANNOTATION_VALUE>vai a fare un #visiting o vai a [fare]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vai a fare un visiting o vai a [fare]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18887,38 +18880,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB091" PARENT_REF="ref@PSB091">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a738" ANNOTATION_REF="a737">
-                <ANNOTATION_VALUE>mattarello mattarello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1089" ANNOTATION_REF="a1088">
-                <ANNOTATION_VALUE>io non c'ero lì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1175" ANNOTATION_REF="a1174">
-                <ANNOTATION_VALUE>che vuoi? ti mancano le (lumache)? dimmi pure</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2550" ANNOTATION_REF="a2549">
-                <ANNOTATION_VALUE>sì l'ho messo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2961" ANNOTATION_REF="a2960">
-                <ANNOTATION_VALUE>ricotta ucraina xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3114" ANNOTATION_REF="a3113">
-                <ANNOTATION_VALUE>assaggia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB091" PARENT_REF="ref@PSB091">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a542" ANNOTATION_REF="a541">
@@ -18962,17 +18923,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a700" ANNOTATION_REF="a699">
-                <ANNOTATION_VALUE>[chi dice: #skalka]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[chi dice: skalka]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a702" ANNOTATION_REF="a701">
-                <ANNOTATION_VALUE>chi dice: #kačalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chi dice: kačalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>#_ skalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>skalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18982,7 +18943,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a739" ANNOTATION_REF="a737">
-                <ANNOTATION_VALUE>#_ kačalka kačalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kačalka kačalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19017,12 +18978,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1090" ANNOTATION_REF="a1088">
-                <ANNOTATION_VALUE>#_ ja tam ne bula</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja tam ne bula</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1176" ANNOTATION_REF="a1174">
-                <ANNOTATION_VALUE>#_ ščo ty chočeš? (ravlykiv) tobi brakuje? ty meni skažy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ščo ty chočeš? (ravlykiv) tobi brakuje? ty meni skažy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19182,7 +19143,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2551" ANNOTATION_REF="a2549">
-                <ANNOTATION_VALUE>#_ solyla</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>solyla</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19437,7 +19398,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2962" ANNOTATION_REF="a2960">
-                <ANNOTATION_VALUE>#_ tvoroh xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tvoroh xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19462,7 +19423,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3064" ANNOTATION_REF="a3063">
-                <ANNOTATION_VALUE>#_ syrnyky</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>syrnyky</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19512,7 +19473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3115" ANNOTATION_REF="a3113">
-                <ANNOTATION_VALUE>#_ poprob[uj]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poprob[uj]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19878,43 +19839,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB128" PARENT_REF="ref@PSB128">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a714" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>da noi si chiama anche skatilka</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a721" ANNOTATION_REF="a720">
-                <ANNOTATION_VALUE>comunque ho dimenticato come si chiama da noi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a728" ANNOTATION_REF="a727">
-                <ANNOTATION_VALUE>ho dimenticato come si chiama</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a743" ANNOTATION_REF="a742">
-                <ANNOTATION_VALUE>mattarello mattarello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>e da voi qualcuno fa con la forma di orecchio?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2547" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>scusami hai messo il sale nell'acqua?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3099" ANNOTATION_REF="a3098">
-                <ANNOTATION_VALUE>sì vieni ad assaggiarlo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB128" PARENT_REF="ref@PSB128">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a564" ANNOTATION_REF="a563">
@@ -19983,22 +19907,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a715" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>#_ a u nas šče kažut' skatilka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a u nas šče kažut' skatilka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a722" ANNOTATION_REF="a720">
-                <ANNOTATION_VALUE>comunque #ja #zabula #jak #u #nas #nazyvajut'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>comunque ja zabula jak u nas nazyvajut'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a729" ANNOTATION_REF="a727">
-                <ANNOTATION_VALUE>#_ ja zabula jak nazyvajet'sja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja zabula jak nazyvajet'sja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a744" ANNOTATION_REF="a742">
-                <ANNOTATION_VALUE>#_ kačalka kačalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kačalka kačalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20078,12 +20002,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1035" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>#_ [a] u vas chtos' robyt' e:hm vuška? xxx vuška</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a] u vas chtos' robyt' e:hm vuška? xxx vuška</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2548" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>#_ ja pereprošuju ty vodu solyla?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja pereprošuju ty vodu solyla?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20133,7 +20057,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3060" ANNOTATION_REF="a3059">
-                <ANNOTATION_VALUE>ma (.) #syrnyky #syrnyky</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma (.) syrnyky syrnyky</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20148,7 +20072,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3100" ANNOTATION_REF="a3098">
-                <ANNOTATION_VALUE>sì #a #nu #na #poprobuj</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì a nu na poprobuj</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20404,48 +20328,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB127" PARENT_REF="ref@PSB127">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1083" ANNOTATION_REF="a1082">
-                <ANNOTATION_VALUE>e cosa metteva la sua conoscente?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>c'era qualcosa però non mi ricordo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1092" ANNOTATION_REF="a1091">
-                <ANNOTATION_VALUE>quindi tu non c'eri?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1178" ANNOTATION_REF="a1177">
-                <ANNOTATION_VALUE>e adesso il marzapane è diventato un piatto?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2017" ANNOTATION_REF="a2016">
-                <ANNOTATION_VALUE>andavamo in tempo passato come si dice?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2028" ANNOTATION_REF="a2027">
-                <ANNOTATION_VALUE>siamo anda~ andavamo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3092" ANNOTATION_REF="a3091">
-                <ANNOTATION_VALUE>i ravioli già?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3259" ANNOTATION_REF="a3258">
-                <ANNOTATION_VALUE>xx dove hai detto che si trovano i bicchieri di vetro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB127" PARENT_REF="ref@PSB127">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a622" ANNOTATION_REF="a621">
@@ -20469,27 +20351,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a706" ANNOTATION_REF="a705">
-                <ANNOTATION_VALUE>#_ skalka</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>skalka</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1084" ANNOTATION_REF="a1082">
-                <ANNOTATION_VALUE>#_ ščo klala vaša znajoma?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ščo klala vaša znajoma?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1087" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>#_ ščos' bulo ja ne zapamjatala</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ščos' bulo ja ne zapamjatala</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1093" ANNOTATION_REF="a1091">
-                <ANNOTATION_VALUE>#_ [a ty tam ne bula?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a ty tam ne bula?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1179" ANNOTATION_REF="a1177">
-                <ANNOTATION_VALUE>#_ a ce ščo teper marсypany сe bljudo?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a ce ščo teper marсypany сe bljudo?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20559,7 +20441,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2003" ANNOTATION_REF="a2002">
-                <ANNOTATION_VALUE>[sci~] $schiare sì [e:h]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sci~] schiare sì [e:h]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20579,7 +20461,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2018" ANNOTATION_REF="a2016">
-                <ANNOTATION_VALUE>#_ yizdyly v mynulomu chasi yak to bude?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yizdyly v mynulomu chasi yak to bude?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20594,7 +20476,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2029" ANNOTATION_REF="a2027">
-                <ANNOTATION_VALUE>siamo anda~ #my #jizdyly</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>siamo anda~ my jizdyly</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20634,7 +20516,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3093" ANNOTATION_REF="a3091">
-                <ANNOTATION_VALUE>#_ varenyky vže?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>varenyky vže?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20654,17 +20536,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3163" ANNOTATION_REF="a3162">
-                <ANNOTATION_VALUE>#_ xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3167" ANNOTATION_REF="a3166">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3169" ANNOTATION_REF="a3168">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20679,7 +20561,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3260" ANNOTATION_REF="a3258">
-                <ANNOTATION_VALUE>#_ xx de ty kazala stekljani stakančyky</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx de ty kazala stekljani stakančyky</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

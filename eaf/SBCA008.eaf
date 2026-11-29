@@ -3353,43 +3353,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB141" PARENT_REF="ref@PSB141">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a331" ANNOTATION_REF="a330">
-                <ANNOTATION_VALUE>il "campagnolo" farà da "campagnolo"</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1187" ANNOTATION_REF="a1186">
-                <ANNOTATION_VALUE>lascialo stare ecco tieni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1196" ANNOTATION_REF="a1195">
-                <ANNOTATION_VALUE>lascialo stare che ora non ha tempo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1201" ANNOTATION_REF="a1200">
-                <ANNOTATION_VALUE>lascialo stare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1204" ANNOTATION_REF="a1203">
-                <ANNOTATION_VALUE>lascia il ragazzo riposarsi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1211" ANNOTATION_REF="a1210">
-                <ANNOTATION_VALUE>ma vuoi svegliarlo?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1259" ANNOTATION_REF="a1258">
-                <ANNOTATION_VALUE>guarda se c'è vicino al letto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB141" PARENT_REF="ref@PSB141">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -3468,7 +3431,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a56" ANNOTATION_REF="a55">
-                <ANNOTATION_VALUE>era [$moment]a</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era [moment]a</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3758,7 +3721,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a332" ANNOTATION_REF="a330">
-                <ANNOTATION_VALUE>#_ l-ʕrūbiyya ʕrūbi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l-ʕrūbiyya ʕrūbi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4753,7 +4716,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1188" ANNOTATION_REF="a1186">
-                <ANNOTATION_VALUE>lascialo #ʕa #xallī-h #hāk xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lascialo ʕa xallī-h hāk xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4763,27 +4726,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1192" ANNOTATION_REF="a1191">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1197" ANNOTATION_REF="a1195">
-                <ANNOTATION_VALUE>#_ xallī-h drūk xx ma-msālī-sh. xallī-h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xallī-h drūk xx ma-msālī-sh. xallī-h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1202" ANNOTATION_REF="a1200">
-                <ANNOTATION_VALUE>#_ wa ʕa: xallī-h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa ʕa: xallī-h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1205" ANNOTATION_REF="a1203">
-                <ANNOTATION_VALUE>#_ xallī dīrī ytsārreḥ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xallī dīrī ytsārreḥ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1212" ANNOTATION_REF="a1210">
-                <ANNOTATION_VALUE>#_ wāsh (bghīti) tfāyq-u?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wāsh (bghīti) tfāyq-u?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4838,7 +4801,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1260" ANNOTATION_REF="a1258">
-                <ANNOTATION_VALUE>#_ shūf īla kāyn ḥda nāmūsiyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shūf īla kāyn ḥda nāmūsiyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4903,7 +4866,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1312" ANNOTATION_REF="a1311">
-                <ANNOTATION_VALUE>mentre tu riso:- eh $risolare con lo so cos'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre tu riso:- eh risolare con lo so cos'è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5108,7 +5071,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1486" ANNOTATION_REF="a1485">
-                <ANNOTATION_VALUE>$natano qui ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>natano qui ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9248,47 +9211,30 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@??" PARENT_REF="ref@??">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a314" ANNOTATION_REF="a313">
-                <ANNOTATION_VALUE>oh yussef</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a334" ANNOTATION_REF="a333">
-                <ANNOTATION_VALUE>che fai?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1256" ANNOTATION_REF="a1255">
-                <ANNOTATION_VALUE>l'ho comprato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a315" ANNOTATION_REF="a313">
-                <ANNOTATION_VALUE>#_ wa: @yussef</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa: @yussef</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a317" ANNOTATION_REF="a316">
-                <ANNOTATION_VALUE>#_ @yussef</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@yussef</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a319" ANNOTATION_REF="a318">
-                <ANNOTATION_VALUE>#_ @yussef</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@yussef</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a321" ANNOTATION_REF="a320">
-                <ANNOTATION_VALUE>#_ xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a335" ANNOTATION_REF="a333">
-                <ANNOTATION_VALUE>#_ āsh ka-ddīr</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>āsh ka-ddīr</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9298,37 +9244,37 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1194" ANNOTATION_REF="a1193">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1199" ANNOTATION_REF="a1198">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1207" ANNOTATION_REF="a1206">
-                <ANNOTATION_VALUE>#xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1209" ANNOTATION_REF="a1208">
-                <ANNOTATION_VALUE>#_ xxx xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1248" ANNOTATION_REF="a1247">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1252" ANNOTATION_REF="a1251">
-                <ANNOTATION_VALUE>#_ [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1257" ANNOTATION_REF="a1255">
-                <ANNOTATION_VALUE>#_ xx wa-shrīt-u xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx wa-shrīt-u xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

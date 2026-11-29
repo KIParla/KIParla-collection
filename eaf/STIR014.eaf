@@ -2582,18 +2582,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST041" PARENT_REF="ref@PST041">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a452" ANNOTATION_REF="a451">
-                <ANNOTATION_VALUE>con fratelli io parlo allora sì in russo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a569" ANNOTATION_REF="a568">
-                <ANNOTATION_VALUE>in moldavo o russo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST041" PARENT_REF="ref@PST041">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -2652,7 +2640,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a42" ANNOTATION_REF="a41">
-                <ANNOTATION_VALUE>sì: tutti i $mattini c'era::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì: tutti i mattini c'era::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2677,7 +2665,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a56" ANNOTATION_REF="a55">
-                <ANNOTATION_VALUE>#*i si era:: (.) li ritornava adesso s~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i si era:: (.) li ritornava adesso s~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2712,7 +2700,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>#*i:: e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i:: e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2897,7 +2885,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a232" ANNOTATION_REF="a231">
-                <ANNOTATION_VALUE>#*i:: no tutti lavorano io sono adesso lavoro però io sono no così io sono invalido,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i:: no tutti lavorano io sono adesso lavoro però io sono no così io sono invalido,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2912,7 +2900,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a243">
-                <ANNOTATION_VALUE>[per questo: x figlio #*i::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per questo: x figlio i::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2937,7 +2925,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>[figlio #*i::] (.) agente diplomatico #*i:: lavora in: e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[figlio i::] (.) agente diplomatico i:: lavora in: e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2977,7 +2965,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a288" ANNOTATION_REF="a287">
-                <ANNOTATION_VALUE>e dopo sono andato a moldavia sono sposato #i*::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e dopo sono andato a moldavia sono sposato i*::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3122,7 +3110,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a396" ANNOTATION_REF="a395">
-                <ANNOTATION_VALUE>in moldavo italiano come:: $comi esce</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in moldavo italiano come:: comi esce</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3187,7 +3175,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a434" ANNOTATION_REF="a433">
-                <ANNOTATION_VALUE>#*i eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3217,7 +3205,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a453" ANNOTATION_REF="a451">
-                <ANNOTATION_VALUE>con fratelli io (.) parlo allora sì #în #rusă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con fratelli io (.) parlo allora sì în rusă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3252,7 +3240,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a473" ANNOTATION_REF="a472">
-                <ANNOTATION_VALUE>#*i ma::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i ma::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3302,7 +3290,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a503" ANNOTATION_REF="a502">
-                <ANNOTATION_VALUE>#i* lei abituata ha lavorato:: sempre a montagna:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i* lei abituata ha lavorato:: sempre a montagna:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3412,7 +3400,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a570" ANNOTATION_REF="a568">
-                <ANNOTATION_VALUE>in moldavo o #rusă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in moldavo o rusă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

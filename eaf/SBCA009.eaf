@@ -1861,23 +1861,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB142" PARENT_REF="ref@PSB142">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a254" ANNOTATION_REF="a253">
-                <ANNOTATION_VALUE>che dio ti aiuti amen</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a507" ANNOTATION_REF="a506">
-                <ANNOTATION_VALUE>se dio vuole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a649" ANNOTATION_REF="a648">
-                <ANNOTATION_VALUE>però gloria a dio dicono che comunque i bambini lì cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB142" PARENT_REF="ref@PSB142">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2211,7 +2194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a235" ANNOTATION_REF="a234">
-                <ANNOTATION_VALUE>ce la fai secondo me #inshaḷḷāh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ce la fai secondo me inshaḷḷāh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2231,7 +2214,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a255" ANNOTATION_REF="a253">
-                <ANNOTATION_VALUE>#_ allāḥ yʕāwn-ək, āmīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allāḥ yʕāwn-ək, āmīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2441,7 +2424,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a381" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>poi si specializzano in #data #analysis [trovano un sa]cco lavoro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi si specializzano in data analysis [trovano un sa]cco lavoro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2606,7 +2589,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a508" ANNOTATION_REF="a506">
-                <ANNOTATION_VALUE>#_ inshāḷḷāh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>inshāḷḷāh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2741,7 +2724,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a629" ANNOTATION_REF="a628">
-                <ANNOTATION_VALUE>stavo comu~ vol~ parlavo con @samira che volevamo andare a fare la #l-ʕomrah</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stavo comu~ vol~ parlavo con @samira che volevamo andare a fare la l-ʕomrah</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2776,7 +2759,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a650" ANNOTATION_REF="a648">
-                <ANNOTATION_VALUE>mh però #subḥān #aḷḷāḥ dicono che comunque i bambini lì cioè:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh però subḥān aḷḷāḥ dicono che comunque i bambini lì cioè:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2926,7 +2909,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a752" ANNOTATION_REF="a751">
-                <ANNOTATION_VALUE>[ma la #ʕumra la fai anche] in tre o~ [la fa in tre o[re let[teralme]nte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma la ʕumra la fai anche] in tre o~ [la fa in tre o[re let[teralme]nte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3832,38 +3815,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB143" PARENT_REF="ref@PSB143">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>guarda spero di prenderla se dio vuole però</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a237" ANNOTATION_REF="a236">
-                <ANNOTATION_VALUE>sì se dio vuole speriamo di sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a510" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>si vedrà se dio vuole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a585" ANNOTATION_REF="a584">
-                <ANNOTATION_VALUE>quindi direi di no magari se dio vuole dopo l'estate</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a594" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>però secondo me mia madre se dio vuole potrebbe andare da sola</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>dai va bene se dio vuole grazie mille</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB143" PARENT_REF="ref@PSB143">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -3907,7 +3858,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a41" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>guarda spero di prenderla #inshāḷḷāh per[ò:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guarda spero di prenderla inshāḷḷāh per[ò:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4117,7 +4068,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a238" ANNOTATION_REF="a236">
-                <ANNOTATION_VALUE>sì #inshaḷḷāh speriamo di sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì inshaḷḷāh speriamo di sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4277,7 +4228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a403" ANNOTATION_REF="a402">
-                <ANNOTATION_VALUE>e: @iman ne ha fatti alcuni ne ha fatto uno su #power #bi #ai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: @iman ne ha fatti alcuni ne ha fatto uno su power bi ai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4397,7 +4348,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a511" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>si vedrà #inshāḷḷāh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si vedrà inshāḷḷāh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4437,7 +4388,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a539" ANNOTATION_REF="a538">
-                <ANNOTATION_VALUE>eh quella quell'azienda lì che mi aveva contattato cioè era una una posizione nella nell'acquisto e #supply #chain</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh quella quell'azienda lì che mi aveva contattato cioè era una una posizione nella nell'acquisto e supply chain</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4512,7 +4463,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a586" ANNOTATION_REF="a584">
-                <ANNOTATION_VALUE>ehm: quindi:: direi di no magari #inshāḷḷāh dopo l'estate:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm: quindi:: direi di no magari inshāḷḷāh dopo l'estate:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4522,7 +4473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a595" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>però secondo me mia madre #inshāḷḷāh potrebbe andare da sola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però secondo me mia madre inshāḷḷāh potrebbe andare da sola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4672,7 +4623,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>vabbè che la #ʕumra potrebbe essere anche tre giorni [(forse meno)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè che la ʕumra potrebbe essere anche tre giorni [(forse meno)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4717,7 +4668,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a781" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>dai va bene #inshāḷḷāh [grazie mille]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dai va bene inshāḷḷāh [grazie mille]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -2442,38 +2442,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB051" PARENT_REF="ref@PSB051">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>com'è stato? come l'ha fatta sentire?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a627" ANNOTATION_REF="a626">
-                <ANNOTATION_VALUE>questi sono gamberi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a632" ANNOTATION_REF="a631">
-                <ANNOTATION_VALUE>questi sono gamberi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a793" ANNOTATION_REF="a792">
-                <ANNOTATION_VALUE>xx la vostra casa non è a dhaka?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1207" ANNOTATION_REF="a1206">
-                <ANNOTATION_VALUE>ma ci vive qualcuno?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1284" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>da quanti anni è in italia?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB051" PARENT_REF="ref@PSB051">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2702,7 +2670,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a204" ANNOTATION_REF="a203">
-                <ANNOTATION_VALUE>come: #social #service [qua a bologna]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come: social service [qua a bologna]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2867,7 +2835,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a400" ANNOTATION_REF="a399">
-                <ANNOTATION_VALUE>a:h $mandarone</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:h mandarone</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2907,22 +2875,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a456" ANNOTATION_REF="a455">
-                <ANNOTATION_VALUE>e:h (qui) si chi[ama: m:h] nostro [paese] #jorda #jorda #jorda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h (qui) si chi[ama: m:h] nostro [paese] jorda jorda jorda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a464" ANNOTATION_REF="a463">
-                <ANNOTATION_VALUE>#jorda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>jorda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a468" ANNOTATION_REF="a467">
-                <ANNOTATION_VALUE>°(#recording)°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°(recording)°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a472" ANNOTATION_REF="a471">
-                <ANNOTATION_VALUE>#record?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>record?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2957,7 +2925,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a533" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>#_ [kemon chilo kemon lakse apnader</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[kemon chilo kemon lakse apnader</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2992,7 +2960,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a599" ANNOTATION_REF="a598">
-                <ANNOTATION_VALUE>#spicy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>spicy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3002,7 +2970,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a607" ANNOTATION_REF="a606">
-                <ANNOTATION_VALUE>#biryani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>biryani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3032,12 +3000,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a628" ANNOTATION_REF="a626">
-                <ANNOTATION_VALUE>#_ [eida chigrimas]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eida chigrimas]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a633" ANNOTATION_REF="a631">
-                <ANNOTATION_VALUE>#eida gamberi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eida gamberi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3077,7 +3045,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a687" ANNOTATION_REF="a686">
-                <ANNOTATION_VALUE>samosa i samosa un'altra si chiama #shingara</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>samosa i samosa un'altra si chiama shingara</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3087,7 +3055,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a701" ANNOTATION_REF="a700">
-                <ANNOTATION_VALUE>samosa (.) #shingara verdura</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>samosa (.) shingara verdura</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3162,7 +3130,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a794" ANNOTATION_REF="a792">
-                <ANNOTATION_VALUE>#_ xx i dhakar bitore na apnader?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx i dhakar bitore na apnader?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3252,7 +3220,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a921" ANNOTATION_REF="a920">
-                <ANNOTATION_VALUE>#national nazionale università</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>national nazionale università</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3377,7 +3345,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1051" ANNOTATION_REF="a1050">
-                <ANNOTATION_VALUE>mi(ei) figli, (.) mh non guardare (.) #cellular (.) sempre tivù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi(ei) figli, (.) mh non guardare (.) cellular (.) sempre tivù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3492,7 +3460,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1208" ANNOTATION_REF="a1206">
-                <ANNOTATION_VALUE>#_ apner ishe je thakena?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>apner ishe je thakena?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3507,7 +3475,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1241">
-                <ANNOTATION_VALUE>dubai #turkey cinque ore pausa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dubai turkey cinque ore pausa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3532,7 +3500,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1285" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>#_ [apne koybocor] in italy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[apne koybocor] in italy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5325,7 +5293,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a462" ANNOTATION_REF="a461">
-                <ANNOTATION_VALUE>ah #jo~ jorda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah jo~ jorda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8014,23 +7982,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB053" PARENT_REF="ref@PSB053">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1204" ANNOTATION_REF="a1203">
-                <ANNOTATION_VALUE>sedici ventiquattro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1210" ANNOTATION_REF="a1209">
-                <ANNOTATION_VALUE>se sono quattro ore non sono sedici ore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1223" ANNOTATION_REF="a1222">
-                <ANNOTATION_VALUE>primo atterri turchia primo nove ore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB053" PARENT_REF="ref@PSB053">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a362" ANNOTATION_REF="a361">
@@ -8044,7 +7995,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a422" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>#decorate xx x ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>decorate xx x ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8224,12 +8175,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1205" ANNOTATION_REF="a1203">
-                <ANNOTATION_VALUE>#sholo #ghonta (.) ventiquattro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sholo ghonta (.) ventiquattro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1211" ANNOTATION_REF="a1209">
-                <ANNOTATION_VALUE>#_ char ghonta hoile sholo [ghonta na]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>char ghonta hoile sholo [ghonta na]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8239,12 +8190,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1224" ANNOTATION_REF="a1222">
-                <ANNOTATION_VALUE>eh primo eh turchia #land eh primo nove ora xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh primo eh turchia land eh primo nove ora xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1226" ANNOTATION_REF="a1225">
-                <ANNOTATION_VALUE>due due? tre ora eh bologna #turkey (.) dopo #transit quattro cinque ora</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>due due? tre ora eh bologna turkey (.) dopo transit quattro cinque ora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8269,12 +8220,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1252" ANNOTATION_REF="a1251">
-                <ANNOTATION_VALUE>xxx dubai quattro ora (.) dopo [ah perché] #turkey nove ore insieme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx dubai quattro ora (.) dopo [ah perché] turkey nove ore insieme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1258" ANNOTATION_REF="a1257">
-                <ANNOTATION_VALUE>[questo du~] tre ora bologna #turkey, (.) dopo nove ora insieme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[questo du~] tre ora bologna turkey, (.) dopo nove ora insieme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8384,7 +8335,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1383" ANNOTATION_REF="a1382">
-                <ANNOTATION_VALUE>&lt;mio&gt; mio grande figlio molto piace italia no un altro #country no bangladesh no xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;mio&gt; mio grande figlio molto piace italia no un altro country no bangladesh no xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8404,7 +8355,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1413" ANNOTATION_REF="a1412">
-                <ANNOTATION_VALUE>provato (.) eh canzone (#theatre #theatre [musica])</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>provato (.) eh canzone (theatre theatre [musica])</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8505,18 +8456,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB052" PARENT_REF="ref@PSB052">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a828" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>ho detto proprio questo non fuori roma non bologna allora noi siamo fuori dhaka sì a shariatpur xxx non fuori dhaka proprio a shariatpur</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1181" ANNOTATION_REF="a1180">
-                <ANNOTATION_VALUE>non sei venuto in aereo?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB052" PARENT_REF="ref@PSB052">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a392" ANNOTATION_REF="a391">
@@ -8585,12 +8524,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a829" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>#_ [oidai ami koisi je romer baire bologna na taile amra dhakar bairei to shariatpur xxx dhakar baire na shariatpur i to.]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[oidai ami koisi je romer baire bologna na taile amra dhakar bairei to shariatpur xxx dhakar baire na shariatpur i to.]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1182" ANNOTATION_REF="a1180">
-                <ANNOTATION_VALUE>#_ [plen e ashina?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[plen e ashina?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

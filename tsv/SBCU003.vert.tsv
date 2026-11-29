@@ -344,8 +344,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 43-12	PSB091	43	12	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 43-13	PSB091	43	13	ucraina	ucraina	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 43-14	PSB091	43	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-43-15	PSB091	43	15	<se	se	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-43-16	PSB091	43	16	vado>	vado	_	_	_	_	_	linguistic	_	_	_	End=170.06	_	Slow=0-4(0)	_	_
+43-15	PSB091	43	15	<se	se	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+43-16	PSB091	43	16	vado>	vado	_	_	_	_	_	linguistic	_	_	_	End=170.06	_	Slow=0-4	_	_
 44-0	PSB092	44	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=170.87	_	_	_	_
 44-1	PSB092	44	1	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=171.79	_	_	_	_
 45-0	PSB091	45	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=172.19	_	_	_	_

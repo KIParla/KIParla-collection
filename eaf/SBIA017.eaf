@@ -6242,7 +6242,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a400" ANNOTATION_REF="a399">
-                <ANNOTATION_VALUE>#cyber #security</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cyber security</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6357,7 +6357,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a514" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>[tipo #streetwear]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tipo streetwear]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6377,7 +6377,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a536" ANNOTATION_REF="a535">
-                <ANNOTATION_VALUE>[okay #cyber #security] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[okay cyber security] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8242,7 +8242,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2638" ANNOTATION_REF="a2637">
-                <ANNOTATION_VALUE>#_ l'esabac</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'esabac</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11048,53 +11048,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB153" PARENT_REF="ref@PSB153">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a604" ANNOTATION_REF="a603">
-                <ANNOTATION_VALUE>non lo so non lo so</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1101" ANNOTATION_REF="a1100">
-                <ANNOTATION_VALUE>perché ce ne sono due</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1192" ANNOTATION_REF="a1191">
-                <ANNOTATION_VALUE>l'affitto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1717" ANNOTATION_REF="a1716">
-                <ANNOTATION_VALUE>sai cantare?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2028" ANNOTATION_REF="a2027">
-                <ANNOTATION_VALUE>bastardo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2141" ANNOTATION_REF="a2140">
-                <ANNOTATION_VALUE>ma non mi dire</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2303" ANNOTATION_REF="a2302">
-                <ANNOTATION_VALUE>come?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2415" ANNOTATION_REF="a2414">
-                <ANNOTATION_VALUE>quale mese?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2444" ANNOTATION_REF="a2443">
-                <ANNOTATION_VALUE>quale mese?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB153" PARENT_REF="ref@PSB153">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -11433,12 +11386,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a454" ANNOTATION_REF="a453">
-                <ANNOTATION_VALUE>sì [#qafṭān] marocch- (.) marocch- [(.)] [-ino]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì [qafṭān] marocch- (.) marocch- [(.)] [-ino]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a462" ANNOTATION_REF="a461">
-                <ANNOTATION_VALUE>sì questo anche: un altro cosa per le le #ʕabāya così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì questo anche: un altro cosa per le le ʕabāya così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11513,7 +11466,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a605" ANNOTATION_REF="a603">
-                <ANNOTATION_VALUE>#ma-ʕrəft-sh ((ride)) [non lo so] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma-ʕrəft-sh ((ride)) [non lo so] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11968,7 +11921,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1102" ANNOTATION_REF="a1100">
-                <ANNOTATION_VALUE>#_ ʕlāsh kāynīn jūj</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʕlāsh kāynīn jūj</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12013,7 +11966,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1193" ANNOTATION_REF="a1191">
-                <ANNOTATION_VALUE>#_ əl-kra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>əl-kra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12348,7 +12301,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1718" ANNOTATION_REF="a1716">
-                <ANNOTATION_VALUE>#_ ka-tʕərəf tghanni?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ka-tʕərəf tghanni?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12563,7 +12516,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2029" ANNOTATION_REF="a2027">
-                <ANNOTATION_VALUE>#_ wuld l-ḥṛām°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wuld l-ḥṛām°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12588,7 +12541,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2045" ANNOTATION_REF="a2044">
-                <ANNOTATION_VALUE>tutti $inziale non c'è è s- s- solo poco di: giovani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutti inziale non c'è è s- s- solo poco di: giovani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12663,7 +12616,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2142" ANNOTATION_REF="a2140">
-                <ANNOTATION_VALUE>#_ way(li) wa:yli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>way(li) wa:yli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12673,7 +12626,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2152" ANNOTATION_REF="a2151">
-                <ANNOTATION_VALUE>#_ [let's go bro]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[let's go bro]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12693,7 +12646,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2194" ANNOTATION_REF="a2193">
-                <ANNOTATION_VALUE>aspetta [sposato] il $milionere ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>aspetta [sposato] il milionere ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12758,7 +12711,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2278" ANNOTATION_REF="a2277">
-                <ANNOTATION_VALUE>sì (.) $obbligatore: (.) marocchi:ne (.) però [&gt;non è $obbligatoro marocchine però&lt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì (.) obbligatore: (.) marocchi:ne (.) però [&gt;non è obbligatoro marocchine però&lt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12778,7 +12731,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2304" ANNOTATION_REF="a2302">
-                <ANNOTATION_VALUE>[#kīfāsh]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[kīfāsh]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12833,7 +12786,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2359" ANNOTATION_REF="a2358">
-                <ANNOTATION_VALUE>[però] so $sicre- e:h sto scherzando</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però] so sicre- e:h sto scherzando</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12878,7 +12831,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2405" ANNOTATION_REF="a2404">
-                <ANNOTATION_VALUE>[anche lui:] è: $muslimano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[anche lui:] è: muslimano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12888,7 +12841,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2416" ANNOTATION_REF="a2414">
-                <ANNOTATION_VALUE>#_ īna shhaṛ?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>īna shhaṛ?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12918,7 +12871,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2445" ANNOTATION_REF="a2443">
-                <ANNOTATION_VALUE>((ride)) #_ īna shhaṛ?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) īna shhaṛ?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13268,7 +13221,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2898" ANNOTATION_REF="a2897">
-                <ANNOTATION_VALUE>e:h col pasta del e:h bianca anche il quella: $[pomo]dore:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h col pasta del e:h bianca anche il quella: [pomo]dore:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13303,7 +13256,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2932" ANNOTATION_REF="a2931">
-                <ANNOTATION_VALUE>e:h [chef $cusiniere:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h [chef cusiniere:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13398,7 +13351,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3028" ANNOTATION_REF="a3027">
-                <ANNOTATION_VALUE>i $pomodore anche il eh il [eh (.) no]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i pomodore anche il eh il [eh (.) no]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16209,58 +16162,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB147" PARENT_REF="ref@PSB147">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a596" ANNOTATION_REF="a595">
-                <ANNOTATION_VALUE>e non so come si chiama da cucire? macchina da cucire?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a601" ANNOTATION_REF="a600">
-                <ANNOTATION_VALUE>da cucire</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2298" ANNOTATION_REF="a2297">
-                <ANNOTATION_VALUE>perché? sì xx sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2308" ANNOTATION_REF="a2307">
-                <ANNOTATION_VALUE>eh musulmana</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2529" ANNOTATION_REF="a2528">
-                <ANNOTATION_VALUE>fisica scienze chimiche</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2624" ANNOTATION_REF="a2623">
-                <ANNOTATION_VALUE>quanto hai preso al diploma?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2627" ANNOTATION_REF="a2626">
-                <ANNOTATION_VALUE>hai presto il diploma?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3006" ANNOTATION_REF="a3005">
-                <ANNOTATION_VALUE>come si dice la verdura?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3011" ANNOTATION_REF="a3010">
-                <ANNOTATION_VALUE>come si dice la verdura?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3038" ANNOTATION_REF="a3037">
-                <ANNOTATION_VALUE>panc~ dopo alle dieci fatto un snack da: protei~ anche avena non lo so avena</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB147" PARENT_REF="ref@PSB147">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a37">
@@ -16379,7 +16280,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a144" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>#_ make-up artist</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>make-up artist</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16554,7 +16455,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a348" ANNOTATION_REF="a347">
-                <ANNOTATION_VALUE>sì tutte e due pero il: (#project) da me anch[e:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì tutte e due pero il: (project) da me anch[e:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16599,7 +16500,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a396" ANNOTATION_REF="a395">
-                <ANNOTATION_VALUE>e:h informatica (.) [#cyber] #security</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h informatica (.) [cyber] security</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16639,7 +16540,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a456" ANNOTATION_REF="a455">
-                <ANNOTATION_VALUE>#_ [qafṭān]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[qafṭān]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16709,22 +16610,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a528" ANNOTATION_REF="a527">
-                <ANNOTATION_VALUE>#_ like store</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>like store</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>come #store</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come store</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>[#store online sito on- sito online] perché io ho fatto un: eh #cyber #sec- [e:h]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[store online sito on- sito online] perché io ho fatto un: eh cyber sec- [e:h]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a538" ANNOTATION_REF="a537">
-                <ANNOTATION_VALUE>[eh esatto] voglio fare il #site online</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh esatto] voglio fare il site online</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16779,12 +16680,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>come si dice #buy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come si dice buy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a584" ANNOTATION_REF="a583">
-                <ANNOTATION_VALUE>comprare: il #machine da #china</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>comprare: il machine da china</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16794,7 +16695,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a592" ANNOTATION_REF="a591">
-                <ANNOTATION_VALUE>#machine</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>machine</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16804,12 +16705,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a597" ANNOTATION_REF="a595">
-                <ANNOTATION_VALUE>eh: non so come (si chiama) #_ dyāl xyāṭa? (.) machine dyāl xyāṭa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh: non so come (si chiama) dyāl xyāṭa? (.) machine dyāl xyāṭa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a602" ANNOTATION_REF="a600">
-                <ANNOTATION_VALUE>#_ dyāl xyāṭa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dyāl xyāṭa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16829,7 +16730,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a615" ANNOTATION_REF="a614">
-                <ANNOTATION_VALUE>ma- #machine sono #machine</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma- machine sono machine</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16864,7 +16765,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a647" ANNOTATION_REF="a646">
-                <ANNOTATION_VALUE>#machine cucito per il cucito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>machine cucito per il cucito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17074,7 +16975,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1033" ANNOTATION_REF="a1032">
-                <ANNOTATION_VALUE>[sì esatto] (.) #correct</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì esatto] (.) correct</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17409,7 +17310,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1403" ANNOTATION_REF="a1402">
-                <ANNOTATION_VALUE>[però io lo gua]rda il: eh l- (.) [#movie] i film</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però io lo gua]rda il: eh l- (.) [movie] i film</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17504,7 +17405,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1493" ANNOTATION_REF="a1492">
-                <ANNOTATION_VALUE>#action tutti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>action tutti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17579,7 +17480,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1589" ANNOTATION_REF="a1588">
-                <ANNOTATION_VALUE>sì a #american rap</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì a american rap</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17619,7 +17520,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1623" ANNOTATION_REF="a1622">
-                <ANNOTATION_VALUE>(#like)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(like)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18039,7 +17940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2146" ANNOTATION_REF="a2145">
-                <ANNOTATION_VALUE>esatto #way(li) #wa:yli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esatto way(li) wa:yli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18174,7 +18075,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2299" ANNOTATION_REF="a2297">
-                <ANNOTATION_VALUE>#ʕlāsh? sì: (.) [xx sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʕlāsh? sì: (.) [xx sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18184,7 +18085,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2309" ANNOTATION_REF="a2307">
-                <ANNOTATION_VALUE>#_ eh muslīma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh muslīma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18199,7 +18100,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2339" ANNOTATION_REF="a2338">
-                <ANNOTATION_VALUE>[pe]rò (.) perché da eh tu (vuoi) e:h sposare persone #riche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pe]rò (.) perché da eh tu (vuoi) e:h sposare persone riche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18249,7 +18150,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2413" ANNOTATION_REF="a2412">
-                <ANNOTATION_VALUE>ah a:h okay [a: in ingle]se s:- sca- #scorpion esatto (#scorpion) esatto sc]orpione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah a:h okay [a: in ingle]se s:- sca- scorpion esatto (scorpion) esatto sc]orpione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18354,7 +18255,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2530" ANNOTATION_REF="a2528">
-                <ANNOTATION_VALUE>[no::] #physique:&gt; #_ sciences chimiques&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no::] physique:&gt; sciences chimiques&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18364,7 +18265,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2538" ANNOTATION_REF="a2537">
-                <ANNOTATION_VALUE>chimica &gt;#sciences #chimiques&lt; [$simica]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chimica &gt;sciences chimiques&lt; [simica]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18459,12 +18360,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2625" ANNOTATION_REF="a2623">
-                <ANNOTATION_VALUE>#_ [bshḥāl] xdīti l-bāk?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bshḥāl] xdīti l-bāk?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2628" ANNOTATION_REF="a2626">
-                <ANNOTATION_VALUE>#_ xdīti l-bāk?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xdīti l-bāk?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18474,12 +18375,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2636" ANNOTATION_REF="a2635">
-                <ANNOTATION_VALUE>e:h xx #baccalauréat</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h xx baccalauréat</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2640" ANNOTATION_REF="a2639">
-                <ANNOTATION_VALUE>no: #baccalauréat esatto °#ba-°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: baccalauréat esatto °ba-°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18504,12 +18405,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2704" ANNOTATION_REF="a2703">
-                <ANNOTATION_VALUE>((schiocca_la_lingua)) #high #school quattro tre anni anche tre anni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((schiocca_la_lingua)) high school quattro tre anni anche tre anni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2706" ANNOTATION_REF="a2705">
-                <ANNOTATION_VALUE>e:h #baccalauréat #high #school</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h baccalauréat high school</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18569,7 +18470,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2768" ANNOTATION_REF="a2767">
-                <ANNOTATION_VALUE>[per la #baccalauréat]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per la baccalauréat]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18649,7 +18550,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2836" ANNOTATION_REF="a2835">
-                <ANNOTATION_VALUE>[devi fare] do- ($dottora) no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[devi fare] do- (dottora) no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18769,7 +18670,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2996" ANNOTATION_REF="a2995">
-                <ANNOTATION_VALUE>$rezzo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rezzo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18784,12 +18685,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3007" ANNOTATION_REF="a3005">
-                <ANNOTATION_VALUE>#_ shnūwa l-xuḍṛa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shnūwa l-xuḍṛa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3012" ANNOTATION_REF="a3010">
-                <ANNOTATION_VALUE>#_ shnūwa l-xuḍṛa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shnūwa l-xuḍṛa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18824,7 +18725,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3039" ANNOTATION_REF="a3037">
-                <ANNOTATION_VALUE>°panc~° (.) dopo: (.) alle dieci fatto un: snack da: protei::~ [anche] #shūfān non lo so #shūfān</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°panc~° (.) dopo: (.) alle dieci fatto un: snack da: protei::~ [anche] shūfān non lo so shūfān</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18844,7 +18745,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3051" ANNOTATION_REF="a3050">
-                <ANNOTATION_VALUE>#salade (.) un #_ salade originaire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>salade (.) un salade originaire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18929,7 +18830,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3127" ANNOTATION_REF="a3126">
-                <ANNOTATION_VALUE>[bianchi] con (#like) come: (.) come gamberi fatto con pasta con la xx [bianca]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bianchi] con (like) come: (.) come gamberi fatto con pasta con la xx [bianca]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18989,7 +18890,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3173" ANNOTATION_REF="a3172">
-                <ANNOTATION_VALUE>#_ [ne]xt time</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ne]xt time</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

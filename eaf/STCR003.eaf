@@ -2300,33 +2300,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST086" PARENT_REF="ref@PST086">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a197" ANNOTATION_REF="a196">
-                <ANNOTATION_VALUE>metti danza</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a422" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>il primo parzo andiamo in montagna</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a554" ANNOTATION_REF="a553">
-                <ANNOTATION_VALUE>mi registrano anche</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a903" ANNOTATION_REF="a902">
-                <ANNOTATION_VALUE>sì ma il signor @cosmin mica parla no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1027" ANNOTATION_REF="a1026">
-                <ANNOTATION_VALUE>musica non so</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST086" PARENT_REF="ref@PST086">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2355,7 +2328,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a42" ANNOTATION_REF="a41">
-                <ANNOTATION_VALUE>ma mica #doamna @ecaterina si mette in mezzo no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma mica doamna @ecaterina si mette in mezzo no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2410,7 +2383,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a129" ANNOTATION_REF="a128">
-                <ANNOTATION_VALUE>però noi non facciamo più #romanas coi sottotitoli in italiano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però noi non facciamo più romanas coi sottotitoli in italiano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2455,7 +2428,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a198" ANNOTATION_REF="a196">
-                <ANNOTATION_VALUE>metti #dans</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>metti dans</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2495,7 +2468,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a241" ANNOTATION_REF="a240">
-                <ANNOTATION_VALUE>secondo me di sicuro metteremo di sicuro a ballare #xxxx no? &gt;io me lo&lt; tipo che in palestra no? fanno tipo [prove del ballo]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo me di sicuro metteremo di sicuro a ballare xxxx no? &gt;io me lo&lt; tipo che in palestra no? fanno tipo [prove del ballo]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2560,7 +2533,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a319" ANNOTATION_REF="a318">
-                <ANNOTATION_VALUE>[#folclor]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[folclor]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2605,7 +2578,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a423" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>[il primo #martie] andiamo in montagna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il primo martie] andiamo in montagna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2670,7 +2643,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a555" ANNOTATION_REF="a553">
-                <ANNOTATION_VALUE>#_ mă și înregistrează</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mă și înregistrează</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2715,7 +2688,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a640" ANNOTATION_REF="a639">
-                <ANNOTATION_VALUE>quella del gruppo #cu::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quella del gruppo cu::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2735,7 +2708,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a652" ANNOTATION_REF="a651">
-                <ANNOTATION_VALUE>[e come si] $avan[sati #și]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e come si] avan[sati și]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2885,7 +2858,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a904" ANNOTATION_REF="a902">
-                <ANNOTATION_VALUE>sì ma #domnul @cosmin mica parla no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì ma domnul @cosmin mica parla no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2925,7 +2898,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1028" ANNOTATION_REF="a1026">
-                <ANNOTATION_VALUE>[#mu:zica] xx non so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mu:zica] xx non so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5125,58 +5098,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST087" PARENT_REF="ref@PST087">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a120" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>e poi appunto ci sono i nonni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a145" ANNOTATION_REF="a144">
-                <ANNOTATION_VALUE>tipo ah ti ricordi com'era in romania quando c'era</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a381" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>aspetta ma noi dobbiamo comunque abbiamo lo spettacolo no che hai detto abbiamo ancora spettacoli no?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a606" ANNOTATION_REF="a605">
-                <ANNOTATION_VALUE>perché @iacob serve una che però orchestra una scena con l'orchestra</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a617" ANNOTATION_REF="a616">
-                <ANNOTATION_VALUE>se no la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a631" ANNOTATION_REF="a630">
-                <ANNOTATION_VALUE>eh però non so se hanno una canzone con l'orchestra</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a897" ANNOTATION_REF="a896">
-                <ANNOTATION_VALUE>sì però se vogliamo fare allora fai parlare @iacob se non trovi più xx perché è lui l'istruttore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a900" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>o se no fai parlare il signor @cosmin</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1078" ANNOTATION_REF="a1077">
-                <ANNOTATION_VALUE>sì o se no mettiamo tipo cinque ragazze che cantano la canzone di gruppo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1091" ANNOTATION_REF="a1090">
-                <ANNOTATION_VALUE>cinque</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST087" PARENT_REF="ref@PST087">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -5250,7 +5171,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a121" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>e poi appunto ci sono #bunicii::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi appunto ci sono bunicii::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5280,12 +5201,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a144">
-                <ANNOTATION_VALUE>tipo a::h #îți #amintești #cum #era #în romania #când #era</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo a::h îți amintești cum era în romania când era</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>[#doamna @lia]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[doamna @lia]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5415,7 +5336,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a351" ANNOTATION_REF="a350">
-                <ANNOTATION_VALUE>però mettere #xx tipo mettere #xxx #xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però mettere xx tipo mettere xxx xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5445,7 +5366,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a382" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>aspetta ma noi dobbiamo comunque (.) abbiamo lo spettacolo no &lt;che hai detto&lt; #mai #avem #spectacole #nu?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>aspetta ma noi dobbiamo comunque (.) abbiamo lo spettacolo no &lt;che hai detto&lt; mai avem spectacole nu?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5565,7 +5486,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a607" ANNOTATION_REF="a605">
-                <ANNOTATION_VALUE>pe[rché] (.) perché @iacob serve una che però orchestra una scena #cu orchestra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pe[rché] (.) perché @iacob serve una che però orchestra una scena cu orchestra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5575,12 +5496,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a618" ANNOTATION_REF="a616">
-                <ANNOTATION_VALUE>se no #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se no doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a632" ANNOTATION_REF="a630">
-                <ANNOTATION_VALUE>eh però non so se hanno una canzone #cu orchestra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh però non so se hanno una canzone cu orchestra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5590,12 +5511,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a690" ANNOTATION_REF="a689">
-                <ANNOTATION_VALUE>io mi ricordo solo #centrul #de #cultură #și #tradiție #italo~[romanească] di</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io mi ricordo solo centrul de cultură și tradiție italo~[romanească] di</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a696" ANNOTATION_REF="a695">
-                <ANNOTATION_VALUE>non è un pro~ (.) magari mentre si cambiano possiamo fare: uno che si cambia in sala di danza poi gli altri in camera #bunici[i]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è un pro~ (.) magari mentre si cambiano possiamo fare: uno che si cambia in sala di danza poi gli altri in camera bunici[i]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5745,12 +5666,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a898" ANNOTATION_REF="a896">
-                <ANNOTATION_VALUE>sì però se vogliamo fare allora fai parlare @iacob se non trovi più xx perché è lui l'#instructor</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì però se vogliamo fare allora fai parlare @iacob se non trovi più xx perché è lui l'instructor</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a901" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>o se no fai parlare #domnul @cosmin</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o se no fai parlare domnul @cosmin</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5815,7 +5736,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a991" ANNOTATION_REF="a990">
-                <ANNOTATION_VALUE>per #taraf</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per taraf</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5860,7 +5781,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1041" ANNOTATION_REF="a1040">
-                <ANNOTATION_VALUE>ma è la stessa roba perché in italiano #taraf è orchestra (.) non è come xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma è la stessa roba perché in italiano taraf è orchestra (.) non è come xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5895,7 +5816,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1079" ANNOTATION_REF="a1077">
-                <ANNOTATION_VALUE>sì o se no mettiamo tipo cinque ragazze che cantano #cântecul #de #grup</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì o se no mettiamo tipo cinque ragazze che cantano cântecul de grup</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5905,12 +5826,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>la #șezătoa~ cioè come canzone (.) prima della #șezătoare?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la șezătoa~ cioè come canzone (.) prima della șezătoare?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1092" ANNOTATION_REF="a1090">
-                <ANNOTATION_VALUE>#_ cinci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cinci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6080,12 +6001,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1349" ANNOTATION_REF="a1348">
-                <ANNOTATION_VALUE>no #topire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no topire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1359" ANNOTATION_REF="a1358">
-                <ANNOTATION_VALUE>[ah no] non era #topire e::h s~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah no] non era topire e::h s~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8096,138 +8017,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a160" ANNOTATION_REF="a159">
-                <ANNOTATION_VALUE>sì eh la signora @lia valla a trovare la signora @lia che organizza tutti gli eventi ma vederla non la vede nessuno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a234" ANNOTATION_REF="a233">
-                <ANNOTATION_VALUE>no aveva più senso @iacob a danza perché @iacob è il nostro istruttore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a412" ANNOTATION_REF="a411">
-                <ANNOTATION_VALUE>il primo marzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a415" ANNOTATION_REF="a414">
-                <ANNOTATION_VALUE>ehm nove marzo e ventidue febbraio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a451" ANNOTATION_REF="a450">
-                <ANNOTATION_VALUE>io pensavo di usare i video vecchi che abbiamo fatto sai no quando abbiamo trascorso le feste lì dove c'è stato (tremarti)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a464" ANNOTATION_REF="a463">
-                <ANNOTATION_VALUE>ma non è canto è danza con i costumi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a469" ANNOTATION_REF="a468">
-                <ANNOTATION_VALUE>è questa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a476" ANNOTATION_REF="a475">
-                <ANNOTATION_VALUE>è danza con i costumi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a551" ANNOTATION_REF="a550">
-                <ANNOTATION_VALUE>tu no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a597" ANNOTATION_REF="a596">
-                <ANNOTATION_VALUE>eh gli avanzati più</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a620" ANNOTATION_REF="a619">
-                <ANNOTATION_VALUE>no allora questa la facciamo tipo avanzati</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a820" ANNOTATION_REF="a819">
-                <ANNOTATION_VALUE>mh abbigliamento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a906" ANNOTATION_REF="a905">
-                <ANNOTATION_VALUE>no no il signor bodgan non parla mai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1003" ANNOTATION_REF="a1002">
-                <ANNOTATION_VALUE>facciamo @michi per taraf eh per taraf per i balli</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1006" ANNOTATION_REF="a1005">
-                <ANNOTATION_VALUE>@iacob per taraf e magari aggiungiamo delle soliste con taraful</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1038" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>no taraful perché orchestra è di signor @popescu taraful</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1049" ANNOTATION_REF="a1048">
-                <ANNOTATION_VALUE>eh lo so ma il taraf mi sembra sia più da famiglia cosa vuoi che ti dica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1064" ANNOTATION_REF="a1063">
-                <ANNOTATION_VALUE>@anita ha vinto il premio va bene @anita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1073" ANNOTATION_REF="a1072">
-                <ANNOTATION_VALUE>magari tipo ora di canto di canzone di gruppo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1083" ANNOTATION_REF="a1082">
-                <ANNOTATION_VALUE>sai quali possiamo mettere possiamo mettere quello che è stato a oradea</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1088" ANNOTATION_REF="a1087">
-                <ANNOTATION_VALUE>possiamo riprendere le ragazze di oradea che sono cinque</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1094" ANNOTATION_REF="a1093">
-                <ANNOTATION_VALUE>xx xx cinque</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1109" ANNOTATION_REF="a1108">
-                <ANNOTATION_VALUE>@romina se vuole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1130" ANNOTATION_REF="a1129">
-                <ANNOTATION_VALUE>tanto possiamo magari chiedere i microfoni anche a signora @ecaterina ha due microfoni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1145" ANNOTATION_REF="a1144">
-                <ANNOTATION_VALUE>canzone?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1320" ANNOTATION_REF="a1319">
-                <ANNOTATION_VALUE>la festa della mamma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a16" ANNOTATION_REF="a15">
@@ -8261,7 +8050,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>una persona (.) del centro #doamna @ecaterina?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una persona (.) del centro doamna @ecaterina?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8361,17 +8150,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a154" ANNOTATION_REF="a153">
-                <ANNOTATION_VALUE>[eh] a me adesso mi è venuto in mente tipo #doamna @gabriela</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh] a me adesso mi è venuto in mente tipo doamna @gabriela</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a156" ANNOTATION_REF="a155">
-                <ANNOTATION_VALUE>che #doamna @gabriela [fa spesso]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che doamna @gabriela [fa spesso]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a161" ANNOTATION_REF="a159">
-                <ANNOTATION_VALUE>#da eh #doamna @lia #s-o #găsești #pe #doamna @lia che:=mh organizza tutti gli eventi ma vederla non la vede nessuno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da eh doamna @lia s-o găsești pe doamna @lia che:=mh organizza tutti gli eventi ma vederla non la vede nessuno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8436,7 +8225,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a235" ANNOTATION_REF="a233">
-                <ANNOTATION_VALUE>[no (.) aveva] aveva più senso @iacob a danza perché @iacob è il nostro #instruct[or]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no (.) aveva] aveva più senso @iacob a danza perché @iacob è il nostro instruct[or]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8466,7 +8255,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a271" ANNOTATION_REF="a270">
-                <ANNOTATION_VALUE>mh no sai cosa mi ricorda mi ricorda la presentazione di #doamna @ecaterina quando presenta questo posto agli altri</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh no sai cosa mi ricorda mi ricorda la presentazione di doamna @ecaterina quando presenta questo posto agli altri</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8561,7 +8350,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a349" ANNOTATION_REF="a348">
-                <ANNOTATION_VALUE>però bisognerebbe chiedere a #doamna @gabriela perché #doamna @gabriela c'ha le stesse cose</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però bisognerebbe chiedere a doamna @gabriela perché doamna @gabriela c'ha le stesse cose</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8641,12 +8430,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a413" ANNOTATION_REF="a411">
-                <ANNOTATION_VALUE>il primo #martie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il primo martie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a416" ANNOTATION_REF="a414">
-                <ANNOTATION_VALUE>ehm #_ nouă martie și douăzeci și doi februarie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm nouă martie și douăzeci și doi februarie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8681,7 +8470,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a452" ANNOTATION_REF="a450">
-                <ANNOTATION_VALUE>[io pensavo di usare i video::] i video vecchi che abbiamo fatto sai no #când #am #facut #sarbatoriile #acolo dove c'è stato (tremarti)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io pensavo di usare i video::] i video vecchi che abbiamo fatto sai no când am facut sarbatoriile acolo dove c'è stato (tremarti)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8696,17 +8485,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a465" ANNOTATION_REF="a463">
-                <ANNOTATION_VALUE>ma #nu-i #[cântec] #e #da:ns #cu #costum</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma nu-i [cântec] e da:ns cu costum</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a470" ANNOTATION_REF="a468">
-                <ANNOTATION_VALUE>#_ e asta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e asta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a477" ANNOTATION_REF="a475">
-                <ANNOTATION_VALUE>#_ e dans cu costum</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e dans cu costum</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8816,7 +8605,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a552" ANNOTATION_REF="a550">
-                <ANNOTATION_VALUE>((ride)) #*tu #nu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) tu nu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8871,7 +8660,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a598" ANNOTATION_REF="a596">
-                <ANNOTATION_VALUE>eh #avansați più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh avansați più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8896,12 +8685,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a621" ANNOTATION_REF="a619">
-                <ANNOTATION_VALUE>no allora questa la facciamo tipo #avansați</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no allora questa la facciamo tipo avansați</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a625" ANNOTATION_REF="a624">
-                <ANNOTATION_VALUE>e nell'altra [facciamo @anita @iacob] e #doamna elis~ ehm @anita e @iacob (.) @anita canta e @iacob suona</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e nell'altra [facciamo @anita @iacob] e doamna elis~ ehm @anita e @iacob (.) @anita canta e @iacob suona</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8921,7 +8710,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a648" ANNOTATION_REF="a647">
-                <ANNOTATION_VALUE>le persone che fanno parte di sta roba (.) $[ava]nsa[ti]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le persone che fanno parte di sta roba (.) [ava]nsa[ti]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9121,7 +8910,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a821" ANNOTATION_REF="a819">
-                <ANNOTATION_VALUE>mh #îmbrăcăminte ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh îmbrăcăminte ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9226,7 +9015,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a907" ANNOTATION_REF="a905">
-                <ANNOTATION_VALUE>no no (.) [#domnul @cosmin] non parla [mai]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no (.) [domnul @cosmin] non parla [mai]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9316,7 +9105,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a975" ANNOTATION_REF="a974">
-                <ANNOTATION_VALUE>lo colleghiamo a #taraful o se no orchestra lo facciamo fare a #domnul @popescu e colleghiamo poi @anita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lo colleghiamo a taraful o se no orchestra lo facciamo fare a domnul @popescu e colleghiamo poi @anita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9326,7 +9115,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a979" ANNOTATION_REF="a978">
-                <ANNOTATION_VALUE>però #domnul @popescu eh no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però domnul @popescu eh no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9336,12 +9125,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a983" ANNOTATION_REF="a982">
-                <ANNOTATION_VALUE>io ti direi (.) facciamo @iacob col suo #taraful</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io ti direi (.) facciamo @iacob col suo taraful</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a985" ANNOTATION_REF="a984">
-                <ANNOTATION_VALUE>oppure facciamo parlare qualcuno di #taraful</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure facciamo parlare qualcuno di taraful</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9356,12 +9145,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1004" ANNOTATION_REF="a1002">
-                <ANNOTATION_VALUE>facciamo (.) @michi per #taraf e::h per #taraf per~ #pentru #dansuri</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>facciamo (.) @michi per taraf e::h per taraf per~ pentru dansuri</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1007" ANNOTATION_REF="a1005">
-                <ANNOTATION_VALUE>#@iacob #pentru #taraf e magari aggiungiamo delle soliste #cu #taraful</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@iacob pentru taraf e magari aggiungiamo delle soliste cu taraful</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9401,17 +9190,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1039" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>[no #taraful per]ché orchestra è di #domnul @popescu #taraful</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no taraful per]ché orchestra è di domnul @popescu taraful</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1043" ANNOTATION_REF="a1042">
-                <ANNOTATION_VALUE>e sì ma mica sono cioè quando parlano di #domnul @popescu dicono sempre orchestra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e sì ma mica sono cioè quando parlano di domnul @popescu dicono sempre orchestra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1045" ANNOTATION_REF="a1044">
-                <ANNOTATION_VALUE>quando mh invece si parla proprio del gruppo di @iacob dicono #taraf</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando mh invece si parla proprio del gruppo di @iacob dicono taraf</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9441,27 +9230,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1065" ANNOTATION_REF="a1063">
-                <ANNOTATION_VALUE>#_ @anita a câștigat e:=mh premiul e bine @anita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@anita a câștigat e:=mh premiul e bine @anita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1074" ANNOTATION_REF="a1072">
-                <ANNOTATION_VALUE>magari tipo ora di canto [di #cântec #în #grup]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari tipo ora di canto [di cântec în grup]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1084" ANNOTATION_REF="a1082">
-                <ANNOTATION_VALUE>#_ știi care poate să punem poate să punem ăla care a fost la:: oradea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>știi care poate să punem poate să punem ăla care a fost la:: oradea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1089" ANNOTATION_REF="a1087">
-                <ANNOTATION_VALUE>#_ prindem fetele de la oradea că sunt cinci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prindem fetele de la oradea că sunt cinci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1095" ANNOTATION_REF="a1093">
-                <ANNOTATION_VALUE>[xx xx] #cinci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xx xx] cinci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9471,7 +9260,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1110" ANNOTATION_REF="a1108">
-                <ANNOTATION_VALUE>#_ @romina dacă vrea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@romina dacă vrea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9496,7 +9285,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1131" ANNOTATION_REF="a1129">
-                <ANNOTATION_VALUE>[tanto è use~ tanto] possiamo magari chiedere i microfoni anche a #doamna @ecaterina ha &gt;due microfoni&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tanto è use~ tanto] possiamo magari chiedere i microfoni anche a doamna @ecaterina ha &gt;due microfoni&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9511,12 +9300,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1143" ANNOTATION_REF="a1142">
-                <ANNOTATION_VALUE>ve~ vedi vedi (.) quindi: ehm titolo della scena #taraful più,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ve~ vedi vedi (.) quindi: ehm titolo della scena taraful più,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1146" ANNOTATION_REF="a1144">
-                <ANNOTATION_VALUE>#cântec?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cântec?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9596,7 +9385,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1241">
-                <ANNOTATION_VALUE>bisognerebbe avere però il permesso di #doamna @ecaterina per portare [i costu]mi fuori dal centro eh:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bisognerebbe avere però il permesso di doamna @ecaterina per portare [i costu]mi fuori dal centro eh:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9686,7 +9475,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1321" ANNOTATION_REF="a1319">
-                <ANNOTATION_VALUE>#_ ziua mamei:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ziua mamei:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9726,7 +9515,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1351" ANNOTATION_REF="a1350">
-                <ANNOTATION_VALUE>#topire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>topire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9851,7 +9640,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1497" ANNOTATION_REF="a1496">
-                <ANNOTATION_VALUE>#taraful quando:: le ragazze cantano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>taraful quando:: le ragazze cantano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

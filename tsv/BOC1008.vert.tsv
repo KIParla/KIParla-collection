@@ -359,7 +359,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 36-6	BO117	36	6	parlante	parlante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 36-7	BO117	36	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 36-8	BO117	36	8	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-36-9	BO117	36	9	<cortese>	cortese	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+36-9	BO117	36	9	<cortese>	cortese	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 36-10	BO117	36	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 36-11	BO117	36	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 36-12	BO117	36	12	di[retto]	diretto	_	_	_	_	_	linguistic	_	_	_	End=146.417	_	_	_	2-7(5)
@@ -1166,8 +1166,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 109-10	BO141	109	10	libertà	libertà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 109-11	BO141	109	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 109-12	BO141	109	12	azione.	azione	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=437.958	_	_	_	_
-110-0	BO141	110	0	[>abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	Begin=438.026	_	Fast=0-6(0)	_	0-6(21)
-110-1	BO141	110	1	visto<	visto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	0-5(21)
+110-0	BO141	110	0	[>abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	Begin=438.026	_	Fast=0-6	_	0-6(21)
+110-1	BO141	110	1	visto<	visto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	0-5(21)
 110-2	BO141	110	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(21)
 110-3	BO141	110	3	positive],	positive	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-8(21)
 110-4	BO141	110	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1223,7 +1223,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 115-7	BO141	115	7	azione	azione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 115-8	BO141	115	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 115-9	BO141	115	9	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-115-10	BO141	115	10	>desiderio<	desiderio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
+115-10	BO141	115	10	>desiderio<	desiderio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
 115-11	BO141	115	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 115-12	BO141	115	12	voler	voler	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 115-13	BO141	115	13	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1868,7 +1868,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 166-10	BO141	166	10	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 166-11	BO141	166	11	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 166-12	BO141	166	12	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-166-13	BO141	166	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=666.944	_	Fast=0-4(0)	_	_
+166-13	BO141	166	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=666.944	_	Fast=0-4	_	_
 167-0	BO141	167	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=666.971	_	_	_	_
 167-1	BO141	167	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-2	BO141	167	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2117,7 +2117,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 189-9	BO117	189	9	insomma?	insomma	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=756.641	_	_	_	_
 190-0	BO117	190	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=756.924	_	_	_	_
 190-1	BO117	190	1	giusto	giusto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-190-2	BO117	190	2	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+190-2	BO117	190	2	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 190-3	BO117	190	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 190-4	BO117	190	4	usano	usano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 190-5	BO117	190	5	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

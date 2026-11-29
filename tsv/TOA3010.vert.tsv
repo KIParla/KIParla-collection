@@ -91,7 +91,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 18-3	TO085	18	3	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 18-4	TO085	18	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 18-5	TO085	18	5	tipo::	tipo	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-18-6	TO085	18	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+18-6	TO085	18	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 18-7	TO085	18	7	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 18-8	TO085	18	8	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 18-9	TO085	18	9	trovata	trovata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -295,7 +295,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 52-8	TO086	52	8	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-9	TO086	52	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-10	TO086	52	10	topic::	topic	_	_	_	_	_	linguistic	_	_	_	End=170.391	4x2	_	_	_
-53-0	TO086	53	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=170.418	_	Fast=0-4(0)	_	_
+53-0	TO086	53	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=170.418	_	Fast=0-4	_	_
 53-1	TO086	53	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 53-2	TO086	53	2	argomento	argomento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 53-3	TO086	53	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -399,7 +399,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 72-2	TO086	72	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 72-3	TO086	72	3	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 72-4	TO086	72	4	altri	altri	_	_	_	_	_	linguistic	_	_	_	End=218.007	_	_	_	_
-73-0	TO086	73	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=218.025	_	Fast=0-4(0)	_	0-4(14)
+73-0	TO086	73	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=218.025	_	Fast=0-4	_	0-4(14)
 73-1	TO086	73	1	alcu]ni	alcuni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(14)
 73-2	TO086	73	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 73-3	TO086	73	3	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -491,7 +491,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 88-2	TO086	88	2	che]	che	_	_	_	_	_	linguistic	_	_	_	End=260.678	_	_	_	0-3(15)
 89-0	TO085	89	0	[no::	no	_	_	_	_	_	linguistic	_	_	_	Begin=259.414	1x2	_	_	0-2(15)
 89-1	TO085	89	1	okay]	okay	_	_	_	_	_	linguistic	_	_	_	End=260.678	_	_	_	0-4(15)
-90-0	TO086	90	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=260.869	_	Fast=0-4(0)	_	_
+90-0	TO086	90	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=260.869	_	Fast=0-4	_	_
 90-1	TO086	90	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-2	TO086	90	2	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-3	TO086	90	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -511,9 +511,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 95-4	TO085	95	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(18)
 95-5	TO085	95	5	tua]	tua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(18)
 95-6	TO085	95	6	lucia	lucia	_	_	_	_	_	linguistic	_	_	_	End=271.057	_	_	_	_
-96-0	TO086	96	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=269.549	_	Fast=0-4(0)	_	0-4(18)
+96-0	TO086	96	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=269.549	_	Fast=0-4	_	0-4(18)
 96-1	TO086	96	1	non]	non	_	_	_	_	_	linguistic	_	_	_	End=270.355	_	_	_	0-3(18)
-97-0	TO086	97	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=271.391	_	Fast=0-4(0)	_	_
+97-0	TO086	97	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=271.391	_	Fast=0-4	_	_
 97-1	TO086	97	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 97-2	TO086	97	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 97-3	TO086	97	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -544,7 +544,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 100-9	TO085	100	9	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 100-10	TO085	100	10	coinquilina	coinquilina	_	_	_	_	_	linguistic	_	_	_	End=283.723	_	_	_	_
 101-0	TO085	101	0	e:::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=284.21|End=285.605	0x3	_	_	_
-102-0	TO085	102	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=285.905	_	Fast=0-4(0)	_	_
+102-0	TO085	102	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=285.905	_	Fast=0-4	_	_
 102-1	TO085	102	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 102-2	TO085	102	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 102-3	TO085	102	3	dicevo:	dicevo	_	_	_	_	_	linguistic	_	_	_	End=288.0	5x1	_	_	_
@@ -567,7 +567,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 106-1	TO086	106	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 106-2	TO086	106	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 106-3	TO086	106	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-106-4	TO086	106	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+106-4	TO086	106	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 106-5	TO086	106	5	proprio:	proprio	_	_	_	_	_	linguistic	_	_	_	End=301.901	6x1	_	_	_
 107-0	TO086	107	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=302.557	_	_	_	_
 107-1	TO086	107	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -577,7 +577,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 107-5	TO086	107	5	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 107-6	TO086	107	6	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 107-7	TO086	107	7	so::	so	_	_	_	_	_	linguistic	_	_	_	End=305.285	1x2	_	_	_
-108-0	TO086	108	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=306.217	_	Fast=0-4(0)	_	_
+108-0	TO086	108	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=306.217	_	Fast=0-4	_	_
 108-1	TO086	108	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 108-2	TO086	108	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 108-3	TO086	108	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -610,7 +610,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 112-1	TO086	112	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-2	TO086	112	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-3	TO086	112	3	storia	storia	_	_	_	_	_	linguistic	_	_	_	End=320.723	_	_	_	_
-113-0	TO086	113	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=320.755	_	Fast=0-4(0)	_	_
+113-0	TO086	113	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=320.755	_	Fast=0-4	_	_
 113-1	TO086	113	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 113-2	TO086	113	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 113-3	TO086	113	3	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -640,7 +640,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 117-8	TO086	117	8	follemente:	follemente	_	_	_	_	_	linguistic	_	_	_	End=329.406	9x1	_	_	_
 118-0	TO086	118	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=329.771	_	_	_	_
 118-1	TO086	118	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-118-2	TO086	118	2	no::[>cioé::<]	nocioé	_	_	_	_	_	linguistic	_	_	_	End=331.822	1x2,5x2	Fast=2-6(0)	_	2-6(22)
+118-2	TO086	118	2	no::[>cioé::<]	nocioé	_	_	_	_	_	linguistic	_	_	_	End=331.822	1x2,5x2	Fast=2-6	_	2-6(22)
 119-0	TO085	119	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=331.119	_	_	_	0-2(22)
 119-1	TO085	119	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=331.822	_	_	_	0-2(22)
 120-0	TO085	120	0	no::	no	_	_	_	_	_	linguistic	_	_	_	Begin=336.225	1x2	_	_	_
@@ -663,7 +663,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 122-8	TO086	122	8	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 122-9	TO086	122	9	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 122-10	TO086	122	10	ricercato	ricercato	_	_	_	_	_	linguistic	_	_	_	End=344.185	_	_	_	_
-123-0	TO086	123	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=344.215	_	Fast=0-4(0)	_	_
+123-0	TO086	123	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=344.215	_	Fast=0-4	_	_
 123-1	TO086	123	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 123-2	TO086	123	2	inizio	inizio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-3	TO086	123	3	malissimo	malissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -724,16 +724,16 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 131-0	TO085	131	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=369.067	_	_	_	_
 131-1	TO085	131	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 131-2	TO085	131	2	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	End=370.047	_	_	_	_
-132-0	TO086	132	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=370.047	_	Fast=0-4(0)	_	_
-132-1	TO086	132	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
-132-2	TO086	132	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-132-3	TO086	132	3	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-132-4	TO086	132	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-132-5	TO086	132	5	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-132-6	TO086	132	6	aspettarmi	aspettarmi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-10(0)	_	_
-132-7	TO086	132	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-132-8	TO086	132	8	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
-132-9	TO086	132	9	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(1)	_	_
+132-0	TO086	132	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=370.047	_	Fast=0-4	_	_
+132-1	TO086	132	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-2	TO086	132	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-3	TO086	132	3	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-4	TO086	132	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-5	TO086	132	5	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-6	TO086	132	6	aspettarmi	aspettarmi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-7	TO086	132	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-8	TO086	132	8	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+132-9	TO086	132	9	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 132-10	TO086	132	10	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 132-11	TO086	132	11	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 132-12	TO086	132	12	preparata	preparata	_	_	_	_	_	linguistic	_	_	_	End=374.039	_	_	_	_
@@ -788,7 +788,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 145-1	TO085	145	1	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 145-2	TO085	145	2	presa	presa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 145-3	TO085	145	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	End=426.818	_	_	_	_
-146-0	TO085	146	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=426.848	_	Fast=0-4(0)	_	_
+146-0	TO085	146	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=426.848	_	Fast=0-4	_	_
 146-1	TO085	146	1	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-2	TO085	146	2	presa	presa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-3	TO085	146	3	b:ene	bene	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -832,7 +832,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 152-6	TO085	152	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=442.996	_	_	_	_
 153-0	TO085	153	0	boh	boh	_	_	_	_	_	linguistic	_	_	_	Begin=443.857	_	_	_	_
 153-1	TO085	153	1	io	io	_	_	_	_	_	linguistic	_	_	_	End=444.644	_	_	_	_
-154-0	TO085	154	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=444.684	_	Fast=0-4(0)	_	_
+154-0	TO085	154	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=444.684	_	Fast=0-4	_	_
 154-1	TO085	154	1	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-2	TO085	154	2	innamorata?	innamorata	_	_	_	_	_	linguistic	_	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_
 154-3	TO085	154	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -845,7 +845,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 156-1	TO085	156	1	allora]	allora	_	_	_	_	_	linguistic	_	_	_	End=450.833	_	_	_	0-6(24)
 157-0	TO086	157	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=453.189	_	_	_	_
 157-1	TO086	157	1	però:::	però	_	_	_	_	_	linguistic	_	_	_	End=454.671	3x3	_	_	_
-158-0	TO086	158	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=454.705	_	Fast=0-4(0)	_	_
+158-0	TO086	158	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=454.705	_	Fast=0-4	_	_
 158-1	TO086	158	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-2	TO086	158	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-3	TO086	158	3	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -921,7 +921,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 167-8	TO086	167	8	[con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(28)
 167-9	TO086	167	9	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
 167-10	TO086	167	10	tem]pi	tempi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(28)
-167-11	TO086	167	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+167-11	TO086	167	11	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 167-12	TO086	167	12	proprio::	proprio	_	_	_	_	_	linguistic	_	_	_	End=479.498	6x2	_	_	_
 168-0	TO085	168	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=477.786	_	_	_	0-2(28)
 168-1	TO085	168	1	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=478.399	_	_	_	0-2(28)
@@ -935,7 +935,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 170-5	TO085	170	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 170-6	TO085	170	6	sentire	sentire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 170-7	TO085	170	7	lucia	lucia	_	_	_	_	_	linguistic	_	_	_	End=482.003	_	_	_	_
-171-0	TO085	171	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=482.035	_	Fast=0-4(0)	_	_
+171-0	TO085	171	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=482.035	_	Fast=0-4	_	_
 171-1	TO085	171	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 171-2	TO085	171	2	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 171-3	TO085	171	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -948,7 +948,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 171-10	TO085	171	10	potrebbe	potrebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(30)
 171-11	TO085	171	11	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(30)
 171-12	TO085	171	12	lei]	lei	_	_	_	_	_	linguistic	_	_	_	End=485.984	_	_	_	0-3(30)
-172-0	TO086	172	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=484.592	_	Fast=0-4(0)	_	0-4(30)
+172-0	TO086	172	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=484.592	_	Fast=0-4	_	0-4(30)
 172-1	TO086	172	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(30)
 172-2	TO086	172	2	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(30)
 172-3	TO086	172	3	ormai::]	ormai	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	0-5(30)
@@ -987,7 +987,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 183-5	TO086	183	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 183-6	TO086	183	6	venga	venga	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 183-7	TO086	183	7	qui:	qui	_	_	_	_	_	linguistic	_	_	_	End=512.347	2x1	_	_	_
-184-0	TO086	184	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=512.948	_	Fast=0-4(0)	_	_
+184-0	TO086	184	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=512.948	_	Fast=0-4	_	_
 184-1	TO086	184	1	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 184-2	TO086	184	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 184-3	TO086	184	3	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1063,7 +1063,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 195-9	TO086	195	9	famiglia	famiglia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 195-10	TO086	195	10	vive	vive	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 195-11	TO086	195	11	qui::	qui	_	_	_	_	_	linguistic	_	_	_	End=544.146	2x2	_	_	_
-196-0	TO086	196	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=544.184	_	Fast=0-4(0)	_	_
+196-0	TO086	196	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=544.184	_	Fast=0-4	_	_
 196-1	TO086	196	1	[aveva	aveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(36)
 196-2	TO086	196	2	fatto]	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(36)
 196-3	TO086	196	3	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1074,7 +1074,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 197-1	TO085	197	1	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=544.861	_	_	_	0-2(36)
 198-0	TO085	198	0	dove	dove	_	_	_	_	_	linguistic	_	_	_	Begin=546.449	_	_	_	_
 198-1	TO085	198	1	abita?	abita	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=547.608	_	_	_	_
-199-0	TO086	199	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=548.755	_	Fast=0-4(0)	_	_
+199-0	TO086	199	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=548.755	_	Fast=0-4	_	_
 199-1	TO086	199	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-2	TO086	199	2	dov'	dov'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 199-3	TO086	199	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1166,7 +1166,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 213-11	TO086	213	11	lui	lui	_	_	_	_	_	linguistic	_	_	_	End=605.786	_	_	_	_
 214-0	TO086	214	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=605.829	_	_	_	_
 214-1	TO086	214	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-214-2	TO086	214	2	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	_	3x1	Fast=0-4(0)	_	_
+214-2	TO086	214	2	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	_	3x1	Fast=0-4	_	_
 214-3	TO086	214	3	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-4	TO086	214	4	insieme	insieme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-5	TO086	214	5	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1227,7 +1227,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 225-5	TO085	225	5	neanche	neanche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 225-6	TO085	225	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 225-7	TO085	225	7	studiare	studiare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-225-8	TO085	225	8	°>cioè<°	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	End=650.274	_	Fast=0-4(0)	_	_
+225-8	TO085	225	8	°>cioè<°	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	End=650.274	_	Fast=0-4	_	_
 226-0	TO085	226	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=652.304	_	_	_	_
 226-1	TO085	226	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 226-2	TO085	226	2	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1342,7 +1342,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 247-4	TO085	247	4	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-5	TO085	247	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-6	TO085	247	6	buona	buona	_	_	_	_	_	linguistic	_	_	_	End=736.035	_	_	_	_
-248-0	TO085	248	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=736.209	_	Fast=0-4(0)	_	_
+248-0	TO085	248	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=736.209	_	Fast=0-4	_	_
 248-1	TO085	248	1	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-2	TO085	248	2	sen[so]	senso	_	_	_	_	_	linguistic	_	_	_	End=737.098	_	_	_	3-5(42)
 249-0	TO086	249	0	[se]condo	secondo	_	_	_	_	_	linguistic	_	_	_	Begin=737.043	_	_	_	0-2(42)
@@ -1685,7 +1685,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 310-3	TO086	310	3	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(54)
 310-4	TO086	310	4	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(54)
 310-5	TO086	310	5	comunque:]	comunque	_	_	_	_	_	linguistic	_	_	_	End=916.851	7x1	_	_	0-8(54)
-311-0	TO085	311	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=915.094	_	Fast=0-4(0)	_	0-4(?)
+311-0	TO085	311	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=915.094	_	Fast=0-4	_	0-4(?)
 311-1	TO085	311	1	qui:	qui	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	0-3(?)
 311-2	TO085	311	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(?)
 311-3	TO085	311	3	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(?)
@@ -1886,7 +1886,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 343-1	TO086	343	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-2	TO086	343	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-3	TO086	343	3	pia~	pia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-343-4	TO086	343	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+343-4	TO086	343	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 343-5	TO086	343	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-6	TO086	343	6	pensavo	pensavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-7	TO086	343	7	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -1903,7 +1903,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 344-8	TO085	344	8	guidava?	guidava	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1073.622	_	_	_	_
 345-0	TO086	345	0	m::h	mh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=1073.641	0x2	_	_	_
 345-1	TO086	345	1	no::	no	_	_	_	_	_	linguistic	_	_	_	End=1075.265	1x2	_	_	_
-346-0	TO086	346	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1076.606	_	Fast=0-4(0)	_	_
+346-0	TO086	346	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1076.606	_	Fast=0-4	_	_
 346-1	TO086	346	1	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 346-2	TO086	346	2	provato	provato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 346-3	TO086	346	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1968,7 +1968,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 354-5	TO085	354	5	[eravate]?	eravate	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1101.509	_	_	_	0-7(60)
 355-0	TO086	355	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1100.714	_	_	_	0-2(60)
 355-1	TO086	355	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=1101.509	_	_	_	0-2(60)
-356-0	TO085	356	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1102.0	_	Fast=0-4(0)	_	_
+356-0	TO085	356	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1102.0	_	Fast=0-4	_	_
 356-1	TO085	356	1	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 356-2	TO085	356	2	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 356-3	TO085	356	3	la::	la	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
@@ -2077,7 +2077,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 376-4	TO085	376	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 376-5	TO085	376	5	lontanissimo	lontanissimo	_	_	_	_	_	linguistic	_	_	_	End=1184.34	_	_	_	_
 377-0	TO085	377	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1184.366	_	_	_	_
-377-1	TO085	377	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+377-1	TO085	377	1	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 377-2	TO085	377	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 377-3	TO085	377	3	abiterei	abiterei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 377-4	TO085	377	4	ma~	ma~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -2154,7 +2154,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 388-2	TO085	388	2	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 388-3	TO085	388	3	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 388-4	TO085	388	4	centro?	centro	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1205.296	_	_	_	_
-389-0	TO086	389	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1205.299	_	Fast=0-4(0)	_	_
+389-0	TO086	389	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1205.299	_	Fast=0-4	_	_
 389-1	TO086	389	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-2	TO086	389	2	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-3	TO086	389	3	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2174,7 +2174,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 391-1	TO086	391	1	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-2	TO086	391	2	centrale	centrale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-3	TO086	391	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-391-4	TO086	391	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+391-4	TO086	391	4	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 391-5	TO086	391	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-6	TO086	391	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-7	TO086	391	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2189,7 +2189,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 392-3	TO085	392	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-4	TO085	392	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-5	TO085	392	5	più::	più	_	_	_	_	_	linguistic	_	_	_	End=1216.907	2x2	_	_	_
-393-0	TO085	393	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1217.138	_	Fast=0-4(0)	_	_
+393-0	TO085	393	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1217.138	_	Fast=0-4	_	_
 393-1	TO085	393	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 393-2	TO085	393	2	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 393-3	TO085	393	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2240,12 +2240,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 403-0	TO086	403	0	[xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1242.015	_	_	_	0-3(71)
 403-1	TO086	403	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(71)
 403-2	TO086	403	2	natura]	natura	_	_	_	_	_	linguistic	_	_	_	End=1244.098	_	_	_	0-6(71)
-404-0	TO085	404	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1242.015	_	Fast=0-4(0)	_	0-4(71)
+404-0	TO085	404	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1242.015	_	Fast=0-4	_	0-4(71)
 404-1	TO085	404	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(71)
 404-2	TO085	404	2	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(71)
 404-3	TO085	404	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(71)
 404-4	TO085	404	4	essere:]	essere	_	_	_	_	_	linguistic	_	_	_	End=1244.098	5x1	_	_	0-6(71)
-405-0	TO085	405	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1244.125	_	Fast=0-4(0)	_	_
+405-0	TO085	405	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1244.125	_	Fast=0-4	_	_
 405-1	TO085	405	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 405-2	TO085	405	2	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 405-3	TO085	405	3	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2295,7 +2295,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 411-6	TO086	411	6	arrivi	arrivi	_	_	_	_	_	linguistic	_	_	_	End=1264.359	_	_	_	_
 412-0	TO085	412	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1267.339	_	_	_	_
 412-1	TO085	412	1	boh	boh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-412-2	TO085	412	2	>cioè::<	cioè	_	_	_	_	_	linguistic	_	_	_	End=1268.509	3x2	Fast=0-4(0)	_	_
+412-2	TO085	412	2	>cioè::<	cioè	_	_	_	_	_	linguistic	_	_	_	End=1268.509	3x2	Fast=0-4	_	_
 413-0	TO085	413	0	no	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1269.687	_	_	_	_
 413-1	TO085	413	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 413-2	TO085	413	2	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2410,7 +2410,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 438-0	TO085	438	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1364.213	_	_	_	_
 438-1	TO085	438	1	as[solutamente,	assolutamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	2-13(73)
 438-2	TO085	438	2	assolutamente]	assolutamente	_	_	_	_	_	linguistic	_	_	_	End=1366.458	_	_	_	0-13(73)
-439-0	TO086	439	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1364.537	_	Fast=0-4(0)	_	0-4(73)
+439-0	TO086	439	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1364.537	_	Fast=0-4	_	0-4(73)
 439-1	TO086	439	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(73)
 439-2	TO086	439	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(73)
 439-3	TO086	439	3	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(73)
@@ -2470,7 +2470,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 451-2	TO085	451	2	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 451-3	TO085	451	3	giorni	giorni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 451-4	TO085	451	4	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1403.865	_	_	_	_
-452-0	TO085	452	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1403.885	_	Fast=0-4(0)	_	_
+452-0	TO085	452	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1403.885	_	Fast=0-4	_	_
 452-1	TO085	452	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 452-2	TO085	452	2	capita	capita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 452-3	TO085	452	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2519,7 +2519,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 457-10	TO086	457	10	ore	ore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 457-11	TO086	457	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 457-12	TO086	457	12	lezione::	lezione	_	_	_	_	_	linguistic	_	_	_	End=1425.428	6x2	_	_	_
-458-0	TO086	458	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1425.727	_	Fast=0-4(0)	_	_
+458-0	TO086	458	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1425.727	_	Fast=0-4	_	_
 458-1	TO086	458	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 458-2	TO086	458	2	dalle	dalle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 458-3	TO086	458	3	otto	otto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2543,7 +2543,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 462-3	TO086	462	3	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 462-4	TO086	462	4	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 462-5	TO086	462	5	rie~	rie~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-462-6	TO086	462	6	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(77)
+462-6	TO086	462	6	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	0-4(77)
 462-7	TO086	462	7	pensa	pensa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(77)
 462-8	TO086	462	8	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(77)
 462-9	TO086	462	9	di]	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(77)
@@ -2592,7 +2592,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 469-4	TO085	469	4	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 469-5	TO085	469	5	qualsiasi	qualsiasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 469-6	TO085	469	6	rumore	rumore	_	_	_	_	_	linguistic	_	_	_	End=1468.537	_	_	_	_
-470-0	TO085	470	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1471.569|End=1472.264	_	Fast=0-4(0)	_	_
+470-0	TO085	470	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1471.569|End=1472.264	_	Fast=0-4	_	_
 471-0	TO085	471	0	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	Begin=1473.671	_	_	_	_
 471-1	TO085	471	1	esposti	esposti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 471-2	TO085	471	2	a::	a	_	_	_	_	_	linguistic	_	_	_	End=1475.335	0x2	_	_	_
@@ -2700,7 +2700,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 493-4	TO085	493	4	incontro	incontro	_	_	_	_	_	linguistic	_	_	_	End=1543.546	_	_	_	_
 494-0	TO085	494	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=1544.948	_	_	_	_
 494-1	TO085	494	1	i::	i	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-494-2	TO085	494	2	<candidati::>	candidati	_	_	_	_	_	linguistic	_	_	_	End=1547.735	8x2	Slow=0-9(0)	_	_
+494-2	TO085	494	2	<candidati::>	candidati	_	_	_	_	_	linguistic	_	_	_	End=1547.735	8x2	Slow=0-9	_	_
 495-0	TO085	495	0	per::	per	_	_	_	_	_	linguistic	_	_	_	Begin=1548.288|End=1549.747	2x2	_	_	_
 496-0	TO085	496	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1550.031	_	_	_	_
 496-1	TO085	496	1	nuovo	nuovo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2775,7 +2775,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 506-3	TO086	506	3	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 506-4	TO086	506	4	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 506-5	TO086	506	5	croccanti:na	croccantina	_	_	_	_	_	linguistic	_	_	_	End=1594.697	8x1	_	_	_
-507-0	TO086	507	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1595.846	_	Fast=0-4(0)	_	_
+507-0	TO086	507	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1595.846	_	Fast=0-4	_	_
 507-1	TO086	507	1	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 507-2	TO086	507	2	croccante	croccante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 507-3	TO086	507	3	stopposo	stopposo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

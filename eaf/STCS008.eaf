@@ -10361,88 +10361,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST125" PARENT_REF="ref@PST125">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a96" ANNOTATION_REF="a95">
-                <ANNOTATION_VALUE>e fa ragazzo ragazzo ragazzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a327" ANNOTATION_REF="a326">
-                <ANNOTATION_VALUE>cosa succede @migui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a514" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>subito amore mio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a521" ANNOTATION_REF="a520">
-                <ANNOTATION_VALUE>dammi un piattino dammi un piattino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a916" ANNOTATION_REF="a915">
-                <ANNOTATION_VALUE>vuole questo, questo questo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a921" ANNOTATION_REF="a920">
-                <ANNOTATION_VALUE>questo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1031" ANNOTATION_REF="a1030">
-                <ANNOTATION_VALUE>@ana vuoi stare qua?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1038" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>però tu alleni questi bimbi alla @nomesocietà lì dove c'è corso unione sovietica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1175" ANNOTATION_REF="a1174">
-                <ANNOTATION_VALUE>fai attenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1505" ANNOTATION_REF="a1504">
-                <ANNOTATION_VALUE>però togligli... dammi che ti taglio questo pezzo dammi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1909" ANNOTATION_REF="a1908">
-                <ANNOTATION_VALUE>oh che vecchio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2068" ANNOTATION_REF="a2067">
-                <ANNOTATION_VALUE>@a~ @do~ @vi~ @dora non disturbarla</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3419" ANNOTATION_REF="a3418">
-                <ANNOTATION_VALUE>cosa stai facendo @migui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3430" ANNOTATION_REF="a3429">
-                <ANNOTATION_VALUE>@migui dammi il bicchiere che ti ha dato prima papà</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3509" ANNOTATION_REF="a3508">
-                <ANNOTATION_VALUE>@miguel lascia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5079" ANNOTATION_REF="a5078">
-                <ANNOTATION_VALUE>lascia lì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST125" PARENT_REF="ref@PST125">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -10511,7 +10429,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>mi parli pu:re in #español #yo #entie:ndo: ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi parli pu:re in español yo entie:ndo: ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10541,7 +10459,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a97" ANNOTATION_REF="a95">
-                <ANNOTATION_VALUE>[e fa: #señi]to #señito [#señito:] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e fa: señi]to señito [señito:] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10881,7 +10799,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a328" ANNOTATION_REF="a326">
-                <ANNOTATION_VALUE>#_ que pa:sa: @mi:gui:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>que pa:sa: @mi:gui:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11001,12 +10919,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a515" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>#_ [ya mi amor]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ya mi amor]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a522" ANNOTATION_REF="a520">
-                <ANNOTATION_VALUE>#_ [dame] un platito dame un platito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dame] un platito dame un platito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11286,22 +11204,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a902" ANNOTATION_REF="a901">
-                <ANNOTATION_VALUE>[#POQUI:TO]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[POQUI:TO]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a906" ANNOTATION_REF="a905">
-                <ANNOTATION_VALUE>#POQUITO</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>POQUITO</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a917" ANNOTATION_REF="a915">
-                <ANNOTATION_VALUE>#_ [este quiere] este [este]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[este quiere] este [este]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a922" ANNOTATION_REF="a920">
-                <ANNOTATION_VALUE>#_ es[te]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>es[te]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11341,12 +11259,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a948" ANNOTATION_REF="a947">
-                <ANNOTATION_VALUE>#qué #ri:co: lui fa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qué ri:co: lui fa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a950" ANNOTATION_REF="a949">
-                <ANNOTATION_VALUE>non si dice #qué #rico si dice che buo:no:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non si dice qué rico si dice che buo:no:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11406,12 +11324,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1032" ANNOTATION_REF="a1030">
-                <ANNOTATION_VALUE>@ana #quieres #estar qua?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@ana quieres estar qua?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1039" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>però: tu #entrenas a questi bimbi dove alla @nomesocietà [lì: dove c'è corso] unione sovietica</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però: tu entrenas a questi bimbi dove alla @nomesocietà [lì: dove c'è corso] unione sovietica</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11521,7 +11439,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1176" ANNOTATION_REF="a1174">
-                <ANNOTATION_VALUE>#_ con cuida:do:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con cuida:do:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11801,7 +11719,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1506" ANNOTATION_REF="a1504">
-                <ANNOTATION_VALUE>però togligli #dame #que #te #corto #ese #pedazo #dame #dame</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però togligli dame que te corto ese pedazo dame dame</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12096,7 +12014,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1910" ANNOTATION_REF="a1908">
-                <ANNOTATION_VALUE>#_ o::h tan viejo::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o::h tan viejo::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12271,7 +12189,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2069" ANNOTATION_REF="a2067">
-                <ANNOTATION_VALUE>#_ [@a:~ (.)] @do~ @vi~ @dora: no la mole:stes</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[@a:~ (.)] @do~ @vi~ @dora: no la mole:stes</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13156,7 +13074,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3420" ANNOTATION_REF="a3418">
-                <ANNOTATION_VALUE>#_ que estás haciendo @migui:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>que estás haciendo @migui:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13166,7 +13084,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3431" ANNOTATION_REF="a3429">
-                <ANNOTATION_VALUE>[@migui #dame il #vaso] #que #te #ha #dado prima #tu #papà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[@migui dame il vaso] que te ha dado prima tu papà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13191,7 +13109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3510" ANNOTATION_REF="a3508">
-                <ANNOTATION_VALUE>#_ [@miguel deja]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[@miguel deja]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13226,7 +13144,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3575" ANNOTATION_REF="a3574">
-                <ANNOTATION_VALUE>gatto #bo:y</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gatto bo:y</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13246,7 +13164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3621" ANNOTATION_REF="a3620">
-                <ANNOTATION_VALUE>italia:no spagno:lo più o meno si assomi:gliano [e: #voilà si:] capisce un po' il francese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>italia:no spagno:lo più o meno si assomi:gliano [e: voilà si:] capisce un po' il francese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14071,17 +13989,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5080" ANNOTATION_REF="a5078">
-                <ANNOTATION_VALUE>#_ DEJA AHI (.) deja ahí deja ahí deja ahí deja ahí</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>DEJA AHI (.) deja ahí deja ahí deja ahí deja ahí</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5082" ANNOTATION_REF="a5081">
-                <ANNOTATION_VALUE>#_ no: se toca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: se toca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5086" ANNOTATION_REF="a5085">
-                <ANNOTATION_VALUE>la tua $lampa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la tua lampa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14101,7 +14019,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5116" ANNOTATION_REF="a5115">
-                <ANNOTATION_VALUE>#_ [un] bandido:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[un] bandido:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14216,7 +14134,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5353" ANNOTATION_REF="a5352">
-                <ANNOTATION_VALUE>#_ @mi:gue:l: lo ro:mpe:s</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@mi:gue:l: lo ro:mpe:s</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14541,12 +14459,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6345" ANNOTATION_REF="a6344">
-                <ANNOTATION_VALUE>[mi $allergi:scono]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mi allergi:scono]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6349" ANNOTATION_REF="a6348">
-                <ANNOTATION_VALUE>[o::h mi [$allergi::scono]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[o::h mi [allergi::scono]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14571,7 +14489,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6375" ANNOTATION_REF="a6374">
-                <ANNOTATION_VALUE>mi $alle:r[gis~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi alle:r[gis~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14656,7 +14574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6522" ANNOTATION_REF="a6521">
-                <ANNOTATION_VALUE>#_ ((ride)) a::y pobrecito [xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) a::y pobrecito [xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19077,117 +18995,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST122" PARENT_REF="ref@PST122">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a970" ANNOTATION_REF="a969">
-                <ANNOTATION_VALUE>sul tavolo nel caso lo metta lì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1362" ANNOTATION_REF="a1361">
-                <ANNOTATION_VALUE>non vuole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1632" ANNOTATION_REF="a1631">
-                <ANNOTATION_VALUE>#_mh non vuole (capire)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2581" ANNOTATION_REF="a2580">
-                <ANNOTATION_VALUE>oh che noioso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3526" ANNOTATION_REF="a3525">
-                <ANNOTATION_VALUE>cioè o mi trovo un vecchietto, andando</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3677" ANNOTATION_REF="a3676">
-                <ANNOTATION_VALUE>ti tolgo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3684" ANNOTATION_REF="a3683">
-                <ANNOTATION_VALUE>ba~ togliglielo togliglielo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4139" ANNOTATION_REF="a4138">
-                <ANNOTATION_VALUE>lo rompi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4190" ANNOTATION_REF="a4189">
-                <ANNOTATION_VALUE>così si rompe</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4811" ANNOTATION_REF="a4810">
-                <ANNOTATION_VALUE>noioso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4842" ANNOTATION_REF="a4841">
-                <ANNOTATION_VALUE>no no no non voglio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5713" ANNOTATION_REF="a5712">
-                <ANNOTATION_VALUE>domani viene @xx a prenderti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5758" ANNOTATION_REF="a5757">
-                <ANNOTATION_VALUE>mh (quella più pazza) sei tu #mammina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5935" ANNOTATION_REF="a5934">
-                <ANNOTATION_VALUE>no no no lascia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6229" ANNOTATION_REF="a6228">
-                <ANNOTATION_VALUE>(sì sorella tornerò)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6236" ANNOTATION_REF="a6235">
-                <ANNOTATION_VALUE>xxx mangiare il piccione io gli ho detto no signore mi spiace</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6385" ANNOTATION_REF="a6384">
-                <ANNOTATION_VALUE>e lui mi fa no basta stai zitta io faccio no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6526" ANNOTATION_REF="a6525">
-                <ANNOTATION_VALUE>l'altra volta c'era l'asse del water alzata e lui (stava per cadere dentro)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6549" ANNOTATION_REF="a6548">
-                <ANNOTATION_VALUE>perché se no è circondato da tante donne e diventa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6554" ANNOTATION_REF="a6553">
-                <ANNOTATION_VALUE>non so che cosa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6969" ANNOTATION_REF="a6968">
-                <ANNOTATION_VALUE>quello di (impazzisci) lì sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST122" PARENT_REF="ref@PST122">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>#_ [pero] apaga la televisión no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pero] apaga la televisión no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19252,7 +19063,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a494" ANNOTATION_REF="a493">
-                <ANNOTATION_VALUE>#_ [por favo:r]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[por favo:r]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19277,7 +19088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a971" ANNOTATION_REF="a969">
-                <ANNOTATION_VALUE>#_ en la me:sa por si lo pones ahí</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en la me:sa por si lo pones ahí</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19367,7 +19178,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1363" ANNOTATION_REF="a1361">
-                <ANNOTATION_VALUE>(#_no quiere:)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(no quiere:)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19472,7 +19283,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1633" ANNOTATION_REF="a1631">
-                <ANNOTATION_VALUE>#_ m:h no [quiere (comprender)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h no [quiere (comprender)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19797,7 +19608,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2301" ANNOTATION_REF="a2300">
-                <ANNOTATION_VALUE>e::h #flyers non mi ricor[do]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h flyers non mi ricor[do]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19947,7 +19758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2582" ANNOTATION_REF="a2580">
-                <ANNOTATION_VALUE>#_ [O::::::H qué aburre:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[O::::::H qué aburre:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20197,7 +20008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3331" ANNOTATION_REF="a3330">
-                <ANNOTATION_VALUE>[$paxi]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[paxi]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20307,7 +20118,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3471" ANNOTATION_REF="a3470">
-                <ANNOTATION_VALUE>#_ [basta amor]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[basta amor]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20327,7 +20138,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3503" ANNOTATION_REF="a3502">
-                <ANNOTATION_VALUE>e:h #chill</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h chill</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20352,7 +20163,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3527" ANNOTATION_REF="a3525">
-                <ANNOTATION_VALUE>[cioè o mi trovo: un] #viejito (lì) (.) andan[do]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè o mi trovo: un] viejito (lì) (.) andan[do]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20377,7 +20188,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3581" ANNOTATION_REF="a3580">
-                <ANNOTATION_VALUE>gatto #boy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gatto boy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20402,7 +20213,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3609" ANNOTATION_REF="a3608">
-                <ANNOTATION_VALUE>tipo io quando sono andata in francia era molto più #chi:ll</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo io quando sono andata in francia era molto più chi:ll</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20412,7 +20223,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3613" ANNOTATION_REF="a3612">
-                <ANNOTATION_VALUE>proprio #chill capivo tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>proprio chill capivo tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20492,7 +20303,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3678" ANNOTATION_REF="a3676">
-                <ANNOTATION_VALUE>#_ te qui:to:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>te qui:to:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20502,7 +20313,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3685" ANNOTATION_REF="a3683">
-                <ANNOTATION_VALUE>#_ BA~ quítale quítale:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>BA~ quítale quítale:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20817,7 +20628,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4140" ANNOTATION_REF="a4138">
-                <ANNOTATION_VALUE>#_ [lo va a] rompe::r</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[lo va a] rompe::r</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20857,7 +20668,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4191" ANNOTATION_REF="a4189">
-                <ANNOTATION_VALUE>#_ °ahí se va [romper]°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°ahí se va [romper]°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21102,7 +20913,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4417" ANNOTATION_REF="a4416">
-                <ANNOTATION_VALUE>no: perché ho cambiato tele:fono #no [#es #mi colpa:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: perché ho cambiato tele:fono no [es mi colpa:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21387,7 +21198,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4685" ANNOTATION_REF="a4684">
-                <ANNOTATION_VALUE>[ma xx (.)] ma #xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma xx (.)] ma xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21537,7 +21348,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4812" ANNOTATION_REF="a4810">
-                <ANNOTATION_VALUE>#abu:[rre:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abu:[rre:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21562,7 +21373,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4843" ANNOTATION_REF="a4841">
-                <ANNOTATION_VALUE>#_ no no no: no quiero:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no no: no quiero:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21922,7 +21733,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5311" ANNOTATION_REF="a5310">
-                <ANNOTATION_VALUE>(ma il ragazzo [è #chi:ll)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(ma il ragazzo [è chi:ll)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22057,7 +21868,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5477" ANNOTATION_REF="a5476">
-                <ANNOTATION_VALUE>a:h q~ allora è molto più #chi::ll cioè tu: praticamente ti danno il: ro:bo tu lo fa:i</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:h q~ allora è molto più chi::ll cioè tu: praticamente ti danno il: ro:bo tu lo fa:i</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22302,7 +22113,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5667" ANNOTATION_REF="a5666">
-                <ANNOTATION_VALUE>[il primo vado (a)] #chi:ll e poi nel secondo mi impe:gno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il primo vado (a)] chi:ll e poi nel secondo mi impe:gno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22347,7 +22158,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5714" ANNOTATION_REF="a5712">
-                <ANNOTATION_VALUE>#_ ya mañana viene @xx a recogerte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ya mañana viene @xx a recogerte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22367,7 +22178,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5759" ANNOTATION_REF="a5757">
-                <ANNOTATION_VALUE>[m::h quella che balza sei tu #ma]mita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[m::h quella che balza sei tu ma]mita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22532,7 +22343,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5936" ANNOTATION_REF="a5934">
-                <ANNOTATION_VALUE>[NO: no no] (.) #deja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[NO: no no] (.) deja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22772,12 +22583,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6230" ANNOTATION_REF="a6228">
-                <ANNOTATION_VALUE>#_ si (.) ñaña voy a volver</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si (.) ñaña voy a volver</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6232" ANNOTATION_REF="a6231">
-                <ANNOTATION_VALUE>che schi:fo il #cevice con:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che schi:fo il cevice con:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22787,7 +22598,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6237" ANNOTATION_REF="a6235">
-                <ANNOTATION_VALUE>#xx #xx #comer #paloma io gli ho detto #no #señor #disculpe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx xx comer paloma io gli ho detto no señor disculpe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22812,7 +22623,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6251" ANNOTATION_REF="a6250">
-                <ANNOTATION_VALUE>mi ha chiesto: se ho mai mangiato il #cuy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi ha chiesto: se ho mai mangiato il cuy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22837,7 +22648,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6269" ANNOTATION_REF="a6268">
-                <ANNOTATION_VALUE>ha mangiato il #cuy e ha detto che in realtà sa come carne [normale]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha mangiato il cuy e ha detto che in realtà sa come carne [normale]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22922,12 +22733,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6341" ANNOTATION_REF="a6340">
-                <ANNOTATION_VALUE>e quindi: mi $allergiscono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi: mi allergiscono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6347" ANNOTATION_REF="a6346">
-                <ANNOTATION_VALUE>[mi ($a)conta:gia:] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mi (a)conta:gia:] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22962,7 +22773,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6386" ANNOTATION_REF="a6384">
-                <ANNOTATION_VALUE>e lui mi fa no: ba:sta #cállate io faccio no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui mi fa no: ba:sta cállate io faccio no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23062,7 +22873,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6527" ANNOTATION_REF="a6525">
-                <ANNOTATION_VALUE>l'altra volta c'era la #tapa #del #*water #arriba ((ride)) #y (#si #estaba) #que #se #cahía #adentro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'altra volta c'era la tapa del water arriba ((ride)) y (si estaba) que se cahía adentro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23092,12 +22903,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6550" ANNOTATION_REF="a6548">
-                <ANNOTATION_VALUE>eh perché se no:: #*lo #rodean #muchas #mujeres #*se #vuelve:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh perché se no:: lo rodean muchas mujeres se vuelve:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6555" ANNOTATION_REF="a6553">
-                <ANNOTATION_VALUE>#_ no sé que</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no sé que</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23432,7 +23243,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6837" ANNOTATION_REF="a6836">
-                <ANNOTATION_VALUE>#yo #le controllerei #el #celular</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo le controllerei el celular</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23567,7 +23378,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6970" ANNOTATION_REF="a6968">
-                <ANNOTATION_VALUE>quello #*de (.) (#te #enloqueas) lì: sì:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello de (.) (te enloqueas) lì: sì:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24798,13 +24609,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST123" PARENT_REF="ref@PST123">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3284" ANNOTATION_REF="a3283">
-                <ANNOTATION_VALUE>sì perché non ce n'erano altre</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST123" PARENT_REF="ref@PST123">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -26008,7 +25812,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3285" ANNOTATION_REF="a3283">
-                <ANNOTATION_VALUE>#_ sí porque no había otras aguas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sí porque no había otras aguas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27547,7 +27351,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3587" ANNOTATION_REF="a3586">
-                <ANNOTATION_VALUE>[gattuno è gatto #boy]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[gattuno è gatto boy]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27647,7 +27451,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5084" ANNOTATION_REF="a5083">
-                <ANNOTATION_VALUE>cos'è la mia $lampa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cos'è la mia lampa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34395,7 +34199,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a824" ANNOTATION_REF="a823">
-                <ANNOTATION_VALUE>[eh infa~] eh anch'io faccio le [#personal]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh infa~] eh anch'io faccio le [personal]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34405,7 +34209,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a832" ANNOTATION_REF="a831">
-                <ANNOTATION_VALUE>[con] [le #perso]nal</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[con] [le perso]nal</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35055,7 +34859,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2261" ANNOTATION_REF="a2260">
-                <ANNOTATION_VALUE>poi dici #inte:nsity: e:: robe così:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi dici inte:nsity: e:: robe così:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35990,12 +35794,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3144" ANNOTATION_REF="a3143">
-                <ANNOTATION_VALUE>#_ [ka~ kale][spera]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ka~ kale][spera]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3148" ANNOTATION_REF="a3147">
-                <ANNOTATION_VALUE>#_ [kaleme:ra]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[kaleme:ra]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36010,7 +35814,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3162" ANNOTATION_REF="a3161">
-                <ANNOTATION_VALUE>#_ ti es ti:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti es ti:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36025,7 +35829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3172" ANNOTATION_REF="a3171">
-                <ANNOTATION_VALUE>[#oikos che:] è la ca:sa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[oikos che:] è la ca:sa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36305,7 +36109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3579" ANNOTATION_REF="a3578">
-                <ANNOTATION_VALUE>gatto #bo:y: ((ridendo))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gatto bo:y: ((ridendo))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -38045,7 +37849,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5901" ANNOTATION_REF="a5900">
-                <ANNOTATION_VALUE>che [(#be:st)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che [(be:st)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -38280,7 +38084,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6259" ANNOTATION_REF="a6258">
-                <ANNOTATION_VALUE>eh quello è da prova:re: vorrei tanto provarlo il #cu[y]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh quello è da prova:re: vorrei tanto provarlo il cu[y]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -38625,7 +38429,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6751" ANNOTATION_REF="a6750">
-                <ANNOTATION_VALUE>le facciamo: nel #chill: in zo:na</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le facciamo: nel chill: in zo:na</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -40026,18 +39830,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST124" PARENT_REF="ref@PST124">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5216" ANNOTATION_REF="a5215">
-                <ANNOTATION_VALUE>giovedì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6226" ANNOTATION_REF="a6225">
-                <ANNOTATION_VALUE>(sorella tornerai)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST124" PARENT_REF="ref@PST124">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a500" ANNOTATION_REF="a499">
@@ -40206,7 +39998,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2303" ANNOTATION_REF="a2302">
-                <ANNOTATION_VALUE>[xxx #flyers]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xxx flyers]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -40771,7 +40563,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5217" ANNOTATION_REF="a5215">
-                <ANNOTATION_VALUE>[#jueves]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[jueves]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -40951,7 +40743,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6227" ANNOTATION_REF="a6225">
-                <ANNOTATION_VALUE>#_ ñaña te vas a volver</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ñaña te vas a volver</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -40986,7 +40778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6343" ANNOTATION_REF="a6342">
-                <ANNOTATION_VALUE>[mi $allergi:][scono]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mi allergi:][scono]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -12451,18 +12451,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB056" PARENT_REF="ref@PSB056">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1312" ANNOTATION_REF="a1311">
-                <ANNOTATION_VALUE>insieme quando non è portato famiglia dormiva tutti scapolo capito quella</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2317" ANNOTATION_REF="a2316">
-                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB056" PARENT_REF="ref@PSB056">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -12546,12 +12534,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a64" ANNOTATION_REF="a63">
-                <ANNOTATION_VALUE>però devi dare $danneggio [capito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però devi dare danneggio [capito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a68" ANNOTATION_REF="a67">
-                <ANNOTATION_VALUE>[e]:h a:h loro (.) ha detto noi $danneggio ah diamo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e]:h a:h loro (.) ha detto noi danneggio ah diamo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12571,7 +12559,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a80" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>allora detto no loro $responsability se rompe no x (ag)giusta no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora detto no loro responsability se rompe no x (ag)giusta no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12696,7 +12684,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a178" ANNOTATION_REF="a177">
-                <ANNOTATION_VALUE>che dicono: demolire demolizione $molizione però</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che dicono: demolire demolizione molizione però</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12876,12 +12864,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a308" ANNOTATION_REF="a307">
-                <ANNOTATION_VALUE>eh studiano biomedicina #english #medium</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh studiano biomedicina english medium</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>e: lei x piace #english #medium bologna no [allora ha do]vuto andare [(.) pa]dova</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: lei x piace english medium bologna no [allora ha do]vuto andare [(.) pa]dova</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13081,7 +13069,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a474" ANNOTATION_REF="a473">
-                <ANNOTATION_VALUE>$bossare non c'è bologna diciamo ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bossare non c'è bologna diciamo ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13101,7 +13089,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a486" ANNOTATION_REF="a485">
-                <ANNOTATION_VALUE>#*hospital maggiore torna verso alle undici</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hospital maggiore torna verso alle undici</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13496,22 +13484,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a802" ANNOTATION_REF="a801">
-                <ANNOTATION_VALUE>#hindi come: xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hindi come: xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a804" ANNOTATION_REF="a803">
-                <ANNOTATION_VALUE>eh lingua indiano #hindi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh lingua indiano hindi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a806" ANNOTATION_REF="a805">
-                <ANNOTATION_VALUE>#urdu (.) capisco po[co po]co no non riesce fu~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>urdu (.) capisco po[co po]co no non riesce fu~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a810" ANNOTATION_REF="a809">
-                <ANNOTATION_VALUE>#fluently (.) parlare [(.) mol]ti aspetti sfuggen[te] capito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fluently (.) parlare [(.) mol]ti aspetti sfuggen[te] capito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13526,7 +13514,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a830" ANNOTATION_REF="a829">
-                <ANNOTATION_VALUE>[perché] colonie di #british eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perché] colonie di british eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13716,7 +13704,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a992" ANNOTATION_REF="a991">
-                <ANNOTATION_VALUE>$scento sbaglio e:h papà non è così capito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>scento sbaglio e:h papà non è così capito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14001,7 +13989,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1204" ANNOTATION_REF="a1203">
-                <ANNOTATION_VALUE>presente londra #east #london tutti stranieri</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>presente londra east london tutti stranieri</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14036,12 +14024,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1226" ANNOTATION_REF="a1225">
-                <ANNOTATION_VALUE>io mai l'ha visto vicino casa uno eh eh #englishman [capito] tutti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io mai l'ha visto vicino casa uno eh eh englishman [capito] tutti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1230" ANNOTATION_REF="a1229">
-                <ANNOTATION_VALUE>stranieri quello la #east #london</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stranieri quello la east london</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14186,7 +14174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1313" ANNOTATION_REF="a1311">
-                <ANNOTATION_VALUE>insieme quando non è portato famiglia dormiva tutti #bachelor capi~ quella</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>insieme quando non è portato famiglia dormiva tutti bachelor capi~ quella</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14216,7 +14204,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1333" ANNOTATION_REF="a1332">
-                <ANNOTATION_VALUE>non regola:, questo cosa qua questo molto $profittano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non regola:, questo cosa qua questo molto profittano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14626,7 +14614,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1607" ANNOTATION_REF="a1606">
-                <ANNOTATION_VALUE>giovani hai visto moglie [quanto bella e:h $giovan]o</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>giovani hai visto moglie [quanto bella e:h giovan]o</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14661,7 +14649,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1637" ANNOTATION_REF="a1636">
-                <ANNOTATION_VALUE>quando è #analysis fatto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando è analysis fatto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14671,7 +14659,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1641" ANNOTATION_REF="a1640">
-                <ANNOTATION_VALUE>questo $largano $largato come tutti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo largano largato come tutti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14686,7 +14674,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1651" ANNOTATION_REF="a1650">
-                <ANNOTATION_VALUE>forse so~ risolveva come $itali s~ medico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse so~ risolveva come itali s~ medico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14721,7 +14709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1673" ANNOTATION_REF="a1672">
-                <ANNOTATION_VALUE>[m::h] non è uscito capire [(.)] cosa può essere era proprio $vercello interno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[m::h] non è uscito capire [(.)] cosa può essere era proprio vercello interno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14986,7 +14974,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1875" ANNOTATION_REF="a1874">
-                <ANNOTATION_VALUE>[ti $mettino] (vi:) eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ti mettino] (vi:) eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15011,7 +14999,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1899" ANNOTATION_REF="a1898">
-                <ANNOTATION_VALUE>no: india in #continental era trentasette percento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: india in continental era trentasette percento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15056,7 +15044,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1929" ANNOTATION_REF="a1928">
-                <ANNOTATION_VALUE>[può essere $merica] colore bianco nero</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[può essere merica] colore bianco nero</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15276,7 +15264,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2115" ANNOTATION_REF="a2114">
-                <ANNOTATION_VALUE>[$tuttu]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tuttu]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15361,12 +15349,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2185" ANNOTATION_REF="a2184">
-                <ANNOTATION_VALUE>che (.) $se:ngue</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che (.) se:ngue</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2189" ANNOTATION_REF="a2188">
-                <ANNOTATION_VALUE>diventa anche $sengue $pemilie capito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>diventa anche sengue pemilie capito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15401,7 +15389,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2209" ANNOTATION_REF="a2208">
-                <ANNOTATION_VALUE>o parola dava due $casciò</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o parola dava due casciò</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15461,7 +15449,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2245" ANNOTATION_REF="a2244">
-                <ANNOTATION_VALUE>$pemilia povero cap[ito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pemilia povero cap[ito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15491,7 +15479,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2263" ANNOTATION_REF="a2262">
-                <ANNOTATION_VALUE>#agriculture #engineer capito [agricoltu]ra,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>agriculture engineer capito [agricoltu]ra,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15506,17 +15494,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2271" ANNOTATION_REF="a2270">
-                <ANNOTATION_VALUE>e scriveva #international #journal e:h #research</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e scriveva international journal e:h research</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2275" ANNOTATION_REF="a2274">
-                <ANNOTATION_VALUE>[#research capito ricercatore]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[research capito ricercatore]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2279" ANNOTATION_REF="a2278">
-                <ANNOTATION_VALUE>[#research capi~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[research capi~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15551,12 +15539,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2299" ANNOTATION_REF="a2298">
-                <ANNOTATION_VALUE>#belgium,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>belgium,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2301" ANNOTATION_REF="a2300">
-                <ANNOTATION_VALUE>#_ eh sweden,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh sweden,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15581,17 +15569,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2315" ANNOTATION_REF="a2314">
-                <ANNOTATION_VALUE>eh con borsa capito (.) #full #study</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh con borsa capito (.) full study</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2318" ANNOTATION_REF="a2316">
-                <ANNOTATION_VALUE>#_ xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2322" ANNOTATION_REF="a2321">
-                <ANNOTATION_VALUE>allora (.) mandato lettere (.) #sweden</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora (.) mandato lettere (.) sweden</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15621,7 +15609,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2336" ANNOTATION_REF="a2335">
-                <ANNOTATION_VALUE>carta eh $residenzi [capito] solo: [mandano] loro qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>carta eh residenzi [capito] solo: [mandano] loro qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15636,7 +15624,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2346" ANNOTATION_REF="a2345">
-                <ANNOTATION_VALUE>#fingerprint [tutti]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fingerprint [tutti]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15696,17 +15684,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2394" ANNOTATION_REF="a2393">
-                <ANNOTATION_VALUE>e vanno: #stockholm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e vanno: stockholm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2396" ANNOTATION_REF="a2395">
-                <ANNOTATION_VALUE>#_ [sweden]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sweden]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2402" ANNOTATION_REF="a2401">
-                <ANNOTATION_VALUE>e: due settembre dieci giorni prima ($cordina:ri)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: due settembre dieci giorni prima (cordina:ri)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15746,7 +15734,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2426" ANNOTATION_REF="a2425">
-                <ANNOTATION_VALUE>eh lei in (.) (#exam) fatto bangladesh però altra volta (#exam) #sweden xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh lei in (.) (exam) fatto bangladesh però altra volta (exam) sweden xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15756,12 +15744,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2430" ANNOTATION_REF="a2429">
-                <ANNOTATION_VALUE>#_ pi eich di</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pi eich di</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2432" ANNOTATION_REF="a2431">
-                <ANNOTATION_VALUE>#philosophy #doc[torate] fanno #belgium</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>philosophy doc[torate] fanno belgium</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15781,7 +15769,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2444" ANNOTATION_REF="a2443">
-                <ANNOTATION_VALUE>$offertato di vieni qua [studi] qua florida</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>offertato di vieni qua [studi] qua florida</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15816,7 +15804,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2470" ANNOTATION_REF="a2469">
-                <ANNOTATION_VALUE>poi (.) se tu vuoi fare anche ancora #pi #eich #di,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi (.) se tu vuoi fare anche ancora pi eich di,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15846,7 +15834,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2486" ANNOTATION_REF="a2485">
-                <ANNOTATION_VALUE>#international (.) giornale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>international (.) giornale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15861,7 +15849,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2496" ANNOTATION_REF="a2495">
-                <ANNOTATION_VALUE>queste #approved</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>queste approved</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

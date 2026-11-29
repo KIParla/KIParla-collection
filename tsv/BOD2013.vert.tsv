@@ -121,7 +121,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 21-5	BO098	21	5	è	è	_	_	_	_	_	linguistic	_	_	_	End=71.54	_	_	_	_
 22-0	BO098	22	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=73.02	_	_	_	_
 22-1	BO098	22	1	bel~	bel~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-22-2	BO098	22	2	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+22-2	BO098	22	2	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 22-3	BO098	22	3	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 22-4	BO098	22	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 22-5	BO098	22	5	bello	bello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -622,7 +622,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 121-9	BO098	121	9	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(19)
 121-10	BO098	121	10	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
 121-11	BO098	121	11	so~]	so~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-3(19)
-121-12	BO098	121	12	>cioè<,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=371.75	_	Fast=0-4(0)	_	_
+121-12	BO098	121	12	>cioè<,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=371.75	_	Fast=0-4	_	_
 122-0	BO115	122	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=368.99	_	_	_	0-2(19)
 122-1	BO115	122	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
 122-2	BO115	122	2	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(19)
@@ -732,7 +732,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 136-0	BO098	136	0	son	son	_	_	_	_	_	linguistic	_	_	_	Begin=410.556	_	_	_	_
 136-1	BO098	136	1	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-2	BO098	136	2	mol~	mol~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-136-3	BO098	136	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+136-3	BO098	136	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 136-4	BO098	136	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 136-5	BO098	136	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-6	BO098	136	6	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1069,7 +1069,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 191-4	BO098	191	4	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 191-5	BO098	191	5	stessa	stessa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 191-6	BO098	191	6	pa~,	pa~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	_	_	_	_	_
-191-7	BO098	191	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+191-7	BO098	191	7	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 191-8	BO098	191	8	appartamento,	appartamento	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 191-9	BO098	191	9	dava	dava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 191-10	BO098	191	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1301,7 +1301,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 232-0	BO115	232	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=685.89	_	_	_	_
 232-1	BO115	232	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 232-2	BO115	232	2	tipo::	tipo	_	_	_	_	_	linguistic	_	_	_	End=688.55	3x2	_	_	_
-233-0	BO098	233	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=689.425	_	Fast=0-4(0)	_	_
+233-0	BO098	233	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=689.425	_	Fast=0-4	_	_
 233-1	BO098	233	1	ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 233-2	BO098	233	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 233-3	BO098	233	3	avrei	avrei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1332,7 +1332,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 236-5	BO098	236	5	perché:	perché	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x1	_	_	_
 236-6	BO098	236	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 236-7	BO098	236	7	ve~	ve~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-236-8	BO098	236	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+236-8	BO098	236	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 236-9	BO098	236	9	alzo	alzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-10	BO098	236	10	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-11	BO098	236	11	occhi,	occhi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -1403,7 +1403,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 246-2	BO098	246	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-3	BO098	246	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 246-4	BO098	246	4	ho:,	ho	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x1	_	_	_
-246-5	BO098	246	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+246-5	BO098	246	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 246-6	BO098	246	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 246-7	BO098	246	7	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-8	BO098	246	8	provato	provato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

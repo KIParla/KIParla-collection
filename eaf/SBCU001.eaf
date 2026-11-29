@@ -15871,48 +15871,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB022" PARENT_REF="ref@PSB022">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4196" ANNOTATION_REF="a4195">
-                <ANNOTATION_VALUE>micio xx xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6151" ANNOTATION_REF="a6150">
-                <ANNOTATION_VALUE>cavolo mi sono dimenticata come si chiama oddio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6168" ANNOTATION_REF="a6167">
-                <ANNOTATION_VALUE>com'è il suo cognome cavolo mi sono dimenticata</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6229" ANNOTATION_REF="a6228">
-                <ANNOTATION_VALUE>oh cavolo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6244" ANNOTATION_REF="a6243">
-                <ANNOTATION_VALUE>dipartimento oppure com'è che si chiama</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6251" ANNOTATION_REF="a6250">
-                <ANNOTATION_VALUE>oh grassa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6278" ANNOTATION_REF="a6277">
-                <ANNOTATION_VALUE>allora gira</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6281" ANNOTATION_REF="a6280">
-                <ANNOTATION_VALUE>no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB022" PARENT_REF="ref@PSB022">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -17066,12 +17024,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a894" ANNOTATION_REF="a893">
-                <ANNOTATION_VALUE>($intuc)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(intuc)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a898" ANNOTATION_REF="a897">
-                <ANNOTATION_VALUE>stato poi: (.) non è ($intuc) com'è questa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stato poi: (.) non è (intuc) com'è questa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17081,7 +17039,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a902" ANNOTATION_REF="a901">
-                <ANNOTATION_VALUE>($intuc) questa no.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(intuc) questa no.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17411,7 +17369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1104" ANNOTATION_REF="a1103">
-                <ANNOTATION_VALUE>ca~ come questo si chiama $contusia $contusia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ca~ come questo si chiama contusia contusia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17541,7 +17499,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1188" ANNOTATION_REF="a1187">
-                <ANNOTATION_VALUE>queste vicino (.) #zaporižžja,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>queste vicino (.) zaporižžja,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18376,12 +18334,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1810" ANNOTATION_REF="a1809">
-                <ANNOTATION_VALUE>#BA</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>BA</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1812" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>#ba</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ba</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18941,7 +18899,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2168" ANNOTATION_REF="a2167">
-                <ANNOTATION_VALUE>queste $probleme: ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>queste probleme: ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19166,12 +19124,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2338" ANNOTATION_REF="a2337">
-                <ANNOTATION_VALUE>poi $mico: p~ preso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi mico: p~ preso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2340" ANNOTATION_REF="a2339">
-                <ANNOTATION_VALUE># u~ un #grant,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u~ un grant,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19191,7 +19149,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2350" ANNOTATION_REF="a2349">
-                <ANNOTATION_VALUE>#_ grant.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>grant.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19226,7 +19184,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2376" ANNOTATION_REF="a2375">
-                <ANNOTATION_VALUE>$cinquantamille euro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cinquantamille euro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19256,7 +19214,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2394" ANNOTATION_REF="a2393">
-                <ANNOTATION_VALUE># e:h #jurist</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h jurist</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19491,7 +19449,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2530" ANNOTATION_REF="a2529">
-                <ANNOTATION_VALUE>$investizione come questa $investizione.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>investizione come questa investizione.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19591,7 +19549,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2590" ANNOTATION_REF="a2589">
-                <ANNOTATION_VALUE>((schiocca_la_lingua)) $anglia e:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((schiocca_la_lingua)) anglia e:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19606,7 +19564,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2598" ANNOTATION_REF="a2597">
-                <ANNOTATION_VALUE>$centomille euro minimo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>centomille euro minimo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19676,7 +19634,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2660" ANNOTATION_REF="a2659">
-                <ANNOTATION_VALUE>$perspectiva</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perspectiva</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20191,7 +20149,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2980" ANNOTATION_REF="a2979">
-                <ANNOTATION_VALUE>#da e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20591,7 +20549,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3212" ANNOTATION_REF="a3211">
-                <ANNOTATION_VALUE>ha (.) lavorato, queste: appartamenti tutta $insiema, adesso non c'è niente.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha (.) lavorato, queste: appartamenti tutta insiema, adesso non c'è niente.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21081,12 +21039,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3538" ANNOTATION_REF="a3537">
-                <ANNOTATION_VALUE>lei adesso (.) abita: $belghie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lei adesso (.) abita: belghie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3540" ANNOTATION_REF="a3539">
-                <ANNOTATION_VALUE>be~ $belghie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>be~ belghie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22156,7 +22114,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4197" ANNOTATION_REF="a4195">
-                <ANNOTATION_VALUE>#kisia (.) xx xx (.) ao</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kisia (.) xx xx (.) ao</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22426,7 +22384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4343" ANNOTATION_REF="a4342">
-                <ANNOTATION_VALUE>quando arrivata $subita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando arrivata subita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23661,7 +23619,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5125" ANNOTATION_REF="a5124">
-                <ANNOTATION_VALUE>io devo pagare (.) $appartame:nt(e)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io devo pagare (.) appartame:nt(e)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24016,12 +23974,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5349" ANNOTATION_REF="a5348">
-                <ANNOTATION_VALUE>$pensia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pensia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5351" ANNOTATION_REF="a5350">
-                <ANNOTATION_VALUE>ucraina questo non è $pensia questo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ucraina questo non è pensia questo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24651,12 +24609,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5829" ANNOTATION_REF="a5828">
-                <ANNOTATION_VALUE>#zaporižžja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>zaporižžja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5833" ANNOTATION_REF="a5832">
-                <ANNOTATION_VALUE>[e:] quando sono arrivati #zaporižžja in ucrai:na,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:] quando sono arrivati zaporižžja in ucrai:na,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24901,7 +24859,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5971" ANNOTATION_REF="a5970">
-                <ANNOTATION_VALUE>[#da (.) sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[da (.) sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24986,7 +24944,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6015" ANNOTATION_REF="a6014">
-                <ANNOTATION_VALUE>si chiam~ io #njanja (.) #njanja. do~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si chiam~ io njanja (.) njanja. do~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25176,7 +25134,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6152" ANNOTATION_REF="a6150">
-                <ANNOTATION_VALUE>#_ blin zabyla kak eё gospodi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>blin zabyla kak eё gospodi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25196,7 +25154,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6164" ANNOTATION_REF="a6163">
-                <ANNOTATION_VALUE>#da</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25206,7 +25164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6169" ANNOTATION_REF="a6167">
-                <ANNOTATION_VALUE>#_ k~ kak kak že eё familija blin °zabyla°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>k~ kak kak že eё familija blin °zabyla°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25301,7 +25259,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6230" ANNOTATION_REF="a6228">
-                <ANNOTATION_VALUE>#_ (oh blin)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(oh blin)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25321,7 +25279,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6245" ANNOTATION_REF="a6243">
-                <ANNOTATION_VALUE>#kafedra #ili com'è che si chiam[a]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kafedra ili com'è che si chiam[a]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25331,7 +25289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6252" ANNOTATION_REF="a6250">
-                <ANNOTATION_VALUE>#_ (oh tolstaja)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(oh tolstaja)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25361,12 +25319,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6279" ANNOTATION_REF="a6277">
-                <ANNOTATION_VALUE>#vot c~ e::h eh gira e:hm:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vot c~ e::h eh gira e:hm:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6282" ANNOTATION_REF="a6280">
-                <ANNOTATION_VALUE>#ne</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ne</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34450,7 +34408,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2348" ANNOTATION_REF="a2347">
-                <ANNOTATION_VALUE>un fina~ sì sì un (.) un #grant,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un fina~ sì sì un (.) un grant,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

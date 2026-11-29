@@ -399,7 +399,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 72-1	TOI031	72	1	pericoloso	pericoloso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 72-2	TOI031	72	2	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 72-3	TOI031	72	3	imballare	imballare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-72-4	TOI031	72	4	>proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	End=160.812	_	Fast=0-7(0)	_	_
+72-4	TOI031	72	4	>proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	End=160.812	_	Fast=0-7	_	_
 73-0	TOI031	73	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=161.272	_	_	_	_
 73-1	TOI031	73	1	lamiere.	lamiere	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=162.126	_	_	_	_
 74-0	TOI031	74	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=162.244	_	_	_	_
@@ -5076,8 +5076,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1026-0	TOI031	1026	0	[fatto,	fatto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=2000.09	_	_	_	0-5(1)
 1026-1	TOI031	1026	1	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(1)
 1026-2	TOI031	1026	2	girato],	girato	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-6(1)
-1026-3	TOI031	1026	3	>abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-1026-4	TOI031	1026	4	girato<.	girato	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2001.6	_	Fast=0-6(0)	_	_
+1026-3	TOI031	1026	3	>abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+1026-4	TOI031	1026	4	girato<.	girato	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2001.6	_	Fast=0-6	_	_
 1027-0	TOR006	1027	0	okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=2002.38|End=2002.799	_	_	_	_
 1028-0	TOR006	1028	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=2003.154	_	_	_	_
 1028-1	TOR006	1028	1	avete,	avete	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_

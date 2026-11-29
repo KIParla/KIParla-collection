@@ -498,7 +498,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 79-0	BOI058	79	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=258.829	_	_	_	_
 79-1	BOI058	79	1	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-2	BOI058	79	2	torri	torri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-79-3	BOI058	79	3	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+79-3	BOI058	79	3	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 79-4	BOI058	79	4	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-5	BOI058	79	5	è	è	_	_	_	_	_	linguistic	_	_	_	End=260.649	_	_	_	_
 80-0	BOI058	80	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=261.321	_	_	_	_
@@ -3110,15 +3110,15 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 412-15	BOI058	412	15	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 412-16	BOI058	412	16	dialetto	dialetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 412-17	BOI058	412	17	ma	ma	_	_	_	_	_	linguistic	_	_	_	End=1467.42	_	_	_	_
-413-0	BOI058	413	0	# proprio	proprio	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1467.905	_	_	_	_
-413-1	BOI058	413	1	ne	ne	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-2	BOI058	413	2	volen	volen	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-3	BOI058	413	3	brisa	brisa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-4	BOI058	413	4	saver	saver	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-5	BOI058	413	5	a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-6	BOI058	413	6	scorrer	scorrer	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-7	BOI058	413	7	in	in	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-413-8	BOI058	413	8	dialèt	dialèt	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1470.235	_	_	_	_
+413-0	BOI058	413	0	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	Begin=1467.905	_	_	_	_
+413-1	BOI058	413	1	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-2	BOI058	413	2	volen	volen	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-3	BOI058	413	3	brisa	brisa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-4	BOI058	413	4	saver	saver	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-5	BOI058	413	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-6	BOI058	413	6	scorrer	scorrer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-7	BOI058	413	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+413-8	BOI058	413	8	dialèt	dialèt	_	_	_	_	_	linguistic	_	_	_	End=1470.235	_	_	_	_
 414-0	BOR016	414	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1471.745	_	_	_	_
 414-1	BOR016	414	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 414-2	BOR016	414	2	diaspiace	diaspiace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4611,7 +4611,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 626-15	BOI058	626	15	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 626-16	BOI058	626	16	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 626-17	BOI058	626	17	messe	messe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-626-18	BOI058	626	18	<ventotto>	ventotto	_	_	_	_	_	linguistic	_	_	_	End=2189.67	_	Slow=0-8(0)	_	_
+626-18	BOI058	626	18	<ventotto>	ventotto	_	_	_	_	_	linguistic	_	_	_	End=2189.67	_	Slow=0-8	_	_
 627-0	BOI058	627	0	perciò	perciò	_	_	_	_	_	linguistic	_	_	_	Begin=2189.811	_	_	_	_
 627-1	BOI058	627	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 627-2	BOI058	627	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5476,12 +5476,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 754-7	BOI058	754	7	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 754-8	BOI058	754	8	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 754-9	BOI058	754	9	inglese	inglese	_	_	_	_	_	linguistic	_	_	_	End=2577.46	_	_	_	_
-755-0	BOI058	755	0	# scurreva	scurreva	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=2577.879	_	_	_	_
-755-1	BOI058	755	1	in	in	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-755-2	BOI058	755	2	dialèt	dialèt	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-755-3	BOI058	755	3	brisa	brisa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-755-4	BOI058	755	4	in	in	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-755-5	BOI058	755	5	inglese	inglese	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=2580.105	_	_	_	_
+755-0	BOI058	755	0	scurreva	scurreva	_	_	_	_	_	linguistic	_	_	_	Begin=2577.879	_	_	_	_
+755-1	BOI058	755	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+755-2	BOI058	755	2	dialèt	dialèt	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+755-3	BOI058	755	3	brisa	brisa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+755-4	BOI058	755	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+755-5	BOI058	755	5	inglese	inglese	_	_	_	_	_	linguistic	_	_	_	End=2580.105	_	_	_	_
 756-0	BOR016	756	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2578.617|End=2579.1	_	_	_	_
 757-0	BOI058	757	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2581.231	0x1	_	_	_
 757-1	BOI058	757	1	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_

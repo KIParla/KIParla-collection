@@ -296,10 +296,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 79-1	TOR001	79	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-2	TOR001	79	2	dici	dici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 79-3	TOR001	79	3	gratificante?	gratificante	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
-79-4	TOR001	79	4	[>°cioè	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-4(0)	_	0-4(11)
-79-5	TOR001	79	5	in	in	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-2(0)	_	0-2(11)
-79-6	TOR001	79	6	che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-3(0)	_	0-3(11)
-79-7	TOR001	79	7	senso°<]	senso	_	_	_	_	_	linguistic	_	_	Volume=Low	End=131.379	_	Fast=0-5(0)	_	0-5(11)
+79-4	TOR001	79	4	[>°cioè	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-4	_	0-4(11)
+79-5	TOR001	79	5	in	in	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-2	_	0-2(11)
+79-6	TOR001	79	6	che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-3	_	0-3(11)
+79-7	TOR001	79	7	senso°<]	senso	_	_	_	_	_	linguistic	_	_	Volume=Low	End=131.379	_	Fast=0-5	_	0-5(11)
 80-0	TOI006	80	0	[perché::]	perché	_	_	_	_	_	linguistic	_	_	_	Begin=130.925	5x2	_	_	0-6(11)
 80-1	TOI006	80	1	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 80-2	TOI006	80	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

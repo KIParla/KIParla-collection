@@ -13997,38 +13997,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB008" PARENT_REF="ref@PSB008">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>soprattutto quando hai un pregiudizio oppure pregiudizio già</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a455" ANNOTATION_REF="a454">
-                <ANNOTATION_VALUE>locale locali</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a676" ANNOTATION_REF="a675">
-                <ANNOTATION_VALUE>è un po' come ereditario ereditario</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1505" ANNOTATION_REF="a1504">
-                <ANNOTATION_VALUE>come si dice quello calamaro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1878" ANNOTATION_REF="a1877">
-                <ANNOTATION_VALUE>voglia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3121" ANNOTATION_REF="a3120">
-                <ANNOTATION_VALUE>in cinese si dice in sintonia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB008" PARENT_REF="ref@PSB008">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -14362,7 +14330,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>che $conosciavamo durante l'univers~ durante l'università quindi sono: (.) venuta [qua].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che conosciavamo durante l'univers~ durante l'università quindi sono: (.) venuta [qua].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14557,7 +14525,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a352" ANNOTATION_REF="a351">
-                <ANNOTATION_VALUE>per esempio san la~ san $lazzo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per esempio san la~ san lazzo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14657,7 +14625,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a431" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>soprattutto quando (.) hai un #bias #or (.) o: pregiudizio (.) GIÀ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>soprattutto quando (.) hai un bias or (.) o: pregiudizio (.) GIÀ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14682,7 +14650,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a456" ANNOTATION_REF="a454">
-                <ANNOTATION_VALUE>#_ [local (.) locals]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[local (.) locals]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14977,7 +14945,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a677" ANNOTATION_REF="a675">
-                <ANNOTATION_VALUE>è un po' come:, (.) #heritage (.) [#heritage]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è un po' come:, (.) heritage (.) [heritage]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15077,7 +15045,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a759" ANNOTATION_REF="a758">
-                <ANNOTATION_VALUE>e po~ è così. (.) [e poi] nella mia zona (.) è co~ è $bilingua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e po~ è così. (.) [e poi] nella mia zona (.) è co~ è bilingua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16157,7 +16125,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1506" ANNOTATION_REF="a1504">
-                <ANNOTATION_VALUE>$carnell~ e:h come si dice quello #squid</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>carnell~ e:h come si dice quello squid</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16432,7 +16400,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1656" ANNOTATION_REF="a1655">
-                <ANNOTATION_VALUE>per esem~ $ciupecca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per esem~ ciupecca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16447,12 +16415,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1664" ANNOTATION_REF="a1663">
-                <ANNOTATION_VALUE>$[ciu]fecca &gt;eh eh eh&lt; $ciufecca sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ciu]fecca &gt;eh eh eh&lt; ciufecca sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1666" ANNOTATION_REF="a1665">
-                <ANNOTATION_VALUE>$ciufecca $ciufacca $ciufecca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ciufecca ciufacca ciufecca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16462,7 +16430,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1674" ANNOTATION_REF="a1673">
-                <ANNOTATION_VALUE>si chiama $ciuffeca (.) [penso di sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si chiama ciuffeca (.) [penso di sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16497,7 +16465,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1694" ANNOTATION_REF="a1693">
-                <ANNOTATION_VALUE>[qui]ndi suo fratello sempre dice ah fai un ca~ caffè $ciufecca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[qui]ndi suo fratello sempre dice ah fai un ca~ caffè ciufecca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16567,7 +16535,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1740" ANNOTATION_REF="a1739">
-                <ANNOTATION_VALUE>$bevenda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bevenda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16787,7 +16755,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1879" ANNOTATION_REF="a1877">
-                <ANNOTATION_VALUE>#_ craving</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>craving</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16967,7 +16935,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1981" ANNOTATION_REF="a1980">
-                <ANNOTATION_VALUE>sia (.) adi~ &lt;$adiministrazione&gt;?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sia (.) adi~ &lt;adiministrazione&gt;?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17197,7 +17165,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2099" ANNOTATION_REF="a2098">
-                <ANNOTATION_VALUE>$irrucinante</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>irrucinante</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17907,7 +17875,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2491" ANNOTATION_REF="a2490">
-                <ANNOTATION_VALUE>con un eh (.) $notario?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con un eh (.) notario?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17917,7 +17885,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2495" ANNOTATION_REF="a2494">
-                <ANNOTATION_VALUE>però quando dopo questa: questo processo (.) $italini usano un'altra parola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però quando dopo questa: questo processo (.) italini usano un'altra parola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17957,7 +17925,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2517" ANNOTATION_REF="a2516">
-                <ANNOTATION_VALUE>$ferruzione, (.) comunque è una c~ una paro~ ((ride)) CHE COS'È?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ferruzione, (.) comunque è una c~ una paro~ ((ride)) CHE COS'È?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18002,17 +17970,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2547" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>insieme (.) come $cocomello non</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>insieme (.) come cocomello non</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2549" ANNOTATION_REF="a2548">
-                <ANNOTATION_VALUE>$cocomell~ insieme ha senso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cocomell~ insieme ha senso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2551" ANNOTATION_REF="a2550">
-                <ANNOTATION_VALUE>però cocco (.) $mello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però cocco (.) mello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18317,7 +18285,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2743" ANNOTATION_REF="a2742">
-                <ANNOTATION_VALUE>mi (.) eh $nervosisce un po'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi (.) eh nervosisce un po'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18892,7 +18860,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3122" ANNOTATION_REF="a3120">
-                <ANNOTATION_VALUE>in cinese si (.) eh si dice #hépāi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in cinese si (.) eh si dice hépāi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

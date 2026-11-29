@@ -2913,7 +2913,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a156" ANNOTATION_REF="a155">
-                <ANNOTATION_VALUE>no allora io parlo il dialetto, però n c~ non arabo tradizonale #fuṣḥā capito?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no allora io parlo il dialetto, però n c~ non arabo tradizonale fuṣḥā capito?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2923,7 +2923,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a165" ANNOTATION_REF="a164">
-                <ANNOTATION_VALUE>#dārija bravo ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dārija bravo ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3233,7 +3233,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a522" ANNOTATION_REF="a521">
-                <ANNOTATION_VALUE>#ṭājīn ((ride)) e quindi preferisci quello [marocchino]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ṭājīn ((ride)) e quindi preferisci quello [marocchino]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3473,7 +3473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a740" ANNOTATION_REF="a739">
-                <ANNOTATION_VALUE>#ba[by gang] ((ride)) ecco[ci]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ba[by gang] ((ride)) ecco[ci]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3513,7 +3513,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a770" ANNOTATION_REF="a769">
-                <ANNOTATION_VALUE>#xxx vuol dire tipo:, tipo pistola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx vuol dire tipo:, tipo pistola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5712,7 +5712,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a403" ANNOTATION_REF="a402">
-                <ANNOTATION_VALUE>e invece a casa, con tuo fratello quindi pa~ parli #dārija, in dialetto?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e invece a casa, con tuo fratello quindi pa~ parli dārija, in dialetto?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5807,22 +5807,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a520" ANNOTATION_REF="a519">
-                <ANNOTATION_VALUE>#_ ṭāj[īn eh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ṭāj[īn eh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a524" ANNOTATION_REF="a523">
-                <ANNOTATION_VALUE>[ta~] #ṭājīn o pizza?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ta~] ṭājīn o pizza?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a526" ANNOTATION_REF="a525">
-                <ANNOTATION_VALUE>#_ ṭāj[īn]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ṭāj[īn]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>meglio [#ṭājīn] più buo[no]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>meglio [ṭājīn] più buo[no]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5852,7 +5852,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a554" ANNOTATION_REF="a553">
-                <ANNOTATION_VALUE>e qua, dove, dove mangi il #ṭājīn? (.) lo fai a casa:?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e qua, dove, dove mangi il ṭājīn? (.) lo fai a casa:?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5957,12 +5957,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a742" ANNOTATION_REF="a741">
-                <ANNOTATION_VALUE>°ah #baby gang°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°ah baby gang°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a748" ANNOTATION_REF="a747">
-                <ANNOTATION_VALUE>°[sì sì], lei ama #baby gang</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°[sì sì], lei ama baby gang</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7543,18 +7543,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB034" PARENT_REF="ref@PSB034">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a162" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>arabo dialettale marocchino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a431" ANNOTATION_REF="a430">
-                <ANNOTATION_VALUE>settembre prossimo ne compio venti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB034" PARENT_REF="ref@PSB034">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a11">
@@ -7693,12 +7681,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a163" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>#_ dārija ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dārija ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a167" ANNOTATION_REF="a166">
-                <ANNOTATION_VALUE>#_ dārija xx dārija ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dārija xx dārija ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7898,7 +7886,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a405" ANNOTATION_REF="a404">
-                <ANNOTATION_VALUE>no parlo in #dārija con, con il mio fratello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no parlo in dārija con, con il mio fratello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7918,7 +7906,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a432" ANNOTATION_REF="a430">
-                <ANNOTATION_VALUE>e::h (.) settembre (.) prossimo (#nkəmməl) venti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h (.) settembre (.) prossimo (nkəmməl) venti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7983,12 +7971,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a518" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>#_ ṭājīn ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ṭājīn ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a528" ANNOTATION_REF="a527">
-                <ANNOTATION_VALUE>#_ [ṭājīn] ṭājīn ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ṭājīn] ṭājīn ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8143,17 +8131,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a738" ANNOTATION_REF="a737">
-                <ANNOTATION_VALUE>°e::, #baby gang°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°e::, baby gang°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a744" ANNOTATION_REF="a743">
-                <ANNOTATION_VALUE>[il suo] cantante preferito [#baby gang]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il suo] cantante preferito [baby gang]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a758" ANNOTATION_REF="a757">
-                <ANNOTATION_VALUE>e::, l'arabo (.) &gt;il marocchino&lt;, [il #dārija]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::, l'arabo (.) &gt;il marocchino&lt;, [il dārija]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8383,7 +8371,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>#(xx xx)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(xx xx)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8593,7 +8581,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1284" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>autobus, o::, $meno°patino°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>autobus, o::, meno°patino°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

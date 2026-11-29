@@ -7125,13 +7125,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST214" PARENT_REF="ref@PST214">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2206" ANNOTATION_REF="a2205">
-                <ANNOTATION_VALUE>è folle</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST214" PARENT_REF="ref@PST214">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -7510,7 +7503,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a335" ANNOTATION_REF="a334">
-                <ANNOTATION_VALUE>#hello:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hello:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7790,7 +7783,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a534" ANNOTATION_REF="a533">
-                <ANNOTATION_VALUE>[e:h] #crazy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h] crazy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8070,7 +8063,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>e:h sì no (.) la gi ti ti #crazy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h sì no (.) la gi ti ti crazy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8355,7 +8348,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a986" ANNOTATION_REF="a985">
-                <ANNOTATION_VALUE>no #cra:zy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no cra:zy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8745,7 +8738,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1268" ANNOTATION_REF="a1267">
-                <ANNOTATION_VALUE>no: no no è #easy perché vabbè la prima guida non ti fanno guidare mh subito in mezzo alla strada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: no no è easy perché vabbè la prima guida non ti fanno guidare mh subito in mezzo alla strada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9905,7 +9898,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2207" ANNOTATION_REF="a2205">
-                <ANNOTATION_VALUE>#_ that's crazy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>that's crazy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10000,7 +9993,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2293" ANNOTATION_REF="a2292">
-                <ANNOTATION_VALUE>no:: #cr[a:zy:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no:: cr[a:zy:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10045,7 +10038,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2327" ANNOTATION_REF="a2326">
-                <ANNOTATION_VALUE>no io invece ho $hittato questa cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no io invece ho hittato questa cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10660,7 +10653,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2800" ANNOTATION_REF="a2799">
-                <ANNOTATION_VALUE>io: #addicted da caffè:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io: addicted da caffè:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15616,33 +15609,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST158" PARENT_REF="ref@PST158">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a54" ANNOTATION_REF="a53">
-                <ANNOTATION_VALUE>io solo oh no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a431" ANNOTATION_REF="a430">
-                <ANNOTATION_VALUE>il minimo indispensabile</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2369" ANNOTATION_REF="a2368">
-                <ANNOTATION_VALUE>io non potrei mai farlo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3214" ANNOTATION_REF="a3213">
-                <ANNOTATION_VALUE>eh ma non sono d'accordo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3249" ANNOTATION_REF="a3248">
-                <ANNOTATION_VALUE>è m~ com'è che si dice in italiano è più piacevole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST158" PARENT_REF="ref@PST158">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a11">
@@ -15701,7 +15667,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a55" ANNOTATION_REF="a53">
-                <ANNOTATION_VALUE>#i #jus:t oh no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i jus:t oh no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15901,7 +15867,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a207" ANNOTATION_REF="a206">
-                <ANNOTATION_VALUE>ma (.) poi (.) vuoi sapere un #fun #fact su di me,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma (.) poi (.) vuoi sapere un fun fact su di me,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16051,7 +16017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a303" ANNOTATION_REF="a302">
-                <ANNOTATION_VALUE>quindi son: tutti: un po': nella loro #crazy #era</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi son: tutti: un po': nella loro crazy era</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16081,7 +16047,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a321" ANNOTATION_REF="a320">
-                <ANNOTATION_VALUE>cioè: la vita in [reside]nza me la faccio proprio $chillando</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè: la vita in [reside]nza me la faccio proprio chillando</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16171,7 +16137,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a432" ANNOTATION_REF="a430">
-                <ANNOTATION_VALUE>#_ the bare minimum</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>the bare minimum</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17241,12 +17207,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1318" ANNOTATION_REF="a1317">
-                <ANNOTATION_VALUE>[#crazy]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[crazy]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1320" ANNOTATION_REF="a1319">
-                <ANNOTATION_VALUE>#cra:[zy]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cra:[zy]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17411,7 +17377,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1458" ANNOTATION_REF="a1457">
-                <ANNOTATION_VALUE>oppure (se) mi faccio qualcosa di #easy tipo un pani:no robe del [ge:nere]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure (se) mi faccio qualcosa di easy tipo un pani:no robe del [ge:nere]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17806,7 +17772,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1750" ANNOTATION_REF="a1749">
-                <ANNOTATION_VALUE>&gt;a parte che&lt; sto facendo una specie di die:ta dove faccio un po' uno #sugar #cu:t</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;a parte che&lt; sto facendo una specie di die:ta dove faccio un po' uno sugar cu:t</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17946,7 +17912,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1852" ANNOTATION_REF="a1851">
-                <ANNOTATION_VALUE>se ero un po' più #fa:ncy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se ero un po' più fa:ncy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17961,7 +17927,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1860" ANNOTATION_REF="a1859">
-                <ANNOTATION_VALUE>per essere un po' più #fa:ncy:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per essere un po' più fa:ncy:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18171,7 +18137,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2018" ANNOTATION_REF="a2017">
-                <ANNOTATION_VALUE>la mia più grande #enemy:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la mia più grande enemy:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18481,7 +18447,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2281" ANNOTATION_REF="a2280">
-                <ANNOTATION_VALUE>no: non sto scherzando mi $hitta proprio: il picco gli[cemico:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: non sto scherzando mi hitta proprio: il picco gli[cemico:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18561,7 +18527,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2370" ANNOTATION_REF="a2368">
-                <ANNOTATION_VALUE>#_ that could never be me:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>that could never be me:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18641,7 +18607,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2420" ANNOTATION_REF="a2419">
-                <ANNOTATION_VALUE>[&gt;tipo più&lt; fare] #power #nap</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;tipo più&lt; fare] power nap</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18936,7 +18902,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2668" ANNOTATION_REF="a2667">
-                <ANNOTATION_VALUE>io ho $quittato arabo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io ho quittato arabo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18971,17 +18937,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2686" ANNOTATION_REF="a2685">
-                <ANNOTATION_VALUE>ho $quittato di brutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho quittato di brutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2692" ANNOTATION_REF="a2691">
-                <ANNOTATION_VALUE>#cra:zy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cra:zy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2696" ANNOTATION_REF="a2695">
-                <ANNOTATION_VALUE>sei #cr[a:zy:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sei cr[a:zy:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19006,7 +18972,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2714" ANNOTATION_REF="a2713">
-                <ANNOTATION_VALUE>che lui è stra #chi:ll</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che lui è stra chi:ll</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19381,12 +19347,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3040" ANNOTATION_REF="a3039">
-                <ANNOTATION_VALUE>ti ($hitta)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti (hitta)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3044" ANNOTATION_REF="a3043">
-                <ANNOTATION_VALUE>[$hitta] di brutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[hitta] di brutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19426,7 +19392,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3070" ANNOTATION_REF="a3069">
-                <ANNOTATION_VALUE>da freddo $hitta troppo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da freddo hitta troppo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19516,7 +19482,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3152" ANNOTATION_REF="a3151">
-                <ANNOTATION_VALUE>adesso rivedere il #side #eye che ti sto facendo in questo momento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>adesso rivedere il side eye che ti sto facendo in questo momento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19596,7 +19562,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3215" ANNOTATION_REF="a3213">
-                <ANNOTATION_VALUE>eh #_ but i don't agree</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh but i don't agree</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19646,7 +19612,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3250" ANNOTATION_REF="a3248">
-                <ANNOTATION_VALUE>#it's m~ com'è che si dice in italiano #it's #more #enjoyable:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>it's m~ com'è che si dice in italiano it's more enjoyable:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19686,7 +19652,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3276" ANNOTATION_REF="a3275">
-                <ANNOTATION_VALUE>no: però ti s:~ $hitta ti giuro che $hitta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: però ti s:~ hitta ti giuro che hitta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19841,7 +19807,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3396" ANNOTATION_REF="a3395">
-                <ANNOTATION_VALUE>$quittiamo questa intervista [adesso:] ((ridendo))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quittiamo questa intervista [adesso:] ((ridendo))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

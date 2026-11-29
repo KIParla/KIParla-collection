@@ -5,7 +5,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 0-3	TOR004	0	3	verrà	verrà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 0-4	TOR004	0	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 0-5	TOR004	0	5	ari	ari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-0-6	TOR004	0	6	<nella>.	nella	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3.01	_	Slow=0-5(0)	_	_
+0-6	TOR004	0	6	<nella>.	nella	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3.01	_	Slow=0-5	_	_
 1-0	TOR004	1	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=3.219	_	_	_	_
 1-1	TOR004	1	1	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=3.576	_	_	_	_
 2-0	TOR004	2	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=4.03|End=4.489	_	_	_	_
@@ -3888,7 +3888,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 723-4	TOI054	723	4	dava	dava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 723-5	TOI054	723	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 723-6	TOI054	723	6	cartina	cartina	_	_	_	_	_	linguistic	_	_	_	End=1276.835	_	_	_	_
-724-0	TOI054	724	0	>oltretutto<	oltretutto	_	_	_	_	_	linguistic	_	_	_	Begin=1277.336	_	Fast=0-10(0)	_	_
+724-0	TOI054	724	0	>oltretutto<	oltretutto	_	_	_	_	_	linguistic	_	_	_	Begin=1277.336	_	Fast=0-10	_	_
 724-1	TOI054	724	1	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 724-2	TOI054	724	2	andata	andata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 724-3	TOI054	724	3	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -197,8 +197,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 50-2	TOI024	50	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(17)
 50-3	TOI024	50	3	tori]no	torino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(17)
 50-4	TOI024	50	4	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=58.95	_	_	_	_
-51-0	TOR005	51	0	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	Begin=58.955|End=59.905	_	Slow=0-4(0)	_	_
-52-0	TOR005	52	0	<torino>	torino	_	_	_	_	_	linguistic	_	_	_	Begin=61.123|End=62.203	_	Slow=0-6(0)	_	_
+51-0	TOR005	51	0	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	Begin=58.955|End=59.905	_	Slow=0-4	_	_
+52-0	TOR005	52	0	<torino>	torino	_	_	_	_	_	linguistic	_	_	_	Begin=61.123|End=62.203	_	Slow=0-6	_	_
 53-0	TOR005	53	0	ehm:::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=62.273	2x3	_	_	_
 53-1	TOR005	53	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=63.89	_	_	_	_
 54-0	TOR005	54	0	ti~	ti~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=63.89	_	_	_	_
@@ -228,7 +228,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 57-5	TOI024	57	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(20)
 57-6	TOI024	57	6	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=72.51	_	_	_	0-2(20)
 58-0	TOR005	58	0	[perfetto]	perfetto	_	_	_	_	_	linguistic	_	_	_	Begin=69.617|End=70.481	_	_	_	0-8(19)
-59-0	TOR005	59	0	[<medie>	medie	_	_	_	_	_	linguistic	_	_	_	Begin=70.481	_	Slow=0-5(0)	_	0-5(20)
+59-0	TOR005	59	0	[<medie>	medie	_	_	_	_	_	linguistic	_	_	_	Begin=70.481	_	Slow=0-5	_	0-5(20)
 59-1	TOR005	59	1	inferiori	inferiori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(20)
 59-2	TOR005	59	2	benissimo]	benissimo	_	_	_	_	_	linguistic	_	_	_	End=72.517	_	_	_	0-9(20)
 60-0	TOR005	60	0	questi	questi	_	_	_	_	_	linguistic	_	_	_	Begin=72.517	_	_	_	_
@@ -311,7 +311,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 76-0	TOR005	76	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=97.617|End=98.845	_	_	_	_
 77-0	TOR005	77	0	inanzitutto	inanzitutto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=99.082	_	_	_	_
 77-1	TOR005	77	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-77-2	TOR005	77	2	<le>	le	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
+77-2	TOR005	77	2	<le>	le	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
 77-3	TOR005	77	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 77-4	TOR005	77	4	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 77-5	TOR005	77	5	chiedere:	chiedere	_	_	_	_	_	linguistic	_	_	_	End=101.835	7x1	_	_	_
@@ -895,16 +895,16 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 187-1	??	187	1	deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 187-2	??	187	2	andar	andar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 187-3	??	187	3	[via]?	via	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=304.19	_	_	_	0-3(56)
-188-0	TOI024	188	0	# [no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=303.465	_	_	_	0-2(56)
-188-1	TOI024	188	1	non]	non	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	0-3(56)
-188-2	TOI024	188	2	(è	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	0-1(0)	_
-188-3	TOI024	188	3	lì)	lì	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	0-2(0)	_
-188-4	TOI024	188	4	ndua	ndua	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-188-5	TOI024	188	5	l'	l'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	SpaceAfter=No	_	_	_	_	_
-188-6	TOI024	188	6	è?	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Intonation=Rising	End=305.539	_	_	_	_
+188-0	TOI024	188	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=303.465	_	_	_	0-2(56)
+188-1	TOI024	188	1	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
+188-2	TOI024	188	2	(è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
+188-3	TOI024	188	3	lì)	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
+188-4	TOI024	188	4	ndua	ndua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+188-5	TOI024	188	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+188-6	TOI024	188	6	è?	è	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=305.539	_	_	_	_
 189-0	??	189	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=305.541|End=306.06	_	_	_	_
-190-0	TOI024	190	0	# sai	sai	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=306.061	_	_	_	_
-190-1	TOI024	190	1	nen	nen	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=307.027	_	_	_	_
+190-0	TOI024	190	0	sai	sai	_	_	_	_	_	linguistic	_	_	_	Begin=306.061	_	_	_	_
+190-1	TOI024	190	1	nen	nen	_	_	_	_	_	linguistic	_	_	_	End=307.027	_	_	_	_
 191-0	TOI024	191	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=307.648	_	_	_	_
 191-1	TOI024	191	1	sparita	sparita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 191-2	TOI024	191	2	già?	già	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=308.855	_	_	_	_
@@ -1307,13 +1307,13 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 270-1	TOI024	270	1	inten~]	inten~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=497.482	_	_	_	0-6(78)
 271-0	TOR005	271	0	[prego]	prego	_	_	_	_	_	linguistic	_	_	_	Begin=497.482|End=498.153	_	_	_	0-5(79)
 272-0	TOI024	272	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=497.482|End=498.153	_	_	_	0-2(79)
-273-0	TOI024	273	0	# a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=498.201	_	_	_	_
-273-1	TOI024	273	1	i'	i'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	SpaceAfter=No	_	_	_	_	_
-273-2	TOI024	273	2	è	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-273-3	TOI024	273	3	na	na	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-273-4	TOI024	273	4	tessera	tessera	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-273-5	TOI024	273	5	da	da	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-273-6	TOI024	273	6	fè	fè	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=499.81	_	_	_	_
+273-0	TOI024	273	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=498.201	_	_	_	_
+273-1	TOI024	273	1	i'	i'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+273-2	TOI024	273	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+273-3	TOI024	273	3	na	na	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+273-4	TOI024	273	4	tessera	tessera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+273-5	TOI024	273	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+273-6	TOI024	273	6	fè	fè	_	_	_	_	_	linguistic	_	_	_	End=499.81	_	_	_	_
 274-0	??	274	0	[eh]?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=499.81|End=500.167	_	_	_	0-2(80)
 275-0	TOI024	275	0	[poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=499.81	_	_	_	0-3(80)
 275-1	TOI024	275	1	ha]	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(80)
@@ -1638,7 +1638,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 327-0	TOR005	327	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=594.763	_	_	_	0-2(102)
 327-1	TOR005	327	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=595.33	_	_	_	0-2(102)
 328-0	TOI024	328	0	almeno	almeno	_	_	_	_	_	linguistic	_	_	_	Begin=595.435	_	_	_	_
-328-1	TOI024	328	1	<dagli>	dagli	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-5(0)	_	_
+328-1	TOI024	328	1	<dagli>	dagli	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-5	_	_
 328-2	TOI024	328	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 328-3	TOI024	328	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 328-4	TOI024	328	4	per~	per~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -1677,12 +1677,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 335-0	TOR005	335	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=609.159	_	_	_	_
 335-1	TOR005	335	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-2	TOR005	335	2	pe[ggio]	peggio	_	_	_	_	_	linguistic	_	_	_	End=609.924	_	_	_	2-6(104)
-336-0	TOI024	336	0	[>meno]	meno	_	_	_	_	_	linguistic	_	_	_	Begin=609.721	_	Fast=0-4(0)	_	0-4(104)
-336-1	TOI024	336	1	male	male	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-336-2	TOI024	336	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-336-3	TOI024	336	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-336-4	TOI024	336	4	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-336-5	TOI024	336	5	più<	più	_	_	_	_	_	linguistic	_	_	_	End=611.217	_	Fast=0-3(0)	_	_
+336-0	TOI024	336	0	[>meno]	meno	_	_	_	_	_	linguistic	_	_	_	Begin=609.721	_	Fast=0-4	_	0-4(104)
+336-1	TOI024	336	1	male	male	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+336-2	TOI024	336	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+336-3	TOI024	336	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+336-4	TOI024	336	4	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+336-5	TOI024	336	5	più<	più	_	_	_	_	_	linguistic	_	_	_	End=611.217	_	Fast=0-3	_	_
 337-0	TOR005	337	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=611.524	_	_	_	_
 337-1	TOR005	337	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 337-2	TOR005	337	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1834,7 +1834,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 360-0	TOI024	360	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=655.897	_	_	_	_
 360-1	TOI024	360	1	festa	festa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 360-2	TOI024	360	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-360-3	TOI024	360	3	<donne>	donne	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+360-3	TOI024	360	3	<donne>	donne	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 360-4	TOI024	360	4	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 360-5	TOI024	360	5	tanto:	tanto	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 360-6	TOI024	360	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1958,8 +1958,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 387-3	TOI024	387	3	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-4	TOI024	387	4	bello	bello	_	_	_	_	_	linguistic	_	_	_	End=696.199	_	_	_	_
 388-0	TOR005	388	0	ehm::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=696.533|End=697.644	2x2	_	_	_
-389-0	TOR005	389	0	<le	le	_	_	_	_	_	linguistic	_	_	_	Begin=698.429	_	Slow=0-2(0)	_	_
-389-1	TOR005	389	1	scuole>	scuole	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+389-0	TOR005	389	0	<le	le	_	_	_	_	_	linguistic	_	_	_	Begin=698.429	_	Slow=0-2	_	_
+389-1	TOR005	389	1	scuole>	scuole	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 389-2	TOR005	389	2	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-3	TOR005	389	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-4	TOR005	389	4	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2153,7 +2153,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 425-12	TOI024	425	12	abitavo::]	abitavo	_	_	_	_	_	linguistic	_	_	_	End=748.175	6x2	_	_	0-7(141)
 426-0	??	426	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=747.174	_	_	_	0-2(?)
 426-1	??	426	1	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(?)
-426-2	??	426	2	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(?)
+426-2	??	426	2	<okay>	okay	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	0-4(?)
 426-3	??	426	3	nessun	nessun	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(?)
 426-4	??	426	4	problema]	problema	_	_	_	_	_	linguistic	_	_	_	End=749.649	_	_	_	0-8(?)
 427-0	TOR005	427	0	[proprio:::]	proprio	_	_	_	_	_	linguistic	_	_	_	Begin=748.178|End=749.473	6x3	_	_	0-7(298)
@@ -2357,8 +2357,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 467-3	TOI024	467	3	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(158)
 467-4	TOI024	467	4	di]	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(158)
 467-5	TOI024	467	5	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	End=803.892	_	_	_	_
-468-0	TOR005	468	0	<e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=803.892	0x2	Slow=0-1(0)	_	_
-468-1	TOR005	468	1	le>	le	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
+468-0	TOR005	468	0	<e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=803.892	0x2	Slow=0-1	_	_
+468-1	TOR005	468	1	le>	le	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
 468-2	TOR005	468	2	attività	attività	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 468-3	TOR005	468	3	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 468-4	TOR005	468	4	carte	carte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3931,7 +3931,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 752-0	TOI024	752	0	eccolo	eccolo	_	_	_	_	_	linguistic	_	_	_	Begin=1316.151|End=1316.824	_	_	_	_
 753-0	TOI024	753	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1318.545|End=1319.147	_	_	_	_
 754-0	TOR005	754	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1320.433	_	_	_	_
-754-1	TOR005	754	1	<una>	una	_	_	_	_	_	linguistic	_	_	_	End=1321.624	_	Slow=0-3(0)	_	_
+754-1	TOR005	754	1	<una>	una	_	_	_	_	_	linguistic	_	_	_	End=1321.624	_	Slow=0-3	_	_
 755-0	TOI024	755	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1322.099|End=1322.541	_	_	_	_
 756-0	TOI024	756	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=1322.541	_	_	_	_
 756-1	TOI024	756	1	parte	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3974,12 +3974,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 763-0	TOI024	763	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1335.26|End=1338.479	_	_	_	_
 764-0	TOR005	764	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=1336.128	_	_	_	_
 764-1	TOR005	764	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	End=1336.69	_	_	_	_
-765-0	??	765	0	# che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1336.697	_	_	_	_
-765-1	??	765	1	am	am	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-765-2	??	765	2	fasa	fasa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-765-3	??	765	3	nen	nen	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-765-4	??	765	4	ed	ed	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-765-5	??	765	5	dumande	dumande	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1338.668	_	_	_	_
+765-0	??	765	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1336.697	_	_	_	_
+765-1	??	765	1	am	am	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+765-2	??	765	2	fasa	fasa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+765-3	??	765	3	nen	nen	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+765-4	??	765	4	ed	ed	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+765-5	??	765	5	dumande	dumande	_	_	_	_	_	linguistic	_	_	_	End=1338.668	_	_	_	_
 766-0	TOI024	766	0	ne	ne	_	_	_	_	_	linguistic	_	_	_	Begin=1338.695	_	_	_	_
 766-1	TOI024	766	1	avrà	avrà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 766-2	TOI024	766	2	viste	viste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4221,7 +4221,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 822-3	TOI024	822	3	me	me	_	_	_	_	_	linguistic	_	_	_	End=1411.29	_	_	_	_
 823-0	TOR005	823	0	uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1411.314|End=1411.934	_	_	_	_
 824-0	TOR005	824	0	ehm:::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=1413.793|End=1415.505	2x3	_	_	_
-825-0	TOR005	825	0	<allora>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1415.505|End=1416.51	_	Slow=0-6(0)	_	_
+825-0	TOR005	825	0	<allora>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1415.505|End=1416.51	_	Slow=0-6	_	_
 826-0	??	826	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1416.727|End=1417.093	_	_	_	_
 827-0	TOR005	827	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=1417.093	_	_	_	_
 827-1	TOR005	827	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4258,9 +4258,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 832-10	TOR005	832	10	nome	nome	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-11	TOR005	832	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-12	TOR005	832	12	cognome.	cognome	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1425.823	_	_	_	_
-833-0	??	833	0	# eh	eh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1426.438	_	_	_	_
-833-1	??	833	1	semp	semp	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-833-2	??	833	2	istess	istess	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1427.602	_	_	_	_
+833-0	??	833	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1426.438	_	_	_	_
+833-1	??	833	1	semp	semp	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+833-2	??	833	2	istess	istess	_	_	_	_	_	linguistic	_	_	_	End=1427.602	_	_	_	_
 834-0	TOR005	834	0	sì:	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1427.967|End=1428.35	1x1	_	_	_
 835-0	TOI024	835	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1428.444|End=1428.897	_	_	_	_
 836-0	TOR005	836	0	[però	però	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1428.897	_	_	_	0-4(272)
@@ -4283,16 +4283,16 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 838-3	TOR005	838	3	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-4	TOR005	838	4	[firme]	firme	_	_	_	_	_	linguistic	_	_	_	End=1434.456	_	_	_	0-5(273)
 839-0	??	839	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1433.927|End=1434.451	_	_	_	0-2(273)
-840-0	TOR005	840	0	>eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1435.142	_	Fast=0-2(0)	_	_
-840-1	TOR005	840	1	va~	va~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3(0)	_	_
-840-2	TOR005	840	2	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-840-3	TOR005	840	3	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-840-4	TOR005	840	4	signora	signora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-840-5	TOR005	840	5	margherita	margherita	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10(0)	_	_
-840-6	TOR005	840	6	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-840-7	TOR005	840	7	guardi	guardi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-840-8	TOR005	840	8	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-840-9	TOR005	840	9	chiedo<	chiedo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+840-0	TOR005	840	0	>eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1435.142	_	Fast=0-2	_	_
+840-1	TOR005	840	1	va~	va~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3	_	_
+840-2	TOR005	840	2	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+840-3	TOR005	840	3	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+840-4	TOR005	840	4	signora	signora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+840-5	TOR005	840	5	margherita	margherita	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10	_	_
+840-6	TOR005	840	6	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+840-7	TOR005	840	7	guardi	guardi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+840-8	TOR005	840	8	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+840-9	TOR005	840	9	chiedo<	chiedo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 840-10	TOR005	840	10	[ehm::	ehm	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	0-3(274)
 840-11	TOR005	840	11	un~]	un~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1437.899	_	_	_	0-3(274)
 841-0	TOI024	841	0	[un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1437.355	_	_	_	0-2(274)
@@ -4315,7 +4315,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 849-5	TOR005	849	5	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 849-6	TOR005	849	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 849-7	TOR005	849	7	dovesse:	dovesse	_	_	_	_	_	linguistic	_	_	_	End=1444.058	6x1	_	_	_
-850-0	TOR005	850	0	<descrivere>	descrivere	_	_	_	_	_	linguistic	_	_	_	Begin=1444.343|End=1445.41	_	Slow=0-10(0)	_	_
+850-0	TOR005	850	0	<descrivere>	descrivere	_	_	_	_	_	linguistic	_	_	_	Begin=1444.343|End=1445.41	_	Slow=0-10	_	_
 851-0	TOR005	851	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1445.41	_	_	_	_
 851-1	TOR005	851	1	aneddoto	aneddoto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 851-2	TOR005	851	2	no,	no	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -4327,7 +4327,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 852-2	TOR005	852	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 852-3	TOR005	852	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 852-4	TOR005	852	4	torinese	torinese	_	_	_	_	_	linguistic	_	_	_	End=1449.227	_	_	_	_
-853-0	TOR005	853	0	>no<	no	_	_	_	_	_	linguistic	_	_	_	Begin=1449.611	_	Fast=0-2(0)	_	_
+853-0	TOR005	853	0	>no<	no	_	_	_	_	_	linguistic	_	_	_	Begin=1449.611	_	Fast=0-2	_	_
 853-1	TOR005	853	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 853-2	TOR005	853	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 853-3	TOR005	853	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4539,11 +4539,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 905-7	??	905	7	mano	mano	_	_	_	_	_	linguistic	_	_	_	End=1512.323	_	_	_	_
 906-0	TOR005	906	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1512.352|End=1513.788	0x3	_	_	_
 907-0	TOI024	907	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1512.352|End=1513.971	_	_	_	_
-908-0	??	908	0	# così	così	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1513.971	_	_	_	_
-908-1	??	908	1	chila	chila	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-908-2	??	908	2	sa	sa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-908-3	??	908	3	già	già	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-908-4	??	908	4	tut	tut	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1515.368	_	_	_	_
+908-0	??	908	0	così	così	_	_	_	_	_	linguistic	_	_	_	Begin=1513.971	_	_	_	_
+908-1	??	908	1	chila	chila	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+908-2	??	908	2	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+908-3	??	908	3	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+908-4	??	908	4	tut	tut	_	_	_	_	_	linguistic	_	_	_	End=1515.368	_	_	_	_
 909-0	TOR005	909	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1515.499|End=1516.87	_	_	_	_
 910-0	??	910	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1515.553|End=1517.487	_	_	_	_
 911-0	TOI024	911	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1515.553	_	_	_	_

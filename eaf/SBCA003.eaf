@@ -2410,18 +2410,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB100" PARENT_REF="ref@PSB100">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a479" ANNOTATION_REF="a478">
-                <ANNOTATION_VALUE>scrivi solo cartagena</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a511" ANNOTATION_REF="a510">
-                <ANNOTATION_VALUE>hai la faccia tosta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB100" PARENT_REF="ref@PSB100">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2845,7 +2833,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a317" ANNOTATION_REF="a316">
-                <ANNOTATION_VALUE>no no perché io ti dico la verità farmela col pullman dieci ore venti ore di pullman mizzica #l'è #long</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no perché io ti dico la verità farmela col pullman dieci ore venti ore di pullman mizzica l'è long</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3055,7 +3043,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a480" ANNOTATION_REF="a478">
-                <ANNOTATION_VALUE>#kətbi ʕa cartagena</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kətbi ʕa cartagena</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3100,7 +3088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a512" ANNOTATION_REF="a510">
-                <ANNOTATION_VALUE>#_ wajh-ək qāsiḥ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wajh-ək qāsiḥ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3285,7 +3273,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a661" ANNOTATION_REF="a660">
-                <ANNOTATION_VALUE>te ti sembra piccola la distanza ma è è lunga #l'a #long</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>te ti sembra piccola la distanza ma è è lunga l'a long</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3615,7 +3603,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a914" ANNOTATION_REF="a913">
-                <ANNOTATION_VALUE>$andale x (.) ma no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>andale x (.) ma no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5056,28 +5044,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB099" PARENT_REF="ref@PSB099">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a270" ANNOTATION_REF="a269">
-                <ANNOTATION_VALUE>guardiamo la cartina intanto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a482" ANNOTATION_REF="a481">
-                <ANNOTATION_VALUE>no c'è cartagena xx c'è cartagena in america c'è cartagena xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a650" ANNOTATION_REF="a649">
-                <ANNOTATION_VALUE>[e sarebbe sbagliata?]</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a709" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>quella ti abbiamo detto il volo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB099" PARENT_REF="ref@PSB099">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -5386,7 +5352,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a271" ANNOTATION_REF="a269">
-                <ANNOTATION_VALUE>guardiamo l #xarīṭa intanto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guardiamo l xarīṭa intanto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5641,7 +5607,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a483" ANNOTATION_REF="a481">
-                <ANNOTATION_VALUE>no c'è cartagena xx c'è cartagena #fi-mīrīkān c'è [cartagena xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no c'è cartagena xx c'è cartagena fi-mīrīkān c'è [cartagena xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5836,7 +5802,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a651" ANNOTATION_REF="a649">
-                <ANNOTATION_VALUE>[e sarebbe #xaṭā]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e sarebbe xaṭā]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5916,7 +5882,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>#hādīk #gəlna #lī-k il volo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hādīk gəlna lī-k il volo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

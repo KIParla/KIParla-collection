@@ -650,33 +650,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST085" PARENT_REF="ref@PST085">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a221" ANNOTATION_REF="a220">
-                <ANNOTATION_VALUE>#_no l'ho dimenticato qui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a276" ANNOTATION_REF="a275">
-                <ANNOTATION_VALUE>principessa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a279" ANNOTATION_REF="a278">
-                <ANNOTATION_VALUE>sai io sono la principessa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a302" ANNOTATION_REF="a301">
-                <ANNOTATION_VALUE>ma che hai fatto un video</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a305" ANNOTATION_REF="a304">
-                <ANNOTATION_VALUE>seriamente?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST085" PARENT_REF="ref@PST085">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -915,7 +888,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a222" ANNOTATION_REF="a220">
-                <ANNOTATION_VALUE>#_ nu l-am uitat aicea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nu l-am uitat aicea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -935,12 +908,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a277" ANNOTATION_REF="a275">
-                <ANNOTATION_VALUE>[#prințesă]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[prințesă]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a280" ANNOTATION_REF="a278">
-                <ANNOTATION_VALUE>(sai io) sono la #prințesă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(sai io) sono la prințesă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -950,17 +923,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a303" ANNOTATION_REF="a301">
-                <ANNOTATION_VALUE>#dar #ce hai fatto un video?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dar ce hai fatto un video?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a306" ANNOTATION_REF="a304">
-                <ANNOTATION_VALUE>#serios?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>serios?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a311" ANNOTATION_REF="a310">
-                <ANNOTATION_VALUE>#_ xx xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1134,7 +1107,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a298" ANNOTATION_REF="a297">
-                <ANNOTATION_VALUE>per me è $zambibambi (.) se mi dici @claudio zamfir non so manco chi è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per me è zambibambi (.) se mi dici @claudio zamfir non so manco chi è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1365,13 +1338,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>oh che carino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -1470,7 +1436,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a219" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>o:h #_ ce drăgu::ț:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o:h ce drăgu::ț:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1540,7 +1506,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a292" ANNOTATION_REF="a291">
-                <ANNOTATION_VALUE>$zambibambi ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>zambibambi ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1975,13 +1941,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@???" PARENT_REF="ref@???">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a308" ANNOTATION_REF="a307">
-                <ANNOTATION_VALUE>seriamente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@???" PARENT_REF="ref@???">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a198" ANNOTATION_REF="a197">
@@ -1995,12 +1954,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a294" ANNOTATION_REF="a293">
-                <ANNOTATION_VALUE>$zambibambi l'ho inventato io</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>zambibambi l'ho inventato io</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a309" ANNOTATION_REF="a307">
-                <ANNOTATION_VALUE>[#serios]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[serios]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -2148,7 +2107,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a335" ANNOTATION_REF="a334">
-                <ANNOTATION_VALUE>#yes: quella ce l'hai a mano tu:?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yes: quella ce l'hai a mano tu:?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

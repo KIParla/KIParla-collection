@@ -2458,13 +2458,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST213" PARENT_REF="ref@PST213">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a649" ANNOTATION_REF="a648">
-                <ANNOTATION_VALUE>amando il cane si effettivamente (derreando) eh sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST213" PARENT_REF="ref@PST213">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -2603,7 +2596,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a163" ANNOTATION_REF="a162">
-                <ANNOTATION_VALUE>[#como e::h]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[como e::h]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2663,7 +2656,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a234" ANNOTATION_REF="a233">
-                <ANNOTATION_VALUE>#claro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>claro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3093,7 +3086,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a650" ANNOTATION_REF="a648">
-                <ANNOTATION_VALUE>#queriendo #el #perro sì (.) effettivamente (.) (derreando) eh sì ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>queriendo el perro sì (.) effettivamente (.) (derreando) eh sì ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4749,657 +4742,40 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST098" PARENT_REF="ref@PST098">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>e la domenica la notte</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a11" ANNOTATION_REF="a10">
-                <ANNOTATION_VALUE>questo, continuava sempre come, per mangiare la notte tra tutti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a16" ANNOTATION_REF="a15">
-                <ANNOTATION_VALUE>e sentii un rumore forte</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a19" ANNOTATION_REF="a18">
-                <ANNOTATION_VALUE>e praticamente il cagnolino chihuahua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>siccome i chihuahua sono cani molto rumorosi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a29" ANNOTATION_REF="a28">
-                <ANNOTATION_VALUE>iniziò a dare fastidio al cane nero</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a34" ANNOTATION_REF="a33">
-                <ANNOTATION_VALUE>e cosa ha fatto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a45" ANNOTATION_REF="a44">
-                <ANNOTATION_VALUE>ha preso il cagnolino e ha iniziato a perforargli lo stomaco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>credo che se no presero una bottiglia e la tirarono al cane perchè lo potesse lasciare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a55" ANNOTATION_REF="a54">
-                <ANNOTATION_VALUE>quindi come, è come un figlio per mia zia che non ha figli</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a58" ANNOTATION_REF="a57">
-                <ANNOTATION_VALUE>lo ha dovuto portare al centro, a una clinica per cagnolini</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a67" ANNOTATION_REF="a66">
-                <ANNOTATION_VALUE>quindi questo è stato il lunedì mattina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a72" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>perchè tutto questo successe la domenica notte</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a77" ANNOTATION_REF="a76">
-                <ANNOTATION_VALUE>allora io mi alzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a80" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>e vedo... buongiorno a tutti, inizio a salutare e vado dove stavano i cagnolini, che erano xxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a85" ANNOTATION_REF="a84">
-                <ANNOTATION_VALUE>il cane nero e il cane chihuahua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>erano chiusi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a95" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>vado a salutare anche i cagnolini e vado a vederli</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a100" ANNOTATION_REF="a99">
-                <ANNOTATION_VALUE>però prima mi dissero eh @florencia non avvicinarti ai cani</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a105" ANNOTATION_REF="a104">
-                <ANNOTATION_VALUE>perché siccome non conosco i cani può essere que abbiano un altro carattere e così</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a110" ANNOTATION_REF="a109">
-                <ANNOTATION_VALUE>però io non ci ho badato, mi avvicinai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a115" ANNOTATION_REF="a114">
-                <ANNOTATION_VALUE>prima a poco a poco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a120" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>lo chiamo per nome, avvicino la mano e inizio ad accarezzarlo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a127" ANNOTATION_REF="a126">
-                <ANNOTATION_VALUE>vado dal cane nero</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a131">
-                <ANNOTATION_VALUE>inizio a chiamarlo per nome</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a135" ANNOTATION_REF="a134">
-                <ANNOTATION_VALUE>vedo che il cane si avvicina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a138" ANNOTATION_REF="a137">
-                <ANNOTATION_VALUE>metto la mia mano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a141" ANNOTATION_REF="a140">
-                <ANNOTATION_VALUE>ed è stato lì che ho sentito che mi ha morso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>in quel momento sono rimasta sotto shock</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a149" ANNOTATION_REF="a148">
-                <ANNOTATION_VALUE>perché</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a152" ANNOTATION_REF="a151">
-                <ANNOTATION_VALUE>quando vidi che il cane mi stava per mordere ancora</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a155" ANNOTATION_REF="a154">
-                <ANNOTATION_VALUE>tolgo la mia mano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>e in questo momento il cane fa rumore, perché quando un cane ti morde fa rumore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a165" ANNOTATION_REF="a164">
-                <ANNOTATION_VALUE>mia nonna</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a170" ANNOTATION_REF="a169">
-                <ANNOTATION_VALUE>mia nonna viene e mi dice @florencia @florencia che succede?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a173" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>e::: io avevo due opzioni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a178" ANNOTATION_REF="a177">
-                <ANNOTATION_VALUE>se dirglielo o no, perché mi avevano detto di non avvicinarmi ai cani</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a183" ANNOTATION_REF="a182">
-                <ANNOTATION_VALUE>mi sono detta, se è un morso piccolo non lo dico</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a188" ANNOTATION_REF="a187">
-                <ANNOTATION_VALUE>però se è un morso grande, beh</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a193" ANNOTATION_REF="a192">
-                <ANNOTATION_VALUE>(quindi) quando faccio questo gesto, perchè ho preso la mano qui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a198" ANNOTATION_REF="a197">
-                <ANNOTATION_VALUE>tutta questa parte è aperta, sanguinando</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a201" ANNOTATION_REF="a200">
-                <ANNOTATION_VALUE>e ho detto questo non posso nasconderlo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a206" ANNOTATION_REF="a205">
-                <ANNOTATION_VALUE>quindi questo: glielo dissi questo a mia nonna, mia nonna si inizia a spaventare,</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a211" ANNOTATION_REF="a210">
-                <ANNOTATION_VALUE>questo per prima cosa le dico chiama mio zio che ne sa di primo soccorso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a214" ANNOTATION_REF="a213">
-                <ANNOTATION_VALUE>e così iniziò a lavare la ferita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a219" ANNOTATION_REF="a218">
-                <ANNOTATION_VALUE>però in quel momento non piansi affatto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a224" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>ciò che più sentivo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a229" ANNOTATION_REF="a228">
-                <ANNOTATION_VALUE>era dolorosa, perché ho iniziato a vederla e non appena vidi la ferita, che era bruttissima, iniziai ad avere le vertigini</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>e in quel momento svenni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a239" ANNOTATION_REF="a238">
-                <ANNOTATION_VALUE>io mi risveglio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a247">
-                <ANNOTATION_VALUE>quindi, io mi risveglio, mia nonna stava piangendo e io xxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a253" ANNOTATION_REF="a252">
-                <ANNOTATION_VALUE>e quando ho visto piangere lei ho iniziato a piangere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>perché mi sentii male, perché dal principio mi dissero non avvicinarti ai cani</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a265" ANNOTATION_REF="a264">
-                <ANNOTATION_VALUE>e le mie zie si trovavano fuori lima, perché io noi eravamo fuori da lima</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a272" ANNOTATION_REF="a271">
-                <ANNOTATION_VALUE>le mie zie andarono a lima per ovviamente la cosa del cagnolino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a277" ANNOTATION_REF="a276">
-                <ANNOTATION_VALUE>e xxx mia zia mi ha richiamato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a282" ANNOTATION_REF="a281">
-                <ANNOTATION_VALUE>mi disse ti abbiamo detto di non avvicinarti al cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a289" ANNOTATION_REF="a288">
-                <ANNOTATION_VALUE>ti abbiamo detto di non avvicinarti al cane, però non ci ho prestato attenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a292" ANNOTATION_REF="a291">
-                <ANNOTATION_VALUE>e a me, sulla ferita mi ero messa una carta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a295" ANNOTATION_REF="a294">
-                <ANNOTATION_VALUE>appena fatta, una carta igienica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a300" ANNOTATION_REF="a299">
-                <ANNOTATION_VALUE>me l'hanno dovuta togliere con l'alcool</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a307" ANNOTATION_REF="a306">
-                <ANNOTATION_VALUE>quel giorno vidi dio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>e mio zio mi disse se è una ferita grande</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a315" ANNOTATION_REF="a314">
-                <ANNOTATION_VALUE>dobbiamo andare all'ospedale per farti mettere i punti se no una crema e via</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a320" ANNOTATION_REF="a319">
-                <ANNOTATION_VALUE>quando me la tolgono, era successo tutto questo che mi avevano tolto la carta igienica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a323" ANNOTATION_REF="a322">
-                <ANNOTATION_VALUE>mi disse no. dobbiamo proprio andare all'ospedale urgentemente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a328" ANNOTATION_REF="a327">
-                <ANNOTATION_VALUE>e siccome era un paesino piccolo trovare un ospedale era impossibile si era impossibile</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a341" ANNOTATION_REF="a340">
-                <ANNOTATION_VALUE>quando se ne andò andammo all'ospedale stavo con la mano tutta indolenzita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a346" ANNOTATION_REF="a345">
-                <ANNOTATION_VALUE>no no non più</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a351" ANNOTATION_REF="a350">
-                <ANNOTATION_VALUE>quindi la dottoressa dice che è successo?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a354" ANNOTATION_REF="a353">
-                <ANNOTATION_VALUE>io ah mi ha morso il cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a357" ANNOTATION_REF="a356">
-                <ANNOTATION_VALUE>ah non credo sia nulla di grave</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a360" ANNOTATION_REF="a359">
-                <ANNOTATION_VALUE>quando iniziano a rimuoverlo mi guardano e mi dicono ma davvero il cane ti ha morso?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a365" ANNOTATION_REF="a364">
-                <ANNOTATION_VALUE>ti sei tagliata la mano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a368" ANNOTATION_REF="a367">
-                <ANNOTATION_VALUE>e io no sì mi ha morso il cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a371" ANNOTATION_REF="a370">
-                <ANNOTATION_VALUE>e poi iniziarono a curarmi. altro dolore così forte l'ho sentito quando mi hanno dovuto fare l'anestesia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a384" ANNOTATION_REF="a383">
-                <ANNOTATION_VALUE>no è che quando mi hanno anestetizzata, io ho visto di nuovo la ferita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a397" ANNOTATION_REF="a396">
-                <ANNOTATION_VALUE>e mi hanno messo solo un punto qui, era tutto gonfio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a402" ANNOTATION_REF="a401">
-                <ANNOTATION_VALUE>gonfiato e hanno dovuto mettermi eh</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a405" ANNOTATION_REF="a404">
-                <ANNOTATION_VALUE>meno male che il cane non aveva malattie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a410" ANNOTATION_REF="a409">
-                <ANNOTATION_VALUE>era vaccinato e quant'altro se no sarebbe stato molto peggio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a417" ANNOTATION_REF="a416">
-                <ANNOTATION_VALUE>il giorno dopo andai in spiaggia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a422" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>ed entrai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a445" ANNOTATION_REF="a444">
-                <ANNOTATION_VALUE>non ho messo la mano destra</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a454" ANNOTATION_REF="a453">
-                <ANNOTATION_VALUE>ho una foto di quando</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a459" ANNOTATION_REF="a458">
-                <ANNOTATION_VALUE>quando mi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a510" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>però ho anche qui morsi, anche l'alluce</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a515" ANNOTATION_REF="a514">
-                <ANNOTATION_VALUE>ha preso persino me</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a518" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>quasi tutta se non avessi tolto la mano in quel momento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a527" ANNOTATION_REF="a526">
-                <ANNOTATION_VALUE>secondo me perché la notte prima aveva morso il cagnolino chihuahua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>il cagnolino è finito in sedia a rotelle, in sedia sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a553" ANNOTATION_REF="a552">
-                <ANNOTATION_VALUE>volete vedere?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a558" ANNOTATION_REF="a557">
-                <ANNOTATION_VALUE>non so se fa schifo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a583" ANNOTATION_REF="a582">
-                <ANNOTATION_VALUE>a parte xxx siccome io non conoscevo il cane e il cane non conosceva me</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a588" ANNOTATION_REF="a587">
-                <ANNOTATION_VALUE>io ero un'estranera per lui, per il cagnolino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a599" ANNOTATION_REF="a598">
-                <ANNOTATION_VALUE>anche se, nonostante questo amo gli animali</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a610" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>però questo non è il mio... è il mio secondo morso di cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a615" ANNOTATION_REF="a614">
-                <ANNOTATION_VALUE>è stato su questo ginocchio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a620" ANNOTATION_REF="a619">
-                <ANNOTATION_VALUE>è successo a casa mia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a625" ANNOTATION_REF="a624">
-                <ANNOTATION_VALUE>ho accompagnato una cugina a comprare una cosa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a628" ANNOTATION_REF="a627">
-                <ANNOTATION_VALUE>quando stavamo tornando eh</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a631" ANNOTATION_REF="a630">
-                <ANNOTATION_VALUE>la mia cagnolina era in calore, non so come si dica in italiano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a656" ANNOTATION_REF="a655">
-                <ANNOTATION_VALUE>era in calore e si avvicinò un altro cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a661" ANNOTATION_REF="a660">
-                <ANNOTATION_VALUE>e in tutto ciò mentre faccio per accarezzarla, si avvicinò un altro cane e iniziarono a litigare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a668" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>cani</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a671" ANNOTATION_REF="a670">
-                <ANNOTATION_VALUE>in quel loro momento xxx, ero lì presente durante la lotta tra i cani</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a674" ANNOTATION_REF="a673">
-                <ANNOTATION_VALUE>io credo che un cane si sia sbagliato abbia confuso la mia gamba con quella dell'altro cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a677" ANNOTATION_REF="a676">
-                <ANNOTATION_VALUE>e morse me al posto del cane</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a682" ANNOTATION_REF="a681">
-                <ANNOTATION_VALUE>anche in questo momento piansi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a685" ANNOTATION_REF="a684">
-                <ANNOTATION_VALUE>perché i miei amici iniziarono a ridere di me</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a690" ANNOTATION_REF="a689">
-                <ANNOTATION_VALUE>e quindi io, loro ridevano, meglio non piangere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a693" ANNOTATION_REF="a692">
-                <ANNOTATION_VALUE>arrivai a casa mia e misi la mano poiché stava sanguinando e cominciai a piangere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a698" ANNOTATION_REF="a697">
-                <ANNOTATION_VALUE>e mia mamma stava lavorando</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a701" ANNOTATION_REF="a700">
-                <ANNOTATION_VALUE>una mia zia ha dovuto lavarmi la ferita e tutt, aspettare che torni mia mamma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>mi portarono all'ospedale, dovettero bendarmi il ginocchio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a707" ANNOTATION_REF="a706">
-                <ANNOTATION_VALUE>anche il cane stava con le sue vaccinazioni, quindi non</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a716" ANNOTATION_REF="a715">
-                <ANNOTATION_VALUE>e sono due morsi di cane che</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a792" ANNOTATION_REF="a791">
-                <ANNOTATION_VALUE>grazie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a827" ANNOTATION_REF="a826">
-                <ANNOTATION_VALUE>lei è stata mai in america latina?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a940" ANNOTATION_REF="a939">
-                <ANNOTATION_VALUE>a parte che ci vuole tanta responsabilità per imparare una lingua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1032" ANNOTATION_REF="a1031">
-                <ANNOTATION_VALUE>perché ci sono le doppie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1041" ANNOTATION_REF="a1040">
-                <ANNOTATION_VALUE>mi confondo sempre su questo.</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1046" ANNOTATION_REF="a1045">
-                <ANNOTATION_VALUE>nelle doppie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST098" PARENT_REF="ref@PST098">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a7" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>#_ y el domingo la noche,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y el domingo la noche,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a10">
-                <ANNOTATION_VALUE>#_ este:::: (.) siempre (seguía) como que, para comer en la noche (si) entre todos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>este:::: (.) siempre (seguía) como que, para comer en la noche (si) entre todos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a17" ANNOTATION_REF="a15">
-                <ANNOTATION_VALUE>#_ y escuché: un fuerte ruido</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y escuché: un fuerte ruido</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a20" ANNOTATION_REF="a18">
-                <ANNOTATION_VALUE>#_ y total que (.) el perrito chihuahua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y total que (.) el perrito chihuahua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a23" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>#_ como los chihuauas son uno perritos muy::: e[scandalo]sos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>como los chihuauas son uno perritos muy::: e[scandalo]sos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a28">
-                <ANNOTATION_VALUE>#_ empezò a fastidiar el perro negro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>empezò a fastidiar el perro negro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a35" ANNOTATION_REF="a33">
-                <ANNOTATION_VALUE>#_ y qué es lo que hizo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y qué es lo que hizo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5414,22 +4790,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a46" ANNOTATION_REF="a44">
-                <ANNOTATION_VALUE>#_ le agarró al perrito (.) y le empezò perforar el estomago</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le agarró al perrito (.) y le empezò perforar el estomago</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a51" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>#_ creo que si no agarraron una botella y la tiraron el perro para que lo pudiera soltar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>creo que si no agarraron una botella y la tiraron el perro para que lo pudiera soltar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a56" ANNOTATION_REF="a54">
-                <ANNOTATION_VALUE>#_ entonces como (.) es un hijo para mi tía que no tiene hijos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces como (.) es un hijo para mi tía que no tiene hijos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a59" ANNOTATION_REF="a57">
-                <ANNOTATION_VALUE>#_ lo tuve que llevar al centro, a una clìnica de perritos,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lo tuve que llevar al centro, a una clìnica de perritos,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5439,117 +4815,117 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a68" ANNOTATION_REF="a66">
-                <ANNOTATION_VALUE>#_ entonces eso fue el lunes en la mañana</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces eso fue el lunes en la mañana</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a73" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>#_ porque todo eso pasó el domingo la noche,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque todo eso pasó el domingo la noche,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a78" ANNOTATION_REF="a76">
-                <ANNOTATION_VALUE>#_ entonces yo me levanto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces yo me levanto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a81" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>#_ y:: veo un buenos días a todos, empiezo a saludar y voy donde estaban los perritos, que estaban xxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y:: veo un buenos días a todos, empiezo a saludar y voy donde estaban los perritos, que estaban xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a86" ANNOTATION_REF="a84">
-                <ANNOTATION_VALUE>#_ [el] perro negro y el perro [chihuahua]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[el] perro negro y el perro [chihuahua]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a91" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>#_ estaban encerrados</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>estaban encerrados</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a96" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>#_ yo voy tambien voy a saludar ((ride)) y ver a los perrit[os]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo voy tambien voy a saludar ((ride)) y ver a los perrit[os]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a101" ANNOTATION_REF="a99">
-                <ANNOTATION_VALUE>#_ pero antes de eso me dijieron (.) e:h @florencia no te acerques a los perros</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero antes de eso me dijieron (.) e:h @florencia no te acerques a los perros</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a106" ANNOTATION_REF="a104">
-                <ANNOTATION_VALUE>#_ porque:: como yo no los conosco los perritos (.) pu~ puede ser de que tengan otro (.) también caracter y asì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque:: como yo no los conosco los perritos (.) pu~ puede ser de que tengan otro (.) también caracter y asì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a111" ANNOTATION_REF="a109">
-                <ANNOTATION_VALUE>#_ pero yo no hice caso [(.) me] acerqué</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero yo no hice caso [(.) me] acerqué</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a116" ANNOTATION_REF="a114">
-                <ANNOTATION_VALUE>#_ primero a chiquitito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>primero a chiquitito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a121" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>#_ lo llamé por su nombre, acerco la mano [y empie]zo acarisiar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lo llamé por su nombre, acerco la mano [y empie]zo acarisiar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a128" ANNOTATION_REF="a126">
-                <ANNOTATION_VALUE>#_ voy al perro negro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>voy al perro negro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a133" ANNOTATION_REF="a131">
-                <ANNOTATION_VALUE>#_ empiezo llamarlo por su nombre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>empiezo llamarlo por su nombre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a134">
-                <ANNOTATION_VALUE>#_ yo veo que el perro se acerca</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo veo que el perro se acerca</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a139" ANNOTATION_REF="a137">
-                <ANNOTATION_VALUE>#_ meto mi mano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>meto mi mano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a142" ANNOTATION_REF="a140">
-                <ANNOTATION_VALUE>#_ y ahí fué cuando (.) sentí que me mordió</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y ahí fué cuando (.) sentí que me mordió</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a147" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>#_ en ese momento yo me quedé en choc</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en ese momento yo me quedé en choc</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a150" ANNOTATION_REF="a148">
-                <ANNOTATION_VALUE>#_ porque</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a153" ANNOTATION_REF="a151">
-                <ANNOTATION_VALUE>#_ cuando ví que~ el~ perro me iba morder màs</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando ví que~ el~ perro me iba morder màs</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a156" ANNOTATION_REF="a154">
-                <ANNOTATION_VALUE>#_ yo saco mi mano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo saco mi mano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a159" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>#_ y en ese momento que el perro hace ruido porque cuando un perro muerde, (.) hace ruido,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y en ese momento que el perro hace ruido porque cuando un perro muerde, (.) hace ruido,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a166" ANNOTATION_REF="a164">
-                <ANNOTATION_VALUE>#_ [mi abuela]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mi abuela]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5559,82 +4935,82 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a171" ANNOTATION_REF="a169">
-                <ANNOTATION_VALUE>#_ mi abuela viene y me dice (((vibrazione_cellulare)) @florencia @florencia que està pasando?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi abuela viene y me dice (((vibrazione_cellulare)) @florencia @florencia que està pasando?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a174" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>#_ y:: yo tenìa dos opciones</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y:: yo tenìa dos opciones</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a179" ANNOTATION_REF="a177">
-                <ANNOTATION_VALUE>#_ si decirle o no decirle (.) porque me habìan dicho no te acerques a los [perros]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si decirle o no decirle (.) porque me habìan dicho no te acerques a los [perros]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a182">
-                <ANNOTATION_VALUE>#_ me dije si es una mordida chiquita no lo digo nada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>me dije si es una mordida chiquita no lo digo nada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a189" ANNOTATION_REF="a187">
-                <ANNOTATION_VALUE>#_ pero si es en cambio una mordida grande, (.) bueno ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero si es en cambio una mordida grande, (.) bueno ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a192">
-                <ANNOTATION_VALUE>#_ [(entonces)] yo cuando hago así si porque yo agarré la mano acá</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(entonces)] yo cuando hago así si porque yo agarré la mano acá</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a199" ANNOTATION_REF="a197">
-                <ANNOTATION_VALUE>#_ toda esta parte está abierta (.) sangra::ndo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>toda esta parte está abierta (.) sangra::ndo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a202" ANNOTATION_REF="a200">
-                <ANNOTATION_VALUE>#_ y dije esto no lo puedo ocultar ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y dije esto no lo puedo ocultar ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a207" ANNOTATION_REF="a205">
-                <ANNOTATION_VALUE>#_ entonces este: le digo a mi abuela (.) mi abuela se empieza a asusta::r,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces este: le digo a mi abuela (.) mi abuela se empieza a asusta::r,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a210">
-                <ANNOTATION_VALUE>#_ este (.) yo lo primero que le digo (.) llama a mi tío que sae~ sabe de primeros auxilios</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>este (.) yo lo primero que le digo (.) llama a mi tío que sae~ sabe de primeros auxilios</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a215" ANNOTATION_REF="a213">
-                <ANNOTATION_VALUE>#_ [y así] empezó a lavar la herída</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[y así] empezó a lavar la herída</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a220" ANNOTATION_REF="a218">
-                <ANNOTATION_VALUE>#_ pero en ese momento no lloré nada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero en ese momento no lloré nada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a225" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>#_ lo que màs [sentía]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lo que màs [sentía]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a228">
-                <ANNOTATION_VALUE>#_ era dolor (.) por[que] (.) lo he empezado a ver y como ví la herída (.) que estaba todo horrible, me empezó a dar mareos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era dolor (.) por[que] (.) lo he empezado a ver y como ví la herída (.) que estaba todo horrible, me empezó a dar mareos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a237" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>#_ y y en ese momento me desmayé</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y y en ese momento me desmayé</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a240" ANNOTATION_REF="a238">
-                <ANNOTATION_VALUE>#_ yo me despierto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo me despierto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5644,37 +5020,37 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a249" ANNOTATION_REF="a247">
-                <ANNOTATION_VALUE>#_ entonces este (.) yo me despierto (.) mi abuela estaba llo[rando y yo xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces este (.) yo me despierto (.) mi abuela estaba llo[rando y yo xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a254" ANNOTATION_REF="a252">
-                <ANNOTATION_VALUE>#_ y cuando yo la vì a llorar a ella (.) empecé a llorar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y cuando yo la vì a llorar a ella (.) empecé a llorar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a259" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>#_ [por]que me sentí mal (.) [porque] desde el inicio me dijeron (.) no te acerques a [los perros]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[por]que me sentí mal (.) [porque] desde el inicio me dijeron (.) no te acerques a [los perros]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a266" ANNOTATION_REF="a264">
-                <ANNOTATION_VALUE>#_ e:: mis tías estaban en lima [(.)] porque yo nosotros estabamos afuera de lima,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: mis tías estaban en lima [(.)] porque yo nosotros estabamos afuera de lima,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a273" ANNOTATION_REF="a271">
-                <ANNOTATION_VALUE>#_ mis tías se fueron a lima para (.) justamente lo del perrito,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mis tías se fueron a lima para (.) justamente lo del perrito,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a278" ANNOTATION_REF="a276">
-                <ANNOTATION_VALUE>#_ y yo xxx mi tìa me: me: (.) me llamó la atención</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y yo xxx mi tìa me: me: (.) me llamó la atención</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a283" ANNOTATION_REF="a281">
-                <ANNOTATION_VALUE>#_ [me] dijo (.) te dijimos de que no te acerques al perro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[me] dijo (.) te dijimos de que no te acerques al perro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5684,22 +5060,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a290" ANNOTATION_REF="a288">
-                <ANNOTATION_VALUE>#_ te dijimos que no te acerques al perro (.) pero no hize caso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>te dijimos que no te acerques al perro (.) pero no hize caso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a293" ANNOTATION_REF="a291">
-                <ANNOTATION_VALUE>#_ y a mi (.) en la herída me había puesto un papel</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y a mi (.) en la herída me había puesto un papel</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a296" ANNOTATION_REF="a294">
-                <ANNOTATION_VALUE>#recien #hecha una carta #higiénica</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>recien hecha una carta higiénica</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a301" ANNOTATION_REF="a299">
-                <ANNOTATION_VALUE>#_ me lo tuvieron que quitar con alcol</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>me lo tuvieron que quitar con alcol</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5709,32 +5085,32 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a308" ANNOTATION_REF="a306">
-                <ANNOTATION_VALUE>#_ ese día yo ví a dios ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ese día yo ví a dios ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a313" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>#_ y: mi tío me dijo (.) si es una herída grande</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y: mi tío me dijo (.) si es una herída grande</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a316" ANNOTATION_REF="a314">
-                <ANNOTATION_VALUE>#_ tenemos que ir al hospital para que te pongan puntos pero si no es así (.) una crema y ya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tenemos que ir al hospital para que te pongan puntos pero si no es así (.) una crema y ya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a321" ANNOTATION_REF="a319">
-                <ANNOTATION_VALUE>#cuando #me #sacan, #pues #ya #pasó #todo #eso #de #que #me #quitaran #la carta #higiénica,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando me sacan, pues ya pasó todo eso de que me quitaran la carta higiénica,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a324" ANNOTATION_REF="a322">
-                <ANNOTATION_VALUE>#_ me dijo (.) no. si tenemos que ir a:l hospital de emergencia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>me dijo (.) no. si tenemos que ir a:l hospital de emergencia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a329" ANNOTATION_REF="a327">
-                <ANNOTATION_VALUE>#[y] #como era u::n paesino piccolo [(.) tro]vare u::n ospedale [era (.) sì] era impossibile</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[y] como era u::n paesino piccolo [(.) tro]vare u::n ospedale [era (.) sì] era impossibile</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5744,57 +5120,57 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a342" ANNOTATION_REF="a340">
-                <ANNOTATION_VALUE>#_ &gt;cuando el se fué cuando llegamos al hospital&lt; (.) estaba toda: con la mano adolorida</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;cuando el se fué cuando llegamos al hospital&lt; (.) estaba toda: con la mano adolorida</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a347" ANNOTATION_REF="a345">
-                <ANNOTATION_VALUE>#_ [no no] (.) no ya no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no no] (.) no ya no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a352" ANNOTATION_REF="a350">
-                <ANNOTATION_VALUE>#_ entonces este: la doctora dice que pasó?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>entonces este: la doctora dice que pasó?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a355" ANNOTATION_REF="a353">
-                <ANNOTATION_VALUE>#_ mi a:h me mordió el perro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi a:h me mordió el perro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a358" ANNOTATION_REF="a356">
-                <ANNOTATION_VALUE>#_ ah no creo que sea algo gra::nde</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah no creo que sea algo gra::nde</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a361" ANNOTATION_REF="a359">
-                <ANNOTATION_VALUE>#_ cuando empiezan a quitarlo todo me miran y me dicen de verdad te mordió el perro?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando empiezan a quitarlo todo me miran y me dicen de verdad te mordió el perro?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a366" ANNOTATION_REF="a364">
-                <ANNOTATION_VALUE>#_ [te] has cortado la mano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[te] has cortado la mano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a369" ANNOTATION_REF="a367">
-                <ANNOTATION_VALUE>#_ y yo no si me mordió el perro ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y yo no si me mordió el perro ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a372" ANNOTATION_REF="a370">
-                <ANNOTATION_VALUE>#_ y ahí me empezaron a curar después (.) otro dolor (.) tan fuerte que sentí fué cuando me tuvieron que poner la:: anestesia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y ahí me empezaron a curar después (.) otro dolor (.) tan fuerte que sentí fué cuando me tuvieron que poner la:: anestesia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a376" ANNOTATION_REF="a375">
-                <ANNOTATION_VALUE>#_ [horrible] sì: [fa:] malissimo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[horrible] sì: [fa:] malissimo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a385" ANNOTATION_REF="a383">
-                <ANNOTATION_VALUE>#_ [no] es que xxx cuando a mi me pusieron el anestesia (.) yo miré de nuevo la herída</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no] es que xxx cuando a mi me pusieron el anestesia (.) yo miré de nuevo la herída</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5804,37 +5180,37 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a391" ANNOTATION_REF="a390">
-                <ANNOTATION_VALUE>m:::h #casi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:::h casi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a398" ANNOTATION_REF="a396">
-                <ANNOTATION_VALUE>#_ y:: (.) me pusieron solamente un punto acá (.) esto estaba (.) muy hinchado</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y:: (.) me pusieron solamente un punto acá (.) esto estaba (.) muy hinchado</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a403" ANNOTATION_REF="a401">
-                <ANNOTATION_VALUE>gonfiato #y::: (.) #me #tuvieron #que #poner (.) e:::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gonfiato y::: (.) me tuvieron que poner (.) e:::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a406" ANNOTATION_REF="a404">
-                <ANNOTATION_VALUE>#_ menos mal que el perro no tenía: (.) ninguna enfermedad,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>menos mal que el perro no tenía: (.) ninguna enfermedad,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a411" ANNOTATION_REF="a409">
-                <ANNOTATION_VALUE>#_ era vacunado y todo si no (.) era mucho peor [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era vacunado y todo si no (.) era mucho peor [xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a418" ANNOTATION_REF="a416">
-                <ANNOTATION_VALUE>#_ al día siguiente fuí a la playa ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>al día siguiente fuí a la playa ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a423" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>#_ y me metí</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y me metí</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5859,7 +5235,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a446" ANNOTATION_REF="a444">
-                <ANNOTATION_VALUE>#_ no puse la mano derecha ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no puse la mano derecha ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5869,12 +5245,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a455" ANNOTATION_REF="a453">
-                <ANNOTATION_VALUE>#_ tengo una foto cuando::::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tengo una foto cuando::::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a460" ANNOTATION_REF="a458">
-                <ANNOTATION_VALUE>#_ cuando me no sé s~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando me no sé s~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5929,17 +5305,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a511" ANNOTATION_REF="a509">
-                <ANNOTATION_VALUE>#_ pero tengo acá (.) mordidas tambié:n (.) el dedo gordo también,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero tengo acá (.) mordidas tambié:n (.) el dedo gordo también,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a516" ANNOTATION_REF="a514">
-                <ANNOTATION_VALUE>#_ [hasta] (.) a mi (.) me agarró</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[hasta] (.) a mi (.) me agarró</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a519" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>#_ casi toda~ si yo no sacaba la mano en ese momento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>casi toda~ si yo no sacaba la mano en ese momento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5949,12 +5325,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a528" ANNOTATION_REF="a526">
-                <ANNOTATION_VALUE>secondo me perché i~ e::h (.) #l~ #la #noche #anterior, (.) #había #mordido #al #perrito:: (.) chihua[hua]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo me perché i~ e::h (.) l~ la noche anterior, (.) había mordido al perrito:: (.) chihua[hua]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a533" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>#_ chi~ perrito chihuahua quedó en silla de ruedas (.) en silla si</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chi~ perrito chihuahua quedó en silla de ruedas (.) en silla si</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5979,12 +5355,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a554" ANNOTATION_REF="a552">
-                <ANNOTATION_VALUE>#_ quieren ver?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quieren ver?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a559" ANNOTATION_REF="a557">
-                <ANNOTATION_VALUE>#_ m::h no se si:: da asco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m::h no se si:: da asco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6009,12 +5385,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a584" ANNOTATION_REF="a582">
-                <ANNOTATION_VALUE>#_ a parte xxx como yo no conocía el perro (.) el perro no me conocía a mí</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a parte xxx como yo no conocía el perro (.) el perro no me conocía a mí</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a589" ANNOTATION_REF="a587">
-                <ANNOTATION_VALUE>#_ yo ero una extraña para él (.) para el perrito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo ero una extraña para él (.) para el perrito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6024,7 +5400,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a600" ANNOTATION_REF="a598">
-                <ANNOTATION_VALUE>[anche se] #a #pesar #de #esto #me #gustan #animales</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[anche se] a pesar de esto me gustan animales</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6034,32 +5410,32 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a611" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>#_ [pero] esto no es mi:: es mi segunda mordida de perro ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pero] esto no es mi:: es mi segunda mordida de perro ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a616" ANNOTATION_REF="a614">
-                <ANNOTATION_VALUE>#_ fué (.) en esa rodilla ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fué (.) en esa rodilla ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a621" ANNOTATION_REF="a619">
-                <ANNOTATION_VALUE>#_ pasó e:n mi casa,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pasó e:n mi casa,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a626" ANNOTATION_REF="a624">
-                <ANNOTATION_VALUE>#_ fui a acompañar a: una prima (.) a comprar una cosa,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fui a acompañar a: una prima (.) a comprar una cosa,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a629" ANNOTATION_REF="a627">
-                <ANNOTATION_VALUE>#_ cuando estábamos regresando, (.) e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cuando estábamos regresando, (.) e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a632" ANNOTATION_REF="a630">
-                <ANNOTATION_VALUE>#_ yo mi perrita estaba en celo (.) no sé como °se dice en italiano°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo mi perrita estaba en celo (.) no sé como °se dice en italiano°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6074,82 +5450,82 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a657" ANNOTATION_REF="a655">
-                <ANNOTATION_VALUE>#_ estaba en calor y:: se acercó otro perro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>estaba en calor y:: se acercó otro perro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a662" ANNOTATION_REF="a660">
-                <ANNOTATION_VALUE>#_ y en eso yo que voy acariciarla (.) se [acercó] o:tro perro y empezaron a a pelear</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y en eso yo que voy acariciarla (.) se [acercó] o:tro perro y empezaron a a pelear</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a669" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>[#perros]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perros]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a672" ANNOTATION_REF="a670">
-                <ANNOTATION_VALUE>#en #ese #momento #de xxx, (.) sai #estaba #allì #presente #en #la #pelea #en #la #pelea #de #los #perros,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en ese momento de xxx, (.) sai estaba allì presente en la pelea en la pelea de los perros,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a675" ANNOTATION_REF="a673">
-                <ANNOTATION_VALUE>#_ yo creo que un perro se habrá equivocado, habrá confundido mi pierna (.) con la del perro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yo creo que un perro se habrá equivocado, habrá confundido mi pierna (.) con la del perro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a678" ANNOTATION_REF="a676">
-                <ANNOTATION_VALUE>#_ y me mordió a mi (.) en vez del perro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y me mordió a mi (.) en vez del perro.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a683" ANNOTATION_REF="a681">
-                <ANNOTATION_VALUE>#_ en ese momento tampoco lloré ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en ese momento tampoco lloré ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a686" ANNOTATION_REF="a684">
-                <ANNOTATION_VALUE>#_ porque:: mis amigos empezaron a reir de mí</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque:: mis amigos empezaron a reir de mí</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a691" ANNOTATION_REF="a689">
-                <ANNOTATION_VALUE>#_ y entonces yo co~ estaban riendo (.) mejor no lloro ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y entonces yo co~ estaban riendo (.) mejor no lloro ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a694" ANNOTATION_REF="a692">
-                <ANNOTATION_VALUE>#_ [llegué] a mi casa (.) y: me saqué la mano pues estaba sangrando y empezé a llorar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[llegué] a mi casa (.) y: me saqué la mano pues estaba sangrando y empezé a llorar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a699" ANNOTATION_REF="a697">
-                <ANNOTATION_VALUE>#_ y me::::: (.) mi mamá estaba trabajando,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y me::::: (.) mi mamá estaba trabajando,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a702" ANNOTATION_REF="a700">
-                <ANNOTATION_VALUE>#_ una tía mía me tuvo que limpiar toda la herída todo eso. esperar que llega mi mamá</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una tía mía me tuvo que limpiar toda la herída todo eso. esperar que llega mi mamá</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a705" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>#_ me llevaron al hospita::l (.) me tuvieron que poner bendar la rodilla</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>me llevaron al hospita::l (.) me tuvieron que poner bendar la rodilla</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a708" ANNOTATION_REF="a706">
-                <ANNOTATION_VALUE>#_ el perro también estaba con sus vacunas entonces no:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el perro también estaba con sus vacunas entonces no:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a712" ANNOTATION_REF="a711">
-                <ANNOTATION_VALUE>#_ [s:ì::] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[s:ì::] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a717" ANNOTATION_REF="a715">
-                <ANNOTATION_VALUE>#_ e son (.) dos (.) mordidas de perro [que ((ride))]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e son (.) dos (.) mordidas de perro [que ((ride))]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6179,7 +5555,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a793" ANNOTATION_REF="a791">
-                <ANNOTATION_VALUE>#gracias</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gracias</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6199,7 +5575,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a828" ANNOTATION_REF="a826">
-                <ANNOTATION_VALUE>#_ usted ha estado alguna vez en latino américa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>usted ha estado alguna vez en latino américa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6229,7 +5605,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a862" ANNOTATION_REF="a861">
-                <ANNOTATION_VALUE>lui ha lavorato (.) dove c'erano tutti::: i #brasile~ eh i brasili~ eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lui ha lavorato (.) dove c'erano tutti::: i brasile~ eh i brasili~ eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6269,7 +5645,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a941" ANNOTATION_REF="a939">
-                <ANNOTATION_VALUE>#_ a parte es poner mucha responsabilidad para (.) aprender un idioma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a parte es poner mucha responsabilidad para (.) aprender un idioma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6309,7 +5685,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1033" ANNOTATION_REF="a1031">
-                <ANNOTATION_VALUE>#_ m:h porque hay las dobles letras</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h porque hay las dobles letras</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6319,12 +5695,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1042" ANNOTATION_REF="a1040">
-                <ANNOTATION_VALUE>#_ siempre yo me confundo en eso.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>siempre yo me confundo en eso.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1047" ANNOTATION_REF="a1045">
-                <ANNOTATION_VALUE>#_ en las dobles letras</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en las dobles letras</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6334,7 +5710,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1059" ANNOTATION_REF="a1058">
-                <ANNOTATION_VALUE>#_ si s~ siempre en el tema de hablar [(.)] puedo mucho pero al tema de escribir es como que un [poco:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si s~ siempre en el tema de hablar [(.)] puedo mucho pero al tema de escribir es como que un [poco:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6435,43 +5811,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST089" PARENT_REF="ref@PST089">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a640" ANNOTATION_REF="a639">
-                <ANNOTATION_VALUE>in amore il cane, lo sa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a759" ANNOTATION_REF="a758">
-                <ANNOTATION_VALUE>vuoi della gassosa?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a764" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>gassosa?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a767" ANNOTATION_REF="a766">
-                <ANNOTATION_VALUE>questo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1007" ANNOTATION_REF="a1006">
-                <ANNOTATION_VALUE>ciò che sento si scrive come lo sento xxx fa girare la testa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1010" ANNOTATION_REF="a1009">
-                <ANNOTATION_VALUE>ciò che sento si scrive come lo sento xxx fa girare la testa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1017" ANNOTATION_REF="a1016">
-                <ANNOTATION_VALUE>perché per imparare una lingua xxx bisogna scrivere molto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST089" PARENT_REF="ref@PST089">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a476" ANNOTATION_REF="a475">
@@ -6480,7 +5819,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a641" ANNOTATION_REF="a639">
-                <ANNOTATION_VALUE>#queriendo #el #perro (.) lo sa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>queriendo el perro (.) lo sa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6500,17 +5839,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a760" ANNOTATION_REF="a758">
-                <ANNOTATION_VALUE>#_ quieres gaseosa,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quieres gaseosa,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a765" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>#gaseosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gaseosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a768" ANNOTATION_REF="a766">
-                <ANNOTATION_VALUE>#esto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6525,22 +5864,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1008" ANNOTATION_REF="a1006">
-                <ANNOTATION_VALUE>#_ es que:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>es que:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1011" ANNOTATION_REF="a1009">
-                <ANNOTATION_VALUE>#_ los que yo sento està escrito asì como (.) escuchando (.) [xxx (mancar)] la cabeza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>los que yo sento està escrito asì como (.) escuchando (.) [xxx (mancar)] la cabeza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1018" ANNOTATION_REF="a1016">
-                <ANNOTATION_VALUE>#_ [porque] (.) el c~ la lingua si se sigue aprender xxx hay que escribir mucho</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[porque] (.) el c~ la lingua si se sigue aprender xxx hay que escribir mucho</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1022" ANNOTATION_REF="a1021">
-                <ANNOTATION_VALUE>#_ [y no me gusta asì ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[y no me gusta asì ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6669,7 +6008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a900" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>[pe]rché (.) ti mette in:: #dificultad</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pe]rché (.) ti mette in:: dificultad</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

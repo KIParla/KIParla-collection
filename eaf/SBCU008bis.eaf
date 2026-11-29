@@ -9678,68 +9678,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB091" PARENT_REF="ref@PSB091">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1052" ANNOTATION_REF="a1051">
-                <ANNOTATION_VALUE>sì sasha</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1055" ANNOTATION_REF="a1054">
-                <ANNOTATION_VALUE>sono a casa dove</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1062" ANNOTATION_REF="a1061">
-                <ANNOTATION_VALUE>dove vai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1065" ANNOTATION_REF="a1064">
-                <ANNOTATION_VALUE>con quali ragazzi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1068" ANNOTATION_REF="a1067">
-                <ANNOTATION_VALUE>sasha</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1071" ANNOTATION_REF="a1070">
-                <ANNOTATION_VALUE>digli che lo vuoi per te</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1074" ANNOTATION_REF="a1073">
-                <ANNOTATION_VALUE>e non per i ragazzi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1079" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>va bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1082" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>ciao</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2399" ANNOTATION_REF="a2398">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2402" ANNOTATION_REF="a2401">
-                <ANNOTATION_VALUE>te li mando te li mando</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2405" ANNOTATION_REF="a2404">
-                <ANNOTATION_VALUE>ciao</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB091" PARENT_REF="ref@PSB091">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -10373,7 +10311,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a484" ANNOTATION_REF="a483">
-                <ANNOTATION_VALUE>con la con la [eh diciamo] che mia figlia l'ha battezzata [questa (.)] $picciotta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con la con la [eh diciamo] che mia figlia l'ha battezzata [questa (.)] picciotta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11148,12 +11086,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1053" ANNOTATION_REF="a1051">
-                <ANNOTATION_VALUE>((sospirando)) #da @sasha ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((sospirando)) da @sasha ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1056" ANNOTATION_REF="a1054">
-                <ANNOTATION_VALUE>#_ ja doma de ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja doma de ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11168,12 +11106,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1063" ANNOTATION_REF="a1061">
-                <ANNOTATION_VALUE>#_ ty kuda jdeš ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ty kuda jdeš ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1066" ANNOTATION_REF="a1064">
-                <ANNOTATION_VALUE>#_ z jakimi chlopcami ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>z jakimi chlopcami ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11183,12 +11121,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1072" ANNOTATION_REF="a1070">
-                <ANNOTATION_VALUE>#_ skaži ščo dlja sebe chočeš ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>skaži ščo dlja sebe chočeš ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1075" ANNOTATION_REF="a1073">
-                <ANNOTATION_VALUE>#_ a ne dlja chlopciv ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a ne dlja chlopciv ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11198,12 +11136,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1080" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>#_ dobre ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dobre ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1083" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>#_ davaj ((parla_al_telefono))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>davaj ((parla_al_telefono))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11248,7 +11186,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1127" ANNOTATION_REF="a1126">
-                <ANNOTATION_VALUE>e voi avevate la #dada ucraina, me l'hai [detto]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e voi avevate la dada ucraina, me l'hai [detto]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11453,7 +11391,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1305" ANNOTATION_REF="a1304">
-                <ANNOTATION_VALUE>[la #dada come dicono a bologna]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[la dada come dicono a bologna]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11683,7 +11621,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1513" ANNOTATION_REF="a1512">
-                <ANNOTATION_VALUE>e a me mi hanno p~ mi hanno preso come la tata e sono stata lì con loro la #dada mi chiamavano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e a me mi hanno p~ mi hanno preso come la tata e sono stata lì con loro la dada mi chiamavano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11718,7 +11656,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1543" ANNOTATION_REF="a1542">
-                <ANNOTATION_VALUE>((ride)) #dada #dada io li stavo così come chioccia capito non gli non gli facevo toccare perché nonna veramente non</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) dada dada io li stavo così come chioccia capito non gli non gli facevo toccare perché nonna veramente non</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12008,7 +11946,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1749" ANNOTATION_REF="a1748">
-                <ANNOTATION_VALUE>#DA:DA #DA:DA</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>DA:DA DA:DA</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13193,17 +13131,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2400" ANNOTATION_REF="a2398">
-                <ANNOTATION_VALUE>#_ da</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2403" ANNOTATION_REF="a2401">
-                <ANNOTATION_VALUE>#_ peresilaju (.) peresilaju</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>peresilaju (.) peresilaju</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2406" ANNOTATION_REF="a2404">
-                <ANNOTATION_VALUE>#_ davaj</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>davaj</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13773,7 +13711,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2714" ANNOTATION_REF="a2713">
-                <ANNOTATION_VALUE>che dopo sono stata con i suoi bisnipotini °[che ho fatto la #dada]°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che dopo sono stata con i suoi bisnipotini °[che ho fatto la dada]°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14573,7 +14511,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3286" ANNOTATION_REF="a3285">
-                <ANNOTATION_VALUE>e io ho detto guarda papà guadagno un po' di soldi vengo e ti::: ti porto allo stadio e lui lui tifava #shakhtar #donetsk °che è una squadra ucraina°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e io ho detto guarda papà guadagno un po' di soldi vengo e ti::: ti porto allo stadio e lui lui tifava shakhtar donetsk °che è una squadra ucraina°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23067,7 +23005,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3476" ANNOTATION_REF="a3475">
-                <ANNOTATION_VALUE>eh ma anche la mia::: #dada è venuta in quel perio[do lì] e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ma anche la mia::: dada è venuta in quel perio[do lì] e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

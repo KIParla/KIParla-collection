@@ -1269,7 +1269,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 219-1	BO096	219	1	mickey	mickey	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 219-2	BO096	219	2	riportate	riportate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 219-3	BO096	219	3	mickey	mickey	_	_	_	_	_	linguistic	_	_	_	End=1142.854	_	_	_	_
-220-0	BO096	220	0	>perché<	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1143.736|End=1144.146	_	Fast=0-6(0)	_	_
+220-0	BO096	220	0	>perché<	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1143.736|End=1144.146	_	Fast=0-6	_	_
 221-0	BO096	221	0	è::::	è	_	_	_	_	_	linguistic	_	_	_	Begin=1145.309	0x4	_	_	_
 221-1	BO096	221	1	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 221-2	BO096	221	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2804,10 +2804,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 473-0	BO095	473	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2093.295	_	_	_	_
 473-1	BO095	473	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=2093.763	_	_	_	_
 474-0	BO096	474	0	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=2110.518	_	_	_	_
-474-1	BO096	474	1	>la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-474-2	BO096	474	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-474-3	BO096	474	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-474-4	BO096	474	4	che<	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+474-1	BO096	474	1	>la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+474-2	BO096	474	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+474-3	BO096	474	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+474-4	BO096	474	4	che<	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 474-5	BO096	474	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 474-6	BO096	474	6	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 474-7	BO096	474	7	stagioni	stagioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5714,7 +5714,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 953-0	BO095	953	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=3857.899	_	_	_	_
 953-1	BO095	953	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 953-2	BO095	953	2	nulla	nulla	_	_	_	_	_	linguistic	_	_	_	End=3858.599	_	_	_	_
-954-0	BO096	954	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=3859.455	_	Fast=0-6(0)	_	_
+954-0	BO096	954	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=3859.455	_	Fast=0-6	_	_
 954-1	BO096	954	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 954-2	BO096	954	2	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 954-3	BO096	954	3	partecipato	partecipato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -6699,38 +6699,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB088" PARENT_REF="ref@PSB088">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1007" ANNOTATION_REF="a1006">
-                <ANNOTATION_VALUE>lo so sono curioso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1444" ANNOTATION_REF="a1443">
-                <ANNOTATION_VALUE>una volta un tizio mi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1451" ANNOTATION_REF="a1450">
-                <ANNOTATION_VALUE>no no prego prego xxxxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1454" ANNOTATION_REF="a1453">
-                <ANNOTATION_VALUE>una volta un tizio mi ha detto che noi prendiamo i soldi non per quello che voi sapete</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1461" ANNOTATION_REF="a1460">
-                <ANNOTATION_VALUE>non quello che voi non sapete ma per quello che non sappiano noi no aspetta viceversa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1464" ANNOTATION_REF="a1463">
-                <ANNOTATION_VALUE>non per quello che sappiamo noi ma per quello che voi non sapete potete provare xxxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB088" PARENT_REF="ref@PSB088">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -6894,7 +6862,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a161" ANNOTATION_REF="a160">
-                <ANNOTATION_VALUE>$compiuteri tutta la vita è [tutto] inglese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>compiuteri tutta la vita è [tutto] inglese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7929,7 +7897,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1008" ANNOTATION_REF="a1006">
-                <ANNOTATION_VALUE>#_ ja znaju ja ljuboznatel'nyj</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ja znaju ja ljuboznatel'nyj</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8139,7 +8107,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1148" ANNOTATION_REF="a1147">
-                <ANNOTATION_VALUE>sta $programmista? io non sono $programmista</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sta programmista? io non sono programmista</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8574,27 +8542,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1445" ANNOTATION_REF="a1443">
-                <ANNOTATION_VALUE>#_ meni (.) kolys' odyn [čuvak]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>meni (.) kolys' odyn [čuvak]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1452" ANNOTATION_REF="a1450">
-                <ANNOTATION_VALUE>[#ne #ne prego prego] xxxxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ne ne prego prego] xxxxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1455" ANNOTATION_REF="a1453">
-                <ANNOTATION_VALUE>#_ meni odyn čuvak kolys' skazav ščo my beremo hroši ne za to (.) [ščo vy ne znajete]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>meni odyn čuvak kolys' skazav ščo my beremo hroši ne za to (.) [ščo vy ne znajete]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1462" ANNOTATION_REF="a1460">
-                <ANNOTATION_VALUE>#_ ne ščo vy ne znajete a za to ščo my ne znajemo ne naoborot</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ne ščo vy ne znajete a za to ščo my ne znajemo ne naoborot</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1465" ANNOTATION_REF="a1463">
-                <ANNOTATION_VALUE>#_ ne za to ščo my znajemo, a za to ščo vy ne znajete (.) po (probujte) [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ne za to ščo my znajemo, a za to ščo vy ne znajete (.) po (probujte) [xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9888,13 +9856,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB086" PARENT_REF="ref@PSB086">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a80" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>saša mangi qualcosa?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB086" PARENT_REF="ref@PSB086">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
@@ -9918,7 +9879,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a81" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>#_ @saša zahryzeš ščos?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@saša zahryzeš ščos?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

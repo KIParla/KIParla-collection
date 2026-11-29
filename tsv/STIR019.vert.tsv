@@ -927,7 +927,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 154-0	PST213	154	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=373.146|End=373.927	_	_	_	_
 155-0	PST050	155	0	capiterà	capiterà	_	_	_	_	_	linguistic	_	_	_	Begin=373.996	_	_	_	_
 155-1	PST050	155	1	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-155-2	PST050	155	2	$arriverate:	arriverate	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	9x1	_	_	_
+155-2	PST050	155	2	arriverate:	arriverate	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	_
 155-3	PST050	155	3	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 155-4	PST050	155	4	arrivate	arrivate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 155-5	PST050	155	5	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3696,7 +3696,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 581-8	PST050	581	8	classe,	classe	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1376.84	_	_	_	_
 582-0	PST050	582	0	poverino	poverino	_	_	_	_	_	linguistic	_	_	_	Begin=1377.354	_	_	_	_
 582-1	PST050	582	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-582-2	PST050	582	2	$aggraftafava	aggraftafava	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+582-2	PST050	582	2	aggraftafava	aggraftafava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-3	PST050	582	3	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-4	PST050	582	4	porta	porta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 582-5	PST050	582	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4286,7 +4286,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 652-6	PST050	652	6	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-7	PST050	652	7	voi	voi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-8	PST050	652	8	vi	vi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-652-9	PST050	652	9	$det~	det~	_	_	_	_	_	linguistic	_	Nonce=Yes	Interrupted=Yes	_	_	_	_	_
+652-9	PST050	652	9	det~	det~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 652-10	PST050	652	10	vi::	vi	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
 652-11	PST050	652	11	dovet~	dovet~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 652-12	PST050	652	12	a:nche	anche	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_

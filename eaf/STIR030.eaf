@@ -1814,72 +1814,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>ehm signora elisabeta lei è venuta in romania dalla romania qua in italia come ha vissuto lo spostamento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a67" ANNOTATION_REF="a66">
-                <ANNOTATION_VALUE>per il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a224" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>cioè lei quando vengo qua la vedo molto spesso al centro, quanto tempo dedica al centro sia qua che fuori</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a865" ANNOTATION_REF="a864">
-                <ANNOTATION_VALUE>soprattutto del gruppo avanzato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a953" ANNOTATION_REF="a952">
-                <ANNOTATION_VALUE>per i ragazzi quando intende proprio gruppo gruppo in sé, se ci sono delle liti lei molto spesso come la prende?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1098" ANNOTATION_REF="a1097">
-                <ANNOTATION_VALUE>del centro cos'è che le piace di più a parte i ragazzi, cosa le dà proprio la spinta?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1153" ANNOTATION_REF="a1152">
-                <ANNOTATION_VALUE>mh per i costumi come</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1213" ANNOTATION_REF="a1212">
-                <ANNOTATION_VALUE>per il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1264" ANNOTATION_REF="a1263">
-                <ANNOTATION_VALUE>violino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1375" ANNOTATION_REF="a1374">
-                <ANNOTATION_VALUE>del centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1380" ANNOTATION_REF="a1379">
-                <ANNOTATION_VALUE>e anche che è cambiato molto l'ordine e c'è la stanza dei nonni che è quella che fa commuovere molte mamme</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1521" ANNOTATION_REF="a1520">
-                <ANNOTATION_VALUE>se qualcun(o) del centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>ehm #doamna elisabeta lei è venuta (.) in romania dalla romania qua in italia (.) come ha vissuto lo spostamento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm doamna elisabeta lei è venuta (.) in romania dalla romania qua in italia (.) come ha vissuto lo spostamento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1889,7 +1827,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a68" ANNOTATION_REF="a66">
-                <ANNOTATION_VALUE>pe:r il #centru,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pe:r il centru,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1919,7 +1857,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a225" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>l:~ cioè lei: quando vengo qua la vedo s~ molto spesso al #centru quanto tempo dedica al #centru sia qua che fuori</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l:~ cioè lei: quando vengo qua la vedo s~ molto spesso al centru quanto tempo dedica al centru sia qua che fuori</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1989,7 +1927,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a866" ANNOTATION_REF="a864">
-                <ANNOTATION_VALUE>soprattutto del gruppo #avansați</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>soprattutto del gruppo avansați</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2034,7 +1972,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a954" ANNOTATION_REF="a952">
-                <ANNOTATION_VALUE>per:: (.) i ragazzi quando intende proprio gruppo #ansamblu in sé (.) se ci sono delle liti lei molto spesso come la prende</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per:: (.) i ragazzi quando intende proprio gruppo ansamblu in sé (.) se ci sono delle liti lei molto spesso come la prende</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2104,7 +2042,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1099" ANNOTATION_REF="a1097">
-                <ANNOTATION_VALUE>del #centru (.) cos'è che (.) le piace di più: (.) a parte i ragazzi cosa le dà proprio la spinta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del centru (.) cos'è che (.) le piace di più: (.) a parte i ragazzi cosa le dà proprio la spinta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2114,7 +2052,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1131" ANNOTATION_REF="a1130">
-                <ANNOTATION_VALUE>[#catrință]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[catrință]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2134,7 +2072,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1154" ANNOTATION_REF="a1152">
-                <ANNOTATION_VALUE>mh #pentru #costume (.) come::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh pentru costume (.) come::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2159,7 +2097,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1214" ANNOTATION_REF="a1212">
-                <ANNOTATION_VALUE>per:: il #centru::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per:: il centru::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2179,7 +2117,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1265" ANNOTATION_REF="a1263">
-                <ANNOTATION_VALUE>(#vio[ara)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(vio[ara)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2229,7 +2167,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1376" ANNOTATION_REF="a1374">
-                <ANNOTATION_VALUE>del #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2239,7 +2177,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1381" ANNOTATION_REF="a1379">
-                <ANNOTATION_VALUE>e anche che è cambiato molto l'ordine e c'è la stanza:: di #bunici (.) che è quella che fa commuovere molte mamme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e anche che è cambiato molto l'ordine e c'è la stanza:: di bunici (.) che è quella che fa commuovere molte mamme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2319,7 +2257,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1522" ANNOTATION_REF="a1520">
-                <ANNOTATION_VALUE>s:e (.) qualcun(o) del #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s:e (.) qualcun(o) del centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5595,58 +5533,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST094" PARENT_REF="ref@PST094">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a499" ANNOTATION_REF="a498">
-                <ANNOTATION_VALUE>e io l'ho fatta una pièce di teatro che si chiamava in romaliano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a628" ANNOTATION_REF="a627">
-                <ANNOTATION_VALUE>mi ha lasciato a raccogliere i funghi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a665" ANNOTATION_REF="a664">
-                <ANNOTATION_VALUE>adesso</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a668" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>adesso a casa ((ride))</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a757" ANNOTATION_REF="a756">
-                <ANNOTATION_VALUE>poi c'è quel stile di manele che</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a760" ANNOTATION_REF="a759">
-                <ANNOTATION_VALUE>vabbè se aprirò una scuola con quel stile</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a934" ANNOTATION_REF="a933">
-                <ANNOTATION_VALUE>il gruppo è gruppo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1054" ANNOTATION_REF="a1053">
-                <ANNOTATION_VALUE>però non troppo perché comunque loro hanno il coreografo ha gli studi in</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1057" ANNOTATION_REF="a1056">
-                <ANNOTATION_VALUE>settore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1160" ANNOTATION_REF="a1159">
-                <ANNOTATION_VALUE>bello per i costumi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST094" PARENT_REF="ref@PST094">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5" ANNOTATION_REF="a4">
@@ -5735,7 +5621,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a41" ANNOTATION_REF="a40">
-                <ANNOTATION_VALUE>$sinceralmente::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sinceralmente::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5895,7 +5781,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a110" ANNOTATION_REF="a109">
-                <ANNOTATION_VALUE>per i rumeni di più per i $prevelan~ $prevelentamente per i rumeni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per i rumeni di più per i prevelan~ prevelentamente per i rumeni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6275,7 +6161,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a281" ANNOTATION_REF="a280">
-                <ANNOTATION_VALUE>certo che questa è una: $gratitune e ti devi sentir bene</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>certo che questa è una: gratitune e ti devi sentir bene</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6315,7 +6201,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a297" ANNOTATION_REF="a296">
-                <ANNOTATION_VALUE>mh $sinceralmente con: il cuore vi dico che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh sinceralmente con: il cuore vi dico che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6565,7 +6451,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a429" ANNOTATION_REF="a428">
-                <ANNOTATION_VALUE>guarda $sinceralmente è una cosa bellissima</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guarda sinceralmente è una cosa bellissima</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6615,7 +6501,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a449" ANNOTATION_REF="a448">
-                <ANNOTATION_VALUE>$sinceralmente non: non la trovo una cosa: snaturata</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sinceralmente non: non la trovo una cosa: snaturata</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6735,7 +6621,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a500" ANNOTATION_REF="a498">
-                <ANNOTATION_VALUE>e io l'ho fatta: una #piesă di teatro che si chiamava in $r:omaliano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e io l'ho fatta: una piesă di teatro che si chiamava in r:omaliano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6745,7 +6631,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a504" ANNOTATION_REF="a503">
-                <ANNOTATION_VALUE>però:: $romeliano no (.) $romeliano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però:: romeliano no (.) romeliano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6785,7 +6671,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a520" ANNOTATION_REF="a519">
-                <ANNOTATION_VALUE>a un certo punto avevamo anche un quaderno di $neologisme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a un certo punto avevamo anche un quaderno di neologisme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6895,7 +6781,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a566" ANNOTATION_REF="a565">
-                <ANNOTATION_VALUE>e poi i ragazzi tra di loro comunque $parnalo: parlano: italiano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi i ragazzi tra di loro comunque parnalo: parlano: italiano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7040,7 +6926,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a629" ANNOTATION_REF="a627">
-                <ANNOTATION_VALUE>#_ m-a lăsat să culeg bureți</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m-a lăsat să culeg bureți</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7130,12 +7016,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a666" ANNOTATION_REF="a664">
-                <ANNOTATION_VALUE>#amu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>amu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a669" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>#_ am~ amu acasucă ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>am~ amu acasucă ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7290,12 +7176,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a758" ANNOTATION_REF="a756">
-                <ANNOTATION_VALUE>poi c'è quel:: #stil di: #manele che ((sbuffa))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi c'è quel:: stil di: manele che ((sbuffa))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a761" ANNOTATION_REF="a759">
-                <ANNOTATION_VALUE>vabbè se aprirò una scuola con quel (.) #stil</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè se aprirò una scuola con quel (.) stil</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7330,7 +7216,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a775" ANNOTATION_REF="a774">
-                <ANNOTATION_VALUE>che non è $culta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che non è culta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7665,7 +7551,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a935" ANNOTATION_REF="a933">
-                <ANNOTATION_VALUE>il gruppo è #ansamblu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il gruppo è ansamblu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7795,7 +7681,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1006" ANNOTATION_REF="a1005">
-                <ANNOTATION_VALUE>ma guarda su questo ti posso dire che:: c'è il nostro $coregrafa::: coreografo:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma guarda su questo ti posso dire che:: c'è il nostro coregrafa::: coreografo:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7905,12 +7791,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1055" ANNOTATION_REF="a1053">
-                <ANNOTATION_VALUE>però non troppo perché comunque loro hanno e::h il #coreograf ha gli studi in:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però non troppo perché comunque loro hanno e::h il coreograf ha gli studi in:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1058" ANNOTATION_REF="a1056">
-                <ANNOTATION_VALUE>e::h #domeniul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h domeniul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7995,7 +7881,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1101" ANNOTATION_REF="a1100">
-                <ANNOTATION_VALUE>$sinceralmente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sinceralmente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8065,7 +7951,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1133" ANNOTATION_REF="a1132">
-                <ANNOTATION_VALUE>anche #catrință</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche catrință</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8100,7 +7986,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1161" ANNOTATION_REF="a1159">
-                <ANNOTATION_VALUE>bello (.) #pentru #costume</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bello (.) pentru costume</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8330,7 +8216,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1269" ANNOTATION_REF="a1268">
-                <ANNOTATION_VALUE>e::h #cobza:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h cobza:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8550,7 +8436,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1385" ANNOTATION_REF="a1384">
-                <ANNOTATION_VALUE>$sinceralmente,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sinceralmente,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8625,7 +8511,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1415" ANNOTATION_REF="a1414">
-                <ANNOTATION_VALUE>sono $comforta:bili hanno un ambiente bello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono comforta:bili hanno un ambiente bello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

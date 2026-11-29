@@ -3614,7 +3614,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 487-3	BO122	487	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-4	BO122	487	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-5	BO122	487	5	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-487-6	BO122	487	6	<mai>	mai	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+487-6	BO122	487	6	<mai>	mai	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 487-7	BO122	487	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-8	BO122	487	8	nessun	nessun	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-9	BO122	487	9	caso	caso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3625,7 +3625,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 488-1	BO122	488	1	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 488-2	BO122	488	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 488-3	BO122	488	3	vittorie	vittorie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-488-4	BO122	488	4	<anzi>	anzi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
+488-4	BO122	488	4	<anzi>	anzi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	_
 488-5	BO122	488	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 488-6	BO122	488	6	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 488-7	BO122	488	7	contrario	contrario	_	_	_	_	_	linguistic	_	_	_	End=1204.266	_	_	_	_

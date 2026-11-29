@@ -1262,7 +1262,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 206-5	PKP065	206	5	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-6	PKP065	206	6	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-7	PKP065	206	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-206-8	PKP065	206	8	<una>	una	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+206-8	PKP065	206	8	<una>	una	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 206-9	PKP065	206	9	tragedi[a]	tragedia	_	_	_	_	_	linguistic	_	_	_	End=512.6	_	_	_	7-8(44)
 207-0	PKP063	207	0	[p]erché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=512.51	_	_	_	0-1(44)
 207-1	PKP063	207	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1345,8 +1345,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 214-17	PKP065	214	17	ripartire,	ripartire	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 214-18	PKP065	214	18	capito	capito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-19	PKP065	214	19	perdiamo	perdiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-214-20	PKP065	214	20	<due	due	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-214-21	PKP065	214	21	ore>	ore	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+214-20	PKP065	214	20	<due	due	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+214-21	PKP065	214	21	ore>	ore	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 214-22	PKP065	214	22	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-23	PKP065	214	23	(u)na	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 214-24	PKP065	214	24	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1567,10 +1567,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 247-0	PKP063	247	0	gnocchi:	gnocchi	_	_	_	_	_	linguistic	_	_	_	Begin=625.494|End=626.514	6x1	_	_	_
 248-0	PKP064	248	0	ravioli	ravioli	_	_	_	_	_	linguistic	_	_	_	Begin=627.036|End=627.882	_	_	_	_
 249-0	PKP063	249	0	gnocchi::	gnocchi	_	_	_	_	_	linguistic	_	_	_	Begin=628.59|End=630.061	6x2	_	_	_
-250-0	PKP063	250	0	<gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	Begin=632.09	_	Slow=0-7(0)	_	_
-250-1	PKP063	250	1	gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
-250-2	PKP063	250	2	gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
-250-3	PKP063	250	3	gnoc[chi>]	gnocchi	_	_	_	_	_	linguistic	_	_	_	End=633.365	_	Slow=0-7(0)	_	4-7(54)
+250-0	PKP063	250	0	<gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	Begin=632.09	_	Slow=0-7	_	_
+250-1	PKP063	250	1	gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
+250-2	PKP063	250	2	gnocchi	gnocchi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
+250-3	PKP063	250	3	gnoc[chi>]	gnocchi	_	_	_	_	_	linguistic	_	_	_	End=633.365	_	Slow=0-7	_	4-7(54)
 251-0	PKP065	251	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=633.022	_	_	_	0-2(54)
 251-1	PKP065	251	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-2	PKP065	251	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -2388,8 +2388,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 229-0	BO093	229	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1335.133	_	_	_	_
 229-1	BO093	229	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 229-2	BO093	229	2	confini	confini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-229-3	BO093	229	3	>come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-229-4	BO093	229	4	vedete<	vedete	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+229-3	BO093	229	3	>come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+229-4	BO093	229	4	vedete<	vedete	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 229-5	BO093	229	5	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 229-6	BO093	229	6	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 229-7	BO093	229	7	patologia	patologia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2829,7 +2829,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 278-7	BO093	278	7	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 278-8	BO093	278	8	sinapsi.	sinapsi	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1591.168	_	_	_	_
 279-0	BO093	279	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1591.731	_	_	_	_
-279-1	BO093	279	1	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+279-1	BO093	279	1	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 279-2	BO093	279	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 279-3	BO093	279	3	considerando	considerando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 279-4	BO093	279	4	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4047,7 +4047,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 390-19	BO093	390	19	apoptosi	apoptosi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 390-20	BO093	390	20	evidentemente	evidentemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 390-21	BO093	390	21	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
-390-22	BO093	390	22	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+390-22	BO093	390	22	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 390-23	BO093	390	23	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 390-24	BO093	390	24	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 390-25	BO093	390	25	pathway	pathway	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

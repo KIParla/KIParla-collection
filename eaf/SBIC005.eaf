@@ -16825,48 +16825,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB009" PARENT_REF="ref@PSB009">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a150" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>all'inizio pensavo abbiamo sette ore di fuso orario</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a157" ANNOTATION_REF="a156">
-                <ANNOTATION_VALUE>sarà un grosso problema</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a162" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>ma in realtà no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a165" ANNOTATION_REF="a164">
-                <ANNOTATION_VALUE>in realtà no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a732" ANNOTATION_REF="a731">
-                <ANNOTATION_VALUE>proverò la</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a735" ANNOTATION_REF="a734">
-                <ANNOTATION_VALUE>proverò la</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a738" ANNOTATION_REF="a737">
-                <ANNOTATION_VALUE>a</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3013" ANNOTATION_REF="a3012">
-                <ANNOTATION_VALUE>guardare e non capire</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB009" PARENT_REF="ref@PSB009">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -16995,12 +16953,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a100" ANNOTATION_REF="a99">
-                <ANNOTATION_VALUE>#_ it's [okay]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>it's [okay]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a106" ANNOTATION_REF="a105">
-                <ANNOTATION_VALUE>#_ [so we have] a group</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[so we have] a group</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17055,22 +17013,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a151" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>#_ eh (.) °at first I think° at first I think we have seven hours difference</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh (.) °at first I think° at first I think we have seven hours difference</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a156">
-                <ANNOTATION_VALUE>#_ [it's gonna be a] big problem</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[it's gonna be a] big problem</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a163" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>#_ but actually not</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>but actually not</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a166" ANNOTATION_REF="a164">
-                <ANNOTATION_VALUE>#_ [actually not]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[actually not]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17425,7 +17383,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a418" ANNOTATION_REF="a417">
-                <ANNOTATION_VALUE>prima prima di farlo sul:: te~ comput[e:r] sempre sempre sempre faccio dei $schecci o</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prima prima di farlo sul:: te~ comput[e:r] sempre sempre sempre faccio dei schecci o</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17455,7 +17413,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a444" ANNOTATION_REF="a443">
-                <ANNOTATION_VALUE>e poi deciso: di: studio l'arte come un: (.) #major</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi deciso: di: studio l'arte come un: (.) major</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17905,17 +17863,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a733" ANNOTATION_REF="a731">
-                <ANNOTATION_VALUE>#_ i will try the:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i will try the:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a736" ANNOTATION_REF="a734">
-                <ANNOTATION_VALUE>#_ try the:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>try the:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a739" ANNOTATION_REF="a737">
-                <ANNOTATION_VALUE>#_ to</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>to</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17945,12 +17903,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a757" ANNOTATION_REF="a756">
-                <ANNOTATION_VALUE>anche lavoro è un~ importante per: per la mia: (.) #major</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche lavoro è un~ importante per: per la mia: (.) major</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a761" ANNOTATION_REF="a760">
-                <ANNOTATION_VALUE>per la scenografia è un (.) #major molto: (.) xx [come dice]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per la scenografia è un (.) major molto: (.) xx [come dice]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18020,7 +17978,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a819" ANNOTATION_REF="a818">
-                <ANNOTATION_VALUE>mh: #but (.) forse: vediamo dei:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh: but (.) forse: vediamo dei:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19700,17 +19658,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2041" ANNOTATION_REF="a2040">
-                <ANNOTATION_VALUE>$biolge e:h $bolge</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>biolge e:h bolge</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2045" ANNOTATION_REF="a2044">
-                <ANNOTATION_VALUE>belgio hai ragione sì (.) eh #netherland</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>belgio hai ragione sì (.) eh netherland</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2049" ANNOTATION_REF="a2048">
-                <ANNOTATION_VALUE>#netherland e questo [(.) vicino]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>netherland e questo [(.) vicino]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19720,7 +19678,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2057" ANNOTATION_REF="a2056">
-                <ANNOTATION_VALUE>#switzerland</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>switzerland</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20320,7 +20278,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2471" ANNOTATION_REF="a2470">
-                <ANNOTATION_VALUE>così (.) impas:- (.) $impassionato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>così (.) impas:- (.) impassionato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21010,12 +20968,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3014" ANNOTATION_REF="a3012">
-                <ANNOTATION_VALUE>#_ sik1 tai2 m4 sik1 gaa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sik1 tai2 m4 sik1 gaa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3018" ANNOTATION_REF="a3017">
-                <ANNOTATION_VALUE>#xx significa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx significa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21395,7 +21353,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3268" ANNOTATION_REF="a3267">
-                <ANNOTATION_VALUE>non so xè: quando: quel tempo quando: non sto guardando questo $filmo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non so xè: quando: quel tempo quando: non sto guardando questo filmo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21420,17 +21378,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3284" ANNOTATION_REF="a3283">
-                <ANNOTATION_VALUE>#_ god father?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>god father?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3286" ANNOTATION_REF="a3285">
-                <ANNOTATION_VALUE>#_ god father?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>god father?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3288" ANNOTATION_REF="a3287">
-                <ANNOTATION_VALUE>più o [meno #god #father più o meno]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>più o [meno god father più o meno]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21495,12 +21453,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3332" ANNOTATION_REF="a3331">
-                <ANNOTATION_VALUE>#_ you don't know how smart i am when i speak chinese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>you don't know how smart i am when i speak chinese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3334" ANNOTATION_REF="a3333">
-                <ANNOTATION_VALUE>((ride)) #_ so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21645,12 +21603,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3454" ANNOTATION_REF="a3453">
-                <ANNOTATION_VALUE>questo: (#sign) (.) [(#sign)]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo: (sign) (.) [(sign)]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3458" ANNOTATION_REF="a3457">
-                <ANNOTATION_VALUE>questi::: piccoli:: (#sign)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questi::: piccoli:: (sign)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21855,12 +21813,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3652" ANNOTATION_REF="a3651">
-                <ANNOTATION_VALUE>#_ oh my god</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh my god</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3654" ANNOTATION_REF="a3653">
-                <ANNOTATION_VALUE>#_ [oh my god]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[oh my god]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

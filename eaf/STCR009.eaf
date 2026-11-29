@@ -1154,62 +1154,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST085" PARENT_REF="ref@PST085">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>io non parlo italiano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a208" ANNOTATION_REF="a207">
-                <ANNOTATION_VALUE>ah ma dite da qua eh tipo da dietro ah ok mi piace bene bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a217" ANNOTATION_REF="a216">
-                <ANNOTATION_VALUE>mi piace</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a222" ANNOTATION_REF="a221">
-                <ANNOTATION_VALUE>mi piace sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a343" ANNOTATION_REF="a342">
-                <ANNOTATION_VALUE>e vabbè il signor @cosmin più o meno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a495" ANNOTATION_REF="a494">
-                <ANNOTATION_VALUE>tra com'è nato il centro no, uniscila a com'è nato il centro, come ha iniziato a prendersi a prendere forma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a545" ANNOTATION_REF="a544">
-                <ANNOTATION_VALUE>ma no non riferito a signora @ecaterina, è riferito ai figli</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a723" ANNOTATION_REF="a722">
-                <ANNOTATION_VALUE>poi com'è nato il centro come sono nate le attività del centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>x non me la ricordavo non sapevo che doveva essere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a761" ANNOTATION_REF="a760">
-                <ANNOTATION_VALUE>ma vai stai zitto stai zitto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST085" PARENT_REF="ref@PST085">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>#I #don't #speak #italian</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>I don't speak italian</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1244,17 +1192,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a209" ANNOTATION_REF="a207">
-                <ANNOTATION_VALUE>[ah ma dite da] qua eh [tipo da die::tro] (.) ah ok mi piace #good #good</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah ma dite da] qua eh [tipo da die::tro] (.) ah ok mi piace good good</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a216">
-                <ANNOTATION_VALUE>[#I #like #it]]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[I like it]]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a223" ANNOTATION_REF="a221">
-                <ANNOTATION_VALUE>#I #like #it #yes</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>I like it yes</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1354,7 +1302,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a344" ANNOTATION_REF="a342">
-                <ANNOTATION_VALUE>°e:: vabbè #domn @cosmin più o meno°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°e:: vabbè domn @cosmin più o meno°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1429,7 +1377,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a496" ANNOTATION_REF="a494">
-                <ANNOTATION_VALUE>[tra com'è nato il cen~] no fa~ uniscila a:: com'è nato il #centru come:: (.) ha iniziato a prendersi a [prendere] forma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tra com'è nato il cen~] no fa~ uniscila a:: com'è nato il centru come:: (.) ha iniziato a prendersi a [prendere] forma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1469,7 +1417,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a546" ANNOTATION_REF="a544">
-                <ANNOTATION_VALUE>[ma no: non rif]erito a #doamna @ecaterina è riferito ai figli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma no: non rif]erito a doamna @ecaterina è riferito ai figli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1544,7 +1492,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a724" ANNOTATION_REF="a722">
-                <ANNOTATION_VALUE>poi com'è nato il #centru come sono nate le attività del #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi com'è nato il centru come sono nate le attività del centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1574,7 +1522,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a751" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>x non me la ricordavo (#nu #știam) [che doveva essere]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>x non me la ricordavo (nu știam) [che doveva essere]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1584,7 +1532,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a762" ANNOTATION_REF="a760">
-                <ANNOTATION_VALUE>[ma] vai [#taci #din #gură #taci #din #gură]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma] vai [taci din gură taci din gură]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2565,113 +2513,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a62" ANNOTATION_REF="a61">
-                <ANNOTATION_VALUE>com'è nato il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a109" ANNOTATION_REF="a108">
-                <ANNOTATION_VALUE>po~ all~ io pensavo perché sarebbe brutto perché che poi la signora @ecaterina c'ha la telecamera puntata davanti no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a247" ANNOTATION_REF="a246">
-                <ANNOTATION_VALUE>cioè l'unica cosa che si sente sono quelli in sala dei nonni ma sala dei nonni è chiusa non c'è nessuno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a276" ANNOTATION_REF="a275">
-                <ANNOTATION_VALUE>io ho fatto com'è nato il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a349" ANNOTATION_REF="a348">
-                <ANNOTATION_VALUE>il signor @cosmin</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a352" ANNOTATION_REF="a351">
-                <ANNOTATION_VALUE>e sì prima c'era la signora @ecaterina e</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a381" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>com'è nata il centro penso che lo sp~ cioè lo collegheremo anche tanto dal spostamento tra romania e italia, quindi penso che sarà proprio una cosa naturale che andrà</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a392" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>perché la signora @ecaterina se tu ci pensi ha sei figli tre femmine e tre maschi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a425" ANNOTATION_REF="a424">
-                <ANNOTATION_VALUE>no ma io son contenta di signora @ecaterina però comunque prima o poi la signora @ecaterina poverina dovrà andare in pensione cioè è stanca quanto tem~</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>quanto tempo dedica al centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a441" ANNOTATION_REF="a440">
-                <ANNOTATION_VALUE>te lo giuro la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a444" ANNOTATION_REF="a443">
-                <ANNOTATION_VALUE>io certe volte la vedo che è proprio sfinita e dico xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a451" ANNOTATION_REF="a450">
-                <ANNOTATION_VALUE>quanto tempo dedica al centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a478" ANNOTATION_REF="a477">
-                <ANNOTATION_VALUE>collegato al com'è nato il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a610" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>hai matematica con la signora @ecaterina?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a660" ANNOTATION_REF="a659">
-                <ANNOTATION_VALUE>oltre al centro si occupa di qualcos'altro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a686" ANNOTATION_REF="a685">
-                <ANNOTATION_VALUE>madonna e la signora @ecaterina conti~ è vero</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a709" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>cioè come è nato il centro come ha vissuto lo spostamento tra romania e italia che sono collegate cioè penso lo dirà tutto insieme</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a714" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>poi come sono nate le attività del centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a766" ANNOTATION_REF="a765">
-                <ANNOTATION_VALUE>com'è nata eh com'è nato il centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a771" ANNOTATION_REF="a770">
-                <ANNOTATION_VALUE>che sensazioni ha avuto al primo spettacolo e quanto tempo dedica al centro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5" ANNOTATION_REF="a4">
@@ -2750,7 +2591,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a63" ANNOTATION_REF="a61">
-                <ANNOTATION_VALUE>com'è nato il #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è nato il centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2800,7 +2641,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a110" ANNOTATION_REF="a108">
-                <ANNOTATION_VALUE>po~ [all~ io (.) pensavo] [perché sarebbe brutto] perché che poi #doamna @ecaterina c'ha la telecamera puntata davanti no,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>po~ [all~ io (.) pensavo] [perché sarebbe brutto] perché che poi doamna @ecaterina c'ha la telecamera puntata davanti no,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2995,7 +2836,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a246">
-                <ANNOTATION_VALUE>cioè l'unica cosa che si sente sono quelli in sala di #bunici ma sala di #bunici è chiusa non c'è nessuno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè l'unica cosa che si sente sono quelli in sala di bunici ma sala di bunici è chiusa non c'è nessuno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3020,7 +2861,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a277" ANNOTATION_REF="a275">
-                <ANNOTATION_VALUE>[io ho fatto] com'è nato il [#centru]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io ho fatto] com'è nato il [centru]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3085,12 +2926,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a350" ANNOTATION_REF="a348">
-                <ANNOTATION_VALUE>[(#domnul) @cosmin]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(domnul) @cosmin]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a353" ANNOTATION_REF="a351">
-                <ANNOTATION_VALUE>e sì prima c'era [#doamna @ecaterina e (dopo)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e sì prima c'era [doamna @ecaterina e (dopo)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3120,7 +2961,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a382" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>com'è nat(a) il #centru penso (.) che lo sp~ cioè lo collegheremo anche tanto dal: spostamento tra romania e italia quindi penso che sarà proprio una cosa naturale che andrà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è nat(a) il centru penso (.) che lo sp~ cioè lo collegheremo anche tanto dal: spostamento tra romania e italia quindi penso che sarà proprio una cosa naturale che andrà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3135,7 +2976,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a393" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>perché (.) #doamna @ecaterina (.) se tu ci pensi (.) ha sei figli tre femmine e tre maschi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché (.) doamna @ecaterina (.) se tu ci pensi (.) ha sei figli tre femmine e tre maschi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3175,12 +3016,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a426" ANNOTATION_REF="a424">
-                <ANNOTATION_VALUE>(no ma io) io son contenta di #doamna @ecaterina però comunque prima o poi #doamna @ecaterina poverina dovrà andare in pensione cioè è stanca quanto tem~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(no ma io) io son contenta di doamna @ecaterina però comunque prima o poi doamna @ecaterina poverina dovrà andare in pensione cioè è stanca quanto tem~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a431" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>[quanto tem]po dedica al #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[quanto tem]po dedica al centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3190,12 +3031,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a442" ANNOTATION_REF="a440">
-                <ANNOTATION_VALUE>te lo giuro #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>te lo giuro doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a445" ANNOTATION_REF="a443">
-                <ANNOTATION_VALUE>io certe volte la vedo che è proprio sfinita e dico #xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io certe volte la vedo che è proprio sfinita e dico xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3210,12 +3051,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a452" ANNOTATION_REF="a450">
-                <ANNOTATION_VALUE>((legge_scrivendo)) &lt;quanto tempo de:dica al #ce:ntru&gt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((legge_scrivendo)) &lt;quanto tempo de:dica al ce:ntru&gt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a454" ANNOTATION_REF="a453">
-                <ANNOTATION_VALUE>io non scrivo centro scrivo #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io non scrivo centro scrivo centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3250,7 +3091,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a479" ANNOTATION_REF="a477">
-                <ANNOTATION_VALUE>[sempre] collegato [al (.) com'è nato il #centru] pensavo di chiederle:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sempre] collegato [al (.) com'è nato il centru] pensavo di chiederle:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3410,7 +3251,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a611" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>hai matematica con #doamna @ecaterina?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hai matematica con doamna @ecaterina?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3430,7 +3271,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a636" ANNOTATION_REF="a635">
-                <ANNOTATION_VALUE>°mh chiediamo a xx parliamo con #doamna @ecaterina e chiedo se può fare xx perché°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°mh chiediamo a xx parliamo con doamna @ecaterina e chiedo se può fare xx perché°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3465,7 +3306,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a661" ANNOTATION_REF="a659">
-                <ANNOTATION_VALUE>oltre al #centru (.) si occupa di qualcos'altro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oltre al centru (.) si occupa di qualcos'altro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3490,7 +3331,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a687" ANNOTATION_REF="a685">
-                <ANNOTATION_VALUE>madonna e #doamna @ecaterina con[ti~ è ve]ro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>madonna e doamna @ecaterina con[ti~ è ve]ro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3525,12 +3366,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>cioè come è nato il #ce:ntru come ha vissuto lo spostamento tra romania e italia che sono collegate cioè penso lo dirà tutto insie[me]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè come è nato il ce:ntru come ha vissuto lo spostamento tra romania e italia che sono collegate cioè penso lo dirà tutto insie[me]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a715" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>poi come sono nate le attività del #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi come sono nate le attività del centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3560,7 +3401,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a767" ANNOTATION_REF="a765">
-                <ANNOTATION_VALUE>com'è nata: eh com'è nato il #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è nata: eh com'è nato il centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3570,7 +3411,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a772" ANNOTATION_REF="a770">
-                <ANNOTATION_VALUE>che sensazioni ha avuto al primo spettacolo e quanto tempo dedica al #centru</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che sensazioni ha avuto al primo spettacolo e quanto tempo dedica al centru</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3691,13 +3532,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST203" PARENT_REF="ref@PST203">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a47" ANNOTATION_REF="a46">
-                <ANNOTATION_VALUE>dai bene, allora facciamo la:</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST203" PARENT_REF="ref@PST203">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a11" ANNOTATION_REF="a10">
@@ -3731,7 +3565,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a48" ANNOTATION_REF="a46">
-                <ANNOTATION_VALUE>dai ((batte_le_mani)) #bien (.) allora facciamo la:: la prima cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dai ((batte_le_mani)) bien (.) allora facciamo la:: la prima cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4197,23 +4031,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST087" PARENT_REF="ref@PST087">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a346" ANNOTATION_REF="a345">
-                <ANNOTATION_VALUE>il signor @cosmin ha fatto prima faceva la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a540" ANNOTATION_REF="a539">
-                <ANNOTATION_VALUE>ma tipo da dove chiederle semplicemente tipo signora @ecaterina tipo da dove è venuta la vostra passione per il folklore così</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a673" ANNOTATION_REF="a672">
-                <ANNOTATION_VALUE>ma guarda che dopo un po' cioè la signora @ecaterina non è una di quelle persone che devi tirarle fuori le parole di bocca</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST087" PARENT_REF="ref@PST087">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a19" ANNOTATION_REF="a18">
@@ -4387,7 +4204,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a347" ANNOTATION_REF="a345">
-                <ANNOTATION_VALUE>#dom @cosmin ha fatto [prima faceva #doamna @ecaterina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dom @cosmin ha fatto [prima faceva doamna @ecaterina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4507,7 +4324,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a541" ANNOTATION_REF="a539">
-                <ANNOTATION_VALUE>ma tipo da dove: chiederle semplicemente tipo #doamna @ecaterina tipo da dove è venuta la vostra passione per il folklo:re così:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma tipo da dove: chiederle semplicemente tipo doamna @ecaterina tipo da dove è venuta la vostra passione per il folklo:re così:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4567,7 +4384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a674" ANNOTATION_REF="a672">
-                <ANNOTATION_VALUE>ma guarda che dopo un po' cioè #doamna @ecaterina non è una di quelle persone che devi tirarle fuori [le: parole] di bo:cca:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma guarda che dopo un po' cioè doamna @ecaterina non è una di quelle persone che devi tirarle fuori [le: parole] di bo:cca:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4857,13 +4674,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@??" PARENT_REF="ref@??">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a619" ANNOTATION_REF="a618">
-                <ANNOTATION_VALUE>la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a617" ANNOTATION_REF="a616">
@@ -4872,7 +4682,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a620" ANNOTATION_REF="a618">
-                <ANNOTATION_VALUE>#doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

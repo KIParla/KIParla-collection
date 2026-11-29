@@ -7701,118 +7701,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST222" PARENT_REF="ref@PST222">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a327" ANNOTATION_REF="a326">
-                <ANNOTATION_VALUE>il tuo fidanzato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a703" ANNOTATION_REF="a702">
-                <ANNOTATION_VALUE>parli dialetto marocchino?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a709" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>un po', un po'</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1565" ANNOTATION_REF="a1564">
-                <ANNOTATION_VALUE>andavo lì a corsa:: e::hm:: questa moschea di tayba (.) moschea tayiba (moschea di torino)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2623" ANNOTATION_REF="a2622">
-                <ANNOTATION_VALUE>giochiamo calcio (.) c'è: c'è qualcosa che si chiama beliya (trottola)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2634" ANNOTATION_REF="a2633">
-                <ANNOTATION_VALUE>oppure il nahl (specie di trottola ma di forma sferica)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2683" ANNOTATION_REF="a2682">
-                <ANNOTATION_VALUE>si chiama intimità/conforto dalla solitudine</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2702" ANNOTATION_REF="a2701">
-                <ANNOTATION_VALUE>sai la parola cosa significa compagno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2713" ANNOTATION_REF="a2712">
-                <ANNOTATION_VALUE>questa compagno, amico intimo (.) è un livello (.) più alto della amicizia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2726" ANNOTATION_REF="a2725">
-                <ANNOTATION_VALUE>sai la parola, la gente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2731" ANNOTATION_REF="a2730">
-                <ANNOTATION_VALUE>okay, la gente viene da questa parola</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2814" ANNOTATION_REF="a2813">
-                <ANNOTATION_VALUE>e ʔanis</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2819" ANNOTATION_REF="a2818">
-                <ANNOTATION_VALUE>e persona piacevole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2840" ANNOTATION_REF="a2839">
-                <ANNOTATION_VALUE>('Sura delle Azioni', nome di un capitolo del corano)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2948" ANNOTATION_REF="a2947">
-                <ANNOTATION_VALUE>uhm intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2966" ANNOTATION_REF="a2965">
-                <ANNOTATION_VALUE>l'intenzione?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3038" ANNOTATION_REF="a3037">
-                <ANNOTATION_VALUE>diminuisci l'intenzione in eh arabo, in egiziano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3043" ANNOTATION_REF="a3042">
-                <ANNOTATION_VALUE>si chiama diminuisci il tuo atteggiamento (lett. origine)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3163" ANNOTATION_REF="a3162">
-                <ANNOTATION_VALUE>ingannatori/impbroglioni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3171" ANNOTATION_REF="a3170">
-                <ANNOTATION_VALUE>oppure (.) manipolatori</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3230" ANNOTATION_REF="a3229">
-                <ANNOTATION_VALUE>quindi il giocatore gioca</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3289" ANNOTATION_REF="a3288">
-                <ANNOTATION_VALUE>per esempio questa parola, rapporto alto di amicizia, perché è nuova frasca, molto fresca: due giorni fa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST222" PARENT_REF="ref@PST222">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -8086,7 +7974,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a286" ANNOTATION_REF="a285">
-                <ANNOTATION_VALUE>$ritornass:ete?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ritornass:ete?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8136,7 +8024,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a328" ANNOTATION_REF="a326">
-                <ANNOTATION_VALUE>#_ xaṭīb-ək</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xaṭīb-ək</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8146,7 +8034,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a336" ANNOTATION_REF="a335">
-                <ANNOTATION_VALUE>è $moracchino?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è moracchino?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8336,7 +8224,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a474" ANNOTATION_REF="a473">
-                <ANNOTATION_VALUE>#el momento</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el momento</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8661,12 +8549,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a702">
-                <ANNOTATION_VALUE>#_ bi-tkallam l-maghribi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bi-tkallam l-maghribi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a708">
-                <ANNOTATION_VALUE>#_ shwāya shwāya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shwāya shwāya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8996,7 +8884,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a973" ANNOTATION_REF="a972">
-                <ANNOTATION_VALUE>mh $avvingono?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh avvingono?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9006,7 +8894,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a977" ANNOTATION_REF="a976">
-                <ANNOTATION_VALUE>$avvingono (ti[po:) si realizzano (.) sì si reali]zzano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>avvingono (ti[po:) si realizzano (.) sì si reali]zzano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9141,7 +9029,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1071" ANNOTATION_REF="a1070">
-                <ANNOTATION_VALUE>di s:~ di s~ eh di solito parlate la il marocchino parlate il: cioè il #darija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di s:~ di s~ eh di solito parlate la il marocchino parlate il: cioè il darija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9306,7 +9194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1241">
-                <ANNOTATION_VALUE>quanto quando ti trovi con e::h altri arabofoni che non [sono:]: $moracchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quanto quando ti trovi con e::h altri arabofoni che non [sono:]: moracchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9346,7 +9234,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1272" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>e poi quando tu rispondi in #darija &gt;nessuno ti capisce&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi quando tu rispondi in darija &gt;nessuno ti capisce&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9356,7 +9244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1278" ANNOTATION_REF="a1277">
-                <ANNOTATION_VALUE>c'è un ragazzo:: un ragazzo $moracchino (.) nella mia: nella mia casa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è un ragazzo:: un ragazzo moracchino (.) nella mia: nella mia casa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9366,7 +9254,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1282" ANNOTATION_REF="a1281">
-                <ANNOTATION_VALUE>okay uno $moracchino e l'altro tunisi~ tunisino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay uno moracchino e l'altro tunisi~ tunisino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9411,12 +9299,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1330" ANNOTATION_REF="a1329">
-                <ANNOTATION_VALUE>quindi il $dailetto egiziano:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi il dailetto egiziano:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1332" ANNOTATION_REF="a1331">
-                <ANNOTATION_VALUE>non è un $dailetto più::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è un dailetto più::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9466,7 +9354,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1366" ANNOTATION_REF="a1365">
-                <ANNOTATION_VALUE>delle lettere tipo #qaf #jim #jim</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>delle lettere tipo qaf jim jim</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9596,7 +9484,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1451" ANNOTATION_REF="a1450">
-                <ANNOTATION_VALUE>per questo progetto con la università mi servono fare registrazioni con i $moracchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per questo progetto con la università mi servono fare registrazioni con i moracchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9616,7 +9504,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1461" ANNOTATION_REF="a1460">
-                <ANNOTATION_VALUE>e posso fare pau~ e:h #pau[se (.) sì] poi quando:: [(ritorniamo)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e posso fare pau~ e:h pau[se (.) sì] poi quando:: [(ritorniamo)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9761,7 +9649,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1566" ANNOTATION_REF="a1564">
-                <ANNOTATION_VALUE>andavo lì a corsa:: e::hm:: questa moschea di tayba (.) #masjid tayba</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>andavo lì a corsa:: e::hm:: questa moschea di tayba (.) masjid tayba</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9821,7 +9709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1600" ANNOTATION_REF="a1599">
-                <ANNOTATION_VALUE>quando ritorni in $moracco,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando ritorni in moracco,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9831,7 +9719,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1604" ANNOTATION_REF="a1603">
-                <ANNOTATION_VALUE>tu parli solo: (.) tu parli il #dārija perfettamente,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tu parli solo: (.) tu parli il dārija perfettamente,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9866,7 +9754,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1626" ANNOTATION_REF="a1625">
-                <ANNOTATION_VALUE>e::h è ha dato $opportunia per lui o: solo per i marocchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h è ha dato opportunia per lui o: solo per i marocchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9896,7 +9784,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1658" ANNOTATION_REF="a1657">
-                <ANNOTATION_VALUE>sai (.) $moracchini qua hanno (.) veramente (.) fanno tante attività</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai (.) moracchini qua hanno (.) veramente (.) fanno tante attività</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9946,12 +9834,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1684" ANNOTATION_REF="a1683">
-                <ANNOTATION_VALUE>tutta l'a~ tutte le attività sono:: m:h di $moracchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutta l'a~ tutte le attività sono:: m:h di moracchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1688" ANNOTATION_REF="a1687">
-                <ANNOTATION_VALUE>organizzatori $moracchini ($dia) $moracchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>organizzatori moracchini (dia) moracchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9961,7 +9849,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1692" ANNOTATION_REF="a1691">
-                <ANNOTATION_VALUE>orga~ alcuni alcuni $argoni~ $arga~ e::hm $argonizzatori</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>orga~ alcuni alcuni argoni~ arga~ e::hm argonizzatori</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9981,7 +9869,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1702" ANNOTATION_REF="a1701">
-                <ANNOTATION_VALUE>è fatta dai $moracchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è fatta dai moracchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10071,7 +9959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1762" ANNOTATION_REF="a1761">
-                <ANNOTATION_VALUE>italiane (.) o no (.) a un livello e:h a livello $umoroso an~ e:h si dice in:: in inglese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>italiane (.) o no (.) a un livello e:h a livello umoroso an~ e:h si dice in:: in inglese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10161,17 +10049,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1830" ANNOTATION_REF="a1829">
-                <ANNOTATION_VALUE>poi anche il livello della il livello della:: umi~ $umilistà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi anche il livello della il livello della:: umi~ umilistà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1832" ANNOTATION_REF="a1831">
-                <ANNOTATION_VALUE>il livello di: $umilistà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il livello di: umilistà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1834" ANNOTATION_REF="a1833">
-                <ANNOTATION_VALUE>il livello $umoroso (.) non lo so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il livello umoroso (.) non lo so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10186,7 +10074,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1856" ANNOTATION_REF="a1855">
-                <ANNOTATION_VALUE>tipo quando per esempio quando: e::h esco con (.) quando incontro amici $moracchini o egiziani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo quando per esempio quando: e::h esco con (.) quando incontro amici moracchini o egiziani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10481,7 +10369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2076" ANNOTATION_REF="a2075">
-                <ANNOTATION_VALUE>$fortunamente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fortunamente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10721,7 +10609,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2274" ANNOTATION_REF="a2273">
-                <ANNOTATION_VALUE>ma: non hai pe:~ non hai pensato di: per esempio: $norve:ga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma: non hai pe:~ non hai pensato di: per esempio: norve:ga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10741,7 +10629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2286" ANNOTATION_REF="a2285">
-                <ANNOTATION_VALUE>e:h #denmark</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h denmark</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10881,7 +10769,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2430" ANNOTATION_REF="a2429">
-                <ANNOTATION_VALUE>[non si $godisc~ non si $godisce] la: vita come in egitto [(per ese~) come in $moracco]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[non si godisc~ non si godisce] la: vita come in egitto [(per ese~) come in moracco]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10976,7 +10864,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2549" ANNOTATION_REF="a2548">
-                <ANNOTATION_VALUE>okay (.) non godi~ non mi $godisco la::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay (.) non godi~ non mi godisco la::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11121,12 +11009,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2624" ANNOTATION_REF="a2622">
-                <ANNOTATION_VALUE>giochiamo calcio (.) c'è: c'è qualcosa che si chiama #baliya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>giochiamo calcio (.) c'è: c'è qualcosa che si chiama baliya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2628" ANNOTATION_REF="a2627">
-                <ANNOTATION_VALUE>sai #l-baliya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai l-baliya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11136,7 +11024,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2635" ANNOTATION_REF="a2633">
-                <ANNOTATION_VALUE>oppure il #naḥl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure il naḥl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11221,7 +11109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2684" ANNOTATION_REF="a2682">
-                <ANNOTATION_VALUE>si chiama #al-ʔuns</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si chiama al-ʔuns</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11241,17 +11129,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2694" ANNOTATION_REF="a2693">
-                <ANNOTATION_VALUE>questa espressione sai #əl-ʔuns la parola #ʔuns</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa espressione sai əl-ʔuns la parola ʔuns</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2698" ANNOTATION_REF="a2697">
-                <ANNOTATION_VALUE>sai #ʔanis</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai ʔanis</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2703" ANNOTATION_REF="a2701">
-                <ANNOTATION_VALUE>sai la parola cosa significa #ʔanīs</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai la parola cosa significa ʔanīs</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11261,12 +11149,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2709" ANNOTATION_REF="a2708">
-                <ANNOTATION_VALUE>#prince questa è #prince</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prince questa è prince</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2714" ANNOTATION_REF="a2712">
-                <ANNOTATION_VALUE>questa #ʔanīs (.) è un livello (.) più alto della amicizia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa ʔanīs (.) è un livello (.) più alto della amicizia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11281,17 +11169,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2722" ANNOTATION_REF="a2721">
-                <ANNOTATION_VALUE>#_ ʔanasa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔanasa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2727" ANNOTATION_REF="a2725">
-                <ANNOTATION_VALUE>sai la parola #ʔan-nās</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai la parola ʔan-nās</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2732" ANNOTATION_REF="a2730">
-                <ANNOTATION_VALUE>okay #ʔan-nās viene da questa parola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay ʔan-nās viene da questa parola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11306,7 +11194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2740" ANNOTATION_REF="a2739">
-                <ANNOTATION_VALUE>okay #ʔanīsa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay ʔanīsa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11316,12 +11204,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2744" ANNOTATION_REF="a2743">
-                <ANNOTATION_VALUE>non ti fa sentire solotu~ $solotudine solo:: $solotidine</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ti fa sentire solotu~ solotudine solo:: solotidine</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2748" ANNOTATION_REF="a2747">
-                <ANNOTATION_VALUE>$solutidine okay questa parola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>solutidine okay questa parola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11356,7 +11244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2766" ANNOTATION_REF="a2765">
-                <ANNOTATION_VALUE>e::hm:: (.) okay una persona che (.) elimina #əl la sensazione di:: solitudine [(.) okay]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm:: (.) okay una persona che (.) elimina əl la sensazione di:: solitudine [(.) okay]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11381,12 +11269,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2780" ANNOTATION_REF="a2779">
-                <ANNOTATION_VALUE>magari il marito non è #ʔanīs</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari il marito non è ʔanīs</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2784" ANNOTATION_REF="a2783">
-                <ANNOTATION_VALUE>okay un d~ #ʔanīs il top di relazioni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay un d~ ʔanīs il top di relazioni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11406,7 +11294,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2794" ANNOTATION_REF="a2793">
-                <ANNOTATION_VALUE>e::h troverai la parola:: #al-ʔuns</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h troverai la parola:: al-ʔuns</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11416,12 +11304,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2800" ANNOTATION_REF="a2799">
-                <ANNOTATION_VALUE>e::h #əl-ʔuns tanto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h əl-ʔuns tanto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2802" ANNOTATION_REF="a2801">
-                <ANNOTATION_VALUE>e:h anche un nome di persona e:h si chiama #ʔanas</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h anche un nome di persona e:h si chiama ʔanas</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11441,7 +11329,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2815" ANNOTATION_REF="a2813">
-                <ANNOTATION_VALUE>#_ wa-ʔanīs</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa-ʔanīs</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11451,7 +11339,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2820" ANNOTATION_REF="a2818">
-                <ANNOTATION_VALUE>#_ wa-muʔnis</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa-muʔnis</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11486,7 +11374,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2841" ANNOTATION_REF="a2839">
-                <ANNOTATION_VALUE>#_ sūrat-əl-ʔafʕāl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sūrat-əl-ʔafʕāl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11516,12 +11404,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2857" ANNOTATION_REF="a2856">
-                <ANNOTATION_VALUE>è successo che una parola (.) ti ha $affacinato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è successo che una parola (.) ti ha affacinato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2859" ANNOTATION_REF="a2858">
-                <ANNOTATION_VALUE>$facinato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>facinato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11541,7 +11429,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2877" ANNOTATION_REF="a2876">
-                <ANNOTATION_VALUE>[oppure] un'espressione una parola in #dārija:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[oppure] un'espressione una parola in dārija:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11606,7 +11494,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2949" ANNOTATION_REF="a2947">
-                <ANNOTATION_VALUE>uhm #niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uhm niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11621,7 +11509,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2967" ANNOTATION_REF="a2965">
-                <ANNOTATION_VALUE>#_ an-niyya?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>an-niyya?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11681,12 +11569,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3039" ANNOTATION_REF="a3037">
-                <ANNOTATION_VALUE>#qallīli #n-niyya in e:h arabo in egiziano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qallīli n-niyya in e:h arabo in egiziano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3044" ANNOTATION_REF="a3042">
-                <ANNOTATION_VALUE>[si chiama #qallīli #əl-ʔaṣl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[si chiama qallīli əl-ʔaṣl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11786,17 +11674,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3154" ANNOTATION_REF="a3153">
-                <ANNOTATION_VALUE>[in]gannare la gente [(.) #yəxdaʕun]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[in]gannare la gente [(.) yəxdaʕun]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3158" ANNOTATION_REF="a3157">
-                <ANNOTATION_VALUE>si dice #yəxdaʕun in arabo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si dice yəxdaʕun in arabo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3164" ANNOTATION_REF="a3162">
-                <ANNOTATION_VALUE>[#muxā]diʕīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[muxā]diʕīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11806,7 +11694,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3172" ANNOTATION_REF="a3170">
-                <ANNOTATION_VALUE>oppure (.) #mutalāʕibīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure (.) mutalāʕibīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11816,7 +11704,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3180" ANNOTATION_REF="a3179">
-                <ANNOTATION_VALUE>okay (.) giocatori significa #lāʕibīn</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay (.) giocatori significa lāʕibīn</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11881,7 +11769,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3231" ANNOTATION_REF="a3229">
-                <ANNOTATION_VALUE>quindi #l-lāʕib #bi-talaʕab</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi l-lāʕib bi-talaʕab</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11956,12 +11844,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3290" ANNOTATION_REF="a3288">
-                <ANNOTATION_VALUE>per esempio questa parola #ʔanis perché è nuova fresca molto [fresca due giorni] fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per esempio questa parola ʔanis perché è nuova fresca molto [fresca due giorni] fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3294" ANNOTATION_REF="a3293">
-                <ANNOTATION_VALUE>abbiamo passato tipo un'ora (.) la professoressa: la mia professoressa del mio corso di arabo e i: $morocchini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abbiamo passato tipo un'ora (.) la professoressa: la mia professoressa del mio corso di arabo e i: morocchini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11981,7 +11869,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3304" ANNOTATION_REF="a3303">
-                <ANNOTATION_VALUE>questa #ʔanis è una situazione emotiva (.) [okay]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa ʔanis è una situazione emotiva (.) [okay]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16592,123 +16480,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST144" PARENT_REF="ref@PST144">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a324" ANNOTATION_REF="a323">
-                <ANNOTATION_VALUE>eh il mio fidanzato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1079" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>noi quando eravamo piccoli per imparare il dialetto marocchino...</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1426" ANNOTATION_REF="a1425">
-                <ANNOTATION_VALUE>e dei libri invece perché facevamo due perché andavamo per quattro ore quindi due ore le facevamo di grammatica e due ore invece le facevamo di educazione islamica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2460" ANNOTATION_REF="a2459">
-                <ANNOTATION_VALUE>ma a me manca poprio l'atmosfera che proprio si crea, cioè capito, è tutta un'altra storia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2937" ANNOTATION_REF="a2936">
-                <ANNOTATION_VALUE>si dice l'intenzione e la mancanza dell'intenzione non si incontreranno mai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2940" ANNOTATION_REF="a2939">
-                <ANNOTATION_VALUE>intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2945" ANNOTATION_REF="a2944">
-                <ANNOTATION_VALUE>intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2951" ANNOTATION_REF="a2950">
-                <ANNOTATION_VALUE>e la mancanza dell'intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2956" ANNOTATION_REF="a2955">
-                <ANNOTATION_VALUE>non si incontreranno mai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2963" ANNOTATION_REF="a2962">
-                <ANNOTATION_VALUE>sai cos'è l'intenzione, no?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2971" ANNOTATION_REF="a2970">
-                <ANNOTATION_VALUE>l'intenzione quindi, sì l'intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2974" ANNOTATION_REF="a2973">
-                <ANNOTATION_VALUE>quindi (.) lei dice (.) l'intenzione s~ (.) pura (.) quindi intenzione pura</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2977" ANNOTATION_REF="a2976">
-                <ANNOTATION_VALUE>e l'intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3006" ANNOTATION_REF="a3005">
-                <ANNOTATION_VALUE>e la mancanza dell'intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3027" ANNOTATION_REF="a3026">
-                <ANNOTATION_VALUE>io mi ricordo semplicemente di questo che l'intenzione e la mancanza dell'intenzione non si incontreranno mai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3046" ANNOTATION_REF="a3045">
-                <ANNOTATION_VALUE>diminuire l'atteggiamento</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3093" ANNOTATION_REF="a3092">
-                <ANNOTATION_VALUE>invece l'intenzione è diverso da noi, l'intenzione è l'intenzione okay, l'intenzione puoi anche essere una brava persona e avere morale / princìpi.</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3116" ANNOTATION_REF="a3115">
-                <ANNOTATION_VALUE>per me la mancanza dell'intenzione anche solamente verso una persona</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3119" ANNOTATION_REF="a3118">
-                <ANNOTATION_VALUE>se mi metto a sparlare di quella persona, per me quella è mancanza d'intenzione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3160" ANNOTATION_REF="a3159">
-                <ANNOTATION_VALUE>sì, ingannano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3166" ANNOTATION_REF="a3165">
-                <ANNOTATION_VALUE>ingannatori</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3188" ANNOTATION_REF="a3187">
-                <ANNOTATION_VALUE>sì invece giocatori è più</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3193" ANNOTATION_REF="a3192">
-                <ANNOTATION_VALUE>"quello che fai ti ritorna indietro" quindi chi lo fa chi è proprio mh</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST144" PARENT_REF="ref@PST144">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -17197,7 +16968,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a325" ANNOTATION_REF="a323">
-                <ANNOTATION_VALUE>e:h #xaṭīb-i</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h xaṭīb-i</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17987,7 +17758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1080" ANNOTATION_REF="a1078">
-                <ANNOTATION_VALUE>e:h noi quando eravamo piccole per imparare:: e::h per imparare il #dārija (.) e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h noi quando eravamo piccole per imparare:: e::h per imparare il dārija (.) e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18022,7 +17793,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1094" ANNOTATION_REF="a1093">
-                <ANNOTATION_VALUE>però a casa dovevamo parlare solo (.) #darija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però a casa dovevamo parlare solo (.) darija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18077,7 +17848,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1128" ANNOTATION_REF="a1127">
-                <ANNOTATION_VALUE>e invece a casa parlavamo appunto: solamente il #darija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e invece a casa parlavamo appunto: solamente il darija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18162,7 +17933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1172" ANNOTATION_REF="a1171">
-                <ANNOTATION_VALUE>comunque è tanto simile al #dārija quindi io capisco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>comunque è tanto simile al dārija quindi io capisco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18212,12 +17983,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1220" ANNOTATION_REF="a1219">
-                <ANNOTATION_VALUE>e:h parliamo #dārija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h parliamo dārija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1224" ANNOTATION_REF="a1223">
-                <ANNOTATION_VALUE>e:: invece con magari e:h (.) tipo: con le mie amiche marocchine con #dārija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: invece con magari e:h (.) tipo: con le mie amiche marocchine con dārija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18307,7 +18078,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1298" ANNOTATION_REF="a1297">
-                <ANNOTATION_VALUE>#darija è un mix tra quattro lingue diverse</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>darija è un mix tra quattro lingue diverse</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18442,7 +18213,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1427" ANNOTATION_REF="a1425">
-                <ANNOTATION_VALUE>e: dei libri invece (.) perché facevamo due (.) perché andavamo per quattro ore quindi due ore le facevamo di grammatica e due ore invece le facevamo di #tarbiya islamiya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: dei libri invece (.) perché facevamo due (.) perché andavamo per quattro ore quindi due ore le facevamo di grammatica e due ore invece le facevamo di tarbiya islamiya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19672,7 +19443,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2461" ANNOTATION_REF="a2459">
-                <ANNOTATION_VALUE>ma a me manca: proprio il:: il #əl-jaw che proprio si crea cioè capito è tutta un'altra: un'altra storia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma a me manca: proprio il:: il əl-jaw che proprio si crea cioè capito è tutta un'altra: un'altra storia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19922,7 +19693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2705" ANNOTATION_REF="a2704">
-                <ANNOTATION_VALUE>#ʔanīs e::h principe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔanīs e::h principe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19937,7 +19708,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2724" ANNOTATION_REF="a2723">
-                <ANNOTATION_VALUE>#ʔana~ ah okay</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔana~ ah okay</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19992,7 +19763,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2804" ANNOTATION_REF="a2803">
-                <ANNOTATION_VALUE>#ʔanas a:h okay okay</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔanas a:h okay okay</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20142,27 +19913,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2938" ANNOTATION_REF="a2936">
-                <ANNOTATION_VALUE>si dice #n-niyya #wa-qallat #n-niyya #ʕammar-hum #ma-ytlaqāw</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si dice n-niyya wa-qallat n-niyya ʕammar-hum ma-ytlaqāw</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2941" ANNOTATION_REF="a2939">
-                <ANNOTATION_VALUE>#_ niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2946" ANNOTATION_REF="a2944">
-                <ANNOTATION_VALUE>#_ niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2952" ANNOTATION_REF="a2950">
-                <ANNOTATION_VALUE>#_ wa-qallat n-niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wa-qallat n-niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2957" ANNOTATION_REF="a2955">
-                <ANNOTATION_VALUE>#_ ʕammar-hum ma-ytlaqāw</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʕammar-hum ma-ytlaqāw</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20172,27 +19943,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2964" ANNOTATION_REF="a2962">
-                <ANNOTATION_VALUE>sai cos'è #niyya no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sai cos'è niyya no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2972" ANNOTATION_REF="a2970">
-                <ANNOTATION_VALUE>[#an-niyya quindi] sì l'intenzione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[an-niyya quindi] sì l'intenzione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2975" ANNOTATION_REF="a2973">
-                <ANNOTATION_VALUE>quindi (.) lei dice (.) l'intenzione s~ (.) pura (.) quindi #niyya #ṣāfiya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi (.) lei dice (.) l'intenzione s~ (.) pura (.) quindi niyya ṣāfiya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2978" ANNOTATION_REF="a2976">
-                <ANNOTATION_VALUE>#w-n-niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>w-n-niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2980" ANNOTATION_REF="a2979">
-                <ANNOTATION_VALUE>#w-qallat #n-niyya quindi la mancanza invece di intenzione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>w-qallat n-niyya quindi la mancanza invece di intenzione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20237,7 +20008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3007" ANNOTATION_REF="a3005">
-                <ANNOTATION_VALUE>e (.) #qallat #n-niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e (.) qallat n-niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20272,7 +20043,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3028" ANNOTATION_REF="a3026">
-                <ANNOTATION_VALUE>io mi ricordo semplicemente di questo che #n-niyya e #qallat #n-niyya non si incontreranno mai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io mi ricordo semplicemente di questo che n-niyya e qallat n-niyya non si incontreranno mai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20287,17 +20058,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3047" ANNOTATION_REF="a3045">
-                <ANNOTATION_VALUE>#_ qallīl əl-ʔaṣl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qallīl əl-ʔaṣl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3049" ANNOTATION_REF="a3048">
-                <ANNOTATION_VALUE>no da noi #ʔaṣl è un'altra cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no da noi ʔaṣl è un'altra cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3053" ANNOTATION_REF="a3052">
-                <ANNOTATION_VALUE>#əl-ʔaṣl per noi è::=m:h il=e::hm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>əl-ʔaṣl per noi è::=m:h il=e::hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20317,7 +20088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3063" ANNOTATION_REF="a3062">
-                <ANNOTATION_VALUE>#qlilt #al-ʕaṣl si dice quando una persona magari:: e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qlilt al-ʕaṣl si dice quando una persona magari:: e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20332,7 +20103,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3069" ANNOTATION_REF="a3068">
-                <ANNOTATION_VALUE>[o è:=ehm: è rude::] o:: cose così si dice #qllīlt #al-ʔaṣl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[o è:=ehm: è rude::] o:: cose così si dice qllīlt al-ʔaṣl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20362,7 +20133,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3094" ANNOTATION_REF="a3092">
-                <ANNOTATION_VALUE>invece #niyya è diverso da noi #niyya [è l'intenzione oka:y l'intenzi]one (.) puoi anche essere una brava persona e avere #ʔaṣl</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece niyya è diverso da noi niyya [è l'intenzione oka:y l'intenzi]one (.) puoi anche essere una brava persona e avere ʔaṣl</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20397,12 +20168,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3117" ANNOTATION_REF="a3115">
-                <ANNOTATION_VALUE>per me #qallat #n-niyya anche solamente: verso una persona,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per me qallat n-niyya anche solamente: verso una persona,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3120" ANNOTATION_REF="a3118">
-                <ANNOTATION_VALUE>se mi metto a sparlare di quella persona (.) per me quella è #qallat #n-niyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se mi metto a sparlare di quella persona (.) per me quella è qallat n-niyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20422,7 +20193,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3128" ANNOTATION_REF="a3127">
-                <ANNOTATION_VALUE>[#niyya]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[niyya]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20457,7 +20228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3161" ANNOTATION_REF="a3159">
-                <ANNOTATION_VALUE>sì (.) [#yəxdaʕun]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì (.) [yəxdaʕun]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20482,17 +20253,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3189" ANNOTATION_REF="a3187">
-                <ANNOTATION_VALUE>[sì invece] #lāʕibīn è più::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì invece] lāʕibīn è più::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3191" ANNOTATION_REF="a3190">
-                <ANNOTATION_VALUE>m::h #fiʕ~ cioè:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m::h fiʕ~ cioè:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3194" ANNOTATION_REF="a3192">
-                <ANNOTATION_VALUE>#fyaʕul #mafʕūl quindi: chi lo fa chi è proprio:: m::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fyaʕul mafʕūl quindi: chi lo fa chi è proprio:: m::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20993,27 +20764,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@??" PARENT_REF="ref@??">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a694" ANNOTATION_REF="a693">
-                <ANNOTATION_VALUE>che la pace sia con voi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a706" ANNOTATION_REF="a705">
-                <ANNOTATION_VALUE>un po'</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a712" ANNOTATION_REF="a711">
-                <ANNOTATION_VALUE>un po'</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a695" ANNOTATION_REF="a693">
-                <ANNOTATION_VALUE>#_ as-salāmu ʕalay-kum</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>as-salāmu ʕalay-kum</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21023,12 +20777,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a707" ANNOTATION_REF="a705">
-                <ANNOTATION_VALUE>#_ shwiyya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shwiyya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a713" ANNOTATION_REF="a711">
-                <ANNOTATION_VALUE>#_ sh[wiyya]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sh[wiyya]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -12505,28 +12505,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB151" PARENT_REF="ref@PSB151">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3375" ANNOTATION_REF="a3374">
-                <ANNOTATION_VALUE>tesoro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4824" ANNOTATION_REF="a4823">
-                <ANNOTATION_VALUE>ma con lo stesso sì che lo capisco ma con lo stesso nome scusa?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5300" ANNOTATION_REF="a5299">
-                <ANNOTATION_VALUE>ah no sì lì è bello piccante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5303" ANNOTATION_REF="a5302">
-                <ANNOTATION_VALUE>cioè come tu non mangi piccante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB151" PARENT_REF="ref@PSB151">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -16465,7 +16443,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3376" ANNOTATION_REF="a3374">
-                <ANNOTATION_VALUE>#cariño</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cariño</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17830,7 +17808,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4502" ANNOTATION_REF="a4501">
-                <ANNOTATION_VALUE>e non musulmana, e non induista, cioè perché perché devono esserci così tanti $dii, perché tu hai ragione e io no? perché io ho ragione e tu no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e non musulmana, e non induista, cioè perché perché devono esserci così tanti dii, perché tu hai ragione e io no? perché io ho ragione e tu no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18115,7 +18093,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4825" ANNOTATION_REF="a4823">
-                <ANNOTATION_VALUE>[ma con lo stesso (.) #sin]e che lo capisco ma con lo stesso nome scusa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma con lo stesso (.) sin]e che lo capisco ma con lo stesso nome scusa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18630,7 +18608,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5273" ANNOTATION_REF="a5272">
-                <ANNOTATION_VALUE>il #tahal</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il tahal</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18670,12 +18648,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5301" ANNOTATION_REF="a5299">
-                <ANNOTATION_VALUE>a:h eh no sì lì è bello #spicy</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:h eh no sì lì è bello spicy</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5304" ANNOTATION_REF="a5302">
-                <ANNOTATION_VALUE>cioè come tu non mangi #spicy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè come tu non mangi spicy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26951,123 +26929,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB152" PARENT_REF="ref@PSB152">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a243">
-                <ANNOTATION_VALUE>pronto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a247" ANNOTATION_REF="a246">
-                <ANNOTATION_VALUE>che dici mamma cara non ho sonno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>dove dormi?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a255" ANNOTATION_REF="a254">
-                <ANNOTATION_VALUE>dove dormi?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>dove dormi?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a261" ANNOTATION_REF="a260">
-                <ANNOTATION_VALUE>chiudi ti richiamo dopo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a266" ANNOTATION_REF="a265">
-                <ANNOTATION_VALUE>ti richiamo dopo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a853" ANNOTATION_REF="a852">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a858" ANNOTATION_REF="a857">
-                <ANNOTATION_VALUE>sì extraordinario</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1629" ANNOTATION_REF="a1628">
-                <ANNOTATION_VALUE>è dio che ha fatto bianchi io ch' devo ch~ aggiala fa non è mica colpa mia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1652" ANNOTATION_REF="a1651">
-                <ANNOTATION_VALUE>i naturale che ha fatto bianco io ch' devo fa è questo è fashion</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2057" ANNOTATION_REF="a2056">
-                <ANNOTATION_VALUE>offerto lei non accettato cazzi suoi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2064" ANNOTATION_REF="a2063">
-                <ANNOTATION_VALUE>cazzi suoi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3386" ANNOTATION_REF="a3385">
-                <ANNOTATION_VALUE>finito contratto io ch' devo fare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4293" ANNOTATION_REF="a4292">
-                <ANNOTATION_VALUE>quello è cazzi tuoi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4612" ANNOTATION_REF="a4611">
-                <ANNOTATION_VALUE>unico unico libri il corano non ha cambiato mai non cambierà neanche</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4631" ANNOTATION_REF="a4630">
-                <ANNOTATION_VALUE>non ci sta errori nel corano ti posso dire</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4636" ANNOTATION_REF="a4635">
-                <ANNOTATION_VALUE>non esiste nel corano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4659" ANNOTATION_REF="a4658">
-                <ANNOTATION_VALUE>lingua e quello di corano è scritto lingua corano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4696" ANNOTATION_REF="a4695">
-                <ANNOTATION_VALUE>se vai a leggere lingua corano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4727" ANNOTATION_REF="a4726">
-                <ANNOTATION_VALUE>pure in italia tiene quello corano mille anni fa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5297" ANNOTATION_REF="a5296">
-                <ANNOTATION_VALUE>non mangio piccante</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5342" ANNOTATION_REF="a5341">
-                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB152" PARENT_REF="ref@PSB152">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -27361,12 +27222,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a245" ANNOTATION_REF="a243">
-                <ANNOTATION_VALUE>#_ hello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a246">
-                <ANNOTATION_VALUE>#_ ki kou amma jaan chokhe ghum nai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ki kou amma jaan chokhe ghum nai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27376,22 +27237,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a253" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>#_ ghum koi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ghum koi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a254">
-                <ANNOTATION_VALUE>#_ ghum kothay</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ghum kothay</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a259" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>#_ ghum kothay</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ghum kothay</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a262" ANNOTATION_REF="a260">
-                <ANNOTATION_VALUE>#_ rakho pore phone ditasi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rakho pore phone ditasi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27401,7 +27262,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a267" ANNOTATION_REF="a265">
-                <ANNOTATION_VALUE>#_ pore call ditasi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pore call ditasi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27911,7 +27772,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a835" ANNOTATION_REF="a834">
-                <ANNOTATION_VALUE>se tu quello che $extraordinario che fai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se tu quello che extraordinario che fai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27946,12 +27807,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a854" ANNOTATION_REF="a852">
-                <ANNOTATION_VALUE>#_ yes</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yes</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a859" ANNOTATION_REF="a857">
-                <ANNOTATION_VALUE>#yes $[e]xtraordinario</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yes [e]xtraordinario</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28041,7 +27902,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a933" ANNOTATION_REF="a932">
-                <ANNOTATION_VALUE>$extraordinario ti paga,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>extraordinario ti paga,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28066,7 +27927,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a945" ANNOTATION_REF="a944">
-                <ANNOTATION_VALUE>$extraordinario (.) di tasse</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>extraordinario (.) di tasse</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28156,7 +28017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a995" ANNOTATION_REF="a994">
-                <ANNOTATION_VALUE>[qui~] quindi se ti mette in busta: non è che (.) $extraordinario non è che prendi tanti soldi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[qui~] quindi se ti mette in busta: non è che (.) extraordinario non è che prendi tanti soldi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28236,7 +28097,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1057" ANNOTATION_REF="a1056">
-                <ANNOTATION_VALUE>non è un problema che: fai $extraordinario perché tu tieni contratto (.) venti ore</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è un problema che: fai extraordinario perché tu tieni contratto (.) venti ore</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28251,7 +28112,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1067" ANNOTATION_REF="a1066">
-                <ANNOTATION_VALUE>il proprietario ha già messo quaranta ore di lavoro se tu fai $extraordinario</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il proprietario ha già messo quaranta ore di lavoro se tu fai extraordinario</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -28351,7 +28212,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1139" ANNOTATION_REF="a1138">
-                <ANNOTATION_VALUE>se: non vanno d'accordo perché se tu: superi: $extraordinario se tu inizi pagare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se: non vanno d'accordo perché se tu: superi: extraordinario se tu inizi pagare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -29011,7 +28872,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1630" ANNOTATION_REF="a1628">
-                <ANNOTATION_VALUE>è dio che ha fatto bianchi io #*ch'#aggia ch~ $aggiala #*fa (.) non è mica colpa la mia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è dio che ha fatto bianchi io ch'aggia ch~ aggiala fa (.) non è mica colpa la mia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -29041,7 +28902,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1653" ANNOTATION_REF="a1651">
-                <ANNOTATION_VALUE>i naturale che (è) fatto bianco io #*ch'#aggia #*fa è questo è fashion</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i naturale che (è) fatto bianco io ch'aggia fa è questo è fashion</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -29516,7 +29377,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2058" ANNOTATION_REF="a2056">
-                <ANNOTATION_VALUE>offerto lei non accettato (.) ca~ cazzi #sui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>offerto lei non accettato (.) ca~ cazzi sui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -29526,7 +29387,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2065" ANNOTATION_REF="a2063">
-                <ANNOTATION_VALUE>[cazzi #s]ui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cazzi s]ui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -30836,7 +30697,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2827" ANNOTATION_REF="a2826">
-                <ANNOTATION_VALUE>fare $extraordinario</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fare extraordinario</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31316,7 +31177,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3223" ANNOTATION_REF="a3222">
-                <ANNOTATION_VALUE>tu devi contare $extraordiario dopo quarantotto ore</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tu devi contare extraordiario dopo quarantotto ore</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31406,7 +31267,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3285" ANNOTATION_REF="a3284">
-                <ANNOTATION_VALUE>stai facendo ogni cazzo santo i giorni sta e $extraordinario, (.) giustamente questa settimana per venticinque aprile io sto facendo sempre di più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stai facendo ogni cazzo santo i giorni sta e extraordinario, (.) giustamente questa settimana per venticinque aprile io sto facendo sempre di più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -31546,7 +31407,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3387" ANNOTATION_REF="a3385">
-                <ANNOTATION_VALUE>finito contratto io #*ch'#aggià #*fa'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>finito contratto io ch'aggià fa'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32166,7 +32027,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3865" ANNOTATION_REF="a3864">
-                <ANNOTATION_VALUE>per $fornare pizza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per fornare pizza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32186,12 +32047,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3883" ANNOTATION_REF="a3882">
-                <ANNOTATION_VALUE>[$lunga]to così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[lunga]to così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3885" ANNOTATION_REF="a3884">
-                <ANNOTATION_VALUE>primo giorno quando fo~ e $fornato non è che primo giorno forn~ $fornato s~ quando entrato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>primo giorno quando fo~ e fornato non è che primo giorno forn~ fornato s~ quando entrato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32671,7 +32532,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4294" ANNOTATION_REF="a4292">
-                <ANNOTATION_VALUE>quello è cazzi #tui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello è cazzi tui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32816,7 +32677,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4384" ANNOTATION_REF="a4383">
-                <ANNOTATION_VALUE>$medicale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>medicale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33156,7 +33017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4613" ANNOTATION_REF="a4611">
-                <ANNOTATION_VALUE>[unico unico] libri (.) [il] #kuraāna [non ha] cambiato mai non cambierà neanche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[unico unico] libri (.) [il] kuraāna [non ha] cambiato mai non cambierà neanche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33171,7 +33032,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4632" ANNOTATION_REF="a4630">
-                <ANNOTATION_VALUE>non ci sta errori (.) nel #kuraāna ti posso dire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ci sta errori (.) nel kuraāna ti posso dire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33181,7 +33042,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4637" ANNOTATION_REF="a4635">
-                <ANNOTATION_VALUE>non esiste nel #kuraāna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non esiste nel kuraāna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33226,7 +33087,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4660" ANNOTATION_REF="a4658">
-                <ANNOTATION_VALUE>lingua co~ e quello di #kuraāna (.) è scritto lingua #kuraāna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lingua co~ e quello di kuraāna (.) è scritto lingua kuraāna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33291,7 +33152,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4697" ANNOTATION_REF="a4695">
-                <ANNOTATION_VALUE>se vai (.) a leggere lingua co~ #kuraāna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se vai (.) a leggere lingua co~ kuraāna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33311,12 +33172,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4705" ANNOTATION_REF="a4704">
-                <ANNOTATION_VALUE>è $guale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è guale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4707" ANNOTATION_REF="a4706">
-                <ANNOTATION_VALUE>$guale proprio $guale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guale proprio guale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33346,7 +33207,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4728" ANNOTATION_REF="a4726">
-                <ANNOTATION_VALUE>pure in italia tiene quello #kuraāna mille anni fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pure in italia tiene quello kuraāna mille anni fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33416,7 +33277,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4778" ANNOTATION_REF="a4777">
-                <ANNOTATION_VALUE>[e] vostro gesù cristo che: religione $tene e tiene</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e] vostro gesù cristo che: religione tene e tiene</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33466,7 +33327,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4812" ANNOTATION_REF="a4811">
-                <ANNOTATION_VALUE>[no]i teniamo tante $profete ultimo che è maometto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no]i teniamo tante profete ultimo che è maometto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33796,7 +33657,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5041" ANNOTATION_REF="a5040">
-                <ANNOTATION_VALUE>[e:h ava]nti a $stamb~ $stambo $stambo mio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h ava]nti a stamb~ stambo stambo mio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33931,7 +33792,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5167" ANNOTATION_REF="a5166">
-                <ANNOTATION_VALUE>questo è super $briaga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo è super briaga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34081,7 +33942,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5298" ANNOTATION_REF="a5296">
-                <ANNOTATION_VALUE>[non] mangio #spicy piccante</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[non] mangio spicy piccante</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34126,7 +33987,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5343" ANNOTATION_REF="a5341">
-                <ANNOTATION_VALUE>#_ yes</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yes</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

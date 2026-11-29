@@ -2991,7 +2991,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 350-16	TO033	350	16	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 350-17	TO033	350	17	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 350-18	TO033	350	18	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-350-19	TO033	350	19	<francese>	francese	_	_	_	_	_	linguistic	_	_	_	End=1065.999	_	Slow=0-8(0)	_	_
+350-19	TO033	350	19	<francese>	francese	_	_	_	_	_	linguistic	_	_	_	End=1065.999	_	Slow=0-8	_	_
 351-0	TO033	351	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1067.107	_	_	_	_
 351-1	TO033	351	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-2	TO033	351	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

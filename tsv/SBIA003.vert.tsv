@@ -24,7 +24,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 4-0	PSB023	4	0	troviamo	troviamo	_	_	_	_	_	linguistic	_	_	_	Begin=8.046	_	_	_	_
 4-1	PSB023	4	1	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=9.028	_	_	_	_
 5-0	PSB005	5	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=9.046|End=9.356	_	_	_	_
-6-0	PSB023	6	0	°>allora<°	allora	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=9.596	_	Fast=0-6(0)	_	_
+6-0	PSB023	6	0	°>allora<°	allora	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=9.596	_	Fast=0-6	_	_
 6-1	PSB023	6	1	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 6-2	PSB023	6	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 6-3	PSB023	6	3	arrivato	arrivato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -74,7 +74,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 13-1	PSB023	13	1	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 13-2	PSB023	13	2	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 13-3	PSB023	13	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-13-4	PSB023	13	4	$trasferto	trasferto	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+13-4	PSB023	13	4	trasferto	trasferto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 13-5	PSB023	13	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 13-6	PSB023	13	6	modena,	modena	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=27.696	_	_	_	_
 14-0	PSB023	14	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=28.796|End=29.796	0x2	_	_	_
@@ -95,7 +95,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 17-2	PSB023	17	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 17-3	PSB023	17	3	sposato	sposato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 17-4	PSB023	17	4	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-17-5	PSB023	17	5	$trasferto	trasferto	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+17-5	PSB023	17	5	trasferto	trasferto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 17-6	PSB023	17	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 17-7	PSB023	17	7	[bolo]gna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(3)
 17-8	PSB023	17	8	a:h	ah	_	_	_	_	_	linguistic	_	_	_	End=36.896	0x1	_	_	_
@@ -105,8 +105,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 19-2	PSB023	19	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 19-3	PSB023	19	3	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=38.128	_	_	_	_
 20-0	PSB005	20	0	d[a~]	da~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=38.196|End=38.405	_	_	_	1-3(4)
-21-0	PSB023	21	0	<[a]	a	_	_	_	_	_	linguistic	_	_	_	Begin=38.346	_	Slow=0-1(0)	_	0-1(4)
-21-1	PSB023	21	1	bologna>	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+21-0	PSB023	21	0	<[a]	a	_	_	_	_	_	linguistic	_	_	_	Begin=38.346	_	Slow=0-1	_	0-1(4)
+21-1	PSB023	21	1	bologna>	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 21-2	PSB023	21	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-3	PSB023	21	3	trova	trova	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-4	PSB023	21	4	benissimo	benissimo	_	_	_	_	_	linguistic	_	_	_	End=39.629	_	_	_	_
@@ -228,7 +228,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 42-3	PSB023	42	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 42-4	PSB023	42	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 42-5	PSB023	42	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-42-6	PSB023	42	6	$agencì	agencì	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+42-6	PSB023	42	6	agencì	agencì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 42-7	PSB023	42	7	però	però	_	_	_	_	_	linguistic	_	_	_	End=82.946	_	_	_	_
 43-0	PSB023	43	0	la~	la~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=83.243	_	_	_	_
 43-1	PSB023	43	1	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -330,7 +330,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 69-0	PSB005	69	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=115.543|End=115.925	_	_	_	_
 70-0	PSB023	70	0	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	Begin=116.046	_	_	_	_
 70-1	PSB023	70	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-70-2	PSB023	70	2	$trasferto	trasferto	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+70-2	PSB023	70	2	trasferto	trasferto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 70-3	PSB023	70	3	sempre[::]	sempre	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
 70-4	PSB023	70	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 70-5	PSB023	70	5	stessa	stessa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -549,7 +549,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 107-1	PSB005	107	1	sì°]	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	End=177.941	_	_	_	0-2(30)
 108-0	PSB023	108	0	arrivi	arrivi	_	_	_	_	_	linguistic	_	_	_	Begin=179.55	_	_	_	_
 108-1	PSB023	108	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-108-2	PSB023	108	2	$entr(e)	entre	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	5-6(0)	_
+108-2	PSB023	108	2	entr(e)	entre	_	_	_	_	_	linguistic	_	_	_	_	_	_	5-6(0)	_
 108-3	PSB023	108	3	[senza	senza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(31)
 108-4	PSB023	108	4	pro]blemi	problemi	_	_	_	_	_	linguistic	_	_	_	End=181.604	_	_	_	0-3(31)
 109-0	PSB005	109	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=180.904|End=181.214	_	_	_	0-4(31)
@@ -569,8 +569,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 111-6	PSB005	111	6	costano	costano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 111-7	PSB005	111	7	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	End=187.806	_	_	_	_
 112-0	PSB023	112	0	°ecco°	ecco	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=187.954|End=188.348	_	_	_	_
-113-0	PSB005	113	0	<delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=188.596	_	Slow=0-5(0)	_	_
-113-1	PSB005	113	1	cifre>	cifre	_	_	_	_	_	linguistic	_	_	_	End=189.606	_	Slow=0-5(0)	_	_
+113-0	PSB005	113	0	<delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=188.596	_	Slow=0-5	_	_
+113-1	PSB005	113	1	cifre>	cifre	_	_	_	_	_	linguistic	_	_	_	End=189.606	_	Slow=0-5	_	_
 114-0	PSB024	114	0	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=190.146	_	_	_	_
 114-1	PSB024	114	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 114-2	PSB024	114	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -825,7 +825,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 176-3	PSB023	176	3	scuola	scuola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 176-4	PSB023	176	4	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 176-5	PSB023	176	5	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-176-6	PSB023	176	6	$trasferto	trasferto	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+176-6	PSB023	176	6	trasferto	trasferto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 176-7	PSB023	176	7	la~	la~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 176-8	PSB023	176	8	lasciato	lasciato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 176-9	PSB023	176	9	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1166,7 +1166,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 232-5	PSB024	232	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 232-6	PSB024	232	6	buon	buon	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 232-7	PSB024	232	7	stipendio	stipendio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-232-8	PSB024	232	8	[>abbiamo<	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	0-7(62)
+232-8	PSB024	232	8	[>abbiamo<	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	0-7(62)
 232-9	PSB024	232	9	contratto	contratto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(62)
 232-10	PSB024	232	10	fissi	fissi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(62)
 232-11	PSB024	232	11	abbia]mo	abbiamo	_	_	_	_	_	linguistic	_	_	_	End=370.996	_	_	_	0-5(62)
@@ -1230,12 +1230,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 241-3	PSB024	241	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-4	PSB024	241	4	posto	posto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-5	PSB024	241	5	vieni	vieni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-241-6	PSB024	241	6	>verso	verso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-241-7	PSB024	241	7	(adesso)	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	0-6(0)	_
-241-8	PSB024	241	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-241-9	PSB024	241	9	vedere	vedere	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-241-10	PSB024	241	10	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
-241-11	PSB024	241	11	appartamento<	appartamento	_	_	_	_	_	linguistic	_	_	_	End=385.709	_	Fast=0-12(0)	_	_
+241-6	PSB024	241	6	>verso	verso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+241-7	PSB024	241	7	(adesso)	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	0-6(0)	_
+241-8	PSB024	241	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+241-9	PSB024	241	9	vedere	vedere	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+241-10	PSB024	241	10	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2	_	_
+241-11	PSB024	241	11	appartamento<	appartamento	_	_	_	_	_	linguistic	_	_	_	End=385.709	_	Fast=0-12	_	_
 242-0	PSB024	242	0	no:i	noi	_	_	_	_	_	linguistic	_	_	_	Begin=386.15	1x1	_	_	_
 242-1	PSB024	242	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 242-2	PSB024	242	2	propretari	propretari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1589,7 +1589,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 309-3	PSB024	309	3	rosso	rosso	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 309-4	PSB024	309	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 309-5	PSB024	309	5	[allerta]	allerta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(78)
-309-6	PSB024	309	6	$a(lli)	alli	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	2-5(0)	_
+309-6	PSB024	309	6	a(lli)	alli	_	_	_	_	_	linguistic	_	_	_	_	_	_	2-5(0)	_
 309-7	PSB024	309	7	stranieri	stranieri	_	_	_	_	_	linguistic	_	_	_	End=495.082	_	_	_	_
 310-0	PSB005	310	0	[°mhmh°]	mhmh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=493.45|End=493.759	_	_	_	0-4(78)
 311-0	PSB024	311	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=495.592	_	_	_	_
@@ -1613,9 +1613,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 312-6	PSB024	312	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 312-7	PSB024	312	7	sogno	sogno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 312-8	PSB024	312	8	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-312-9	PSB024	312	9	$riasiare	riasiare	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=501.546	_	_	_	_
+312-9	PSB024	312	9	riasiare	riasiare	_	_	_	_	_	linguistic	_	_	_	End=501.546	_	_	_	_
 313-0	PSB024	313	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=501.596	_	_	_	_
-313-1	PSB024	313	1	$riasire	riasire	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=502.345	_	_	_	_
+313-1	PSB024	313	1	riasire	riasire	_	_	_	_	_	linguistic	_	_	_	End=502.345	_	_	_	_
 314-0	PSB024	314	0	a:	a	_	_	_	_	_	linguistic	_	_	_	Begin=502.793	0x1	_	_	_
 314-1	PSB024	314	1	portare	portare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-2	PSB024	314	2	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1624,7 +1624,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 314-5	PSB024	314	5	vivere	vivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-6	PSB024	314	6	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-7	PSB024	314	7	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-314-8	PSB024	314	8	$sui	sui	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+314-8	PSB024	314	8	sui	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-9	PSB024	314	9	diritti	diritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-10	PSB024	314	10	umani	umani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 314-11	PSB024	314	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1983,10 +1983,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 374-5	PSB024	374	5	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 374-6	PSB024	374	6	lavorati	lavorati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-7	PSB024	374	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-374-8	PSB024	374	8	<campagna	campagna	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
-374-9	PSB024	374	9	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-374-10	PSB024	374	10	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-374-11	PSB024	374	11	soldini>	soldini	_	_	_	_	_	linguistic	_	_	_	End=611.612	_	Slow=0-7(0)	_	_
+374-8	PSB024	374	8	<campagna	campagna	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
+374-9	PSB024	374	9	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+374-10	PSB024	374	10	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+374-11	PSB024	374	11	soldini>	soldini	_	_	_	_	_	linguistic	_	_	_	End=611.612	_	Slow=0-7	_	_
 375-0	PSB024	375	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=612.346	_	_	_	_
 375-1	PSB024	375	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 375-2	PSB024	375	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2377,7 +2377,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 450-2	PSB023	450	2	piano	piano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-3	PSB023	450	3	piano	piano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-4	PSB023	450	4	so'	so'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-450-5	PSB023	450	5	$trasfero	trasfero	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+450-5	PSB023	450	5	trasfero	trasfero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-6	PSB023	450	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-7	PSB023	450	7	mio	mio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-8	PSB023	450	8	amico:	amico	_	_	_	_	_	linguistic	_	_	_	End=741.21	4x1	_	_	_
@@ -2386,7 +2386,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 451-2	PSB023	451	2	treviso	treviso	_	_	_	_	_	linguistic	_	_	_	End=742.499	_	_	_	_
 452-0	PSB023	452	0	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	Begin=743.447	_	_	_	_
 452-1	PSB023	452	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-452-2	PSB023	452	2	$trasferto	trasferto	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+452-2	PSB023	452	2	trasferto	trasferto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 452-3	PSB023	452	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 452-4	PSB023	452	4	san	san	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 452-5	PSB023	452	5	donato	donato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2530,7 +2530,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 493-0	PSB023	493	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=796.097	_	_	_	_
 493-1	PSB023	493	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-2	PSB023	493	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-493-3	PSB023	493	3	$tratterista	tratterista	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+493-3	PSB023	493	3	tratterista	tratterista	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-4	PSB023	493	4	s[ì]	sì	_	_	_	_	_	linguistic	_	_	_	End=797.892	_	_	_	1-2(125)
 494-0	PSB005	494	0	[mh]mh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=797.747	_	_	_	0-2(125)
 494-1	PSB005	494	1	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2598,7 +2598,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 505-1	PSB023	505	1	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 505-2	PSB023	505	2	sabato	sabato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 505-3	PSB023	505	3	domenica	domenica	_	_	_	_	_	linguistic	_	_	_	End=827.115	_	_	_	_
-506-0	PSB023	506	0	$sempie	sempie	_	_	_	_	_	linguistic	_	Nonce=Yes	_	Begin=827.35	_	_	_	_
+506-0	PSB023	506	0	sempie	sempie	_	_	_	_	_	linguistic	_	_	_	Begin=827.35	_	_	_	_
 506-1	PSB023	506	1	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 506-2	PSB023	506	2	fuori::	fuori	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
 506-3	PSB023	506	3	porto	porto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2686,7 +2686,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 524-1	PSB023	524	1	sua::	sua	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 524-2	PSB023	524	2	amica	amica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 524-3	PSB023	524	3	più:	più	_	_	_	_	_	linguistic	_	_	_	End=855.882	2x1	_	_	_
-525-0	PSB023	525	0	$firesa	firesa	_	_	_	_	_	linguistic	_	Nonce=Yes	_	Begin=856.147	_	_	_	_
+525-0	PSB023	525	0	firesa	firesa	_	_	_	_	_	linguistic	_	_	_	Begin=856.147	_	_	_	_
 525-1	PSB023	525	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 525-2	PSB023	525	2	italia[na	italiana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	6-8(134)
 525-3	PSB023	525	3	sem]pre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(134)
@@ -2907,7 +2907,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 575-0	PSB023	575	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=917.847	_	_	_	0-2(156)
 575-1	PSB023	575	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(156)
 575-2	PSB023	575	2	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(156)
-575-3	PSB023	575	3	>picc]olo<	piccolo	_	_	_	_	_	linguistic	_	_	_	End=918.922	_	Fast=0-7(0)	_	0-4(156)
+575-3	PSB023	575	3	>picc]olo<	piccolo	_	_	_	_	_	linguistic	_	_	_	End=918.922	_	Fast=0-7	_	0-4(156)
 576-0	PSB005	576	0	certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=918.997	_	_	_	_
 576-1	PSB005	576	1	certo	certo	_	_	_	_	_	linguistic	_	_	_	End=919.473	_	_	_	_
 577-0	PSB023	577	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=919.847	_	_	_	_
@@ -3097,8 +3097,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 615-4	PSB023	615	4	casablanc[a:::]	casablanca	_	_	_	_	_	linguistic	_	_	_	End=981.497	9x3	_	_	9-10(167)
 616-0	PSB005	616	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=981.147|End=981.496	_	_	_	0-4(167)
 617-0	PSB005	617	0	°[okay]°	okay	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=981.847|End=981.997	_	_	_	0-4(168)
-618-0	PSB023	618	0	>[una]	una	_	_	_	_	_	linguistic	_	_	_	Begin=981.847	_	Fast=0-3(0)	_	0-3(168)
-618-1	PSB023	618	1	città<	città	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
+618-0	PSB023	618	0	>[una]	una	_	_	_	_	_	linguistic	_	_	_	Begin=981.847	_	Fast=0-3	_	0-3(168)
+618-1	PSB023	618	1	città<	città	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 618-2	PSB023	618	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-3	PSB023	618	3	mare:	mare	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 618-4	PSB023	618	4	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
@@ -3605,7 +3605,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 690-0	PSB005	690	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1146.852|End=1147.159	_	_	_	_
 691-0	PSB005	691	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1148.152|End=1148.461	_	_	_	0-4(188)
 692-0	PSB024	692	0	[quind]i:	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1148.152|End=1148.925	5x1	_	_	0-5(188)
-693-0	PSB024	693	0	<difendiamo>	difendiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1149.035	_	Slow=0-10(0)	_	_
+693-0	PSB024	693	0	<difendiamo>	difendiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1149.035	_	Slow=0-10	_	_
 693-1	PSB024	693	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 693-2	PSB024	693	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 693-3	PSB024	693	3	problema	problema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3794,7 +3794,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 729-2	PSB023	729	2	marocchini	marocchini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 729-3	PSB023	729	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 729-4	PSB023	729	4	po'	po'	_	_	_	_	_	linguistic	_	_	_	End=1225.396	_	_	_	_
-730-0	PSB023	730	0	[<lavoro>]	lavoro	_	_	_	_	_	linguistic	_	_	_	Begin=1226.349	_	Slow=0-6(0)	_	0-6(195)
+730-0	PSB023	730	0	[<lavoro>]	lavoro	_	_	_	_	_	linguistic	_	_	_	Begin=1226.349	_	Slow=0-6	_	0-6(195)
 730-1	PSB023	730	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 730-2	PSB023	730	2	[impegnano	impegnano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(196)
 730-3	PSB023	730	3	sul	sul	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(196)
@@ -3825,7 +3825,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 738-3	PSB023	738	3	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 738-4	PSB023	738	4	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 738-5	PSB023	738	5	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-738-6	PSB023	738	6	(>dicono<)	dicono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	0-6(0)	_
+738-6	PSB023	738	6	(>dicono<)	dicono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	0-6(0)	_
 738-7	PSB023	738	7	[marocchini]	marocchini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(198)
 738-8	PSB023	738	8	(die~	die~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	0-4(1)	_
 738-9	PSB023	738	9	marocchini	marocchini	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-10(1)	_
@@ -4102,7 +4102,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 790-12	PSB024	790	12	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-13	PSB024	790	13	sanno	sanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-14	PSB024	790	14	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-790-15	PSB024	790	15	$sape[voli]	sapevoli	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	5-9(212)
+790-15	PSB024	790	15	sape[voli]	sapevoli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	5-9(212)
 790-16	PSB024	790	16	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-17	PSB024	790	17	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-18	PSB024	790	18	diritti	diritti	_	_	_	_	_	linguistic	_	_	_	End=1325.708	_	_	_	_
@@ -4322,7 +4322,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 830-3	PSB024	830	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 830-4	PSB024	830	4	buttare	buttare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 830-5	PSB024	830	5	(nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-5(0)	_
-830-6	PSB024	830	6	$riera)	riera	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=1407.993	_	_	0-6(0)	_
+830-6	PSB024	830	6	riera)	riera	_	_	_	_	_	linguistic	_	_	_	End=1407.993	_	_	0-6(0)	_
 831-0	PSB024	831	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1408.503	_	_	_	_
 831-1	PSB024	831	1	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 831-2	PSB024	831	2	quanta	quanta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4385,7 +4385,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 839-5	PSB024	839	5	pack	pack	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 839-6	PSB024	839	6	master	master	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 839-7	PSB024	839	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-839-8	PSB024	839	8	>voglio-<	voglio-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1432.553	_	Fast=0-7(0)	_	_
+839-8	PSB024	839	8	>voglio-<	voglio-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1432.553	_	Fast=0-7	_	_
 840-0	PSB005	840	0	[sol]o	solo	_	_	_	_	_	linguistic	_	_	_	Begin=1433.05	_	_	_	0-3(220)
 840-1	PSB005	840	1	a~	a~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1433.748	_	_	_	_
 841-0	PSB024	841	0	[io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1433.05	_	_	_	0-2(220)
@@ -5230,7 +5230,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1016-6	PSB024	1016	6	(xx)	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	0-2(0)	0-2(283)
 1016-7	PSB024	1016	7	aiut]are	aiutare	_	_	_	_	_	linguistic	_	_	_	End=1673.61	_	_	_	0-4(283)
 1017-0	PSB023	1017	0	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	Begin=1673.954	_	_	_	_
-1017-1	PSB023	1017	1	$ver	ver	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+1017-1	PSB023	1017	1	ver	ver	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1017-2	PSB023	1017	2	telegiornale	telegiornale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1017-3	PSB023	1017	3	[(per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(284)
 1017-4	PSB023	1017	4	capire)]	capire	_	_	_	_	_	linguistic	_	_	_	End=1675.548	_	_	0-6(0)	0-6(284)
@@ -5284,7 +5284,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1024-3	PSB024	1024	3	fissa]to	fissato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(?)
 1024-4	PSB024	1024	4	[con]	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(?)
 1024-5	PSB024	1024	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-1024-6	PSB024	1024	6	($appe[sidi)]	appesidi	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=1688.663	_	_	0-9(0)	5-9(?)
+1024-6	PSB024	1024	6	(appe[sidi)]	appesidi	_	_	_	_	_	linguistic	_	_	_	End=1688.663	_	_	0-9(0)	5-9(?)
 1025-0	PSB023	1025	0	[xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1686.446	_	_	_	0-3(288)
 1025-1	PSB023	1025	1	(sempre)]	sempre	_	_	_	_	_	linguistic	_	_	_	End=1686.95	_	_	0-6(0)	0-6(288)
 1026-0	PSB023	1026	0	[con:]	con	_	_	_	_	_	linguistic	_	_	_	Begin=1687.755|End=1688.059	2x1	_	_	0-3(289)
@@ -5703,9 +5703,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1125-1	PSB023	1125	1	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1125-2	PSB023	1125	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1125-3	PSB023	1125	3	la	la	_	_	_	_	_	linguistic	_	_	_	End=1826.601	_	_	_	_
-1126-0	PSB023	1126	0	>la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1826.904	_	Fast=0-2(0)	_	_
-1126-1	PSB023	1126	1	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
-1126-2	PSB023	1126	2	scorsa<	scorsa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+1126-0	PSB023	1126	0	>la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1826.904	_	Fast=0-2	_	_
+1126-1	PSB023	1126	1	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
+1126-2	PSB023	1126	2	scorsa<	scorsa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 1126-3	PSB023	1126	3	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1126-4	PSB023	1126	4	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1126-5	PSB023	1126	5	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	End=1828.758	0x1	_	_	0-2(324)
@@ -5735,10 +5735,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1134-0	PSB024	1134	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1835.152	_	_	_	0-2(327)
 1134-1	PSB024	1134	1	no]	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(327)
 1134-2	PSB024	1134	2	torniamo	torniamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1134-3	PSB024	1134	3	$alli	alli	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+1134-3	PSB024	1134	3	alli	alli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1134-4	PSB024	1134	4	[alimentari]	alimentari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(329)
 1134-5	PSB024	1134	5	torniamo	torniamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1134-6	PSB024	1134	6	$alli	alli	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+1134-6	PSB024	1134	6	alli	alli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1134-7	PSB024	1134	7	alimentari	alimentari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1134-8	PSB024	1134	8	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1134-9	PSB024	1134	9	alimentari	alimentari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5757,7 +5757,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1138-2	PSB024	1138	2	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-3	PSB024	1138	3	alimentari	alimentari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-4	PSB024	1138	4	musulmani	musulmani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1138-5	PSB024	1138	5	<arabi>	arabi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+1138-5	PSB024	1138	5	<arabi>	arabi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 1138-6	PSB024	1138	6	[non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(330)
 1138-7	PSB024	1138	7	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1138-8	PSB024	1138	8	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6459,7 +6459,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1270-8	PSB023	1270	8	macchina	macchina	_	_	_	_	_	linguistic	_	_	_	End=2043.104	_	_	_	_
 1271-0	PSB005	1271	0	giusto	giusto	_	_	_	_	_	linguistic	_	_	_	Begin=2043.45|End=2043.758	_	_	_	_
 1272-0	PSB023	1272	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=2043.804	_	_	_	_
-1272-1	PSB023	1272	1	>venerdì<	venerdì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+1272-1	PSB023	1272	1	>venerdì<	venerdì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 1272-2	PSB023	1272	2	sera	sera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1272-3	PSB023	1272	3	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1272-4	PSB023	1272	4	porto	porto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6646,7 +6646,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1309-4	PSB024	1309	4	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1309-5	PSB024	1309	5	macchina	macchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1309-6	PSB024	1309	6	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1309-7	PSB024	1309	7	$squalta	squalta	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=2091.546	_	_	_	_
+1309-7	PSB024	1309	7	squalta	squalta	_	_	_	_	_	linguistic	_	_	_	End=2091.546	_	_	_	_
 1310-0	PSB005	1310	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=2091.701|End=2092.067	_	_	_	_
 1311-0	PSB024	1311	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2092.103	_	_	_	_
 1311-1	PSB024	1311	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -6953,9 +6953,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1368-6	PSB024	1368	6	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 1368-7	PSB024	1368	7	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1368-8	PSB024	1368	8	freni	freni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1368-9	PSB024	1368	9	>allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-1368-10	PSB024	1368	10	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1368-11	PSB024	1368	11	detto<	detto	_	_	_	_	_	linguistic	_	_	_	End=2188.494	_	Fast=0-5(0)	_	_
+1368-9	PSB024	1368	9	>allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+1368-10	PSB024	1368	10	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1368-11	PSB024	1368	11	detto<	detto	_	_	_	_	_	linguistic	_	_	_	End=2188.494	_	Fast=0-5	_	_
 1369-0	PSB024	1369	0	questa	questa	_	_	_	_	_	linguistic	_	_	_	Begin=2188.807	_	_	_	_
 1369-1	PSB024	1369	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1369-2	PSB024	1369	2	demolisco	demolisco	_	_	_	_	_	linguistic	_	_	_	End=2189.97	_	_	_	_
@@ -7256,8 +7256,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1423-2	PSB024	1423	2	tornare	tornare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1423-3	PSB024	1423	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1423-4	PSB024	1423	4	dormire	dormire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1423-5	PSB024	1423	5	>ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1423-6	PSB024	1423	6	de-<	de-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3(0)	_	_
+1423-5	PSB024	1423	5	>ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1423-6	PSB024	1423	6	de-<	de-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3	_	_
 1423-7	PSB024	1423	7	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1423-8	PSB024	1423	8	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1423-9	PSB024	1423	9	ingrassato	ingrassato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7421,8 +7421,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1454-1	PSB024	1454	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(?)
 1454-2	PSB024	1454	2	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(?)
 1454-3	PSB024	1454	3	dei]	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(?)
-1454-4	PSB024	1454	4	$musisis	musisis	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
-1454-5	PSB024	1454	5	[$musiziani]	musiziani	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	0-10(?)
+1454-4	PSB024	1454	4	musisis	musisis	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1454-5	PSB024	1454	5	[musiziani]	musiziani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(?)
 1454-6	PSB024	1454	6	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1454-7	PSB024	1454	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1454-8	PSB024	1454	8	vi[va]	viva	_	_	_	_	_	linguistic	_	_	_	End=2312.815	_	_	_	2-4(?)

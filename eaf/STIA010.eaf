@@ -6731,18 +6731,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST018" PARENT_REF="ref@PST018">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a642" ANNOTATION_REF="a641">
-                <ANNOTATION_VALUE>e a un certo punto sento: eh isis dio è il più grande cose così</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1181" ANNOTATION_REF="a1180">
-                <ANNOTATION_VALUE>grazie a dio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST018" PARENT_REF="ref@PST018">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -7751,7 +7739,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a643" ANNOTATION_REF="a641">
-                <ANNOTATION_VALUE>e a un certo punto sento: eh isis #aḷḷāhu #akbar cose così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e a un certo punto sento: eh isis aḷḷāhu akbar cose così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8546,7 +8534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1129" ANNOTATION_REF="a1128">
-                <ANNOTATION_VALUE>ed è anche un #imām</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ed è anche un imām</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8651,7 +8639,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1182" ANNOTATION_REF="a1180">
-                <ANNOTATION_VALUE>[#ḥamduliḷḷāh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ḥamduliḷḷāh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -5231,13 +5231,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB037" PARENT_REF="ref@PSB037">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a818" ANNOTATION_REF="a817">
-                <ANNOTATION_VALUE>dai parla ancora un po' con lei</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB037" PARENT_REF="ref@PSB037">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -5426,7 +5419,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a142" ANNOTATION_REF="a141">
-                <ANNOTATION_VALUE>così per capire $signifi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>così per capire signifi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5661,7 +5654,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a346" ANNOTATION_REF="a345">
-                <ANNOTATION_VALUE>°eh xx eh° no però $telone qua:: ogni tanto: venuta xx ritardo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°eh xx eh° no però telone qua:: ogni tanto: venuta xx ritardo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5761,7 +5754,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a418" ANNOTATION_REF="a417">
-                <ANNOTATION_VALUE>una prima xx $dic(a): $assum(a) prima mi fa vedere:: (.) dove diploma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una prima xx dic(a): assum(a) prima mi fa vedere:: (.) dove diploma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5941,7 +5934,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a548" ANNOTATION_REF="a547">
-                <ANNOTATION_VALUE>quasi $tutt(e) (.) diciamo: quella: lingua: cinesi:: ufficiale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quasi tutt(e) (.) diciamo: quella: lingua: cinesi:: ufficiale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6046,7 +6039,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a624" ANNOTATION_REF="a623">
-                <ANNOTATION_VALUE>fare tanto $raccolt(i)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fare tanto raccolt(i)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6056,7 +6049,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a634" ANNOTATION_REF="a633">
-                <ANNOTATION_VALUE>col:: studiare italiano: comprato una: $dizionaria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>col:: studiare italiano: comprato una: dizionaria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6281,7 +6274,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a819" ANNOTATION_REF="a817">
-                <ANNOTATION_VALUE>#_ nǐ zài gēn tā liáo yi liáo ba</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nǐ zài gēn tā liáo yi liáo ba</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -8063,7 +8056,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1163" ANNOTATION_REF="a1162">
-                <ANNOTATION_VALUE>che sarebbe::: in cinese si dice #xiǎo #hóng #shū</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che sarebbe::: in cinese si dice xiǎo hóng shū</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

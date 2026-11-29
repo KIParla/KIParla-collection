@@ -4342,18 +4342,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB137" PARENT_REF="ref@PSB137">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a323" ANNOTATION_REF="a322">
-                <ANNOTATION_VALUE>e poi cioè dà molto fastidio che ci sia questo equivoco perché tipo lei</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1529" ANNOTATION_REF="a1528">
-                <ANNOTATION_VALUE>e quindi era molto tipo da appuntamento no?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB137" PARENT_REF="ref@PSB137">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4812,7 +4800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a324" ANNOTATION_REF="a322">
-                <ANNOTATION_VALUE>e poi (.) cioè f~ dà molto fastidio che ci sia questo #misunderstanding perché tipo lei</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi (.) cioè f~ dà molto fastidio che ci sia questo misunderstanding perché tipo lei</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4897,7 +4885,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a396" ANNOTATION_REF="a395">
-                <ANNOTATION_VALUE>#penguin sì [ci sta]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>penguin sì [ci sta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4977,7 +4965,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a484" ANNOTATION_REF="a483">
-                <ANNOTATION_VALUE>[lui sì] che è #pan ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[lui sì] che è pan ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6202,7 +6190,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1305" ANNOTATION_REF="a1304">
-                <ANNOTATION_VALUE>cose più #fancy diciamo ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cose più fancy diciamo ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6522,7 +6510,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1515" ANNOTATION_REF="a1514">
-                <ANNOTATION_VALUE>e poi (.) mh no~ non c'eravamo accorti che era un ristorante molto #fancy dicia[mo]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi (.) mh no~ non c'eravamo accorti che era un ristorante molto fancy dicia[mo]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6542,7 +6530,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1530" ANNOTATION_REF="a1528">
-                <ANNOTATION_VALUE>e quindi era molto tipo da #date no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi era molto tipo da date no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8863,38 +8851,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB136" PARENT_REF="ref@PSB136">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a110" ANNOTATION_REF="a109">
-                <ANNOTATION_VALUE>vabbè è il classico appuntamento combinato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a452" ANNOTATION_REF="a451">
-                <ANNOTATION_VALUE>fratellone pan</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a471" ANNOTATION_REF="a470">
-                <ANNOTATION_VALUE>esatto lei è piccolo grasso perché è piccolina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a496" ANNOTATION_REF="a495">
-                <ANNOTATION_VALUE>e lui è fratellino pan</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a529" ANNOTATION_REF="a528">
-                <ANNOTATION_VALUE>e poi c'è lei che invece è sorellona pan</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a658" ANNOTATION_REF="a657">
-                <ANNOTATION_VALUE>no che carino è il pesce com'è che si chiama tipo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB136" PARENT_REF="ref@PSB136">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -9013,7 +8969,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a111" ANNOTATION_REF="a109">
-                <ANNOTATION_VALUE>vabbè è il classico #xiang qin</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè è il classico xiang qin</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9333,7 +9289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a394" ANNOTATION_REF="a393">
-                <ANNOTATION_VALUE>forse da #penguin</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse da penguin</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9428,7 +9384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a453" ANNOTATION_REF="a451">
-                <ANNOTATION_VALUE>#_ pangege</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pangege</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9453,7 +9409,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a472" ANNOTATION_REF="a470">
-                <ANNOTATION_VALUE>esatto lei è #xiao pang perché è piccolina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esatto lei è xiao pang perché è piccolina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9493,7 +9449,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a497" ANNOTATION_REF="a495">
-                <ANNOTATION_VALUE>e lui è #pan didi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui è pan didi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9543,7 +9499,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a528">
-                <ANNOTATION_VALUE>e poi c'è lei che invece è #pan jiejie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi c'è lei che invece è pan jiejie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10598,7 +10554,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1640" ANNOTATION_REF="a1639">
-                <ANNOTATION_VALUE>sì molto elegante molto #fan[cy]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì molto elegante molto fan[cy]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10768,7 +10724,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1764" ANNOTATION_REF="a1763">
-                <ANNOTATION_VALUE>e [poi] a parte che è una genialata perché mafia è scritto #mat #fia che quindi #mat vuol dire sapore in coreano quindi ci sta un [sacco]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e [poi] a parte che è una genialata perché mafia è scritto mat fia che quindi mat vuol dire sapore in coreano quindi ci sta un [sacco]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

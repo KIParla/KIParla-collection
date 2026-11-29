@@ -13631,13 +13631,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB003" PARENT_REF="ref@PSB003">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2066" ANNOTATION_REF="a2065">
-                <ANNOTATION_VALUE>quindi una volta ho detto femminile signora cioè proprio femmina signora in cinese</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB003" PARENT_REF="ref@PSB003">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a18" ANNOTATION_REF="a17">
@@ -14531,7 +14524,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a976" ANNOTATION_REF="a975">
-                <ANNOTATION_VALUE>[(anch'io $risco)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(anch'io risco)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14871,7 +14864,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1454" ANNOTATION_REF="a1453">
-                <ANNOTATION_VALUE>sì uno s[ente chi $pa]rle per capire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì uno s[ente chi pa]rle per capire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15341,7 +15334,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2067" ANNOTATION_REF="a2065">
-                <ANNOTATION_VALUE>quindi una volta ho detto #nv #a #yi c(io)è proprio femmina (.) signora (.) in cinese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi una volta ho detto nv a yi c(io)è proprio femmina (.) signora (.) in cinese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15616,7 +15609,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2459" ANNOTATION_REF="a2458">
-                <ANNOTATION_VALUE>@lin è #wu #yu</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@lin è wu yu</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15626,7 +15619,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2467" ANNOTATION_REF="a2466">
-                <ANNOTATION_VALUE>[eh] però c'è però un dialetto cinese che si chiama #wu #yu hanno creato pure delle pagine</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh] però c'è però un dialetto cinese che si chiama wu yu hanno creato pure delle pagine</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

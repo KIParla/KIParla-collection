@@ -240,42 +240,15 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST209" PARENT_REF="ref@PST209">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>italiano però se non riesce a rispondere in italiano va bene anche in spagnolo okay?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a28" ANNOTATION_REF="a27">
-                <ANNOTATION_VALUE>sì sull'indipendenza</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a57" ANNOTATION_REF="a56">
-                <ANNOTATION_VALUE>ah da dove cominciamo eh come ti come ti chiami</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a128" ANNOTATION_REF="a127">
-                <ANNOTATION_VALUE>come si festeggia l'indipendenza in perù e come si festeggia qua a torino?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a157" ANNOTATION_REF="a156">
-                <ANNOTATION_VALUE>la storia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST209" PARENT_REF="ref@PST209">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>#_ italiano pero si: n~ no puede responder en italiano normal en español okay?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>italiano pero si: n~ no puede responder en italiano normal en español okay?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a29" ANNOTATION_REF="a27">
-                <ANNOTATION_VALUE>#_ sí:: sobre la [independencia xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sí:: sobre la [independencia xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -295,7 +268,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a58" ANNOTATION_REF="a56">
-                <ANNOTATION_VALUE>a:::h (#dónde #comenzamos #entonces) e::h come ti come ti chiami,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:::h (dónde comenzamos entonces) e::h come ti come ti chiami,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -335,7 +308,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a129" ANNOTATION_REF="a127">
-                <ANNOTATION_VALUE>#cómo si festeggia la #independencia in perù e come si festeggia qua a torino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cómo si festeggia la independencia in perù e come si festeggia qua a torino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -350,7 +323,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a156">
-                <ANNOTATION_VALUE>la #historia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la historia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -581,77 +554,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST066" PARENT_REF="ref@PST066">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5" ANNOTATION_REF="a4">
-                <ANNOTATION_VALUE>solo che la gente viene qui a volte ti interromperò cosa fai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a14" ANNOTATION_REF="a13">
-                <ANNOTATION_VALUE>è finita giovane c'è solo quella piccola da mezzo litro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a17" ANNOTATION_REF="a16">
-                <ANNOTATION_VALUE>secondo frigorifero etichetta azzurra naturale</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a25" ANNOTATION_REF="a24">
-                <ANNOTATION_VALUE>ma di che si tratta, di domande sull'america latina?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a43" ANNOTATION_REF="a42">
-                <ANNOTATION_VALUE>eh due euro ragazzo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>ditemi in fretta ragazzi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>indescrivibile è la mia terra è parte della mia vita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a95" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>cerchiamo di diffondere il nostro folclore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a101" ANNOTATION_REF="a100">
-                <ANNOTATION_VALUE>eh in realtà sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a106" ANNOTATION_REF="a105">
-                <ANNOTATION_VALUE>e infatti io tre anni fa ho aperto un negozio con la vendita dei prodotti peruviani proprio per quello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a109" ANNOTATION_REF="a108">
-                <ANNOTATION_VALUE>e poi mia figlia è nata qua ho una figlia diciannove anni e lei da piccola voleva ballare le nostre il nostro folclore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a131" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>in perù festeggiamo con grande spirito di comunità è una data proprio che aspettiamo cioè è un punto di incontro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a144" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>faranno due giorni con attività per i bambini il nostro ballo tradizionale gastronomia peruviana e i ragazzi faranno il calcetto che si fa in perù</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST066" PARENT_REF="ref@PST066">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a4">
-                <ANNOTATION_VALUE>#_ sólo que aquí vienen a veces las personas te voy a interrumpir que vas a hacer un:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sólo que aquí vienen a veces las personas te voy a interrumpir que vas a hacer un:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -661,17 +567,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a15" ANNOTATION_REF="a13">
-                <ANNOTATION_VALUE>#_ se acabó: jo:ven, sólo hay pequeño de medio litro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se acabó: jo:ven, sólo hay pequeño de medio litro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a18" ANNOTATION_REF="a16">
-                <ANNOTATION_VALUE>#_ segundo frigider (.) etiqueta celeste natural,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>segundo frigider (.) etiqueta celeste natural,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a26" ANNOTATION_REF="a24">
-                <ANNOTATION_VALUE>ma s~ #*che #*se tratta #de: #las #preguntas #*de latino america del</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma s~ che se tratta de: las preguntas de latino america del</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -681,17 +587,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a44" ANNOTATION_REF="a42">
-                <ANNOTATION_VALUE>#_ e:::h dos euro(s) joven</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h dos euro(s) joven</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a48" ANNOTATION_REF="a47">
-                <ANNOTATION_VALUE>#gracias</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gracias</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a51" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>#_ ah beh dígame rapidito [(.) chicos]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah beh dígame rapidito [(.) chicos]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -716,12 +622,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>eh prospettiva poi volevo fare un po' #*de turismo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh prospettiva poi volevo fare un po' de turismo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a76" ANNOTATION_REF="a75">
-                <ANNOTATION_VALUE>sono venuta con l'idea #*de stare qui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono venuta con l'idea de stare qui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -746,42 +652,42 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a91" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>#indescriptible è la mia terra:: (.) e:::h è parte della mia vita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>indescriptible è la mia terra:: (.) e:::h è parte della mia vita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a93" ANNOTATION_REF="a92">
-                <ANNOTATION_VALUE>perù vuol dire tanto (.) non so mh ((inspira)) #cómo $espiegarte perché: essendo peruviana noi amiamo la nostra cultura (.) e:h la nostra gastronomia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perù vuol dire tanto (.) non so mh ((inspira)) cómo espiegarte perché: essendo peruviana noi amiamo la nostra cultura (.) e:h la nostra gastronomia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a96" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>cerchiamo #*de #difundir #el nostro #folclor</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cerchiamo de difundir el nostro folclor</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a102" ANNOTATION_REF="a100">
-                <ANNOTATION_VALUE>#_ e::::h la verdad (.) s:ì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::h la verdad (.) s:ì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a104" ANNOTATION_REF="a103">
-                <ANNOTATION_VALUE>#porque::: #siendo: (.) essendo che noi (.) peruviani non rinunciamo alle nostre tradizione (.) eh la gastronomia noi cerchiamo di: (.) di prepararlo qui coi (.) i cibi che sono proprio nostri tradizionali</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque::: siendo: (.) essendo che noi (.) peruviani non rinunciamo alle nostre tradizione (.) eh la gastronomia noi cerchiamo di: (.) di prepararlo qui coi (.) i cibi che sono proprio nostri tradizionali</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a107" ANNOTATION_REF="a105">
-                <ANNOTATION_VALUE>e infatti io:: tre anni fa ho aperto un negozio (.) con la #venta dei prodotti peruviani (.) proprio per quello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e infatti io:: tre anni fa ho aperto un negozio (.) con la venta dei prodotti peruviani (.) proprio per quello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a110" ANNOTATION_REF="a108">
-                <ANNOTATION_VALUE>e poi mia figlia è nata qua ho una figlia diciannove anni (.) e lei da piccola voleva (.) ballare le nostre:: (.) il nostro #folclor</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi mia figlia è nata qua ho una figlia diciannove anni (.) e lei da piccola voleva (.) ballare le nostre:: (.) il nostro folclor</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a114" ANNOTATION_REF="a113">
-                <ANNOTATION_VALUE>e quindi io la portavo alla $escuola di ballo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi io la portavo alla escuola di ballo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -806,7 +712,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>in perù festeggiamo con gran #compañerismo (.) è una data proprio (.) che aspettiamo (.) &gt;cioè&lt; è un punto di incontro (.) è gioia per noi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in perù festeggiamo con gran compañerismo (.) è una data proprio (.) che aspettiamo (.) &gt;cioè&lt; è un punto di incontro (.) è gioia per noi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -816,7 +722,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>qua celebriamo #*de qualche maniera si:: fa le organizzazione (.) che fanno questa celebrazione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qua celebriamo de qualche maniera si:: fa le organizzazione (.) che fanno questa celebrazione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -831,7 +737,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a145" ANNOTATION_REF="a143">
-                <ANNOTATION_VALUE>faranno due giorni co::n #diversión per i bambini (.) #nuestro ballo #folclórico gastronomia peruviana (.) e: i ragazzi faranno il calcetto che si fa: in perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>faranno due giorni co::n diversión per i bambini (.) nuestro ballo folclórico gastronomia peruviana (.) e: i ragazzi faranno il calcetto che si fa: in perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -841,12 +747,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a149" ANNOTATION_REF="a148">
-                <ANNOTATION_VALUE>e faranno anche portano gli artisti del perù (.) giorno ventisette arriva una (.) ragazza il giorno ventotto un'altra ragazza che fa musica cumbia #tropical</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e faranno anche portano gli artisti del perù (.) giorno ventisette arriva una (.) ragazza il giorno ventotto un'altra ragazza che fa musica cumbia tropical</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a151" ANNOTATION_REF="a150">
-                <ANNOTATION_VALUE>e quindi (.) è questo (.) #el programma noi celebriamo sempre tutti gli anni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi (.) è questo (.) el programma noi celebriamo sempre tutti gli anni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -926,17 +832,10 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@??" PARENT_REF="ref@??">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>guarda c'è bianca rossa e blu</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a11">
-                <ANNOTATION_VALUE>#_ un agua grande</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un agua grande</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -946,7 +845,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a23" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>mira está la #blanca, la la #roja #y::: la #azul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mira está la blanca, la la roja y::: la azul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -977,37 +876,20 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST063" PARENT_REF="ref@PST063">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a31" ANNOTATION_REF="a30">
-                <ANNOTATION_VALUE>sì in generale</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a37">
-                <ANNOTATION_VALUE>sulla festa come la festeggiamo nel nostro paese e come la festeggiano a torino</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a98" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>c'è qualcosa che ti xx del perù</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST063" PARENT_REF="ref@PST063">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a32" ANNOTATION_REF="a30">
-                <ANNOTATION_VALUE>#_ [sì en gene]ral (.) [sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì en gene]ral (.) [sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a39" ANNOTATION_REF="a37">
-                <ANNOTATION_VALUE>#_ sobre la fiesta más que todo (.) [e::::h] cómo los festejamos e::n el país como lo festejan en torino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sobre la fiesta más que todo (.) [e::::h] cómo los festejamos e::n el país como lo festejan en torino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a99" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>#_ hay algo que te xx del perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hay algo que te xx del perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

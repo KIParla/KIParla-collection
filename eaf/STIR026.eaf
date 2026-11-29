@@ -4806,28 +4806,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST060" PARENT_REF="ref@PST060">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a662" ANNOTATION_REF="a661">
-                <ANNOTATION_VALUE>che so solo come si chiama in rumeno non so come si chiama in italiano che è fisarmonica</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a961" ANNOTATION_REF="a960">
-                <ANNOTATION_VALUE>di cristo è risorto e è risorto veramente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a970" ANNOTATION_REF="a969">
-                <ANNOTATION_VALUE>e dici cristo è risorto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a977" ANNOTATION_REF="a976">
-                <ANNOTATION_VALUE>e lui dice è risorto veramente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST060" PARENT_REF="ref@PST060">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -5721,7 +5699,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a663" ANNOTATION_REF="a661">
-                <ANNOTATION_VALUE>che so solo come si chiama: in: rumeno non so come [si chiama: in it]aliano che=è #acordeonul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che so solo come si chiama: in: rumeno non so come [si chiama: in it]aliano che=è acordeonul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5811,7 +5789,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a719" ANNOTATION_REF="a718">
-                <ANNOTATION_VALUE>ci sono quelli #avansați che sono quelli avan~ avanz~ cioè più::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci sono quelli avansați che sono quelli avan~ avanz~ cioè più::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5821,7 +5799,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a723" ANNOTATION_REF="a722">
-                <ANNOTATION_VALUE>ci sono #intermediar che sono quelli di livello medio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci sono intermediar che sono quelli di livello medio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5851,7 +5829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a737" ANNOTATION_REF="a736">
-                <ANNOTATION_VALUE>fino ad arrivare alla massima che sarebbe: quello dei: avanzati [#avansați]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fino ad arrivare alla massima che sarebbe: quello dei: avanzati [avansați]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6151,7 +6129,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a962" ANNOTATION_REF="a960">
-                <ANNOTATION_VALUE>di: #hristos #a #înviat e #adevărat #a #înviat</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di: hristos a înviat e adevărat a înviat</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6171,7 +6149,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a971" ANNOTATION_REF="a969">
-                <ANNOTATION_VALUE>e dici #hristos #a #înviat</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e dici hristos a înviat</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6181,7 +6159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a978" ANNOTATION_REF="a976">
-                <ANNOTATION_VALUE>e lui dice #adevărat #a #înviat</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui dice adevărat a înviat</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

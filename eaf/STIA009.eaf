@@ -2380,13 +2380,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST206" PARENT_REF="ref@PST206">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a37" ANNOTATION_REF="a36">
-                <ANNOTATION_VALUE>dopo?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST206" PARENT_REF="ref@PST206">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2425,7 +2418,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a36">
-                <ANNOTATION_VALUE>#baʕdēn?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>baʕdēn?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3220,7 +3213,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1085" ANNOTATION_REF="a1084">
-                <ANNOTATION_VALUE>[#sa~, #salam]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sa~, salam]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5751,288 +5744,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST017" PARENT_REF="ref@PST017">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>solamente in marocco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a29" ANNOTATION_REF="a28">
-                <ANNOTATION_VALUE>fino alla quarta elementare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a34" ANNOTATION_REF="a33">
-                <ANNOTATION_VALUE>dopo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>poi sono arrivata qui e ho iniziato la quinta elementare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a47" ANNOTATION_REF="a46">
-                <ANNOTATION_VALUE>e sono venuta qui da mio padre che era qui</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>da dall'anno dal duemila</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a53" ANNOTATION_REF="a52">
-                <ANNOTATION_VALUE>e noi siamo arrivati qui nel duemilasette</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a60" ANNOTATION_REF="a59">
-                <ANNOTATION_VALUE>papà, mamma e mio fratello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a77" ANNOTATION_REF="a76">
-                <ANNOTATION_VALUE>perché</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a82" ANNOTATION_REF="a81">
-                <ANNOTATION_VALUE>eh lo posso usare nel lavoro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a89" ANNOTATION_REF="a88">
-                <ANNOTATION_VALUE>eh l'arabo mi può aiutare nel lavoro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a92" ANNOTATION_REF="a91">
-                <ANNOTATION_VALUE>anche l'italiano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a95" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>ma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a98" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>mi ritengo cioè fortunata, che l'arabo non è una lingua che si impara</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a101" ANNOTATION_REF="a100">
-                <ANNOTATION_VALUE>cioè molto facilmente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a104" ANNOTATION_REF="a103">
-                <ANNOTATION_VALUE>meglio per me cioè come lingua madre</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a117" ANNOTATION_REF="a116">
-                <ANNOTATION_VALUE>non lo so cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a122" ANNOTATION_REF="a121">
-                <ANNOTATION_VALUE>o sette</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a127" ANNOTATION_REF="a126">
-                <ANNOTATION_VALUE>ehm cioè sei</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a170" ANNOTATION_REF="a169">
-                <ANNOTATION_VALUE>quindi ehm e non ero per nulla capace di parlare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a173" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>non ero per nulla capace di parlare italiano neanche le lezioni potevo seguirle</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a176" ANNOTATION_REF="a175">
-                <ANNOTATION_VALUE>bene non capivo per nulla cosa stava dicendo la prof</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a179" ANNOTATION_REF="a178">
-                <ANNOTATION_VALUE>poi anche in prima, seconda</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>anche anche se la professoressa non mi ricordo di che</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a189" ANNOTATION_REF="a188">
-                <ANNOTATION_VALUE>ricordo che la professoressa iniziò il programma dall'inizio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a193">
-                <ANNOTATION_VALUE>anche lì, non stavo capendo niente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a197" ANNOTATION_REF="a196">
-                <ANNOTATION_VALUE>quindi anche se rispiegavano non stavo capendo nulla e così cioè</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a202" ANNOTATION_REF="a201">
-                <ANNOTATION_VALUE>è andata così addirittura non ho neanche avuto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a205" ANNOTATION_REF="a204">
-                <ANNOTATION_VALUE>non mi è arrivata l'occasione eh cioè non ho trovato</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a208" ANNOTATION_REF="a207">
-                <ANNOTATION_VALUE>ho trovato una lezione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a215" ANNOTATION_REF="a214">
-                <ANNOTATION_VALUE>nella scuola</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>sono capitata in un anno in cui se non avessi studiato italiano fino al punto di capire cosa stava dicendo la prof</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a221" ANNOTATION_REF="a220">
-                <ANNOTATION_VALUE>era ormai troppo tardi perché il programma era</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a232" ANNOTATION_REF="a231">
-                <ANNOTATION_VALUE>dico niente di che sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a249" ANNOTATION_REF="a248">
-                <ANNOTATION_VALUE>perché in arabo anche se ho fatto sono andata a scuola in in in marocco fino alla quarta elementare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>ma scrivere mi è troppo difficile cioè prendere appunti in arabo mi è troppo difficile, preferisco prendere appunti in italiano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a255" ANNOTATION_REF="a254">
-                <ANNOTATION_VALUE>è più facile cioè scrivo eh cioè scrivo subito, scrivo a mano subito, è difficile scriverlo in arabo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>al punto che se cioè c'è uno che legge un testo scritto in arabo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a261" ANNOTATION_REF="a260">
-                <ANNOTATION_VALUE>probabilmente scrivo in italiano cioè non scrivo in arabo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a270" ANNOTATION_REF="a269">
-                <ANNOTATION_VALUE>cioè mi trovo pure quando parlo mi trovo a m~</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a531" ANNOTATION_REF="a530">
-                <ANNOTATION_VALUE>cioè eh i miei compagni là in marocco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a536" ANNOTATION_REF="a535">
-                <ANNOTATION_VALUE>cioè parlano con te</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a539" ANNOTATION_REF="a538">
-                <ANNOTATION_VALUE>anche se tu stavi zitta</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a542" ANNOTATION_REF="a541">
-                <ANNOTATION_VALUE>non parlavano con te</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a545" ANNOTATION_REF="a544">
-                <ANNOTATION_VALUE>non</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a638" ANNOTATION_REF="a637">
-                <ANNOTATION_VALUE>ultimamente cioè cioè possono accettare quelli che hanno la laurea</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a641" ANNOTATION_REF="a640">
-                <ANNOTATION_VALUE>e in un paese estero posso anche cioè posso essere anche pagata bene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a872" ANNOTATION_REF="a871">
-                <ANNOTATION_VALUE>non ci sono parole difficili e avanzate</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1131" ANNOTATION_REF="a1130">
-                <ANNOTATION_VALUE>cioè che uno viva</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1136" ANNOTATION_REF="a1135">
-                <ANNOTATION_VALUE>cioè un dio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1195" ANNOTATION_REF="a1194">
-                <ANNOTATION_VALUE>sì però dico che meno cioè meno male che so l'arabo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1334" ANNOTATION_REF="a1333">
-                <ANNOTATION_VALUE>non si impiccia nella tua vita</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1341" ANNOTATION_REF="a1340">
-                <ANNOTATION_VALUE>la gente si impiccia ti dice cosa devi fare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1350" ANNOTATION_REF="a1349">
-                <ANNOTATION_VALUE>che le persone cioè non sono unite</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1355" ANNOTATION_REF="a1354">
-                <ANNOTATION_VALUE>nel suo quartiere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1358" ANNOTATION_REF="a1357">
-                <ANNOTATION_VALUE>non sono socievoli e poi ultimamente sento che c'è più razzismo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST017" PARENT_REF="ref@PST017">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -6061,7 +5772,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a23" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>#_ bǝs fi-l-maghrǝb</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bǝs fi-l-maghrǝb</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6071,17 +5782,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a28">
-                <ANNOTATION_VALUE>#l-ḥadd #ǝ:: (.) #rabaʕa elementare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l-ḥadd ǝ:: (.) rabaʕa elementare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a35" ANNOTATION_REF="a33">
-                <ANNOTATION_VALUE>#[baʕdēn]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[baʕdēn]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a41" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>#baʕdēn #gət #hīna. #w~ #btədīt e::h la quinta elementare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>baʕdēn gət hīna. w~ btədīt e::h la quinta elementare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6091,22 +5802,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a48" ANNOTATION_REF="a46">
-                <ANNOTATION_VALUE>#_ ǝ: gət hīna: ʕand bābā, w-kān hīna::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ǝ: gət hīna: ʕand bābā, w-kān hīna::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a51" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>#min: #el (.) #min #is-sana: (.) #min il duemila</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>min: el (.) min is-sana: (.) min il duemila</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a54" ANNOTATION_REF="a52">
-                <ANNOTATION_VALUE>#fa-ḥna #b-hīna nel duemilasette.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fa-ḥna b-hīna nel duemilasette.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a61" ANNOTATION_REF="a59">
-                <ANNOTATION_VALUE>#ḅa:ḅā, #ṃāṃā, (.) #w-axū-ya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḅa:ḅā, ṃāṃā, (.) w-axū-ya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6126,7 +5837,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a78" ANNOTATION_REF="a76">
-                <ANNOTATION_VALUE>#ʔaḥsan:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔaḥsan:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6136,7 +5847,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a83" ANNOTATION_REF="a81">
-                <ANNOTATION_VALUE>#_ ǝ: mumkin astaʕmil-u: fi-sh-shughul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ǝ: mumkin astaʕmil-u: fi-sh-shughul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6146,32 +5857,32 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a88">
-                <ANNOTATION_VALUE>#_ e: l-ʕarabi mumkin: yfīdi fi-sh-shughul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: l-ʕarabi mumkin: yfīdi fi-sh-shughul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a93" ANNOTATION_REF="a91">
-                <ANNOTATION_VALUE>#_ ḥatta l-īṭālī</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḥatta l-īṭālī</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a96" ANNOTATION_REF="a94">
-                <ANNOTATION_VALUE>#bǝs::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bǝs::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a99" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>mi ritengo: #yaʕni fortunata, che l'arabo #mish una lingua che si impara</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi ritengo: yaʕni fortunata, che l'arabo mish una lingua che si impara</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a102" ANNOTATION_REF="a100">
-                <ANNOTATION_VALUE>#yaʕni molto facilmente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni molto facilmente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a105" ANNOTATION_REF="a103">
-                <ANNOTATION_VALUE>#ʔaḥsan #min-ni: #yaʕni come lingua madre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔaḥsan min-ni: yaʕni come lingua madre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6186,7 +5897,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a118" ANNOTATION_REF="a116">
-                <ANNOTATION_VALUE>non lo s~ #yaʕni::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non lo s~ yaʕni::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6196,12 +5907,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a123" ANNOTATION_REF="a121">
-                <ANNOTATION_VALUE>#wəlla sette</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wəlla sette</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a128" ANNOTATION_REF="a126">
-                <ANNOTATION_VALUE>ehm (.) #yaʕni sei</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm (.) yaʕni sei</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6271,22 +5982,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a171" ANNOTATION_REF="a169">
-                <ANNOTATION_VALUE>quindi: eh:m #u:~lissa #ma-kull-ish #b-aʕraf #atkellem:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi: eh:m u:~lissa ma-kull-ish b-aʕraf atkellem:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a174" ANNOTATION_REF="a172">
-                <ANNOTATION_VALUE>#lissa #ma-kull-ish #b-aʕraf #atkellem italiano neanche le lezioni potevo seguirle:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lissa ma-kull-ish b-aʕraf atkellem italiano neanche le lezioni potevo seguirle:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a177" ANNOTATION_REF="a175">
-                <ANNOTATION_VALUE>be:ne, #ma-kull-ish #b-afham cosa stava: (.) dicendo la prof,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>be:ne, ma-kull-ish b-afham cosa stava: (.) dicendo la prof,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a180" ANNOTATION_REF="a178">
-                <ANNOTATION_VALUE>#bāʕdēn anche in prima, seconda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bāʕdēn anche in prima, seconda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6296,7 +6007,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a185" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>#ḥatta anche se (.) la professoressa, &gt;non mi ricordo di che&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḥatta anche se (.) la professoressa, &gt;non mi ricordo di che&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6306,7 +6017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a190" ANNOTATION_REF="a188">
-                <ANNOTATION_VALUE>&gt;ricordo che&lt; la professoressa #badaʔt il programma dall'inizio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;ricordo che&lt; la professoressa badaʔt il programma dall'inizio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6316,27 +6027,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a195" ANNOTATION_REF="a193">
-                <ANNOTATION_VALUE>anche lì, #ma-kunti-sh #fahma #ḥāga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche lì, ma-kunti-sh fahma ḥāga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a198" ANNOTATION_REF="a196">
-                <ANNOTATION_VALUE>quindi, anche se rispiegavano, &gt;#kunti-sh #fahma #ḥāga&lt;. #w #kāda. #°yaʕni.°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi, anche se rispiegavano, &gt;kunti-sh fahma ḥāga&lt;. w kāda. °yaʕni.°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a203" ANNOTATION_REF="a201">
-                <ANNOTATION_VALUE>[è andata] così, #ḥatta #ma-laʔēt-sh:: neanche:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è andata] così, ḥatta ma-laʔēt-sh:: neanche:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a206" ANNOTATION_REF="a204">
-                <ANNOTATION_VALUE>#_ ma-gət-ni-sh fursa, e::h &gt;yaʕni&lt; ʔalāʔi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma-gət-ni-sh fursa, e::h &gt;yaʕni&lt; ʔalāʔi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a209" ANNOTATION_REF="a207">
-                <ANNOTATION_VALUE>#ʔalāʔi una lezione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔalāʔi una lezione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6346,17 +6057,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a216" ANNOTATION_REF="a214">
-                <ANNOTATION_VALUE>#f-la scuola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>f-la scuola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a219" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>#ʔalāʔi #shi #sana, #illi:: #law #ma #kunt #taʕallamt #l-iṭālī #ḥatta #b-afham cosa stava dicendo la prof</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔalāʔi shi sana, illi:: law ma kunt taʕallamt l-iṭālī ḥatta b-afham cosa stava dicendo la prof</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a222" ANNOTATION_REF="a220">
-                <ANNOTATION_VALUE>era ormai troppo tardi. #ashan il programma era::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era ormai troppo tardi. ashan il programma era::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6371,7 +6082,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a233" ANNOTATION_REF="a231">
-                <ANNOTATION_VALUE>#ʔamīn: (.) [niente di che (.) sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ʔamīn: (.) [niente di che (.) sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6391,27 +6102,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a248">
-                <ANNOTATION_VALUE>perché &gt;in arabo&lt; anche se:: ho fatto: sono andata a scuola #f~ in, in marocco, fino alla quarta elementare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché &gt;in arabo&lt; anche se:: ho fatto: sono andata a scuola f~ in, in marocco, fino alla quarta elementare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a253" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>#bǝṣ:: scrivere, mi è troppo difficile. &gt;#yaʕni&lt; prendere appunti in arabo mi è troppo difficile, preferisco prendere appunti in italiano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bǝṣ:: scrivere, mi è troppo difficile. &gt;yaʕni&lt; prendere appunti in arabo mi è troppo difficile, preferisco prendere appunti in italiano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a254">
-                <ANNOTATION_VALUE>è più facile &gt;#yaʕni&lt; #b-aktib (.) e:hm &gt;#yaʕni&lt; #b-aktib: subito:, #b-axaṭṭ subito:, è difficile #b-aktib-u #bi #l-ʕarabī</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è più facile &gt;yaʕni&lt; b-aktib (.) e:hm &gt;yaʕni&lt; b-aktib: subito:, b-axaṭṭ subito:, è difficile b-aktib-u bi l-ʕarabī</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a259" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>#_ ḥatta law kān yaʕni fi-waḥad bi:: b-iʔrʔi muḥarrar bi-l-ʕarabī</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḥatta law kān yaʕni fi-waḥad bi:: b-iʔrʔi muḥarrar bi-l-ʕarabī</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a262" ANNOTATION_REF="a260">
-                <ANNOTATION_VALUE>#_ atlaʔi in-ni aktib bi-l-iṭālī . yaʕni mush aktib al-ʕarab.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>atlaʔi in-ni aktib bi-l-iṭālī . yaʕni mush aktib al-ʕarab.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6421,7 +6132,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a271" ANNOTATION_REF="a269">
-                <ANNOTATION_VALUE>#_ yaʕni:: b-ǝtlaʔi ḥatta:: lamma b-ǝtkellǝm (.) laʔi=ni m~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni:: b-ǝtlaʔi ḥatta:: lamma b-ǝtkellǝm (.) laʔi=ni m~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6846,7 +6557,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a530">
-                <ANNOTATION_VALUE>#yaʕni:: e::h i miei compagni #hnāk #fi #l-maghrǝb</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni:: e::h i miei compagni hnāk fi l-maghrǝb</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6856,22 +6567,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a537" ANNOTATION_REF="a535">
-                <ANNOTATION_VALUE>#_ yaʕni bi-ytkellimu mʕā-k,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni bi-ytkellimu mʕā-k,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a540" ANNOTATION_REF="a538">
-                <ANNOTATION_VALUE>#ḥatta se tu stavi zitta,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ḥatta se tu stavi zitta,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a543" ANNOTATION_REF="a541">
-                <ANNOTATION_VALUE>#_ ma kā nu bi-ytkellimu mʕā-k</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma kā nu bi-ytkellimu mʕā-k</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a546" ANNOTATION_REF="a544">
-                <ANNOTATION_VALUE>#mush~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mush~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7051,12 +6762,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a639" ANNOTATION_REF="a637">
-                <ANNOTATION_VALUE>ultimamente #yaʕn~ #yaʕni possono accettare quelli che hanno la laurea</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ultimamente yaʕn~ yaʕni possono accettare quelli che hanno la laurea</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a642" ANNOTATION_REF="a640">
-                <ANNOTATION_VALUE># e in un paese estero posso anche #yaʕni posso essere anche pagata bene</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e in un paese estero posso anche yaʕni posso essere anche pagata bene</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7456,7 +7167,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a873" ANNOTATION_REF="a871">
-                <ANNOTATION_VALUE>#ma-fī-sh: parole difficili e avanzate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma-fī-sh: parole difficili e avanzate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7466,7 +7177,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a881" ANNOTATION_REF="a880">
-                <ANNOTATION_VALUE># &gt;yaʕni&lt; riesco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;yaʕni&lt; riesco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7786,7 +7497,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1083" ANNOTATION_REF="a1082">
-                <ANNOTATION_VALUE>[se scrivo ciao in, in] arabo che si dice #salām, scrivo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[se scrivo ciao in, in] arabo che si dice salām, scrivo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7861,7 +7572,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1132" ANNOTATION_REF="a1130">
-                <ANNOTATION_VALUE>#yaʕni #waḥǝd #ʕaysh senza: avere una religione.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni waḥǝd ʕaysh senza: avere una religione.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7871,7 +7582,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1137" ANNOTATION_REF="a1135">
-                <ANNOTATION_VALUE>#yaʕni. un dio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>yaʕni. un dio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7951,7 +7662,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1196" ANNOTATION_REF="a1194">
-                <ANNOTATION_VALUE>sì. però: dico che, m::h meno~ &gt;#yaʕni:&lt; meno male che so l'arabo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì. però: dico che, m::h meno~ &gt;yaʕni:&lt; meno male che so l'arabo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8246,7 +7957,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1335" ANNOTATION_REF="a1333">
-                <ANNOTATION_VALUE>non #b-tǝdxal-sh #f-ḥaya:t-ǝk</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non b-tǝdxal-sh f-ḥaya:t-ǝk</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8256,7 +7967,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1342" ANNOTATION_REF="a1340">
-                <ANNOTATION_VALUE>#in-nēs #x #bi-tdaxal ti dice cosa devi fare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in-nēs x bi-tdaxal ti dice cosa devi fare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8276,7 +7987,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1351" ANNOTATION_REF="a1349">
-                <ANNOTATION_VALUE>che le persone, &gt;#yaʕni&lt; non sono #ijtimaʕī</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che le persone, &gt;yaʕni&lt; non sono ijtimaʕī</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8286,12 +7997,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1356" ANNOTATION_REF="a1354">
-                <ANNOTATION_VALUE>#_ fi-l-ḥayr-uh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fi-l-ḥayr-uh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1359" ANNOTATION_REF="a1357">
-                <ANNOTATION_VALUE>#mush #ijtimaʕīn, &gt;e poi ultimamente sento che:&lt; c'è più razzismo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mush ijtimaʕīn, &gt;e poi ultimamente sento che:&lt; c'è più razzismo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

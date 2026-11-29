@@ -15,7 +15,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-1	BOR007	2	1	[cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(0)
 2-2	BOR007	2	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(0)
 2-3	BOR007	2	3	occupi]?	occupi	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=7.491	_	_	_	0-6(0)
-3-0	BOI031	3	0	[°>allora<	allora	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=6.5	_	Fast=0-6(0)	_	0-6(0)
+3-0	BOI031	3	0	[°>allora<	allora	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=6.5	_	Fast=0-6	_	0-6(0)
 3-1	BOI031	3	1	io:°]	io	_	_	_	_	_	linguistic	_	_	Volume=Low	End=7.63	1x1	_	_	0-2(0)
 4-0	BOI031	4	0	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	Begin=8.08	_	_	_	_
 4-1	BOI031	4	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -47,7 +47,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 9-5	BOI031	9	5	pc	pc	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 9-6	BOI031	9	6	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 9-7	BOI031	9	7	cassiera	cassiera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-9-8	BOI031	9	8	>perché:<	perché	_	_	_	_	_	linguistic	_	_	_	End=21.447	5x1	Fast=0-6(0)	_	_
+9-8	BOI031	9	8	>perché:<	perché	_	_	_	_	_	linguistic	_	_	_	End=21.447	5x1	Fast=0-6	_	_
 10-0	BOI031	10	0	abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	Begin=22.047	_	_	_	_
 10-1	BOI031	10	1	tre	tre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 10-2	BOI031	10	2	linee	linee	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -71,8 +71,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 13-5	BOI031	13	5	anni	anni	_	_	_	_	_	linguistic	_	_	_	End=29.696	_	_	_	_
 14-0	BOR007	14	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=29.868	_	_	_	_
 14-1	BOR007	14	1	ok	ok	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-14-2	BOR007	14	2	>e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-14-3	BOR007	14	3	quindi<	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+14-2	BOR007	14	2	>e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+14-3	BOR007	14	3	quindi<	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 14-4	BOR007	14	4	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-5	BOR007	14	5	cambiato	cambiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-6	BOR007	14	6	però?	però	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=32.0	_	_	_	_
@@ -125,8 +125,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 21-0	BOR007	21	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=43.753|End=44.23	_	_	_	_
 22-0	BOR007	22	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=44.753|End=45.333	0x2	_	_	_
 23-0	BOR007	23	0	e::hm:::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=45.507|End=47.137	0x2,2x3	_	_	_
-24-0	BOR007	24	0	<è	è	_	_	_	_	_	linguistic	_	_	_	Begin=47.86	_	Slow=0-1(0)	_	_
-24-1	BOR007	24	1	quello>	quello	_	_	_	_	_	linguistic	_	_	_	End=49.013	_	Slow=0-6(0)	_	_
+24-0	BOR007	24	0	<è	è	_	_	_	_	_	linguistic	_	_	_	Begin=47.86	_	Slow=0-1	_	_
+24-1	BOR007	24	1	quello>	quello	_	_	_	_	_	linguistic	_	_	_	End=49.013	_	Slow=0-6	_	_
 25-0	BOR007	25	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=49.233	_	_	_	_
 25-1	BOR007	25	1	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 25-2	BOR007	25	2	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -159,7 +159,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 27-2	BOI031	27	2	mondo:	mondo	_	_	_	_	_	linguistic	_	_	_	End=61.118	4x1	_	_	_
 28-0	BOI031	28	0	del	del	_	_	_	_	_	linguistic	_	_	_	Begin=61.553	_	_	_	_
 28-1	BOI031	28	1	turismo:	turismo	_	_	_	_	_	linguistic	_	_	_	End=63.604	6x1	_	_	_
-29-0	BOI031	29	0	<però>	però	_	_	_	_	_	linguistic	_	_	_	Begin=64.933	_	Slow=0-4(0)	_	_
+29-0	BOI031	29	0	<però>	però	_	_	_	_	_	linguistic	_	_	_	Begin=64.933	_	Slow=0-4	_	_
 29-1	BOI031	29	1	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-2	BOI031	29	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-3	BOI031	29	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -293,14 +293,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 52-0	BOR007	52	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=118.246	_	_	_	_
 52-1	BOR007	52	1	orari	orari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-2	BOR007	52	2	come::	come	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-52-3	BOR007	52	3	<fle[ssibili]tà>	flessibilità	_	_	_	_	_	linguistic	_	_	_	End=120.942	_	Slow=0-12(0)	_	3-10(9)
+52-3	BOR007	52	3	<fle[ssibili]tà>	flessibilità	_	_	_	_	_	linguistic	_	_	_	End=120.942	_	Slow=0-12	_	3-10(9)
 53-0	BOI031	53	0	[allora]	allora	_	_	_	_	_	linguistic	_	_	_	Begin=119.82|End=120.247	_	_	_	0-6(9)
 54-0	BOI031	54	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=120.976	_	_	_	_
 54-1	BOI031	54	1	orari	orari	_	_	_	_	_	linguistic	_	_	_	End=122.288	_	_	_	_
-55-0	BOI031	55	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=122.623	_	Slow=0-1(0)	_	_
-55-1	BOI031	55	1	come:	come	_	_	_	_	_	linguistic	_	_	_	_	3x1	Slow=0-4(0)	_	_
-55-2	BOI031	55	2	clientela	clientela	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9(0)	_	_
-55-3	BOI031	55	3	preferirei::>	preferirei	_	_	_	_	_	linguistic	_	_	_	End=127.607	9x2	Slow=0-10(0)	_	_
+55-0	BOI031	55	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=122.623	_	Slow=0-1	_	_
+55-1	BOI031	55	1	come:	come	_	_	_	_	_	linguistic	_	_	_	_	3x1	Slow=0-4	_	_
+55-2	BOI031	55	2	clientela	clientela	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9	_	_
+55-3	BOI031	55	3	preferirei::>	preferirei	_	_	_	_	_	linguistic	_	_	_	End=127.607	9x2	Slow=0-10	_	_
 56-0	BOI031	56	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=127.707	_	_	_	_
 56-1	BOI031	56	1	salone	salone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 56-2	BOI031	56	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -505,7 +505,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 96-2	BOI031	96	2	pro]	pro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(15)
 96-3	BOI031	96	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-4	BOI031	96	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-96-5	BOI031	96	5	<parte>	parte	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+96-5	BOI031	96	5	<parte>	parte	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 96-6	BOI031	96	6	economica	economica	_	_	_	_	_	linguistic	_	_	_	End=211.972	_	_	_	_
 97-0	BOR007	97	0	°mhmh°	mhmh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=212.176|End=212.542	_	_	_	_
 98-0	BOI031	98	0	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=212.63	_	_	_	_
@@ -839,8 +839,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 168-8	BOI031	168	8	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 168-9	BOI031	168	9	mese	mese	_	_	_	_	_	linguistic	_	_	_	End=341.829	_	_	_	_
 169-0	BOR007	169	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=342.077|End=342.343	_	_	_	_
-170-0	BOI031	170	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=342.833	_	Slow=0-1(0)	_	_
-170-1	BOI031	170	1	poi>	poi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+170-0	BOI031	170	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=342.833	_	Slow=0-1	_	_
+170-1	BOI031	170	1	poi>	poi	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 170-2	BOI031	170	2	quasi	quasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 170-3	BOI031	170	3	nessuno	nessuno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 170-4	BOI031	170	4	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1014,8 +1014,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 203-8	BOI031	203	8	un:	un	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 203-9	BOI031	203	9	annetto	annetto	_	_	_	_	_	linguistic	_	_	_	End=415.102	_	_	_	_
 204-0	BOR007	204	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=415.169|End=415.44	_	_	_	_
-205-0	BOR007	205	0	>scusa	scusa	_	_	_	_	_	linguistic	_	_	_	Begin=415.887	_	Fast=0-5(0)	_	_
-205-1	BOR007	205	1	ma<	ma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+205-0	BOR007	205	0	>scusa	scusa	_	_	_	_	_	linguistic	_	_	_	Begin=415.887	_	Fast=0-5	_	_
+205-1	BOR007	205	1	ma<	ma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 205-2	BOR007	205	2	quanti	quanti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 205-3	BOR007	205	3	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 205-4	BOR007	205	4	avevi	avevi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1187,7 +1187,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 238-11	BOR007	238	11	qua]	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(44)
 238-12	BOR007	238	12	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 238-13	BOR007	238	13	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=474.782	_	_	_	_
-239-0	BOI031	239	0	[<allora>]	allora	_	_	_	_	_	linguistic	_	_	_	Begin=472.6|End=474.121	_	Slow=0-6(0)	_	0-6(44)
+239-0	BOI031	239	0	[<allora>]	allora	_	_	_	_	_	linguistic	_	_	_	Begin=472.6|End=474.121	_	Slow=0-6	_	0-6(44)
 240-0	BOI031	240	0	m::h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=475.007|End=475.898	0x2	_	_	_
 241-0	BOI031	241	0	[diciamo]	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=475.977|End=476.768	_	_	_	0-7(45)
 242-0	BOR007	242	0	[o	o	_	_	_	_	_	linguistic	_	_	_	Begin=475.977	_	_	_	0-1(45)
@@ -1226,7 +1226,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 244-12	BOI031	244	12	condivido	condivido	_	_	_	_	_	linguistic	_	_	_	End=487.042	_	_	_	_
 245-0	BOR007	245	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=487.107|End=487.477	_	_	_	_
 246-0	BOI031	246	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=487.723|End=488.943	0x3	_	_	_
-247-0	BOI031	247	0	<diciamo>	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=490.269	_	Slow=0-7(0)	_	_
+247-0	BOI031	247	0	<diciamo>	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=490.269	_	Slow=0-7	_	_
 247-1	BOI031	247	1	che::	che	_	_	_	_	_	linguistic	_	_	_	End=492.534	2x2	_	_	_
 248-0	BOI031	248	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=493.653	_	_	_	_
 248-1	BOI031	248	1	volte	volte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1869,7 +1869,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 355-9	BOI031	355	9	ecco	ecco	_	_	_	_	_	linguistic	_	_	_	End=736.084	_	_	_	_
 356-0	BOR007	356	0	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=732.615|End=733.06	_	_	_	0-3(63)
 357-0	BOR007	357	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=736.061|End=736.438	_	_	_	_
-358-0	BOI031	358	0	<però:::>	però	_	_	_	_	_	linguistic	_	_	_	Begin=736.454|End=738.248	3x3	Slow=0-4(0)	_	_
+358-0	BOI031	358	0	<però:::>	però	_	_	_	_	_	linguistic	_	_	_	Begin=736.454|End=738.248	3x3	Slow=0-4	_	_
 359-0	BOI031	359	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=738.8	_	_	_	_
 359-1	BOI031	359	1	trovi	trovi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 359-2	BOI031	359	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2271,7 +2271,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 431-5	BOI031	431	5	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 431-6	BOI031	431	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 431-7	BOI031	431	7	depressione	depressione	_	_	_	_	_	linguistic	_	_	_	End=887.238	_	_	_	_
-432-0	BOI031	432	0	<infatti:>	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=887.646|End=888.712	6x1	Slow=0-7(0)	_	_
+432-0	BOI031	432	0	<infatti:>	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=887.646|End=888.712	6x1	Slow=0-7	_	_
 433-0	BOI031	433	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=889.14	_	_	_	_
 433-1	BOI031	433	1	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 433-2	BOI031	433	2	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2510,7 +2510,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 471-5	BOI031	471	5	perché:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 471-6	BOI031	471	6	ospita	ospita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 471-7	BOI031	471	7	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-471-8	BOI031	471	8	<fier[e::]>	fiere	_	_	_	_	_	linguistic	_	_	_	End=978.516	4x2	Slow=0-5(0)	_	4-5(97)
+471-8	BOI031	471	8	<fier[e::]>	fiere	_	_	_	_	_	linguistic	_	_	_	End=978.516	4x2	Slow=0-5	_	4-5(97)
 472-0	BOR007	472	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=977.915	_	_	_	0-2(97)
 472-1	BOR007	472	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(97)
 472-2	BOR007	472	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=978.462	_	_	_	0-2(97)
@@ -2725,7 +2725,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 510-0	BOR007	510	0	hai	hai	_	_	_	_	_	linguistic	_	_	_	Begin=1055.9	_	_	_	_
 510-1	BOR007	510	1	qualche	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 510-2	BOR007	510	2	hobby?	hobby	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1056.66	_	_	_	_
-511-0	BOI031	511	0	<allora>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1057.323	_	Slow=0-6(0)	_	_
+511-0	BOI031	511	0	<allora>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1057.323	_	Slow=0-6	_	_
 511-1	BOI031	511	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 511-2	BOI031	511	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 511-3	BOI031	511	3	che:::	che	_	_	_	_	_	linguistic	_	_	_	End=1059.964	2x3	_	_	_
@@ -3212,7 +3212,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 590-0	BOR007	590	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1225.815|End=1226.155	_	_	_	0-4(129)
 591-0	BOR007	591	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1227.054|End=1227.408	_	_	_	0-4(130)
 592-0	BOI031	592	0	al	al	_	_	_	_	_	linguistic	_	_	_	Begin=1227.569	_	_	_	_
-592-1	BOI031	592	1	<matis>	matis	_	_	_	_	_	linguistic	_	_	_	End=1228.761	_	Slow=0-5(0)	_	_
+592-1	BOI031	592	1	<matis>	matis	_	_	_	_	_	linguistic	_	_	_	End=1228.761	_	Slow=0-5	_	_
 593-0	BOR007	593	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1228.869	_	_	_	_
 593-1	BOR007	593	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 593-2	BOR007	593	2	andavi	andavi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3231,7 +3231,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 593-15	BOR007	593	15	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 593-16	BOR007	593	16	qu[a	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-3(131)
 593-17	BOR007	593	17	o:]	o	_	_	_	_	_	linguistic	_	_	_	End=1233.181	0x1	_	_	0-1(131)
-594-0	BOI031	594	0	<[allo]ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1232.546	_	Slow=0-6(0)	_	0-4(131)
+594-0	BOI031	594	0	<[allo]ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1232.546	_	Slow=0-6	_	0-4(131)
 594-1	BOI031	594	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1234.131	_	_	_	_
 595-0	BOI031	595	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1234.523|End=1234.844	_	_	_	_
 596-0	BOR007	596	0	anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=1235.077	_	_	_	_
@@ -3310,8 +3310,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 613-1	BOR007	613	1	tuo	tuo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 613-2	BOR007	613	2	[posto]:	posto	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	0-5(136)
 613-3	BOR007	613	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-613-4	BOR007	613	4	>dimmi	dimmi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-613-5	BOR007	613	5	dimmi<	dimmi	_	_	_	_	_	linguistic	_	_	_	End=1261.738	_	Fast=0-5(0)	_	_
+613-4	BOR007	613	4	>dimmi	dimmi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+613-5	BOR007	613	5	dimmi<	dimmi	_	_	_	_	_	linguistic	_	_	_	End=1261.738	_	Fast=0-5	_	_
 614-0	BOI031	614	0	[ecco]	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=1260.177|End=1260.511	_	_	_	0-4(136)
 615-0	BOI031	615	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1262.592	_	_	_	_
 615-1	BOI031	615	1	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3405,7 +3405,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 631-0	BOR007	631	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1301.4|End=1301.823	_	_	_	_
 632-0	BOR007	632	0	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=1302.131	_	_	_	_
 632-1	BOR007	632	1	dai	dai	_	_	_	_	_	linguistic	_	_	_	End=1302.572	_	_	_	_
-633-0	BOI031	633	0	°<no>°	no	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1302.572|End=1303.12	_	Slow=0-2(0)	_	_
+633-0	BOI031	633	0	°<no>°	no	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1302.572|End=1303.12	_	Slow=0-2	_	_
 634-0	BOR007	634	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1303.867	_	_	_	_
 634-1	BOR007	634	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 634-2	BOR007	634	2	perché:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_

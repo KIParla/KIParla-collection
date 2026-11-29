@@ -846,7 +846,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 123-11	PSB081	123	11	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-12	PSB081	123	12	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-13	PSB081	123	13	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-123-14	PSB081	123	14	$scata	scata	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=323.18	_	_	_	_
+123-14	PSB081	123	14	scata	scata	_	_	_	_	_	linguistic	_	_	_	End=323.18	_	_	_	_
 124-0	PSB082	124	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=323.198	_	_	_	_
 124-1	PSB082	124	1	certo	certo	_	_	_	_	_	linguistic	_	_	_	End=323.46	_	_	_	_
 125-0	PSB081	125	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=323.467	0x1	_	_	_
@@ -1329,7 +1329,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 206-2	PSB081	206	2	meno	meno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-3	PSB081	206	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-4	PSB081	206	4	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-206-5	PSB081	206	5	$bastanza	bastanza	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+206-5	PSB081	206	5	bastanza	bastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-6	PSB081	206	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-7	PSB081	206	7	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 206-8	PSB081	206	8	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1567,7 +1567,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 251-16	PSB081	251	16	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-17	PSB081	251	17	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-18	PSB081	251	18	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-251-19	PSB081	251	19	$bastanza	bastanza	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+251-19	PSB081	251	19	bastanza	bastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-20	PSB081	251	20	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=572.14	_	_	_	_
 252-0	PSB005	252	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=572.317|End=572.835	_	_	_	_
 253-0	PSB081	253	0	ciao	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=573.109	_	_	_	_
@@ -2127,7 +2127,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 361-6	PSB081	361	6	età	età	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 361-7	PSB081	361	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 361-8	PSB081	361	8	deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-361-9	PSB081	361	9	$servare	servare	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+361-9	PSB081	361	9	servare	servare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 361-10	PSB081	361	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 361-11	PSB081	361	11	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 361-12	PSB081	361	12	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2863,7 +2863,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 470-25	PSB081	470	25	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 470-26	PSB081	470	26	fortuna	fortuna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 470-27	PSB081	470	27	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-470-28	PSB081	470	28	$pia~	pia~	_	_	_	_	_	linguistic	_	Nonce=Yes	Interrupted=Yes	_	_	_	_	_
+470-28	PSB081	470	28	pia~	pia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 470-29	PSB081	470	29	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 470-30	PSB081	470	30	prende	prende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 470-31	PSB081	470	31	subito	subito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3327,7 +3327,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 548-1	PSB081	548	1	qua:	qua	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 548-2	PSB081	548	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-3	PSB081	548	3	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-548-4	PSB081	548	4	$bastanza	bastanza	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+548-4	PSB081	548	4	bastanza	bastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-5	PSB081	548	5	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-6	PSB081	548	6	quando	quando	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 548-7	PSB081	548	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -3682,7 +3682,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 608-0	PSB081	608	0	no:	no	_	_	_	_	_	linguistic	_	_	_	Begin=1375.885	1x1	_	_	_
 608-1	PSB081	608	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 608-2	PSB081	608	2	tempo	tempo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-608-3	PSB081	608	3	<libero:>	libero	_	_	_	_	_	linguistic	_	_	_	End=1377.98	5x1	Slow=0-6(0)	_	_
+608-3	PSB081	608	3	<libero:>	libero	_	_	_	_	_	linguistic	_	_	_	End=1377.98	5x1	Slow=0-6	_	_
 609-0	PSB081	609	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1378.724	_	_	_	_
 609-1	PSB081	609	1	quasi:	quasi	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 609-2	PSB081	609	2	quasi	quasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3874,7 +3874,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 628-8	PSB081	628	8	rotto	rotto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 628-9	PSB081	628	9	tre	tre	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 628-10	PSB081	628	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-628-11	PSB081	628	11	$costile	costile	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=1448.254	_	_	_	_
+628-11	PSB081	628	11	costile	costile	_	_	_	_	_	linguistic	_	_	_	End=1448.254	_	_	_	_
 629-0	PSB005	629	0	sì?	sì	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1448.366|End=1448.577	_	_	_	_
 630-0	PSB081	630	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1449.122|End=1449.419	_	_	_	_
 631-0	PSB082	631	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1449.83	_	_	_	_
@@ -4736,7 +4736,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 767-0	PSB081	767	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1727.266	_	_	_	_
 767-1	PSB081	767	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-2	PSB081	767	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-767-3	PSB081	767	3	$fide	fide	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+767-3	PSB081	767	3	fide	fide	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-4	PSB081	767	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-5	PSB081	767	5	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-6	PSB081	767	6	[tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(?)
@@ -5322,7 +5322,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 858-9	PSB081	858	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 858-10	PSB081	858	10	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 858-11	PSB081	858	11	nostro	nostro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-858-12	PSB081	858	12	$spendio	spendio	_	_	_	_	_	linguistic	_	Nonce=Yes	_	End=1934.295	_	_	_	_
+858-12	PSB081	858	12	spendio	spendio	_	_	_	_	_	linguistic	_	_	_	End=1934.295	_	_	_	_
 859-0	PSB005	859	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1931.805|End=1932.067	_	_	_	0-4(532)
 860-0	PSB082	860	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1931.805|End=1932.067	_	_	_	0-4(532)
 861-0	PSB082	861	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1934.878|End=1935.32	_	_	_	_
@@ -6594,9 +6594,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1066-0	PSB081	1066	0	deve	deve	_	_	_	_	_	linguistic	_	_	_	Begin=2363.054	_	_	_	_
 1066-1	PSB081	1066	1	insegnare	insegnare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1066-2	PSB081	1066	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1066-3	PSB081	1066	3	>lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-1066-4	PSB081	1066	4	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-1066-5	PSB081	1066	5	lavoro<	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+1066-3	PSB081	1066	3	>lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+1066-4	PSB081	1066	4	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+1066-5	PSB081	1066	5	lavoro<	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 1066-6	PSB081	1066	6	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1066-7	PSB081	1066	7	economico	economico	_	_	_	_	_	linguistic	_	_	_	End=2365.89	_	_	_	_
 1067-0	PSB082	1067	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2366.474|End=2366.772	_	_	_	_
@@ -6967,11 +6967,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1128-9	PSB082	1128	9	dare	dare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1128-10	PSB082	1128	10	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1128-11	PSB082	1128	11	soldi	soldi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1128-12	PSB082	1128	12	<a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-1128-13	PSB082	1128	13	famiglie	famiglie	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
-1128-14	PSB082	1128	14	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-1128-15	PSB082	1128	15	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-1128-16	PSB082	1128	16	figli>	figli	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+1128-12	PSB082	1128	12	<a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1	_	_
+1128-13	PSB082	1128	13	famiglie	famiglie	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
+1128-14	PSB082	1128	14	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+1128-15	PSB082	1128	15	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1	_	_
+1128-16	PSB082	1128	16	figli>	figli	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 1128-17	PSB082	1128	17	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1128-18	PSB082	1128	18	vogliono	vogliono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1128-19	PSB082	1128	19	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7446,7 +7446,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1196-2	PSB081	1196	2	italiani::	italiani	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	7x2	_	_	_
 1196-3	PSB081	1196	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1196-4	PSB081	1196	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1196-5	PSB081	1196	5	$bandonato	bandonato	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	_	_
+1196-5	PSB081	1196	5	bandonato	bandonato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1196-6	PSB081	1196	6	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1196-7	PSB081	1196	7	manca	manca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1196-8	PSB081	1196	8	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

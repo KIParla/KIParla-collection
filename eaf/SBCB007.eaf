@@ -3188,18 +3188,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB005" PARENT_REF="ref@PSB005">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1494" ANNOTATION_REF="a1493">
-                <ANNOTATION_VALUE>ah l'appropriazione delle terre</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1589" ANNOTATION_REF="a1588">
-                <ANNOTATION_VALUE>ah mente e macchina è quello sull'AI ho capito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB005" PARENT_REF="ref@PSB005">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4278,7 +4266,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1495" ANNOTATION_REF="a1493">
-                <ANNOTATION_VALUE># ah [il] (.) #land #grabbing</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah [il] (.) land grabbing</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4393,7 +4381,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1590" ANNOTATION_REF="a1588">
-                <ANNOTATION_VALUE># ah #mind e #machine è quello sul (.) [sull'ei] ai [ho capito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah mind e machine è quello sul (.) [sull'ei] ai [ho capito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8023,23 +8011,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB093" PARENT_REF="ref@PSB093">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a182" ANNOTATION_REF="a181">
-                <ANNOTATION_VALUE>cioè mi ha sorpreso molto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a805" ANNOTATION_REF="a804">
-                <ANNOTATION_VALUE>non c'è xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1660" ANNOTATION_REF="a1659">
-                <ANNOTATION_VALUE>uno questo del subcontinente india e l'altro è shock culturale</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB093" PARENT_REF="ref@PSB093">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a18" ANNOTATION_REF="a17">
@@ -8288,7 +8259,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a183" ANNOTATION_REF="a181">
-                <ANNOTATION_VALUE>#_ i mean it's so surprising</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i mean it's so surprising</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8418,7 +8389,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a273" ANNOTATION_REF="a272">
-                <ANNOTATION_VALUE># mangia #burek ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mangia burek ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8458,7 +8429,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a303" ANNOTATION_REF="a302">
-                <ANNOTATION_VALUE># tutto come ti chiami? #what #is #your #name? in inglese:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutto come ti chiami? what is your name? in inglese:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9113,7 +9084,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a806" ANNOTATION_REF="a804">
-                <ANNOTATION_VALUE>#_ [there's no] [xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[there's no] [xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10168,7 +10139,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1661" ANNOTATION_REF="a1659">
-                <ANNOTATION_VALUE># uno questo del subcontinente india [e l'alt]ro: è #cultural #shock</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uno questo del subcontinente india [e l'alt]ro: è cultural shock</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

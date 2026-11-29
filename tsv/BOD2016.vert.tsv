@@ -556,9 +556,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 66-4	BO119	66	4	lì:::	lì	_	_	_	_	_	linguistic	_	_	_	_	1x3	_	_	_
 66-5	BO119	66	5	magari	magari	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 66-6	BO119	66	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-66-7	BO119	66	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-66-8	BO119	66	8	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-66-9	BO119	66	9	so<	so	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+66-7	BO119	66	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+66-8	BO119	66	8	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+66-9	BO119	66	9	so<	so	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 66-10	BO119	66	10	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 66-11	BO119	66	11	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 66-12	BO119	66	12	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

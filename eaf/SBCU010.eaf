@@ -1978,13 +1978,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB149" PARENT_REF="ref@PSB149">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a89" ANNOTATION_REF="a88">
-                <ANNOTATION_VALUE>come un kolobok</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB149" PARENT_REF="ref@PSB149">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -2158,7 +2151,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a88">
-                <ANNOTATION_VALUE>((ride)) #_ kak kolobok</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) kak kolobok</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4114,58 +4107,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB150" PARENT_REF="ref@PSB150">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a84" ANNOTATION_REF="a83">
-                <ANNOTATION_VALUE>ho una faccia tonda</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a120" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>allora puoi non mangiarlo xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a131" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>prendi il tonno</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>bere un teuccio xx tu vai direttamente lì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a563" ANNOTATION_REF="a562">
-                <ANNOTATION_VALUE>dove io andavo a scuola da noi menavano ti facevano saltare i denti e nasi altro che prenderti in giro a parole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a734" ANNOTATION_REF="a733">
-                <ANNOTATION_VALUE>appena apri bocca già fai paura a tutti</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a807" ANNOTATION_REF="a806">
-                <ANNOTATION_VALUE>possiamo andare tu non bevi l'acqua? portami la bottiglia che si trova in camera tua</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a814" ANNOTATION_REF="a813">
-                <ANNOTATION_VALUE>metti un po' di crema</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a831" ANNOTATION_REF="a830">
-                <ANNOTATION_VALUE>dai mettiamo un po' di crema</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a846" ANNOTATION_REF="a845">
-                <ANNOTATION_VALUE>metti per un mese</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB150" PARENT_REF="ref@PSB150">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -4204,7 +4145,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a85" ANNOTATION_REF="a83">
-                <ANNOTATION_VALUE>#_ u menya krugloe litso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u menya krugloe litso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4249,7 +4190,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a121" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>#_ nu ne eš' xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nu ne eš' xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4269,7 +4210,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a130">
-                <ANNOTATION_VALUE>#voz'mi tonno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>voz'mi tonno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4369,7 +4310,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a210" ANNOTATION_REF="a209">
-                <ANNOTATION_VALUE>pieno così di #sciure</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pieno così di sciure</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4454,7 +4395,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a257" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>#popit' #čaëk xx [tu vai direttamen]te lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>popit' čaëk xx [tu vai direttamen]te lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4789,7 +4730,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a564" ANNOTATION_REF="a562">
-                <ANNOTATION_VALUE>#gde #ja #v #školu #chodila eh da [noi menavano da noi $metava[no ti facevano saltare i denti i nasi altro che prenderti i~ in giro a parole</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gde ja v školu chodila eh da [noi menavano da noi metava[no ti facevano saltare i denti i nasi altro che prenderti i~ in giro a parole</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4984,7 +4925,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a735" ANNOTATION_REF="a733">
-                <ANNOTATION_VALUE>#_ kohda rot otkroesh tebia vse boiatsia uzhe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kohda rot otkroesh tebia vse boiatsia uzhe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5094,7 +5035,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a808" ANNOTATION_REF="a806">
-                <ANNOTATION_VALUE>#_ mozhno idti ty chto vodu ne p'esh'? prinesi butylku u tebya v komnate stoit</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mozhno idti ty chto vodu ne p'esh'? prinesi butylku u tebya v komnate stoit</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5104,7 +5045,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a815" ANNOTATION_REF="a813">
-                <ANNOTATION_VALUE>#_ davaj pomazh'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>davaj pomazh'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5129,7 +5070,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a832" ANNOTATION_REF="a830">
-                <ANNOTATION_VALUE>#_ davaj pa mazhem</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>davaj pa mazhem</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5139,7 +5080,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a847" ANNOTATION_REF="a845">
-                <ANNOTATION_VALUE>#_ mazh v techenie mesia[tsa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mazh v techenie mesia[tsa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

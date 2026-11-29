@@ -27,7 +27,7 @@ PST003	n:: sì=sì
 PST200	o
 PST200	[oka]y
 PST003	a::h
-PST003	$com
+PST003	com
 PST200	okay,
 PST003	e:h n~ no=no: (.) no scrive (.) okay
 PST200	((ride))
@@ -107,7 +107,7 @@ PST200	[oka]y:
 PST200	e venite quindi: dal marocco:, (.) e dal perù (.) giu[sto]?
 PST004	[sì]
 PST003	[a:h] a:h lei, eh da:l perù m:h io, dal maro[cco]
-PST004	[#yes]
+PST004	[yes]
 PST200	[oh s~] (.) okay: sì=sì=sì
 PST200	quindi? (.) a::h
 PST200	da quanto tempo siete qua in italia?
@@ -131,13 +131,13 @@ PST200	dove?
 PST003	(venezia)
 PST200	dov'è?
 PST200	io non sono brava [in geografia],
-PST003	#_ ([está abierta y e]stá abi~) ((ride))
+PST003	([está abierta y e]stá abi~) ((ride))
 PST200	okay allora mi sono persa (.) e quindi::
 PST200	a:::h m:h
 PST200	la vostra però la vostra lingua madre è:
 PST003	ara~
 PST200	arabo:
-PST004	#_ español:,
+PST004	español:,
 PST200	spagnolo: (.) okay
 PST200	e:: m:h allora vediamo,
 PST200	e come vi trovate a torino:,
@@ -183,26 +183,26 @@ PST004	eh è:
 PST004	più o meno quindici anni, che: abita qui in tori[no:],
 PST200	[ah=a<]h
 PST004	e:: io ho: una figlia de:: sette anni,
-PST004	e: è: arrivato con mio: #marido:
+PST004	e: è: arrivato con mio: marido:
 PST004	con mio compagno, n:
 PST200	sì sì
-PST004	e:: #estamo(s) bene, perché: eh a qui mia mamma: #mi zia:,
-PST004	e: #mi zio:,
+PST004	e:: estamo(s) bene, perché: eh a qui mia mamma: mi zia:,
+PST004	e: mi zio:,
 PST004	[e:]:
 PST200	[m:h]
 PST200	ah quindi:
 PST200	ha:i una fa[miglia, qua:],
-PST004	[sì #*hai:, una f]amiglia:
+PST004	[sì hai:, una f]amiglia:
 PST200	intera: ch[e be]llo:,
 PST004	[sì]
 PST200	che bello: e vivete tutti insieme?
 PST004	no
 PST004	mia zia: abita in: (.) a~ asti,
 PST200	okay
-PST004	#mi zio abita in altra: (.) casa,
+PST004	mi zio abita in altra: (.) casa,
 PST200	mhmh
-PST004	pero: è a qui, (.) in torino #y: noi abitiamo a qui con mia mamma,
-PST004	#y[::] vicino a qui (.) al
+PST004	pero: è a qui, (.) in torino y: noi abitiamo a qui con mia mamma,
+PST004	y[::] vicino a qui (.) al
 PST200	[okay:]
 PST200	[okay okay okay=okay (.) sì=sì=sì]
 PST004	[è vicino a (.) sì è vicino]
@@ -213,7 +213,7 @@ PST200	e quindi, vivete tutti e due in questo quartiere qui: (.) e vi piace? (.)
 PST200	beh tu trovi tanti arabi:,
 PST200	quindi ti piace?
 PST003	eh sì
-PST003	(#el #el) la:
+PST003	(el el) la:
 PST003	e le trovi:, tanti arabi,
 PST003	a chi: t~ trovi tanti arabi: e:: trovi la: le le cose di:
 PST003	di arabo,
@@ -225,11 +225,11 @@ PST200	sì sì:
 PST003	a:h per pregare: (.) gli: a::h (.) gli amici:,
 PST200	m:h mh sì
 PST003	gli amici: insieme per mangiare insieme:
-PST003	[a::h] le prepar~ le cosa marocchino: [come #taj]i:ne cous cous:
+PST003	[a::h] le prepar~ le cosa marocchino: [come taj]i:ne cous cous:
 PST200	[mh]
 PST200	[m:h=mh]
 PST003	eh da solo non:
-PST003	da solo io prepara i:l #tajine da solo, no xxx
+PST003	da solo io prepara i:l tajine da solo, no xxx
 PST200	m:h
 PST003	x mangiare niente,
 PST003	e la:: (.) la tanti persona, va bene
@@ -266,8 +266,8 @@ PST003	già: già lavorando a: contadino:: [e bada]nte: e::
 PST200	[a:h okay]
 PST003	tutti le persone: italiano:, [ital]iano:, vero, di:
 PST200	[mh]
-PST003	per fare il: $documente per contratto:
-PST003	no: no $documente no contratto:
+PST003	per fare il: documente per contratto:
+PST003	no: no documente no contratto:
 PST200	[m:h=mhmh mh m:h]
 PST003	[adesso: (.) io] no: no: no: document(i) niente:
 PST200	m:h [mh=mh=mh]
@@ -279,7 +279,7 @@ PST003	trenta (.) trenta quattro: duemila e ventiquattro:,
 PST200	mh [okay:]
 PST200	ok[ay]
 PST003	[ma adesso] s:~ (.) cercare:
-PST003	la #solution per:
+PST003	la solution per:
 PST200	m:h m[h=mh=mh]=mh=m:h
 PST003	[per lavoro:]
 PST200	okay (.) quindi non è facile dormire e trovare la[voro per] te:
@@ -289,8 +289,8 @@ PST200	sì=sì
 PST200	tu invece?
 PST200	cosa fai?
 PST200	lavori:? non lavori[:]?
-PST004	[m]:h (.) sì: lavoro #esto(s) #*weekend(es)
-PST004	e: [con una] m:h #señora, [(.) eh eh] #*de #edad,
+PST004	[m]:h (.) sì: lavoro esto(s) weekend(es)
+PST004	e: [con una] m:h señora, [(.) eh eh] de edad,
 PST200	[ah]
 PST200	[mhm:h]
 PST004	e:: l'aiuto a: fare la p~ (.) pulizia [a::]
@@ -302,20 +302,20 @@ PST200	[okay:]
 PST200	[okay okay]
 PST003	le di nome di badanti,
 PST200	°sì°
-PST004	sì badanti solo #*week[end(es)] (#*de lo:)
+PST004	sì badanti solo week[end(es)] (de lo:)
 PST003	[eh eh]
-PST004	sabato:, e domenica [perché mi]o marito lavora #*de: lunedì a (.) al venerdì, [(.) a:]:
+PST004	sabato:, e domenica [perché mi]o marito lavora de: lunedì a (.) al venerdì, [(.) a:]:
 PST200	[m:h]
 PST200	[mhmh]
-PST004	#y::: io solo lavoro (.) #*o #sea (#no:s: #turnamos?)
+PST004	y::: io solo lavoro (.) o sea (no:s: turnamos?)
 PST200	okay, [sì=sì=sì] [facciamo] i: turni:,
 PST004	[ah ah]
 PST003	[xxx]
-PST004	sì #el [turni] (.) per il bambino:
+PST004	sì el [turni] (.) per il bambino:
 PST003	[(°turni°)]
 PST200	eh sì
 PST200	[sì sì=sì:]
-PST004	[io tutta la] settimana:: #estoy con: mio figlio, #y:: #de lun~
+PST004	[io tutta la] settimana:: estoy con: mio figlio, y:: de lun~
 PST200	il weekend: [lavori],
 PST004	[sì il wee]kend [sì:]
 PST200	[mh]
@@ -361,7 +361,7 @@ PST004	((ride))
 PST003	no: problema
 PST200	mh m[:h]
 PST003	[e:] chiamato a::
-PST003	vie~ ($vienga::) a milano?
+PST003	vie~ (vienga::) a milano?
 PST003	[per] lavoro? okay vengo a milano per lavoro:,
 PST200	[mh]
 PST200	okay quindi per te l'importante è trovare lavoro, poi ti sposti dove:: dove arriva il [lavoro],
@@ -377,7 +377,7 @@ PST003	e::h torino li::
 PST003	xx freddo:
 PST200	a::h e:h eh=e:h,
 PST003	((ride))
-PST003	#mais:: #mais bella,
+PST003	mais:: mais bella,
 PST200	mhmh
 PST003	°sì°
 PST200	sì sì sì
@@ -400,11 +400,11 @@ PST200	m[:h]
 PST004	[no] posso andare altro:: città:,
 PST004	o:[:]
 PST200	[no] anche magari altre, zone di torino:
-PST004	ah sì sì sì: [(.) no]rmale perché:: solo la casa don~ (.) e~ #es $affittado: #[e:nto]nces possiamo andare anche altra parte #porque la $escuola, e: e: tutto:
+PST004	ah sì sì sì: [(.) no]rmale perché:: solo la casa don~ (.) e~ es affittado: [e:nto]nces possiamo andare anche altra parte porque la escuola, e: e: tutto:
 PST200	[sì:]?
 PST200	[okay:]
 PST200	okay
-PST004	dipende dalla #*zona #entonces per me no:: nessun probelma,
+PST004	dipende dalla zona entonces per me no:: nessun probelma,
 PST200	a:h okay okay o[kay]
 PST004	[sì]
 PST200	e::: (.) come vi trovate qua al
@@ -427,7 +427,7 @@ PST003	il i: il: xxxx
 PST003	l:e cosa non ho: bene,
 PST200	m:h mh=mh non non ti aiutano [dic~ non ti accol]gono: anche come ti accolgono qua:,
 PST003	[eh sì ah]
-PST003	sì e non lo: trovo e non x $pa:lli gentili:,
+PST003	sì e non lo: trovo e non x pa:lli gentili:,
 PST200	m:h
 PST003	e:: le due cosa, eh x [cerca]re: la soluzione:,
 PST200	[mh=mh]
@@ -438,24 +438,24 @@ PST200	mh=mh
 PST003	per
 PST003	va bene:
 PST200	°mh [mh mh]°
-PST003	[e al:] li trovi la: la medicina:, dottore: m:h $dorm(eri:)
+PST003	[e al:] li trovi la: la medicina:, dottore: m:h dorm(eri:)
 PST003	e::h
 PST003	e lì tante la (.) tante cose li belle: le parola: le parola:,
 PST003	gentili:
 PST200	sì: sì=sì=sì:
-PST004	il #ayuda: #bastante: (.) [a: tutte] le persona no importa #de #*que: #país è:
+PST004	il ayuda: bastante: (.) [a: tutte] le persona no importa de que: país è:
 PST003	[°sì°]
 PST200	m:h
-PST004	se era: #entonce:s
+PST004	se era: entonce:s
 PST200	°mhmh mh°
 PST004	per me:: è è: è (.) questo posto è::
-PST004	per me #es:: grande, #*no #sé: #ayuda tutte le [persona, (.) sì]
+PST004	per me es:: grande, no sé: ayuda tutte le [persona, (.) sì]
 PST200	[m:h mh=mh=mh]=mh=m:h
 PST200	e la scuola di italiano:? vi aiuta:: [(.) un po']?
 PST004	[m::h]
 PST004	sì: [anche sì],
 PST200	[a parlare italia]no:?
-PST004	sì: a par[lare: anche] #para $escribir(e),
+PST004	sì: a par[lare: anche] para escribir(e),
 PST003	[eh eh]
 PST200	a:h anche per [scrivere],
 PST004	[sì:]
@@ -489,9 +489,9 @@ PST200	o[kay]
 PST003	[le: tu]tte xxx l~ le: e:h
 PST003	(e)spagnolo: francese: (.) simile: a italiano:,
 PST200	m:h mh
-PST003	anche #portugal:
+PST003	anche portugal:
 PST200	eh sì (.) [sì=sì]
-PST003	[xx #portu]gal
+PST003	[xx portu]gal
 PST200	ma
 PST200	l'italiano: ti piace poco come il francese: o: ti piace un po' di più?
 PST200	ti piace poco?
@@ -510,28 +510,28 @@ PST200	m:h mh=mh=mh
 PST200	e:: per te:?
 PST200	ita[liano] ti piace:, non ti piace:
 PST004	[sì]
-PST004	no: sì me piace: perché è similare all'$(e)spagnolo:
+PST004	no: sì me piace: perché è similare all'(e)spagnolo:
 PST200	a[:h],
-PST004	[anche] la #escri[tura: #dema]siado:, #demasiado:
+PST004	[anche] la escri[tura: dema]siado:, demasiado:
 PST003	[facile:]
 PST200	m[h]
-PST004	[s]:~ abbastanza, (.) #igual #igual #i[gual],
+PST004	[s]:~ abbastanza, (.) igual igual i[gual],
 PST200	[m:h] mh
 PST004	solo: cambia::
-PST004	qualcosa, #*de parola:
+PST004	qualcosa, de parola:
 PST200	m:h [mhmh mh m:h]
 PST004	[sì=sì sì:]
 PST004	però la prima volta quando i:o è arrivata qui:,
 PST004	no:: non: (.) capisci,
 PST004	no::
-PST004	#entendía #có[mo #se #dice xx capivo]
+PST004	entendía có[mo se dice xx capivo]
 PST200	[sì sì non: capivi:],
 PST003	[no]n[: capisci:],
 PST004	[niente nien]te [niente:] (.) e::
 PST200	[sì sì:]
-PST004	adesso sì: (.) perch[é: #ya]::
+PST004	adesso sì: (.) perch[é: ya]::
 PST200	[okay],
-PST004	#sé #*que #es #similar #entonc~ (.) [anche] #*la: #escritura:
+PST004	sé que es similar entonc~ (.) [anche] la: escritura:
 PST200	[mh m:h]
 PST200	m:h
 PST004	(ta) (.) mh?
@@ -549,9 +549,9 @@ PST004	((ride))
 PST200	o[kay:]
 PST003	[parlare a]rabo:
 PST200	basta: sì:
-PST003	per: per [le: le ($vi]chi) le ($vichi) marocchino:
+PST003	per: per [le: le (vi]chi) le (vichi) marocchino:
 PST004	[per comprare]?
-PST003	al $vin a:: italia:,
+PST003	al vin a:: italia:,
 PST200	[mh]
 PST003	[il] pa~
 PST003	mi, (.) il (parlare italiano) qui:
@@ -598,7 +598,7 @@ PST003	sì [sì: vieni vieni tutto bene:]
 PST004	[va bene va bene (.) a posto a posto] sì sì:
 PST200	((ride))
 PST003	°eh=[e:h°]
-PST004	[(#para)],
+PST004	[(para)],
 PST003	e: e le persone, xx le parole xx
 PST003	sì sì sì: no: no no
 PST004	((ride))
@@ -633,22 +633,22 @@ PST200	m:h mh=mh m:h
 PST200	e pure per te è così hai:: ti senti:: senti che il tuo italiano è: (.) è migliorato:?
 PST004	non molto perché n:on lo uso:: (.) <costantemente>,
 PST200	o[kay:]
-PST004	[non lo u]so, (.) solo a qui quando: r~ ah (.) vengo a la, a: #clases,
-PST004	solo parliamo: però: n:on molto, #es::
-PST004	m::h #es un, (polo) che parliamo perché: dopo,
-PST004	la $escuola è::
-PST004	vado con: mia amica: o con mia famiglia #y::
-PST004	siempre parliamo #e:l: #español,
+PST004	[non lo u]so, (.) solo a qui quando: r~ ah (.) vengo a la, a: clases,
+PST004	solo parliamo: però: n:on molto, es::
+PST004	m::h es un, (polo) che parliamo perché: dopo,
+PST004	la escuola è::
+PST004	vado con: mia amica: o con mia famiglia y::
+PST004	siempre parliamo e:l: español,
 PST200	m:h
-PST004	#entonce[s]
+PST004	entonce[s]
 PST200	[e]:h sì tu hai la famiglia qui, quindi parlate sempre spagnolo[:]
-PST004	#_ [e]spañol español siempre, ((ride))
+PST004	[e]spañol español siempre, ((ride))
 PST200	m:h mhmh m:h
 PST200	e:[:]
-PST004	[anche] mia figlia:, (.) no, parla italiano #es e:h
+PST004	[anche] mia figlia:, (.) no, parla italiano es e:h
 PST200	n[o]?
 PST004	[no:] no=no:
-PST004	parla #español:,
+PST004	parla español:,
 PST200	ha sette anni giusto?
 PST004	no però: e~ en la scuola: sì:
 PST200	o[kay]
@@ -667,13 +667,13 @@ PST200	e che sappia anche l'italiano:,
 PST004	sì:
 PST200	per [te è importa]nte che: (.) li sa entrambi:?
 PST004	[lo sa:]
-PST004	sì >il< (.) il due: #idioma:
-PST004	[perché:] s~ (.) #porque: #e:s::
+PST004	sì >il< (.) il due: idioma:
+PST004	[perché:] s~ (.) porque: e:s::
 PST200	[okay]
-PST004	per me #es importante:: due #idioma:, (.) anch[e me::]
+PST004	per me es importante:: due idioma:, (.) anch[e me::]
 PST200	[okay]
 PST004	piacerebbe che::
-PST004	ha: (.) #el ingle[se: a]ltro #idioma:,
+PST004	ha: (.) el ingle[se: a]ltro idioma:,
 PST200	[m:h]
 PST004	[sì me] piacerebbe: non lo s:~
 PST200	[m:h]
@@ -689,25 +689,25 @@ PST200	e:: e quindi tu: avendo la tua famiglia qua::,
 PST200	riesci a mantenere anche magari: un po' le tradizioni::,
 PST004	sì:
 PST200	del tuo paes[e:]?
-PST004	#_ [sì] sì siempre:,
-PST004	#_ [siempre:]
+PST004	[sì] sì siempre:,
+PST004	[siempre:]
 PST200	[okay] fammi qualche esempio:, magar[i:]
 PST004	[e:]:h per esempio questa se:~ settimana s:~ mesi,
-PST004	#_ que e:::s semana santa,
+PST004	que e:::s semana santa,
 PST200	mh m:h,
 PST004	che se chiama,
-PST004	è sempre, (nostra) #tradición e:: en:
-PST004	#_ viernes santos:
+PST004	è sempre, (nostra) tradición e:: en:
+PST004	viernes santos:
 PST004	e:[:h]
 PST200	[ok]ay:
-PST004	#viernes, venerdì
+PST004	viernes, venerdì
 PST200	oka[y: (.) [ve]nerdì] santo sì,
 PST003	[venerdì]
 PST004	[santo:]
 PST004	se mangia: e:h sempre, e:h dodici (.) piatti,
 PST200	wow
 PST004	e:: (.) e::
-PST004	non dobbiamo: mangiare: e::h #hasta: #el mezzogiorno,
+PST004	non dobbiamo: mangiare: e::h hasta: el mezzogiorno,
 PST200	o[kay]
 PST004	[e: dobbia]mo:: (.) e:h cucinare:,
 PST004	e:h dodici piatti:
@@ -721,7 +721,7 @@ PST004	((ride)) qualcosa del mare:,
 PST200	m:h mhmh mh [mh]
 PST004	[sì]
 PST004	e:::
-PST004	s:::~ solo #esa #es la tradizione: (.) perché:: >non lo so< mh,
+PST004	s:::~ solo esa es la tradizione: (.) perché:: >non lo so< mh,
 PST200	mh
 PST004	mh
 PST004	m:angiare lo: dodidici piatti:,
@@ -733,7 +733,7 @@ PST200	[(del) vostro paese:, (.) bello:]
 PST004	queste, (.) co::n
 PST004	questo: xxx (è) come m:[:h]
 PST003	[x]?
-PST004	#_ como a:: je~ [jesús cris]to:
+PST004	como a:: je~ [jesús cris]to:
 PST003	[e::h]
 PST004	o [xx][x]
 PST003	[balla~]
@@ -751,7 +751,7 @@ PST200	[ah]
 PST200	[a::h]
 PST004	[detto pe]r::
 PST004	anno?
-PST004	che abbiamo: fatto? (.) #entonces ((ride))
+PST004	che abbiamo: fatto? (.) entonces ((ride))
 PST200	wow
 PST004	sì sì
 PST200	okay (.) ma, ai bambini:?
@@ -781,7 +781,7 @@ PST200	mangiate piatti:: del tuo paese:, oppure::
 PST200	m:h
 PST004	a casa io: sempre cucino: e:h (.) piatto peruviano,
 PST200	okay
-PST004	#siempre, sempre:
+PST004	siempre, sempre:
 PST200	ok[ay]
 PST004	[sem]pre sempre (no:)
 PST200	e non c'è: nessuna tradizione: magari italiana qualche piatto, qualsiasi cosa che:
@@ -791,9 +791,9 @@ PST200	vorresti:[: rifare:]?
 PST004	[no solo:]: me piace, (.) quello che: se danno ai bambini: l'uo~ uova:,
 PST004	uova, (.) de: cioccolato:,
 PST200	a:h, (.) [di pasqua:]
-PST004	[en mio paese non] c'è: no:: (.) quello:, [no: #exi]ste,
+PST004	[en mio paese non] c'è: no:: (.) quello:, [no: exi]ste,
 PST200	[okay]
-PST004	però qui sì: #y #*me piace (.) perché a:l: a mi~ a tutti i bambini le piace: [quello de]l cioccolato: #y quel
+PST004	però qui sì: y me piace (.) perché a:l: a mi~ a tutti i bambini le piace: [quello de]l cioccolato: y quel
 PST200	[sì:]
 PST200	[con una sor]presa, de[ntro:]
 PST004	[quello:]
@@ -830,7 +830,7 @@ PST200	°okay°
 PST003	a:h (.) per: per le le ci~ le cibo, bene a:: mi piace le cibo a:h italiano, (.) di: la pasta:,
 PST200	a[::]h
 PST003	[sì]
-PST003	è è: è molto, #en #el xxx
+PST003	è è: è molto, en el xxx
 PST003	a::h
 PST003	pizza,
 PST003	a me pizza nap~ napol[etana: (.) (okay?) (.) non ho:] non ho pizza di:
@@ -863,12 +863,12 @@ PST200	m:h [>mhmh< m:h]
 PST003	[altra cosa:],
 PST200	ah [ah] a:h sì sì:
 PST003	[sì]
-PST003	xx di pizza kebab, di: ($egiptiano:,)
+PST003	xx di pizza kebab, di: (egiptiano:,)
 PST200	m:h mh
 PST200	no
 PST003	non ho molto piace:,
 PST200	m:h
-PST003	per #*le marocco le:: piace, tante: [ta]nte tante cose,
+PST003	per le marocco le:: piace, tante: [ta]nte tante cose,
 PST200	[ah]
 PST200	mhmh mh m:h
 PST200	mi dispiace che: (.) stai parlando di cibo durante il ramada:n,
@@ -955,7 +955,7 @@ PST200	e:: che: come, come comunicate tra di voi che avete tutti lingue diverse:
 PST003	e::h
 PST003	di i: (.) per per a (.) la:: la cosa è bene, per
 PST200	okay:
-PST003	#i li ta:nti tanti (.) paesi,
+PST003	i li ta:nti tanti (.) paesi,
 PST200	m:h
 PST003	di tanti, paesi
 PST003	mi
@@ -993,7 +993,7 @@ PST004	[sì: è dive]rso: ((ride))
 PST200	sì:?
 PST200	sì,
 PST200	e [non so avete:, (.) avete qual]che:
-PST004	#_ [en la pronuncia:]
+PST004	[en la pronuncia:]
 PST200	e::h, avete qualche:: qualcosa che notate: di:: specifico,
 PST004	((ride))
 PST200	la pronuncia: di[ce[vi:]?
@@ -1022,7 +1022,7 @@ PST200	e:h mentre tra di voi, ci sono proprio delle pronuncie: diverse no:?
 PST004	sì è diverso:
 PST200	m:h [mh=mh]=mh
 PST004	[è:],
-PST004	#como noi le mettiamo #como: un po' #*de: $españolo: lui #*le mette #su: (.) #idioma:,
+PST004	como noi le mettiamo como: un po' de: españolo: lui le mette su: (.) idioma:,
 PST004	m:h,
 PST200	ah [quindi:, quindi:]
 PST004	[(°sì è diverso°)]
@@ -1081,9 +1081,9 @@ PST004	io sì
 PST200	sì:
 PST200	ma tu pensi che: sia perché lei:, lei parla spagnolo qu[indi si capisce di più:]?
 PST003	[e::h s~ parla spa~ x s]ì: parla e:h [parla esp~]
-PST004	[$español]o:
+PST004	[español]o:
 PST003	sì[: spagnolo:]
-PST004	[#como è: similare], se:: può capisc~
+PST004	[como è: similare], se:: può capisc~
 PST004	e:h se:: (.) [capi]sci,
 PST200	[m:h]
 PST004	la parola,
@@ -1099,7 +1099,7 @@ PST004	[°no::°]
 PST003	((ride)) [è diffic]ile:],
 PST004	[no::]
 PST003	e: per forza::
-PST003	giorno #por: dopo giorno:
+PST003	giorno por: dopo giorno:
 PST003	l'anno: p~ dopo l'anno e le::
 PST003	parli sempre:: italiano:
 PST200	m:h=mh
@@ -1143,7 +1143,7 @@ PST003	[°i:: documenti:°]
 PST003	[eh sì]
 PST003	eh ma
 PST003	li:: li tanti: li tanti del:::
-PST004	(no: #aplica[ción,)]
+PST004	(no: aplica[ción,)]
 PST003	[no:]:
 PST003	chiami a: a [(.) applicazioni]
 PST200	[le applicazio]ni:?
@@ -1153,7 +1153,7 @@ PST003	sì:
 PST200	anche delle: (.) dei nomi:: precisi:, in italia[no]
 PST003	[sì::] leggi (li mi) xx a: italiano:
 PST200	mhmh m:h
-PST003	#i li:: li capiti:, bene, non lo $capiscio:, (.) è tradizione araba
+PST003	i li:: li capiti:, bene, non lo capiscio:, (.) è tradizione araba
 PST200	m:h mhmh
 PST003	la:: la a:h la tradizione, prima volta:
 PST003	secondo: volta,
@@ -1167,10 +1167,10 @@ PST200	man mano che vai avanti: prima o poi:, te la [ricordi:] °quella parola°
 PST003	[a:h]
 PST200	hai ragio~,
 PST200	e tu anche tu ce l'hai in italiano:, il telefono (.) no:[:]?
-PST003	$[esp]a[ñolo]
+PST003	[esp]a[ñolo]
 PST200	[eh e]:h in spagnolo:
 PST003	((ride))
-PST004	#español,
+PST004	español,
 PST200	e::h sì sì,
 PST200	no: però non c'è niente di::
 PST200	di cui vergognarsi: tu, (.) parli più spagnolo:,
@@ -1184,12 +1184,12 @@ PST004	[m:]:h
 PST004	no: sempre:
 PST200	mh
 PST004	perché::
-PST004	io devo imparare:, (.) #por forza #e:l italiano,
-PST004	perché: #así: e::h l'altra persona #*me capisce:, [per f]orza
+PST004	io devo imparare:, (.) por forza e:l italiano,
+PST004	perché: así: e::h l'altra persona me capisce:, [per f]orza
 PST200	[m:h]
 PST004	e lui:: s~
-PST004	#por f~
-PST004	#más #por forza #porque: #el parla #o::tro #idioma [#que #es #muy] #muy diverso da:: dall'#idioma: italiano °#entonces°
+PST004	por f~
+PST004	más por forza porque: el parla o::tro idioma [que es muy] muy diverso da:: dall'idioma: italiano °entonces°
 PST200	[e:h sì:]
 PST200	quindi magari [lui: lui deve impararl~ deve imparlo prima:], [tu] tu: (.) tu puoi prederti più [tempo:, magari:] ((ride))
 PST004	[mi spiace, ((ride))
@@ -1197,69 +1197,69 @@ PST003	((ride))
 PST004	[sì],
 PST004	[io tranquilla:] ((ride))
 PST200	anche perché hai la tua famiglia:, quindi:
-PST004	mia famgilia sempre: $espagnolo io non lo so [perché:] e:h
+PST004	mia famgilia sempre: espagnolo io non lo so [perché:] e:h
 PST200	[mhmh]
 PST200	però: vi [potete aiuta]re: ecco magari:
 PST004	[mia mamma]
-PST004	le: #*io::, #*le #digo: a: mia mamma ma:: #porque #*no $parle:: #el italiano: #así così io parlo: (.) parlo tutto il tempo: e:: mio figlio parla
+PST004	le: io::, le digo: a: mia mamma ma:: porque no parle:: el italiano: así così io parlo: (.) parlo tutto il tempo: e:: mio figlio parla
 PST200	e:h
-PST004	no=no=no=no=no:: (.) no io non voglio parlare #e:n italiano, [io]: parlo #*español(o) in casa #así:
+PST004	no=no=no=no=no:: (.) no io non voglio parlare e:n italiano, [io]: parlo español(o) in casa así:
 PST200	[mh]
 PST003	a:h [xxx mh]
-PST004	[xx è: f]uori #ya::,
-PST004	parlo[: ital]iano, (.) a::h #ya xx ((ride))
+PST004	[xx è: f]uori ya::,
+PST004	parlo[: ital]iano, (.) a::h ya xx ((ride))
 PST200	[m:h]
 PST200	m:h mh=mh=mh m:h
 PST200	mh
 PST200	e::hm:
 PST200	eh (.) tu però l'inglese non lo sai:, giusto?
-PST004	[#*no:: #*no #*no #*io #*no #*lo #sé]
+PST004	[no:: no no io no lo sé]
 PST200	[solo:: italiano:], e:: spagnolo, (.) okay °okay°
 PST200	e::hm::
 PST200	ma, oltre: la tua famiglia conosci altre persone:: a torino:, (.) che: parlano lo spagnolo::
 PST200	che hanno la tua, stessa lingua::,
 PST200	madre?
 PST200	o soltanto la tua famiglia:, (.) con la tua famiglia parli spagnolo?
-PST004	no:: (.) e: #en $aquì: tante persone peruviane: #entonces
+PST004	no:: (.) e: en aquì: tante persone peruviane: entonces
 PST004	e::hm:
-PST004	per esempio e $aquì e::h #hay #el parco:: parco dora,
+PST004	per esempio e aquì e::h hay el parco:: parco dora,
 PST200	sì,
 PST004	parco do:ra e:l (.) pelleri:[na]
 PST200	[pelle]rina: sì
-PST004	se:mpre: #en la pellerina #y: tu:tti: persona peruviane,
+PST004	se:mpre: en la pellerina y: tu:tti: persona peruviane,
 PST200	a:h,
 PST004	peruviani, ta:nti pers[ona peruviane]
 PST200	[°a:h è vero]:°
 PST200	qualche volta sono andata con degli amici: è vero ci sono::
 PST200	sì (.) ho sentito della musica::
-PST004	sì:: [tu: (è) s]empre sempre sempre #entonces
+PST004	sì:: [tu: (è) s]empre sempre sempre entonces
 PST200	[tipica:]
 PST004	anche: andiamo a: altro parco:, peru[viani:] peruviani, pe~ mh
 PST200	[mhmh]
-PST004	#y:: #ya: po~ #por forza:,
-PST004	ah (.) parliamo tutti: ((ride)) #porque:, (.) #en mio paese:, e:h
+PST004	y:: ya: po~ por forza:,
+PST004	ah (.) parliamo tutti: ((ride)) porque:, (.) en mio paese:, e:h
 PST200	((ride))
 PST004	el: e::h
-PST004	anche siamo: peruviani: non:, parliamo #así (.) #*de: #*de #confianza, sì #como par[liamo #así]
+PST004	anche siamo: peruviani: non:, parliamo así (.) de: de confianza, sì como par[liamo así]
 PST200	[°okay°]
 PST004	a:h parliamo tutto il tempo, no:,
-PST004	#somo:s
+PST004	somo:s
 PST004	a distanza:
 PST200	mh
 PST200	[okay]
-PST004	[tu: per] #*tu parte: #y #*io, (.) pe:r mio:
+PST004	[tu: per] tu parte: y io, (.) pe:r mio:
 PST200	okay quin[di non:] (.) anche quando vai al parco: non: non fai [molta amicizia:, con loro]
 PST004	[però]
 PST004	[no no: no:n, par]liamo così però:
-PST004	$aquì:, (.) è diverso:
+PST004	aquì:, (.) è diverso:
 PST200	ah,
-PST004	tutti #somo:s f:ratelli, tu~ ((ride)) tutti #somos: (.) così (.) (quindi[:, (.)] unito:)
+PST004	tutti somo:s f:ratelli, tu~ ((ride)) tutti somos: (.) così (.) (quindi[:, (.)] unito:)
 PST200	[ah],
 PST200	[e perché pe]nsi che sia diverso:: nel tuo paese: rispetto a qua?
 PST004	[(i:o,)]
 PST004	non lo so::,
-PST004	e::h non lo so #porque #en mio paese #así: (.) mh n~ n~ n~ n~ no: io no parlo con quella persona no=no=no: #*però $aquì: #e:s diverso è #como #*che:
-PST004	tuitti #*son: amici: [amici tu]tti tutti #somos #así
+PST004	e::h non lo so porque en mio paese así: (.) mh n~ n~ n~ n~ no: io no parlo con quella persona no=no=no: però aquì: e:s diverso è como che:
+PST004	tuitti son: amici: [amici tu]tti tutti somos así
 PST200	[m:h]
 PST004	unit[i:],
 PST200	[s]ì=sì=[sì]
@@ -1278,12 +1278,12 @@ PST004	[s:ì:]
 PST004	sì
 PST004	io sono contenta:,
 PST200	mh
-PST004	sono felice #porque #*io #digo: #*mi:: mio, (.) paesano >mio<,
+PST004	sono felice porque io digo: mi:: mio, (.) paesano >mio<,
 PST200	[sì=sì=sì: (.) com]paesano:,
 PST004	[paesano, s:~]
 PST004	sì sì:
-PST004	#están $aquì, fuori #*de: #*de (.) #nuestro paese:,
-PST004	#y:: #*io:, #*me sento contenta: ((ride))
+PST004	están aquì, fuori de: de (.) nuestro paese:,
+PST004	y:: io:, me sento contenta: ((ride))
 PST200	ti senti più a casa:?
 PST004	sì sì
 PST200	okay
@@ -1293,7 +1293,7 @@ PST004	e:h dove:, scusa,
 PST200	in italia:, dico:
 PST004	no qui sì in italia sì: p[erché:]
 PST200	[mh]
-PST004	tanti:: peruviani:, #entonces:
+PST004	tanti:: peruviani:, entonces:
 PST004	così parliamo:
 PST200	m:h
 PST200	okay:
@@ -1301,7 +1301,7 @@ PST200	okay o[kay]
 PST004	[de] qualcosa:, mh che (s[us:~ giu]s:~)
 PST200	[e:h certo]
 PST004	cius:~ sussede? succede:
-PST004	[succede:n]do: #en: nuestro (.) paese
+PST004	[succede:n]do: en: nuestro (.) paese
 PST200	[succede:],
 PST200	m:h [mh=mh=mh] m:h
 PST004	[sì sì:]
@@ -1313,17 +1313,17 @@ PST200	pieno, di persone arabe:
 PST200	no?
 PST003	a:: a: t~ a:: torino li::
 PST003	e::h marocchino:,
-PST003	#egypto: e l'#egypt(o:,)
+PST003	egypto: e l'egypt(o:,)
 PST200	mh
-PST003	ah $bangladishi:
+PST003	ah bangladishi:
 PST200	m[:h],
-PST003	[e:]:h $perovi:,
+PST003	[e:]:h perovi:,
 PST003	peruviano:,
 PST004	sì
 PST003	a::h
 PST003	le: le quattro paesi le
 PST003	xxx
-PST003	#i:: li::
+PST003	i:: li::
 PST003	le: li: (.) li tanti, africano del su:d
 PST200	okay,
 PST003	sì=sì sì=sì:
@@ -1351,7 +1351,7 @@ PST003	[a::h] (.) no conosci:, tanti: e:h (.) tanti italiano:
 PST200	[sì=sì]
 PST200	m:h mh
 PST003	magari:, a dopo::
-PST003	conoscere italiano $musli[mano]:,
+PST003	conoscere italiano musli[mano]:,
 PST200	[m:h] mh=mh m:h
 PST003	bene,
 PST200	no perché gli italiani:, non (.) non pensano che::
@@ -1441,7 +1441,7 @@ PST200	((ride))
 PST003	e:h (.) gioco di::
 PST003	centro (al) campo:
 PST200	okay:
-PST003	#très forte:, ((ride))
+PST003	très forte:, ((ride))
 PST200	((ride))
 PST003	e mi piace la:: la:: la palla:
 PST200	mhmh
@@ -1450,7 +1450,7 @@ PST003	a:h abita a:: romania:?
 PST200	mhmh
 PST003	romania,
 PST003	e lavoro: a:: romania,
-PST003	#y lì gioco a la palla romania
+PST003	y lì gioco a la palla romania
 PST200	ah quindi tu: (.) hai vissuto anche::
 PST200	non hai viss[uto soltanto in italia]?
 PST003	[e: lavoro e lavo~] (.) e: lavoro: e lavoro a romania:
@@ -1491,7 +1491,7 @@ PST200	okay:
 PST200	°okay: scusa, (.) è che me lo scrivo:,°
 PST200	e:::hm::
 PST200	quindi sei stato sei mesi in romania:, (.) e il rumeno l'hai imparato:?
-PST003	poco e:: e: r:~ $rumenio::
+PST003	poco e:: e: r:~ rumenio::
 PST003	mixo:, (.) mix di: di frasi (franc[ese) italiano:, (.) e sp]agnolo sì:,
 PST200	((ride))
 PST200	sì?
@@ -1509,9 +1509,9 @@ PST200	a:h (.) okay
 PST003	diverso prego: a: italiano,
 PST200	m:h mh [mh m]:h
 PST003	[a:h]
-PST003	di:: di m~ #mulţumesc
+PST003	di:: di m~ mulţumesc
 PST003	di:, (.) grazie:
-PST003	gr[azie:] a italiano di #mulţumesc a romania
+PST003	gr[azie:] a italiano di mulţumesc a romania
 PST200	[okay]
 PST200	okay (.) okay ho capito ho capito
 PST200	quindi un po:' (.) [un po' lo sai:],
@@ -1521,11 +1521,11 @@ PST003	[di cose]:, (.) xx
 PST200	okay quindi?
 PST200	un po' lo sai: il rumeno:
 PST003	a::h n:on lo pensi tanto in ro:mania, y ni:: per:
-PST003	per lavorare tanti: #y n:on pagare bene:
+PST003	per lavorare tanti: y n:on pagare bene:
 PST200	ok[ay]
 PST003	[e]:: i li s~ i soldi no no: non ho come italiano: spagnolo: o francese (.) euro:, (.) no,
 PST200	okay
-PST003	din:~ #leu
+PST003	din:~ leu
 PST003	a:h (.) l~ le:
 PST003	li e a:::h
 PST003	le soldi:,
@@ -1533,10 +1533,10 @@ PST200	okay
 PST003	di nomi, di lì:
 PST200	a::[:h, sì=sì]=sì=sì=sì ho capito ho capito:
 PST003	[no:, euro:]
-PST003	per marocco:, (.) #dirham,
+PST003	per marocco:, (.) dirham,
 PST200	okay
-PST003	#dirha~ (.) marocco #dirham:
-PST003	romania:, #le:(u)
+PST003	dirha~ (.) marocco dirham:
+PST003	romania:, le:(u)
 PST200	°ah okay, (.) ho capito ho capito: (.) sì=sì°
 PST200	ah okay (.) qui~ quindi ti trovi meglio::,
 PST200	magari in italia [anche: per] la questione del lavoro:,
@@ -1573,17 +1573,17 @@ PST200	la mu[sica:],
 PST004	[me piac]e: bastan~ abbastanza,
 PST200	((ride))
 PST200	e quale tipo:,
-PST004	la musica:, (.) me:: piace #el reggaeto::n [un po' #*de s]alsa:,
+PST004	la musica:, (.) me:: piace el reggaeto::n [un po' de s]alsa:,
 PST200	[ah a:h]
 PST004	mh
 PST200	ok[ay]
 PST004	[xx] un po'
 PST004	e::h
-PST004	#de più: #esto reggaeton sempre:,
+PST004	de più: esto reggaeton sempre:,
 PST200	okay (.) regga[eton]
 PST004	[anche b]achata:
 PST200	oka[y:]
-PST004	[bacha]ta, (.) un po' #de ro:(ck)
+PST004	[bacha]ta, (.) un po' de ro:(ck)
 PST004	un po'
 PST200	m[:h]
 PST004	[un] po'
@@ -1593,9 +1593,9 @@ PST003	((ride))
 PST004	sì, (.) me pia(ce)
 PST200	m:h mh=[mh m:h]
 PST004	[e:h],
-PST004	quello sol~: m::h io no, io no: vado a #ningunas
-PST004	no: vado a #ningú::n
-PST004	#para (re:) fare: l'$esport, no,
+PST004	quello sol~: m::h io no, io no: vado a ningunas
+PST004	no: vado a ningú::n
+PST004	para (re:) fare: l'esport, no,
 PST200	m:h mh=mh=m:h
 PST200	non ti piace:?
 PST200	lo sport
@@ -1603,7 +1603,7 @@ PST004	mh
 PST004	non:
 PST004	mh
 PST200	neanche a me:,
-PST004	#_ ni lo penso:, ((ride))
+PST004	ni lo penso:, ((ride))
 PST200	((ride))
 PST003	((ride))
 PST004	((ride))
@@ -1617,7 +1617,7 @@ PST200	non non fate:?
 PST200	sì?
 PST004	[eh e]h e::h
 PST004	e:hm
-PST004	a me me pia~ me (.) piacerebbe: studiare:: #psicología:,
+PST004	a me me pia~ me (.) piacerebbe: studiare:: psicología:,
 PST200	ah=a:h
 PST004	sì:
 PST200	che bello,
@@ -1625,17 +1625,17 @@ PST004	sì: a me piace: (.) molto molto molto x
 PST200	m:h [m:h]
 PST004	[però] no:
 PST200	qui non: pensi di riuscire: a farlo:,
-PST004	no sì:: anche sì: lo: (.) penso, però non lo so #*si è: possibile
+PST004	no sì:: anche sì: lo: (.) penso, però non lo so si è: possibile
 PST200	m:h [(.) c]i vuole tempo,
 PST004	[(m:h)]
 PST004	m:h
 PST200	m:h mh=mh=m:h
 PST200	ma: nel tuo paese:: studiavi::
 PST200	psicologia:, op[pure no]?
-PST004	[n:o:] l~ #he #estudiado #*la: #carrera #de: contabilità
+PST004	[n:o:] l~ he estudiado la: carrera de: contabilità
 PST004	c[ommerciale],
 PST200	[okay]
-PST004	#*sì #lo #he: finito, #y::
+PST004	sì lo he: finito, y::
 PST004	dopo me: (.) venu~ (.) è venuta qua:
 PST200	okay [quindi:],
 PST004	[xx]xx
@@ -1676,12 +1676,12 @@ PST003	e::h (.) mi:: (.) il fatto di::
 PST003	non lo so chi:: chi: (.) chi si chiama: a italiano,
 PST003	di: di corso di: meccanico, general~ (polival~)
 PST200	okay,
-PST003	sì: è (il) diploma di meccanico: general~ ($polivalo,)
+PST003	sì: è (il) diploma di meccanico: general~ (polivalo,)
 PST003	e il diploma di:: di::
 PST003	xx di: di muletto:,
 PST200	mhmh,
 PST003	il magazziniere:
-PST003	#y:: #y di~ #y diploma di:: di eh c~ croce rosse:,
+PST003	y:: y di~ y diploma di:: di eh c~ croce rosse:,
 PST200	di che:?
 PST003	°aspetta° ((ride))
 PST004	((ride))
@@ -1730,7 +1730,7 @@ PST200	e::h
 PST200	beh
 PST200	fare tanti corsi è utile,
 PST003	ah il fare tanti corsi:: il lavoro tanti cosa:
-PST003	e::h il lavoro $commersialici:
+PST003	e::h il lavoro commersialici:
 PST200	mh
 PST003	a::h il lavoro:, a::
 PST003	come s:i chiama::
@@ -1746,8 +1746,8 @@ PST200	o[kay]
 PST003	[di (mo]ro:)
 PST003	°e::: li: (.) tutti chiusa,°
 PST003	e i:
-PST003	#y u:na una me:~ eh una mesi di::
-PST003	di ($fallidiani:)
+PST003	y u:na una me:~ eh una mesi di::
+PST003	di (fallidiani:)
 PST200	okay
 PST003	°sì° (.) no: piaci farli meno per:
 PST003	per (i:) malato di::
@@ -1763,8 +1763,8 @@ PST004	no: nie[nte (.) no:]
 PST200	[m:h=mhmh mh]
 PST200	(ah >bhe<) tu sei [anche più gio]vane:,
 PST004	[s::~ so~]
-PST004	solo #he: lavorato $aquì:
-PST004	eh #como le:: $ditto: solo: weeke:nd #porque:: #en mio paese no::
+PST004	solo he: lavorato aquì:
+PST004	eh como le:: ditto: solo: weeke:nd porque:: en mio paese no::
 PST200	non hai lavorato:,
 PST004	no no niente [solo:] a (e)studiare:,
 PST200	[okay]
@@ -1779,9 +1779,9 @@ PST200	quindi tu nel tuo paese:, (in) perù:
 PST200	hai fatto le superiori:,
 PST200	e poi dopo:
 PST200	non hai lavorato, ti sei trasferita::
-PST004	$a[quì, s]ì: (.) mia mamma mi ha detto a::h,
+PST004	a[quì, s]ì: (.) mia mamma mi ha detto a::h,
 PST200	[qua]
-PST004	m:h tu vuole venire $aquì? sì=sì=sì mamma, sì=sì #ya
+PST004	m:h tu vuole venire aquì? sì=sì=sì mamma, sì=sì ya
 PST200	[a:h]
 PST004	[subito], ((tossisce))
 PST200	okay: e quindi:, (.) prima di te::
@@ -1792,14 +1792,14 @@ PST004	mia mamma: (.) prima:: [è venuta] qui, (.) sì:
 PST200	[prima],
 PST200	okay
 PST200	(q~) e i tuoi zii: anche:,
-PST004	ah m:h dopo #mi zia:,
+PST004	ah m:h dopo mi zia:,
 PST200	oka[y]
-PST004	#[e]:lla::
-PST004	#está abitando: più o meno quattro: (.) $quattri anni?
+PST004	[e]:lla::
+PST004	está abitando: più o meno quattro: (.) quattri anni?
 PST200	okay
-PST004	#mi zio:, ah è venuto:: più o meno:, un anno,
+PST004	mi zio:, ah è venuto:: più o meno:, un anno,
 PST004	un anno fa:
-PST004	#mi zio:,
+PST004	mi zio:,
 PST200	okay
 PST004	e::h
 PST200	°okay okay°
@@ -1821,7 +1821,7 @@ PST003	va bene,
 PST200	in cerca:
 PST200	mentre:
 PST200	m[::h]
-PST004	#_ [contabili]dad (.) commercial
+PST004	[contabili]dad (.) commercial
 PST200	okay: quello però è il tuo studio:, no? gli studi che hai fatto:,
 PST200	mentre:, il l~ il lavoro che tu fai adesso qua:, è:
 PST200	m:h tipo: la badante:? [(.) [è una (cosa) si]mile s]ì:?
@@ -1830,7 +1830,7 @@ PST004	[la badante sì=sì=(s~)]
 PST004	sì sì
 PST200	bada:nte:. (.) okay:
 PST200	poi scriverò anche badante:, ma (.) sogna: di fare psicologia:,
-PST004	°xx #psicología,°
+PST004	°xx psicología,°
 PST200	eh be:h perché puoi farlo: e:h,
 PST200	[puoi farlo:],
 PST004	[sì]

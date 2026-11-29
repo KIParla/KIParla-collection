@@ -1781,8 +1781,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 384-9	TO091	384	9	fa'	fa'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
 384-10	TO091	384	10	baldoria,	baldoria	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=601.806	_	_	_	_
 385-0	TO091	385	0	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=601.987	_	_	_	_
-385-1	TO091	385	1	>(tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	0-5(0)	_
-385-2	TO091	385	2	insie~)<,	insie~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	_	_	Fast=0-6(0)	0-6(0)	_
+385-1	TO091	385	1	>(tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	0-5(0)	_
+385-2	TO091	385	2	insie~)<,	insie~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	_	_	Fast=0-6	0-6(0)	_
 385-3	TO091	385	3	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-4	TO091	385	4	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-5	TO091	385	5	stavamo	stavamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3130,8 +3130,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 593-15	TO090	593	15	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 593-16	TO090	593	16	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 593-17	TO090	593	17	stupida,	stupida	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-593-18	TO090	593	18	>però	però	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-593-19	TO090	593	19	io<	io	_	_	_	_	_	linguistic	_	_	_	End=939.4	_	Fast=0-2(0)	_	_
+593-18	TO090	593	18	>però	però	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+593-19	TO090	593	19	io<	io	_	_	_	_	_	linguistic	_	_	_	End=939.4	_	Fast=0-2	_	_
 594-0	TO090	594	0	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=939.508	_	_	_	0-4(191)
 594-1	TO090	594	1	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(191)
 594-2	TO090	594	2	istintivamente,	istintivamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-14(191)

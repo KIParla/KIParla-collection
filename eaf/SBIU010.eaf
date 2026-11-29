@@ -13123,13 +13123,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB070" PARENT_REF="ref@PSB070">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1474" ANNOTATION_REF="a1473">
-                <ANNOTATION_VALUE>niente di niente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB070" PARENT_REF="ref@PSB070">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -14053,7 +14046,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>ho fatto prima il $bacelorato presso:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho fatto prima il bacelorato presso:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15958,7 +15951,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1475" ANNOTATION_REF="a1473">
-                <ANNOTATION_VALUE>#_ nada de nada</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nada de nada</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

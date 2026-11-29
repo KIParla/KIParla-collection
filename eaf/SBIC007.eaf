@@ -6523,23 +6523,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB035" PARENT_REF="ref@PSB035">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a392" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>ah dialetto sì ah sì sì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a515" ANNOTATION_REF="a514">
-                <ANNOTATION_VALUE>ah sì sì  televisione sì che qua abbiam~</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>cosa?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB035" PARENT_REF="ref@PSB035">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -6908,7 +6891,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a393" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>ah dialetto [#duì] ah sì sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah dialetto [duì] ah sì sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7018,7 +7001,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a516" ANNOTATION_REF="a514">
-                <ANNOTATION_VALUE>[a:h] #duì #duì televisione sì eh [che] qua [abbiam~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a:h] duì duì televisione sì eh [che] qua [abbiam~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7038,12 +7021,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a536" ANNOTATION_REF="a535">
-                <ANNOTATION_VALUE>sono (soli) fuori $cantire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono (soli) fuori cantire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a540" ANNOTATION_REF="a539">
-                <ANNOTATION_VALUE>passa otto anni con $cantire: fuori (.) fare casa:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>passa otto anni con cantire: fuori (.) fare casa:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7103,7 +7086,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a602" ANNOTATION_REF="a601">
-                <ANNOTATION_VALUE>[per]ché mangia bene: tutti giorno (.) mangiare ristorante noi quando fuor~ $cantire lavora tutto mangia ristorante [(.)] ogni giorno [così]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per]ché mangia bene: tutti giorno (.) mangiare ristorante noi quando fuor~ cantire lavora tutto mangia ristorante [(.)] ogni giorno [così]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7223,7 +7206,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a751" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>#_ ehm: [°shuō shá°?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm: [°shuō shá°?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7533,7 +7516,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1117" ANNOTATION_REF="a1116">
-                <ANNOTATION_VALUE>[per] quello anche paura quando [$venì:] polizia: [ti chiede] non (c'ho) dopo manda cina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per] quello anche paura quando [venì:] polizia: [ti chiede] non (c'ho) dopo manda cina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7722,7 +7705,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a403" ANNOTATION_REF="a402">
-                <ANNOTATION_VALUE>#_ [nǐ gēn (.)] [zài cǎi] fǎng (.) [yǒu rén zài] cǎi fǎng tā (.) [děng yī xià ò.]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[nǐ gēn (.)] [zài cǎi] fǎng (.) [yǒu rén zài] cǎi fǎng tā (.) [děng yī xià ò.]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

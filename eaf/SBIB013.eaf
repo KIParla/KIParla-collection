@@ -14871,7 +14871,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4113" ANNOTATION_REF="a4112">
-                <ANNOTATION_VALUE>no (.) $holi?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no (.) holi?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14891,7 +14891,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4141" ANNOTATION_REF="a4140">
-                <ANNOTATION_VALUE>[sì (.)] c(io)è (.) io ho visto tipo la #color #run però</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì (.)] c(io)è (.) io ho visto tipo la color run però</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21942,53 +21942,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB075" PARENT_REF="ref@PSB075">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3313" ANNOTATION_REF="a3312">
-                <ANNOTATION_VALUE>come ti chiami?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4293" ANNOTATION_REF="a4292">
-                <ANNOTATION_VALUE>no da quanto tempo sei sposata?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4298" ANNOTATION_REF="a4297">
-                <ANNOTATION_VALUE>da quanto tempo sei sposata?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4303" ANNOTATION_REF="a4302">
-                <ANNOTATION_VALUE>da quanto tempo sei sposata?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4308" ANNOTATION_REF="a4307">
-                <ANNOTATION_VALUE>due giorni solo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4313" ANNOTATION_REF="a4312">
-                <ANNOTATION_VALUE>mi sembra tanto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4327" ANNOTATION_REF="a4326">
-                <ANNOTATION_VALUE>non tre giorni in più</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5744" ANNOTATION_REF="a5743">
-                <ANNOTATION_VALUE>era malato no?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5750" ANNOTATION_REF="a5749">
-                <ANNOTATION_VALUE>ci ero andato così tanto per vedere</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB075" PARENT_REF="ref@PSB075">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a11">
@@ -22182,7 +22135,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a200" ANNOTATION_REF="a199">
-                <ANNOTATION_VALUE>quelle prevalenti (.) almeno per quanto riguarda la comunità bengalese (.) è que~ è #durga #puja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quelle prevalenti (.) almeno per quanto riguarda la comunità bengalese (.) è que~ è durga puja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22292,7 +22245,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a260" ANNOTATION_REF="a259">
-                <ANNOTATION_VALUE>c(io)è (.) la madre (.) era venuta nella forma di #durga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è (.) la madre (.) era venuta nella forma di durga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23807,7 +23760,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2005" ANNOTATION_REF="a2004">
-                <ANNOTATION_VALUE>[invece] da parte di mio papà si chiama #pabna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[invece] da parte di mio papà si chiama pabna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24037,7 +23990,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2339" ANNOTATION_REF="a2338">
-                <ANNOTATION_VALUE>#[kash]miri?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[kash]miri?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24157,7 +24110,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2511" ANNOTATION_REF="a2510">
-                <ANNOTATION_VALUE>una settimana ti passa la seconda settimana la $diarria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una settimana ti passa la seconda settimana la diarria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24692,7 +24645,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3314" ANNOTATION_REF="a3312">
-                <ANNOTATION_VALUE>#_ nam ki tor?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nam ki tor?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24847,7 +24800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3470" ANNOTATION_REF="a3469">
-                <ANNOTATION_VALUE>il #biryani è tipo un [ri]so:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il biryani è tipo un [ri]so:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25127,7 +25080,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3935" ANNOTATION_REF="a3934">
-                <ANNOTATION_VALUE>o [con il] #burqa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o [con il] burqa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25137,7 +25090,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3943" ANNOTATION_REF="a3942">
-                <ANNOTATION_VALUE>se li vedi con il #sari con che sono quei vesti[ti lì] in~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se li vedi con il sari con che sono quei vesti[ti lì] in~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25152,7 +25105,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3963" ANNOTATION_REF="a3962">
-                <ANNOTATION_VALUE>che poi in verità il #sari non è proprio induista è [conve]nzi~ perché lo mettono anche i musulmani c(io)è proprio un vesti~ &gt;(di)ciam-&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che poi in verità il sari non è proprio induista è [conve]nzi~ perché lo mettono anche i musulmani c(io)è proprio un vesti~ &gt;(di)ciam-&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25247,12 +25200,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4111" ANNOTATION_REF="a4110">
-                <ANNOTATION_VALUE>hai presente: tipo #holi #holi #holi festival?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hai presente: tipo holi holi holi festival?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4115" ANNOTATION_REF="a4114">
-                <ANNOTATION_VALUE>$holi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>holi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25492,32 +25445,32 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4294" ANNOTATION_REF="a4292">
-                <ANNOTATION_VALUE>#_ na tor koto din biye hoy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>na tor koto din biye hoy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4299" ANNOTATION_REF="a4297">
-                <ANNOTATION_VALUE>#_ koto din koira biya hoy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>koto din koira biya hoy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4304" ANNOTATION_REF="a4302">
-                <ANNOTATION_VALUE>#_ koto din koira biya hoy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>koto din koira biya hoy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4309" ANNOTATION_REF="a4307">
-                <ANNOTATION_VALUE>#_ dui din khali</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dui din khali</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4314" ANNOTATION_REF="a4312">
-                <ANNOTATION_VALUE>#_ beshi lage</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>beshi lage</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4328" ANNOTATION_REF="a4326">
-                <ANNOTATION_VALUE>#_ tin din na beshi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tin din na beshi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26782,12 +26735,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5745" ANNOTATION_REF="a5743">
-                <ANNOTATION_VALUE>#_ o ki oshusto silo naki?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o ki oshusto silo naki?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5751" ANNOTATION_REF="a5749">
-                <ANNOTATION_VALUE>#_ emni gesilam dhekajae</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>emni gesilam dhekajae</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -27177,7 +27130,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6171" ANNOTATION_REF="a6170">
-                <ANNOTATION_VALUE>i regali solitamente tipo durante il #durga #puja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i regali solitamente tipo durante il durga puja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32103,98 +32056,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB076" PARENT_REF="ref@PSB076">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a934" ANNOTATION_REF="a933">
-                <ANNOTATION_VALUE>serve per camminare no?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3714" ANNOTATION_REF="a3713">
-                <ANNOTATION_VALUE>ecco cognata sto bene sto bene lei sta bene?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3719" ANNOTATION_REF="a3718">
-                <ANNOTATION_VALUE>come stai adesso?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3722" ANNOTATION_REF="a3721">
-                <ANNOTATION_VALUE>non è troppo vero?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3727" ANNOTATION_REF="a3726">
-                <ANNOTATION_VALUE>bisognava dirlo al dottore</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3732" ANNOTATION_REF="a3731">
-                <ANNOTATION_VALUE>oh bene era andato fuori?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4318" ANNOTATION_REF="a4317">
-                <ANNOTATION_VALUE>no se conosci qualcuno che si sposa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4321" ANNOTATION_REF="a4320">
-                <ANNOTATION_VALUE>ma sì si frequentano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4324" ANNOTATION_REF="a4323">
-                <ANNOTATION_VALUE>prima a casa di kazi das ci sono stati due occasioni e il bou bhat è durato tre giorni</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4330" ANNOTATION_REF="a4329">
-                <ANNOTATION_VALUE>quello una settimana</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4513" ANNOTATION_REF="a4512">
-                <ANNOTATION_VALUE>quello (laggiù) che dice?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a4526" ANNOTATION_REF="a4525">
-                <ANNOTATION_VALUE>quello vicino che dice?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5271" ANNOTATION_REF="a5270">
-                <ANNOTATION_VALUE>che dice quello?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5688" ANNOTATION_REF="a5687">
-                <ANNOTATION_VALUE>non ti dà fastidio il sole?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5697" ANNOTATION_REF="a5696">
-                <ANNOTATION_VALUE>xx qui c'è molto sole</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5747" ANNOTATION_REF="a5746">
-                <ANNOTATION_VALUE>no</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a5753" ANNOTATION_REF="a5752">
-                <ANNOTATION_VALUE>così per e poi dato che era domenica e la scuola era chiusa xxx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a6130" ANNOTATION_REF="a6129">
-                <ANNOTATION_VALUE>quando lui era piccolo io eh dato regalo per quello piccolo piccolo pupazzo quei pupazzi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB076" PARENT_REF="ref@PSB076">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a64" ANNOTATION_REF="a63">
@@ -32298,12 +32159,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>[gra]nde &gt;quello:&lt; si chiama #durga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[gra]nde &gt;quello:&lt; si chiama durga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a162" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>#durga #puja</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>durga puja</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32323,7 +32184,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a182" ANNOTATION_REF="a181">
-                <ANNOTATION_VALUE>[#krishna]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[krishna]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32783,7 +32644,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>però: (.) $qualcuni è andato quello inghilterra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però: (.) qualcuni è andato quello inghilterra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -32873,7 +32734,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a935" ANNOTATION_REF="a933">
-                <ANNOTATION_VALUE>#_ [hatar jonno to hoy]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[hatar jonno to hoy]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33043,7 +32904,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1151" ANNOTATION_REF="a1150">
-                <ANNOTATION_VALUE>[$ciclonatò]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ciclonatò]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33058,7 +32919,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1179" ANNOTATION_REF="a1178">
-                <ANNOTATION_VALUE>anche &gt;sì sì sì&lt; $ande:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche &gt;sì sì sì&lt; ande:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33603,12 +33464,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1973" ANNOTATION_REF="a1972">
-                <ANNOTATION_VALUE>#(shiragbunch)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(shiragbunch)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1977" ANNOTATION_REF="a1976">
-                <ANNOTATION_VALUE>[#(shiragbunch)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(shiragbunch)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33993,7 +33854,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2341" ANNOTATION_REF="a2340">
-                <ANNOTATION_VALUE>#kashmiri</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kashmiri</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34013,7 +33874,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2353" ANNOTATION_REF="a2352">
-                <ANNOTATION_VALUE>#k[ashmiri (.) mh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>k[ashmiri (.) mh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34098,7 +33959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2439" ANNOTATION_REF="a2438">
-                <ANNOTATION_VALUE>quando c'è caldo tanto caldo anche $diaria quest'anno anche quando andato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando c'è caldo tanto caldo anche diaria quest'anno anche quando andato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34108,7 +33969,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2443" ANNOTATION_REF="a2442">
-                <ANNOTATION_VALUE>$diaria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>diaria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34118,7 +33979,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2453" ANNOTATION_REF="a2452">
-                <ANNOTATION_VALUE>[dopo $lassato]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dopo lassato]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34278,7 +34139,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2627" ANNOTATION_REF="a2626">
-                <ANNOTATION_VALUE>loro $capisciono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>loro capisciono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34473,7 +34334,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2855" ANNOTATION_REF="a2854">
-                <ANNOTATION_VALUE>[solo è vi~ solo è vis]to $iutubux qual[cuno ne (insegna)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[solo è vi~ solo è vis]to iutubux qual[cuno ne (insegna)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -34943,12 +34804,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3460" ANNOTATION_REF="a3459">
-                <ANNOTATION_VALUE>[ci] son tante cose: anche: #biryani anche #chicken #biryani anche:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ci] son tante cose: anche: biryani anche chicken biryani anche:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3462" ANNOTATION_REF="a3461">
-                <ANNOTATION_VALUE>m:h #kacchi a:h #kacchi #biryani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h kacchi a:h kacchi biryani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35223,7 +35084,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3702" ANNOTATION_REF="a3701">
-                <ANNOTATION_VALUE>piace $giardina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>piace giardina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35233,17 +35094,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3715" ANNOTATION_REF="a3713">
-                <ANNOTATION_VALUE>#_ eito bhabi asi bhalo asi apni bhalo asen?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eito bhabi asi bhalo asi apni bhalo asen?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3720" ANNOTATION_REF="a3718">
-                <ANNOTATION_VALUE>#_ ekhon kemon?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ekhon kemon?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3723" ANNOTATION_REF="a3721">
-                <ANNOTATION_VALUE>#_ beshi hoy nato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>beshi hoy nato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35253,7 +35114,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3728" ANNOTATION_REF="a3726">
-                <ANNOTATION_VALUE>#_ dactare bola lagto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dactare bola lagto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35263,7 +35124,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3733" ANNOTATION_REF="a3731">
-                <ANNOTATION_VALUE>#_ oh accha baire gechilen naki</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh accha baire gechilen naki</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35378,7 +35239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3933" ANNOTATION_REF="a3932">
-                <ANNOTATION_VALUE>[loro sempre velo #b]urqa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[loro sempre velo b]urqa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35603,7 +35464,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4267" ANNOTATION_REF="a4266">
-                <ANNOTATION_VALUE>la $sciopè[: $lor]a sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la sciopè[: lor]a sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35638,7 +35499,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4296" ANNOTATION_REF="a4295">
-                <ANNOTATION_VALUE>#_ amar venticinque</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>amar venticinque</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35663,22 +35524,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4319" ANNOTATION_REF="a4317">
-                <ANNOTATION_VALUE>#_ na chinle ekjon biyar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>na chinle ekjon biyar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4322" ANNOTATION_REF="a4320">
-                <ANNOTATION_VALUE>#_ dekha shona to kore</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dekha shona to kore</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4325" ANNOTATION_REF="a4323">
-                <ANNOTATION_VALUE>#_ age @kazi @das bashay duita ar bou bhat tin din</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>age @kazi @das bashay duita ar bou bhat tin din</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4331" ANNOTATION_REF="a4329">
-                <ANNOTATION_VALUE>#_ oi ek shopta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oi ek shopta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35888,7 +35749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4514" ANNOTATION_REF="a4512">
-                <ANNOTATION_VALUE>#_ halay ki koy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>halay ki koy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -35898,12 +35759,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4524" ANNOTATION_REF="a4523">
-                <ANNOTATION_VALUE>[sia &gt;sì sì&lt;] lo piatto però: non ne ho: $ceramico non ne ho: acciaio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sia &gt;sì sì&lt;] lo piatto però: non ne ho: ceramico non ne ho: acciaio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4527" ANNOTATION_REF="a4525">
-                <ANNOTATION_VALUE>#_ kashat ki koy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>kashat ki koy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36148,12 +36009,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4721" ANNOTATION_REF="a4720">
-                <ANNOTATION_VALUE>quando già anno del $puogio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando già anno del puogio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4723" ANNOTATION_REF="a4722">
-                <ANNOTATION_VALUE>b~ $barello</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>b~ barello</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36593,7 +36454,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5272" ANNOTATION_REF="a5270">
-                <ANNOTATION_VALUE>#_ atta ki koy?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>atta ki koy?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36743,12 +36604,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5689" ANNOTATION_REF="a5687">
-                <ANNOTATION_VALUE>#_ rohd laktasena</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>rohd laktasena</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5698" ANNOTATION_REF="a5696">
-                <ANNOTATION_VALUE>#_ [xx] onek rhod lage</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xx] onek rhod lage</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36763,12 +36624,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5748" ANNOTATION_REF="a5746">
-                <ANNOTATION_VALUE>#_ na</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>na</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5754" ANNOTATION_REF="a5752">
-                <ANNOTATION_VALUE>#_ emni tarpore rhobibar chuti shater ischooler [xxx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>emni tarpore rhobibar chuti shater ischooler [xxx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36788,7 +36649,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5778" ANNOTATION_REF="a5777">
-                <ANNOTATION_VALUE>[cioè quello cibo io] io pensato quello quando cibo non è scritto in in $musulmania cristiano anche tutte [cose xxx anche tutte cose]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè quello cibo io] io pensato quello quando cibo non è scritto in in musulmania cristiano anche tutte [cose xxx anche tutte cose]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36833,7 +36694,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a5838" ANNOTATION_REF="a5837">
-                <ANNOTATION_VALUE>[io] forse è permesso che io $ando o no io andare o no (.) dopo qualcuno ha detto tu quando interessa vieni con [me che] dopo io entrata adesso io [tranquilla io andare]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io] forse è permesso che io ando o no io andare o no (.) dopo qualcuno ha detto tu quando interessa vieni con [me che] dopo io entrata adesso io [tranquilla io andare]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36943,7 +36804,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6131" ANNOTATION_REF="a6129">
-                <ANNOTATION_VALUE>quando lui era piccolo io (.) eh dato regalo per quello (.) piccolo piccolo (che) (.) pupazzo #ghula</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando lui era piccolo io (.) eh dato regalo per quello (.) piccolo piccolo (che) (.) pupazzo ghula</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -36993,7 +36854,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6191" ANNOTATION_REF="a6190">
-                <ANNOTATION_VALUE>anche nostro &gt;quello&lt; quando c'è xx festeggiando dio &gt;quello&lt; #durga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche nostro &gt;quello&lt; quando c'è xx festeggiando dio &gt;quello&lt; durga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

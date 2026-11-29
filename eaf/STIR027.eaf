@@ -4294,13 +4294,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST082" PARENT_REF="ref@PST082">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1344" ANNOTATION_REF="a1343">
-                <ANNOTATION_VALUE>in italia~ cioè l'ha tipo tradotta in romeno e ha detto non vedevo l'orologio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST082" PARENT_REF="ref@PST082">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -5394,7 +5387,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1345" ANNOTATION_REF="a1343">
-                <ANNOTATION_VALUE>in italia~ cioè l'ha l'ha tipo tradotta in romeno:: (.) e ha detto #nu #vedeam #ceasul</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in italia~ cioè l'ha l'ha tipo tradotta in romeno:: (.) e ha detto nu vedeam ceasul</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5624,7 +5617,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1542" ANNOTATION_REF="a1541">
-                <ANNOTATION_VALUE>#industrija sarà russo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>industrija sarà russo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5639,7 +5632,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1554" ANNOTATION_REF="a1553">
-                <ANNOTATION_VALUE>#industrie [è in rumeno]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>industrie [è in rumeno]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5704,7 +5697,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1664" ANNOTATION_REF="a1663">
-                <ANNOTATION_VALUE>#nivel</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nivel</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10185,38 +10178,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST077" PARENT_REF="ref@PST077">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a414" ANNOTATION_REF="a413">
-                <ANNOTATION_VALUE>quindi facciamo sempre commutazione di codice</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1073" ANNOTATION_REF="a1072">
-                <ANNOTATION_VALUE>ti dico si fa una commutazione di codice sempre</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1134" ANNOTATION_REF="a1133">
-                <ANNOTATION_VALUE>fare così tanto commutazione di codice</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1293" ANNOTATION_REF="a1292">
-                <ANNOTATION_VALUE>e f~ parlando così mh co~ facendo la commutazione di codice non te ne accorgi di queste cose</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1485" ANNOTATION_REF="a1484">
-                <ANNOTATION_VALUE>parlando anche ungherese e rumeno e facendo questo cambio di codice</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1710" ANNOTATION_REF="a1709">
-                <ANNOTATION_VALUE>sono senza figli (per scelta)</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST077" PARENT_REF="ref@PST077">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -10760,7 +10721,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a302" ANNOTATION_REF="a301">
-                <ANNOTATION_VALUE>un corso a pagamento all' #all #stree #school</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un corso a pagamento all' all stree school</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10940,7 +10901,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a415" ANNOTATION_REF="a413">
-                <ANNOTATION_VALUE>quindi facciamo sempre un #code-switching</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi facciamo sempre un code-switching</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12050,7 +12011,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1074" ANNOTATION_REF="a1072">
-                <ANNOTATION_VALUE>ti dico si fa:: un #code-switching sempre:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti dico si fa:: un code-switching sempre:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12155,7 +12116,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1135" ANNOTATION_REF="a1133">
-                <ANNOTATION_VALUE>fare così tanto #code-switching</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fare così tanto code-switching</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12430,7 +12391,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1294" ANNOTATION_REF="a1292">
-                <ANNOTATION_VALUE>e f~ parlando così: m::h co~ facendo il #code-switching non te ne accorgi di queste cose.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e f~ parlando così: m::h co~ facendo il code-switching non te ne accorgi di queste cose.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12650,7 +12611,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1486" ANNOTATION_REF="a1484">
-                <ANNOTATION_VALUE>parlando anche ungherese e rumeno e facendo questo #code-switching,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>parlando anche ungherese e rumeno e facendo questo code-switching,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12690,7 +12651,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1514" ANNOTATION_REF="a1513">
-                <ANNOTATION_VALUE>non #academia ma accademia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non academia ma accademia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12710,7 +12671,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1526" ANNOTATION_REF="a1525">
-                <ANNOTATION_VALUE>non #industrija ma industria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non industrija ma industria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12730,12 +12691,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1540" ANNOTATION_REF="a1539">
-                <ANNOTATION_VALUE>#industrija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>industrija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1544" ANNOTATION_REF="a1543">
-                <ANNOTATION_VALUE>#industrija non è in italiano?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>industrija non è in italiano?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12745,7 +12706,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1550" ANNOTATION_REF="a1549">
-                <ANNOTATION_VALUE>#industrie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>industrie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12955,7 +12916,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1662" ANNOTATION_REF="a1661">
-                <ANNOTATION_VALUE>in romeno si dice #nivel</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in romeno si dice nivel</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12975,7 +12936,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1711" ANNOTATION_REF="a1709">
-                <ANNOTATION_VALUE>sono #child #free</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono child free</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13040,7 +13001,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1743" ANNOTATION_REF="a1742">
-                <ANNOTATION_VALUE>che $prevalerà di più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che prevalerà di più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13565,12 +13526,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2077" ANNOTATION_REF="a2076">
-                <ANNOTATION_VALUE>sarebbe $interessanto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sarebbe interessanto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2079" ANNOTATION_REF="a2078">
-                <ANNOTATION_VALUE>$interessanto sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>interessanto sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

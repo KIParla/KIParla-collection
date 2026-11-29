@@ -4267,13 +4267,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB005" PARENT_REF="ref@PSB005">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1404" ANNOTATION_REF="a1403">
-                <ANNOTATION_VALUE>proprio dentro</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB005" PARENT_REF="ref@PSB005">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4837,7 +4830,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a573" ANNOTATION_REF="a572">
-                <ANNOTATION_VALUE>no (.) #caves è: (.) tipo grotte.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no (.) caves è: (.) tipo grotte.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5872,7 +5865,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1405" ANNOTATION_REF="a1403">
-                <ANNOTATION_VALUE>proprio ins~ #inside. ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>proprio ins~ inside. ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8823,38 +8816,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB064" PARENT_REF="ref@PSB064">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a398" ANNOTATION_REF="a397">
-                <ANNOTATION_VALUE>nella parte palestina libano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a407" ANNOTATION_REF="a406">
-                <ANNOTATION_VALUE>e nella parte dell'arabia saudita e l'emirati</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a566" ANNOTATION_REF="a565">
-                <ANNOTATION_VALUE>cave cave</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a735" ANNOTATION_REF="a734">
-                <ANNOTATION_VALUE>è l'attrito</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a770" ANNOTATION_REF="a769">
-                <ANNOTATION_VALUE>una spia</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1347" ANNOTATION_REF="a1346">
-                <ANNOTATION_VALUE>l'ambiente di</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB064" PARENT_REF="ref@PSB064">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a16" ANNOTATION_REF="a15">
@@ -9098,7 +9059,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>ho amici italiani, ho amici $bangalesi, ho ami~ amici da (.) dall'egitto, da tunisia,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho amici italiani, ho amici bangalesi, ho ami~ amici da (.) dall'egitto, da tunisia,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9148,7 +9109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a220" ANNOTATION_REF="a219">
-                <ANNOTATION_VALUE>italiano con $bangalesi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>italiano con bangalesi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9198,7 +9159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>sono più $confortabile da</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono più confortabile da</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9348,7 +9309,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a399" ANNOTATION_REF="a397">
-                <ANNOTATION_VALUE>nel~ nella parte palestina:, #lebanon:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nel~ nella parte palestina:, lebanon:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9363,7 +9324,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a408" ANNOTATION_REF="a406">
-                <ANNOTATION_VALUE>e nella parte di #saudi #arabia e: l'emirati</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e nella parte di saudi arabia e: l'emirati</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9398,7 +9359,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a432" ANNOTATION_REF="a431">
-                <ANNOTATION_VALUE>pe:- perché loro hanno inventato un eh (.) uno (.) $dell:i parole</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pe:- perché loro hanno inventato un eh (.) uno (.) dell:i parole</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9448,7 +9409,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a472" ANNOTATION_REF="a471">
-                <ANNOTATION_VALUE>in un: per un lungo periodo non cap~ $capisciamo tutto che: loro dicono.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in un: per un lungo periodo non cap~ capisciamo tutto che: loro dicono.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9573,7 +9534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a567" ANNOTATION_REF="a565">
-                <ANNOTATION_VALUE>#_ [caves caves]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[caves caves]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9748,7 +9709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a736" ANNOTATION_REF="a734">
-                <ANNOTATION_VALUE>è la #friction.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è la friction.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9788,7 +9749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a771" ANNOTATION_REF="a769">
-                <ANNOTATION_VALUE>#_ a spy.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a spy.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10068,17 +10029,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1035" ANNOTATION_REF="a1034">
-                <ANNOTATION_VALUE>$deli come si chiamano:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>deli come si chiamano:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1037" ANNOTATION_REF="a1036">
-                <ANNOTATION_VALUE>$delli case</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>delli case</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1041" ANNOTATION_REF="a1040">
-                <ANNOTATION_VALUE>dopo sono diventate (.) $delli:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dopo sono diventate (.) delli:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10178,12 +10139,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1115" ANNOTATION_REF="a1114">
-                <ANNOTATION_VALUE>[ja]dida era $nomata e:hm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ja]dida era nomata e:hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1117" ANNOTATION_REF="a1116">
-                <ANNOTATION_VALUE>$masaga</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>masaga</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10448,7 +10409,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1348" ANNOTATION_REF="a1346">
-                <ANNOTATION_VALUE>il #vibe di: [di d~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il vibe di: [di d~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10518,7 +10479,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1439" ANNOTATION_REF="a1438">
-                <ANNOTATION_VALUE>ma voglio andare a $belgia: que[sta:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma voglio andare a belgia: que[sta:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10743,7 +10704,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1623" ANNOTATION_REF="a1622">
-                <ANNOTATION_VALUE>sì è l'#eid</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì è l'eid</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10758,7 +10719,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1633" ANNOTATION_REF="a1632">
-                <ANNOTATION_VALUE>vestiamo (.) $delli (.) vestiti e:hm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vestiamo (.) delli (.) vestiti e:hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10903,7 +10864,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1737" ANNOTATION_REF="a1736">
-                <ANNOTATION_VALUE>l~ la preghiera collettiva nel nel giorno del #eid o:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l~ la preghiera collettiva nel nel giorno del eid o:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

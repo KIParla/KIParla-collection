@@ -3003,63 +3003,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB100" PARENT_REF="ref@PSB100">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a123" ANNOTATION_REF="a122">
-                <ANNOTATION_VALUE>dico sì sì e mi metto hai ragione</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a359" ANNOTATION_REF="a358">
-                <ANNOTATION_VALUE>ti giuro che voglio andare via</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a364" ANNOTATION_REF="a363">
-                <ANNOTATION_VALUE>me ne voglio andare te lo giuro su dio veramente</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a369" ANNOTATION_REF="a368">
-                <ANNOTATION_VALUE>no cioè mi sa che me la voglio rischiare frega niente nessu~ vado a spostarmi</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a374" ANNOTATION_REF="a373">
-                <ANNOTATION_VALUE>dove?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a656" ANNOTATION_REF="a655">
-                <ANNOTATION_VALUE>allora vedi hai la testa dura</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a677" ANNOTATION_REF="a676">
-                <ANNOTATION_VALUE>in questo c'è del buono in questo c'è del buono</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a770" ANNOTATION_REF="a769">
-                <ANNOTATION_VALUE>non puoi mettere cioè pendolare?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a779" ANNOTATION_REF="a778">
-                <ANNOTATION_VALUE>cioè okay no io pensavo cioè pensavo che potevi cioè okay</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a818" ANNOTATION_REF="a817">
-                <ANNOTATION_VALUE>sì no no no però sbriga cioè fai pressione cioè cioè per dire della</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a825" ANNOTATION_REF="a824">
-                <ANNOTATION_VALUE>digli dammi sti cavolo di quattro milioni di euro che non è una cosa così</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB100" PARENT_REF="ref@PSB100">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -3248,7 +3191,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a124" ANNOTATION_REF="a122">
-                <ANNOTATION_VALUE>dico sì sì e mi metto #ʕand-ək #l-haqq</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dico sì sì e mi metto ʕand-ək l-haqq</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3568,22 +3511,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a360" ANNOTATION_REF="a358">
-                <ANNOTATION_VALUE>#_ waḷḷāh ṛāh bāghi nmshi f-ḥāli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>waḷḷāh ṛāh bāghi nmshi f-ḥāli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a365" ANNOTATION_REF="a363">
-                <ANNOTATION_VALUE>[#bāghi #nmshi #f-ḥāli #w-qǝsm-u #b-ḷḷāh veramen]te</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bāghi nmshi f-ḥāli w-qǝsm-u b-ḷḷāh veramen]te</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a370" ANNOTATION_REF="a368">
-                <ANNOTATION_VALUE>[no cioè] (.) mi sa che m~ me la voglio rischiare frega [niente nessu~ #nmshi #ntḥarrǝk]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no cioè] (.) mi sa che m~ me la voglio rischiare frega [niente nessu~ nmshi ntḥarrǝk]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a375" ANNOTATION_REF="a373">
-                <ANNOTATION_VALUE>#_ fīn?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fīn?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3948,7 +3891,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a657" ANNOTATION_REF="a655">
-                <ANNOTATION_VALUE>eh allora vedi #wajh-ək #qāsaḥ</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh allora vedi wajh-ək qāsaḥ</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3968,7 +3911,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a678" ANNOTATION_REF="a676">
-                <ANNOTATION_VALUE>#_ [fī-ha] xīr fī-ha xīr</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[fī-ha] xīr fī-ha xīr</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4073,7 +4016,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a771" ANNOTATION_REF="a769">
-                <ANNOTATION_VALUE>non puoi mettere (.) #zaʕma (.) pendolare?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non puoi mettere (.) zaʕma (.) pendolare?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4083,7 +4026,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a778">
-                <ANNOTATION_VALUE>o[kay no io pensavo #zaʕma~ pensavo che potevi] cioè me~ [okay]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o[kay no io pensavo zaʕma~ pensavo che potevi] cioè me~ [okay]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4133,12 +4076,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a819" ANNOTATION_REF="a817">
-                <ANNOTATION_VALUE>[sì] no no no [eh eh però: eh] sbriga cioè fai pressione #zaʕma #zaʕma [per dire della]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì] no no no [eh eh però: eh] sbriga cioè fai pressione zaʕma zaʕma [per dire della]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a826" ANNOTATION_REF="a824">
-                <ANNOTATION_VALUE>#_ [āh gūl lī-hum tta ṛāh rǝbʕ dyāl mīlyūn, l-uxra hāda ṛāh māshi]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[āh gūl lī-hum tta ṛāh rǝbʕ dyāl mīlyūn, l-uxra hāda ṛāh māshi]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6509,28 +6452,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB099" PARENT_REF="ref@PSB099">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>mi immagino io che</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a354" ANNOTATION_REF="a353">
-                <ANNOTATION_VALUE>sì l'italia amore dobbiamo andarcene</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a415" ANNOTATION_REF="a414">
-                <ANNOTATION_VALUE>mi dispiace mi dispiace ma</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1276" ANNOTATION_REF="a1275">
-                <ANNOTATION_VALUE>innanzitutto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB099" PARENT_REF="ref@PSB099">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -6584,7 +6505,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a51" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>#_ āna [ka-ntxayyəl] āna ka-n~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>āna [ka-ntxayyəl] āna ka-n~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6909,7 +6830,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a355" ANNOTATION_REF="a353">
-                <ANNOTATION_VALUE>e:h sì l'#italy #ḥabīb-i eh (.) [dobbiamo andarcene]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h sì l'italy ḥabīb-i eh (.) [dobbiamo andarcene]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6964,7 +6885,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a416" ANNOTATION_REF="a414">
-                <ANNOTATION_VALUE>#_ [je suis désolée (.) je suis désolée mais] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[je suis désolée (.) je suis désolée mais] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8154,7 +8075,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1277" ANNOTATION_REF="a1275">
-                <ANNOTATION_VALUE>#_ first of all</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>first of all</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

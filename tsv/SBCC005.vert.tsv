@@ -1,5 +1,5 @@
 token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
-0-0	PSB110	0	0	#ocio	ocio	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=15.31|End=15.9	_	_	_	_
+0-0	PSB110	0	0	ocio	ocio	_	_	_	_	_	linguistic	_	_	_	Begin=15.31|End=15.9	_	_	_	_
 1-0	PSB109	1	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=17.93	_	_	_	_
 1-1	PSB109	1	1	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-2	PSB109	1	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -644,10 +644,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 125-1	PSB109	125	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 125-2	PSB109	125	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 125-3	PSB109	125	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-125-4	PSB109	125	4	<sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-125-5	PSB109	125	5	potuta	potuta	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
-125-6	PSB109	125	6	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
-125-7	PSB109	125	7	perché:>	perché	_	_	_	_	_	linguistic	_	_	_	End=454.43	5x1	Slow=0-6(0)	_	_
+125-4	PSB109	125	4	<sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	_
+125-5	PSB109	125	5	potuta	potuta	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
+125-6	PSB109	125	6	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
+125-7	PSB109	125	7	perché:>	perché	_	_	_	_	_	linguistic	_	_	_	End=454.43	5x1	Slow=0-6	_	_
 126-0	PSB109	126	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=455.11	_	_	_	_
 126-1	PSB109	126	1	tipo:	tipo	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 126-2	PSB109	126	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

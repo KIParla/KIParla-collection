@@ -2450,7 +2450,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 450-4	TOI033	450	4	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-5	TOI033	450	5	un	un	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 450-6	TOI033	450	6	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x3	_	_	_
-450-7	TOI033	450	7	>come<	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+450-7	TOI033	450	7	>come<	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 450-8	TOI033	450	8	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-9	TOI033	450	9	volantino,	volantino	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 450-10	TOI033	450	10	met[tiamolo],	mettiamolo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	3-10(140)
@@ -4114,12 +4114,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 748-4	TOI033	748	4	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 748-5	TOI033	748	5	guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 748-6	TOI033	748	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-748-7	TOI033	748	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-748-8	TOI033	748	8	scendo	scendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-748-9	TOI033	748	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-748-10	TOI033	748	10	scendo	scendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-748-11	TOI033	748	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-748-12	TOI033	748	12	scendo<,	scendo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Fast=0-6(0)	_	_
+748-7	TOI033	748	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+748-8	TOI033	748	8	scendo	scendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+748-9	TOI033	748	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+748-10	TOI033	748	10	scendo	scendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+748-11	TOI033	748	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+748-12	TOI033	748	12	scendo<,	scendo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Fast=0-6	_	_
 748-13	TOI033	748	13	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 748-14	TOI033	748	14	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 748-15	TOI033	748	15	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

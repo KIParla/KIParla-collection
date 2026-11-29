@@ -6394,33 +6394,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB017" PARENT_REF="ref@PSB017">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>a dirti la verità col gommone fratello</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a943" ANNOTATION_REF="a942">
-                <ANNOTATION_VALUE>emirati saudita  e basta (sei) paesi quanta ne puoi incontrare di quella gente lì</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1314" ANNOTATION_REF="a1313">
-                <ANNOTATION_VALUE>Hisham</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1479" ANNOTATION_REF="a1478">
-                <ANNOTATION_VALUE>lasciami finire che me ne vado</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1486" ANNOTATION_REF="a1485">
-                <ANNOTATION_VALUE>(così restiamo) bloccati qui (.) (dopo) entri e fai la tua intervista cos’hai (che non va)?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB017" PARENT_REF="ref@PSB017">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -6669,7 +6642,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a185" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>a dirti la verità col gommone #xū:ya</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a dirti la verità col gommone xū:ya</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6729,7 +6702,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a225" ANNOTATION_REF="a224">
-                <ANNOTATION_VALUE>con l'aumento con la $flazione l'aumento caro che c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con l'aumento con la flazione l'aumento caro che c'è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7674,7 +7647,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a944" ANNOTATION_REF="a942">
-                <ANNOTATION_VALUE>e:h #_ ʔimārāt #saʕūdi(yya) e basta (sei) paesi quanta ne puoi incontrare di quella gente lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h ʔimārāt saʕūdi(yya) e basta (sei) paesi quanta ne puoi incontrare di quella gente lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7709,7 +7682,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a970" ANNOTATION_REF="a969">
-                <ANNOTATION_VALUE>ci $incontrere con qualcuno che capisce poco l'italiano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci incontrere con qualcuno che capisce poco l'italiano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7909,12 +7882,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1104" ANNOTATION_REF="a1103">
-                <ANNOTATION_VALUE>non credo $finco ché::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non credo finco ché::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1106" ANNOTATION_REF="a1105">
-                <ANNOTATION_VALUE>e:::h $sappiamoci bene che che al parlamento è troppo difficile</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h sappiamoci bene che che al parlamento è troppo difficile</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7959,7 +7932,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1140" ANNOTATION_REF="a1139">
-                <ANNOTATION_VALUE>$[sap]piamoci bene la politica com'è e:::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sap]piamoci bene la politica com'è e:::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7994,7 +7967,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1154" ANNOTATION_REF="a1153">
-                <ANNOTATION_VALUE>la $malanda il mala- $malevata</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la malanda il mala- malevata</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8019,12 +7992,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1168" ANNOTATION_REF="a1167">
-                <ANNOTATION_VALUE>ogni o:h l'$ultimemente l'$ultimemente ma prima è poco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ogni o:h l'ultimemente l'ultimemente ma prima è poco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1170" ANNOTATION_REF="a1169">
-                <ANNOTATION_VALUE>l'$ultimemente qualunque politico che vuole fare il boss</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'ultimemente qualunque politico che vuole fare il boss</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8264,7 +8237,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1393" ANNOTATION_REF="a1392">
-                <ANNOTATION_VALUE>$colunqui che vuole metterti ne- col- in difficoltà</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>colunqui che vuole metterti ne- col- in difficoltà</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8284,7 +8257,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1401" ANNOTATION_REF="a1400">
-                <ANNOTATION_VALUE>a $priscendere prima di arrivare quelle denunce lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a priscendere prima di arrivare quelle denunce lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8349,7 +8322,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1480" ANNOTATION_REF="a1478">
-                <ANNOTATION_VALUE>#_ xallī-ni nsāli bāsh nmshi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xallī-ni nsāli bāsh nmshi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8364,7 +8337,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1487" ANNOTATION_REF="a1485">
-                <ANNOTATION_VALUE>#_ shədd-na hnāya ta-dxul w-ddīr l-intervista dyāl-ək [nta māl(-ək)?]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>shədd-na hnāya ta-dxul w-ddīr l-intervista dyāl-ək [nta māl(-ək)?]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

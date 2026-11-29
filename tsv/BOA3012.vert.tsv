@@ -136,7 +136,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 26-1	BO095	26	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 26-2	BO095	26	2	sarebbe	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 26-3	BO095	26	3	anche:::	anche	_	_	_	_	_	linguistic	_	_	_	End=96.043	4x3	_	_	_
-27-0	BO095	27	0	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=96.23|End=96.655	_	Fast=0-7(0)	_	_
+27-0	BO095	27	0	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=96.23|End=96.655	_	Fast=0-7	_	_
 28-0	BO095	28	0	potrei	potrei	_	_	_	_	_	linguistic	_	_	_	Begin=97.104	_	_	_	_
 28-1	BO095	28	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 28-2	BO095	28	2	stampare:	stampare	_	_	_	_	_	linguistic	_	_	_	End=98.475	7x1	_	_	_

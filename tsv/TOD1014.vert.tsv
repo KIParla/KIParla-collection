@@ -1185,9 +1185,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 186-5	TO068	186	5	bene,	bene	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 186-6	TO068	186	6	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 186-7	TO068	186	7	prego.	prego	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
-186-8	TO068	186	8	>ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-186-9	TO068	186	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-186-10	TO068	186	10	faremo<	faremo	_	_	_	_	_	linguistic	_	_	_	End=460.07	_	Fast=0-6(0)	_	_
+186-8	TO068	186	8	>ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+186-9	TO068	186	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+186-10	TO068	186	10	faremo<	faremo	_	_	_	_	_	linguistic	_	_	_	End=460.07	_	Fast=0-6	_	_
 187-0	??	187	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=460.892	_	_	_	_
 187-1	??	187	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 187-2	??	187	2	ilaria,	ilaria	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_

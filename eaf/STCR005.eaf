@@ -3319,18 +3319,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST083" PARENT_REF="ref@PST083">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a29">
-                <ANNOTATION_VALUE>poi per esempio c'è mia mamma che nella stanza della nonna che c'è di là</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a657" ANNOTATION_REF="a656">
-                <ANNOTATION_VALUE>sul tavolo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST083" PARENT_REF="ref@PST083">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -3374,7 +3362,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a26" ANNOTATION_REF="a25">
-                <ANNOTATION_VALUE>cosa c'è qua AH un'intervista &gt;vabbè&lt; a:: #doamna @ecaterina che:: è e:h la coordinatrice di tutto il centro quindi quando è nato mh:: da da (.) non so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cosa c'è qua AH un'intervista &gt;vabbè&lt; a:: doamna @ecaterina che:: è e:h la coordinatrice di tutto il centro quindi quando è nato mh:: da da (.) non so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3384,7 +3372,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a31" ANNOTATION_REF="a29">
-                <ANNOTATION_VALUE>poi eh::m per esempio c'è mia mamma che:: #în #sala #bunicii che c'è di là:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi eh::m per esempio c'è mia mamma che:: în sala bunicii che c'è di là:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3519,7 +3507,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a193" ANNOTATION_REF="a192">
-                <ANNOTATION_VALUE>@eca~ #doamna @ecaterina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@eca~ doamna @ecaterina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3574,7 +3562,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a658" ANNOTATION_REF="a656">
-                <ANNOTATION_VALUE>#_ pe masă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pe masă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6500,23 +6488,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST100" PARENT_REF="ref@PST100">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a776" ANNOTATION_REF="a775">
-                <ANNOTATION_VALUE>banco</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a863" ANNOTATION_REF="a862">
-                <ANNOTATION_VALUE>@mirela dai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1530" ANNOTATION_REF="a1529">
-                <ANNOTATION_VALUE>se mai tornerò ovviamente se non muoio prima</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST100" PARENT_REF="ref@PST100">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
@@ -6585,7 +6556,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a83" ANNOTATION_REF="a82">
-                <ANNOTATION_VALUE>perché di base:: qui in italia:: è praticamente sconosciuto l'#ie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché di base:: qui in italia:: è praticamente sconosciuto l'ie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7920,7 +7891,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a777" ANNOTATION_REF="a775">
-                <ANNOTATION_VALUE>#bancă</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bancă</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8100,7 +8071,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a864" ANNOTATION_REF="a862">
-                <ANNOTATION_VALUE>@mirela #come #on</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>@mirela come on</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8625,7 +8596,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1353" ANNOTATION_REF="a1352">
-                <ANNOTATION_VALUE>o anche mentre fanno l'#ie quindi [la nostra maglia tradizionale]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o anche mentre fanno l'ie quindi [la nostra maglia tradizionale]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8865,7 +8836,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1531" ANNOTATION_REF="a1529">
-                <ANNOTATION_VALUE>se mai tornerò ovviamente se non #sciopo prima ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se mai tornerò ovviamente se non sciopo prima ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9285,7 +9256,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1823" ANNOTATION_REF="a1822">
-                <ANNOTATION_VALUE>((ride)) in $secondis ti fai il segno della croce,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) in secondis ti fai il segno della croce,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10161,13 +10132,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST087" PARENT_REF="ref@PST087">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1103" ANNOTATION_REF="a1102">
-                <ANNOTATION_VALUE>sì non proprio gli avanzati perà tipo anche che ne so @iacob @anita la signora @ecaterina</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST087" PARENT_REF="ref@PST087">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1010" ANNOTATION_REF="a1009">
@@ -10236,7 +10200,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1104" ANNOTATION_REF="a1102">
-                <ANNOTATION_VALUE>sì mh non proprio gli #avansați però tipo anche che ne so @iacob @anita #doamna @ecaterina?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì mh non proprio gli avansați però tipo anche che ne so @iacob @anita doamna @ecaterina?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10276,7 +10240,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1156" ANNOTATION_REF="a1155">
-                <ANNOTATION_VALUE>[c'è sempre #doamna @ecaterina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[c'è sempre doamna @ecaterina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10827,28 +10791,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST092" PARENT_REF="ref@PST092">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1100" ANNOTATION_REF="a1099">
-                <ANNOTATION_VALUE>gli avanzati</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1168" ANNOTATION_REF="a1167">
-                <ANNOTATION_VALUE>e dopo danza magari andavano in sala di #nonni a vedere le mamme come cucivano e appunto c'è anche tipo quest'attività che sarebbe proprio cucire a mano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1461" ANNOTATION_REF="a1460">
-                <ANNOTATION_VALUE>impazzire</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1829" ANNOTATION_REF="a1828">
-                <ANNOTATION_VALUE>san giorgio</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST092" PARENT_REF="ref@PST092">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1014" ANNOTATION_REF="a1013">
@@ -10967,7 +10909,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1158" ANNOTATION_REF="a1157">
-                <ANNOTATION_VALUE>c'è sempre [#doamna @ecaterina però] c'è sempre il: momento che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è sempre [doamna @ecaterina però] c'è sempre il: momento che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10982,7 +10924,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1169" ANNOTATION_REF="a1167">
-                <ANNOTATION_VALUE>e dopo danza magari andavano in sala di #bunicii a vedere le mamme come cucivano e appunto c'è anche tipo quest'attività che (&gt;sarebbe&lt;) proprio cucire a mano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e dopo danza magari andavano in sala di bunicii a vedere le mamme come cucivano e appunto c'è anche tipo quest'attività che (&gt;sarebbe&lt;) proprio cucire a mano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11052,7 +10994,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1349" ANNOTATION_REF="a1348">
-                <ANNOTATION_VALUE>[sì $cuciscono]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì cuciscono]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11067,7 +11009,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1363" ANNOTATION_REF="a1362">
-                <ANNOTATION_VALUE>e: pensavo anche tipo molto spesso vedi le mamme che $cuciscono così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: pensavo anche tipo molto spesso vedi le mamme che cuciscono così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11132,7 +11074,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1462" ANNOTATION_REF="a1460">
-                <ANNOTATION_VALUE>[((ride)) xx xx #înebunirii]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[((ride)) xx xx înebunirii]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11302,7 +11244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1830" ANNOTATION_REF="a1828">
-                <ANNOTATION_VALUE>°#_sfântul gheorghiță°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°sfântul gheorghiță°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

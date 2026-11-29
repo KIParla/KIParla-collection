@@ -11,7 +11,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-0	BOR019	2	0	dove:	dove	_	_	_	_	_	linguistic	_	_	_	Begin=6.61	3x1	_	_	_
 2-1	BOR019	2	1	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-2	BOR019	2	2	vivi	vivi	_	_	_	_	_	linguistic	_	_	_	End=7.917	_	_	_	_
-3-0	BOI076	3	0	>°vivo°<	vivo	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=8.27	_	Fast=0-4(0)	_	_
+3-0	BOI076	3	0	>°vivo°<	vivo	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=8.27	_	Fast=0-4	_	_
 3-1	BOI076	3	1	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 3-2	BOI076	3	2	argelato	argelato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 3-3	BOI076	3	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -65,8 +65,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 15-2	BOI076	15	2	[dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(2)
 15-3	BOI076	15	3	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(2)
 15-4	BOI076	15	4	lato]	lato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(2)
-15-5	BOI076	15	5	>son	son	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-15-6	BOI076	15	6	andato<	andato	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+15-5	BOI076	15	5	>son	son	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+15-6	BOI076	15	6	andato<	andato	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 15-7	BOI076	15	7	verso	verso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 15-8	BOI076	15	8	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 15-9	BOI076	15	9	ferrarese	ferrarese	_	_	_	_	_	linguistic	_	_	_	End=35.753	_	_	_	_
@@ -188,7 +188,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 37-0	BOI076	37	0	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	Begin=82.48	_	_	_	_
 37-1	BOI076	37	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-2	BOI076	37	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-37-3	BOI076	37	3	>dico<	dico	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+37-3	BOI076	37	3	>dico<	dico	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 37-4	BOI076	37	4	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-5	BOI076	37	5	vicino	vicino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-6	BOI076	37	6	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1946,7 +1946,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 368-9	BOI076	368	9	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 368-10	BOI076	368	10	strade	strade	_	_	_	_	_	linguistic	_	_	_	End=825.21	_	_	_	_
 369-0	BOI076	369	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=825.95|End=826.39	0x2	_	_	_
-370-0	BOI076	370	0	>non<	non	_	_	_	_	_	linguistic	_	_	_	Begin=827.8	_	Fast=0-3(0)	_	_
+370-0	BOI076	370	0	>non<	non	_	_	_	_	_	linguistic	_	_	_	Begin=827.8	_	Fast=0-3	_	_
 370-1	BOI076	370	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 370-2	BOI076	370	2	hai	hai	_	_	_	_	_	linguistic	_	_	_	End=828.98	_	_	_	_
 371-0	BOI076	371	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=830.01	_	_	_	_

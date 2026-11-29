@@ -1014,7 +1014,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 199-3	PKP033	199	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-4	PKP033	199	4	venti:	venti	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	4x1	_	_	_
 199-5	PKP033	199	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-199-6	PKP033	199	6	<quattro>	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+199-6	PKP033	199	6	<quattro>	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 199-7	PKP033	199	7	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=316.61	_	_	_	_
 200-0	PKP036	200	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=316.61|End=316.92	_	_	_	_
 201-0	PKP033	201	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=317.64	_	_	_	_
@@ -3657,12 +3657,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 711-8	PKP036	711	8	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 711-9	PKP036	711	9	bella	bella	_	_	_	_	_	linguistic	_	_	_	End=1194.21	_	_	_	_
 712-0	PKP037	712	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1194.71|End=1195.12	_	_	_	_
-713-0	PKP036	713	0	# un	un	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=1195.52	_	_	_	_
-713-1	PKP036	713	1	po'	po'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-713-2	PKP036	713	2	un	un	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-713-3	PKP036	713	3	ammacco	ammacco	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-713-4	PKP036	713	4	di	di	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-713-5	PKP036	713	5	cose	cose	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=1196.99	_	_	_	_
+713-0	PKP036	713	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1195.52	_	_	_	_
+713-1	PKP036	713	1	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+713-2	PKP036	713	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+713-3	PKP036	713	3	ammacco	ammacco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+713-4	PKP036	713	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+713-5	PKP036	713	5	cose	cose	_	_	_	_	_	linguistic	_	_	_	End=1196.99	_	_	_	_
 714-0	PKP036	714	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1200.32|End=1200.62	_	_	_	_
 715-0	PKP033	715	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1200.89	_	_	_	_
 715-1	PKP033	715	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

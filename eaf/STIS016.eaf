@@ -4537,13 +4537,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST203" PARENT_REF="ref@PST203">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2764" ANNOTATION_REF="a2763">
-                <ANNOTATION_VALUE>ma ubriaco perché ha batteria</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST203" PARENT_REF="ref@PST203">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
@@ -4892,12 +4885,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a951" ANNOTATION_REF="a950">
-                <ANNOTATION_VALUE>in argentina dicono #yanqui</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in argentina dicono yanqui</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a955" ANNOTATION_REF="a954">
-                <ANNOTATION_VALUE>[però in] perù chi è chi sono i #gringos?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però in] perù chi è chi sono i gringos?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5677,7 +5670,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2765" ANNOTATION_REF="a2763">
-                <ANNOTATION_VALUE>[ma #empilado perché #tiene] #pila</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma empilado perché tiene] pila</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5857,7 +5850,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3056" ANNOTATION_REF="a3055">
-                <ANNOTATION_VALUE>#pol[lo #a #la #brasa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pol[lo a la brasa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11143,53 +11136,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST097" PARENT_REF="ref@PST097">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>famiglie dei giudei sefarditi che sono stati cacciati dalla spagna</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1209" ANNOTATION_REF="a1208">
-                <ANNOTATION_VALUE>si riuniscono come, un preparano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1384" ANNOTATION_REF="a1383">
-                <ANNOTATION_VALUE>com'è che si chiami tesoro ((riferito alla figlia)) che aveva il megafono</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a1587" ANNOTATION_REF="a1586">
-                <ANNOTATION_VALUE>cercando il maschio fa fatto quattro figli, loro due sei, come fai</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2386" ANNOTATION_REF="a2385">
-                <ANNOTATION_VALUE>degli zingari</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2711" ANNOTATION_REF="a2710">
-                <ANNOTATION_VALUE>oh questa ragazza è incinta, questa ragazza questa</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2791" ANNOTATION_REF="a2790">
-                <ANNOTATION_VALUE>no? e e viene e ci dice metti le pile metti le pile, ossia, lavorare lavorare</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2900" ANNOTATION_REF="a2899">
-                <ANNOTATION_VALUE>è un altro peruviano</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a2987" ANNOTATION_REF="a2986">
-                <ANNOTATION_VALUE>casa mia è casa vostra</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST097" PARENT_REF="ref@PST097">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
@@ -11198,12 +11144,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>poco vado a porta pala:[:z]zo quando vado por~ (.) ~ta susa no #perdòn porta nuova che è più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poco vado a porta pala:[:z]zo quando vado por~ (.) ~ta susa no perdòn porta nuova che è più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
-                <ANNOTATION_VALUE>#casi non mi sembra di essere a torino (.) [qua a to]rino che ho conosciuto io eh nel novantadue mio marito dieci anni prima</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>casi non mi sembra di essere a torino (.) [qua a to]rino che ho conosciuto io eh nel novantadue mio marito dieci anni prima</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11213,7 +11159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a18" ANNOTATION_REF="a17">
-                <ANNOTATION_VALUE>pensi come stava bene #el perù che a lui le mandavano i soldi per vivere [qua] (.) per $estare qua che la sua famiglia essendo cattolica lui aveva un posto e al</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pensi come stava bene el perù che a lui le mandavano i soldi per vivere [qua] (.) per estare qua che la sua famiglia essendo cattolica lui aveva un posto e al</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11243,12 +11189,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a37">
-                <ANNOTATION_VALUE>eh infanzia e:hm (.) con (#el) la dittatura</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh infanzia e:hm (.) con (el) la dittatura</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>ed era diverso perché alle dieci di sera non c'era nessuno a ca:~ fuori #perdón [tutti a] ca~ xx (.) sicurezza x e invece adesso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ed era diverso perché alle dieci di sera non c'era nessuno a ca:~ fuori perdón [tutti a] ca~ xx (.) sicurezza x e invece adesso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11263,7 +11209,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a48" ANNOTATION_REF="a47">
-                <ANNOTATION_VALUE>e::h il perù ha cominciato a $risorgerse no? a crescere bene e svilupparsi economicamente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h il perù ha cominciato a risorgerse no? a crescere bene e svilupparsi economicamente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11343,7 +11289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a82" ANNOTATION_REF="a81">
-                <ANNOTATION_VALUE>presidente che abbiamo avuto (.) sono in galera #porque i delinquenti per rubare con tutta il suo:: #gabinete no? tutti i suoi: seguaci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>presidente che abbiamo avuto (.) sono in galera porque i delinquenti per rubare con tutta il suo:: gabinete no? tutti i suoi: seguaci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11353,7 +11299,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a86" ANNOTATION_REF="a85">
-                <ANNOTATION_VALUE>che mia cognata era in a roma (.) per $estudiare al gemelli medicina anche lei la aiutavano eh mi hanno detto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che mia cognata era in a roma (.) per estudiare al gemelli medicina anche lei la aiutavano eh mi hanno detto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11373,7 +11319,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a96" ANNOTATION_REF="a95">
-                <ANNOTATION_VALUE>qua qua [qua qua qua di tutta la #hi]storia che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qua qua [qua qua qua di tutta la hi]storia che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11448,7 +11394,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a131">
-                <ANNOTATION_VALUE>la casa #de papà che con un fratello che che riesce a stare lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la casa de papà che con un fratello che che riesce a stare lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11458,7 +11404,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>e anche lì una $estoria di immigrazione dei miei bisnonni,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e anche lì una estoria di immigrazione dei miei bisnonni,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11478,7 +11424,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a147" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>famiglie:: dei giudei #sefardíes che sono stati cacciati dalla [spa]gna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>famiglie:: dei giudei sefardíes che sono stati cacciati dalla [spa]gna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11498,7 +11444,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a161" ANNOTATION_REF="a160">
-                <ANNOTATION_VALUE>eh sì è vero #porque guardi io son venuta poi qua che non son dal novantasette che non sono riuscita a tornare in[fatti le]i non conosce il perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh sì è vero porque guardi io son venuta poi qua che non son dal novantasette che non sono riuscita a tornare in[fatti le]i non conosce il perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11518,7 +11464,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a175" ANNOTATION_REF="a174">
-                <ANNOTATION_VALUE>la le profe~ non s~ (.) non so come però la confondevan la s~ #*te chiamavano col cognome [dell'a]ltra ragazza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la le profe~ non s~ (.) non so come però la confondevan la s~ te chiamavano col cognome [dell'a]ltra ragazza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11558,7 +11504,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a195" ANNOTATION_REF="a194">
-                <ANNOTATION_VALUE>un:::: sito un sito che fanno video che parla della #historia del perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un:::: sito un sito che fanno video che parla della historia del perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11568,7 +11514,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a199" ANNOTATION_REF="a198">
-                <ANNOTATION_VALUE>dal cile giù a passava dall'argentina l'ottanta per cento del brasi~ tutto quello che hanno distrutto poi i #conquistadores no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dal cile giù a passava dall'argentina l'ottanta per cento del brasi~ tutto quello che hanno distrutto poi i conquistadores no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11643,7 +11589,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a231" ANNOTATION_REF="a230">
-                <ANNOTATION_VALUE>[uno me]tte uno sticker davanti vuoi fare un secondo terzo lavoro esci in giro con #el taxi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[uno me]tte uno sticker davanti vuoi fare un secondo terzo lavoro esci in giro con el taxi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11663,12 +11609,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a241" ANNOTATION_REF="a240">
-                <ANNOTATION_VALUE>no non puoi pagare un litro di la~ di di di olio (.) quaranta #soles che sarebbero dieci euro otto euro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no non puoi pagare un litro di la~ di di di olio (.) quaranta soles che sarebbero dieci euro otto euro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a243" ANNOTATION_REF="a242">
-                <ANNOTATION_VALUE>e come fai a vivere #*si hai neanche cento euro a volte cento centove:nti euro al mese di stipendio (fisso),</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e come fai a vivere si hai neanche cento euro a volte cento centove:nti euro al mese di stipendio (fisso),</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11678,12 +11624,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a247" ANNOTATION_REF="a246">
-                <ANNOTATION_VALUE>di che:: #*si ho parenti sì (.) e #*si continuo a aiutare purtroppo sì economicamente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di che:: si ho parenti sì (.) e si continuo a aiutare purtroppo sì economicamente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a251" ANNOTATION_REF="a250">
-                <ANNOTATION_VALUE>io sono venuta al contrario di mio marito per lavorare e mandare i soldi ai miei [genitori] anziani perché già mio papà aveva cinquant'anni quando son nata quindi #y mia mamma quarantacin~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io sono venuta al contrario di mio marito per lavorare e mandare i soldi ai miei [genitori] anziani perché già mio papà aveva cinquant'anni quando son nata quindi y mia mamma quarantacin~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11738,7 +11684,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a283" ANNOTATION_REF="a282">
-                <ANNOTATION_VALUE>non lo so se avete sentito &gt;università&lt; #m:ayor #de #san #marcos univers~ #universidad #nacional #mayor #de #san #marcos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non lo so se avete sentito &gt;università&lt; m:ayor de san marcos univers~ universidad nacional mayor de san marcos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11788,12 +11734,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a309" ANNOTATION_REF="a308">
-                <ANNOTATION_VALUE>#el::: più dati per questa situazione perché:: questa ragazza che ha partorito infatti è venuta a partorire il bambino qua anche se non è come negli stati uniti che nasce qua: e: diventato diventa ita[liano] no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el::: più dati per questa situazione perché:: questa ragazza che ha partorito infatti è venuta a partorire il bambino qua anche se non è come negli stati uniti che nasce qua: e: diventato diventa ita[liano] no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a313" ANNOTATION_REF="a312">
-                <ANNOTATION_VALUE>pero almeno io penso #*si arriva gente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero almeno io penso si arriva gente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11848,7 +11794,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a349" ANNOTATION_REF="a348">
-                <ANNOTATION_VALUE>è una mh bellissima #historia perché lui per non far perdersi come dicevamo prima questi ragazzi::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è una mh bellissima historia perché lui per non far perdersi come dicevamo prima questi ragazzi::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11893,7 +11839,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a381" ANNOTATION_REF="a380">
-                <ANNOTATION_VALUE>ah okay com~ #el no[me]? (.) @pasquale e le~ [@selene] @selene @pasquale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah okay com~ el no[me]? (.) @pasquale e le~ [@selene] @selene @pasquale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11933,7 +11879,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a411" ANNOTATION_REF="a410">
-                <ANNOTATION_VALUE>allora::: però gente che è arrivata tantissimi anni fa t~ come mio cognato mio #marido eh (.) hanno fatto tantissimo per le comunità</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora::: però gente che è arrivata tantissimi anni fa t~ come mio cognato mio marido eh (.) hanno fatto tantissimo per le comunità</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11968,7 +11914,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a435" ANNOTATION_REF="a434">
-                <ANNOTATION_VALUE>forse parlavo con una signora che ha fatto un signore poco fa (.) che io sono volontariato #de (.) anti spreco salva cibo no? [ne~] dei mercati allora</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse parlavo con una signora che ha fatto un signore poco fa (.) che io sono volontariato de (.) anti spreco salva cibo no? [ne~] dei mercati allora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12163,7 +12109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a557" ANNOTATION_REF="a556">
-                <ANNOTATION_VALUE>&lt;occhiali da sole&gt; come #*si fossi una bambina della scuola materna [no]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;occhiali da sole&gt; come si fossi una bambina della scuola materna [no]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12178,7 +12124,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a569" ANNOTATION_REF="a568">
-                <ANNOTATION_VALUE>[$escu]sa #*si ho preso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[escu]sa si ho preso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12193,7 +12139,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a575" ANNOTATION_REF="a574">
-                <ANNOTATION_VALUE>o su (#el) calendario</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o su (el) calendario</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12208,7 +12154,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a585" ANNOTATION_REF="a584">
-                <ANNOTATION_VALUE>#el problema con le doppie (.) che non ce l'abbiamo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el problema con le doppie (.) che non ce l'abbiamo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12218,7 +12164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a591" ANNOTATION_REF="a590">
-                <ANNOTATION_VALUE>poi poi c'è una barzelletta che voi #*si capite un po' lo spagnolo ve la #digo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi poi c'è una barzelletta che voi si capite un po' lo spagnolo ve la digo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12228,22 +12174,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a597" ANNOTATION_REF="a596">
-                <ANNOTATION_VALUE>la racconto subito noi abbiamo la bandiera (.) ecco la bandiera del perù la #[bande]ra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la racconto subito noi abbiamo la bandiera (.) ecco la bandiera del perù la [bande]ra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a601" ANNOTATION_REF="a600">
-                <ANNOTATION_VALUE>la #bandera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la bandera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a603" ANNOTATION_REF="a602">
-                <ANNOTATION_VALUE>la #bandera con la bi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la bandera con la bi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a605" ANNOTATION_REF="a604">
-                <ANNOTATION_VALUE>poi c'è #lavandera che ti lava [la lavandaia]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi c'è lavandera che ti lava [la lavandaia]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12253,12 +12199,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a611" ANNOTATION_REF="a610">
-                <ANNOTATION_VALUE>#en un::::: classe di di all'università eh questo professore ha detto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>en un::::: classe di di all'università eh questo professore ha detto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a613" ANNOTATION_REF="a612">
-                <ANNOTATION_VALUE>per fare già l'università no? per far vedere se hanno sparato bene imparato bene il castigliano perché noi (ap)prendiamo il #castellano #en perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per fare già l'università no? per far vedere se hanno sparato bene imparato bene il castigliano perché noi (ap)prendiamo il castellano en perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12268,12 +12214,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a617" ANNOTATION_REF="a616">
-                <ANNOTATION_VALUE>ho saputo stamattina #he #sabido #esta #mañana</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho saputo stamattina he sabido esta mañana</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a619" ANNOTATION_REF="a618">
-                <ANNOTATION_VALUE>che il presidente ha cambiato #lavandera (.) il (.) no? capito?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che il presidente ha cambiato lavandera (.) il (.) no? capito?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12283,12 +12229,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a627" ANNOTATION_REF="a626">
-                <ANNOTATION_VALUE>la #bandera la #bandera come che ha cambia~ capito?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la bandera la bandera come che ha cambia~ capito?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a631" ANNOTATION_REF="a630">
-                <ANNOTATION_VALUE>perché la pronuncia e [nessuno si è occupato #lavande]ra la #bandera e tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché la pronuncia e [nessuno si è occupato lavande]ra la bandera e tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12298,7 +12244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a639" ANNOTATION_REF="a638">
-                <ANNOTATION_VALUE>ignoranti (#de) xx ho detto #lavandera non ho detto la #bandera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ignoranti (de) xx ho detto lavandera non ho detto la bandera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12333,7 +12279,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a657" ANNOTATION_REF="a656">
-                <ANNOTATION_VALUE>noi la zeta noi confondiamo #*si non sei spagnolo (.) #dicen @naza (.) [@naza] #*si no @nazza no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>noi la zeta noi confondiamo si non sei spagnolo (.) dicen @naza (.) [@naza] si no @nazza no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12363,7 +12309,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a673" ANNOTATION_REF="a672">
-                <ANNOTATION_VALUE>per dire no? cosa così ne~ qua [#de]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per dire no? cosa così ne~ qua [de]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12403,7 +12349,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a691" ANNOTATION_REF="a690">
-                <ANNOTATION_VALUE>con la #escritura patisco ancora un pochino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con la escritura patisco ancora un pochino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12413,7 +12359,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a697" ANNOTATION_REF="a696">
-                <ANNOTATION_VALUE>un'altra barzelletta mia (.) quando mio figlio (.) entra a $estudiare la elementare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un'altra barzelletta mia (.) quando mio figlio (.) entra a estudiare la elementare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12433,7 +12379,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a705" ANNOTATION_REF="a704">
-                <ANNOTATION_VALUE>e non aveva tempo di seguirlo allora ho detto vabbè vieni qua prendo il li (.) scusate prendo il libro #pero #digo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e non aveva tempo di seguirlo allora ho detto vabbè vieni qua prendo il li (.) scusate prendo il libro pero digo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12498,7 +12444,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a735" ANNOTATION_REF="a734">
-                <ANNOTATION_VALUE>perché #*si no (.) io avuto dei:: bambini a scuola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché si no (.) io avuto dei:: bambini a scuola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12543,12 +12489,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a755" ANNOTATION_REF="a754">
-                <ANNOTATION_VALUE>nella famiglia #de mia sorella che loro sono arrivati più grandi, (.) non come me più era già sposata mia sorella no aveva già tre figli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nella famiglia de mia sorella che loro sono arrivati più grandi, (.) non come me più era già sposata mia sorella no aveva già tre figli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a757" ANNOTATION_REF="a756">
-                <ANNOTATION_VALUE>#el (.) non so se l'avete sentito #el $itagnolo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el (.) non so se l'avete sentito el itagnolo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12558,12 +12504,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a765" ANNOTATION_REF="a764">
-                <ANNOTATION_VALUE>#he [capito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>he [capito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a769" ANNOTATION_REF="a768">
-                <ANNOTATION_VALUE>ecco o se no:: (.) i ger~ eh gergo #se #dice #*no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ecco o se no:: (.) i ger~ eh gergo se dice no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12608,12 +12554,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a793" ANNOTATION_REF="a792">
-                <ANNOTATION_VALUE>capito in [un ambiente] così che:: #salud #salud che v~ #el brindisi cin cin vuol dire #salud no? cin [cin] cin cin che la birra che la birra va che la birra viene</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>capito in [un ambiente] così che:: salud salud che v~ el brindisi cin cin vuol dire salud no? cin [cin] cin cin che la birra che la birra va che la birra viene</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a799" ANNOTATION_REF="a798">
-                <ANNOTATION_VALUE>e loro parlano come: come si dice in perù #como #los #loritos [come i pa]ppagalli,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e loro parlano come: come si dice in perù como los loritos [come i pa]ppagalli,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12628,7 +12574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a807" ANNOTATION_REF="a806">
-                <ANNOTATION_VALUE>dicono no tu parli italiano come &gt;negli&lt; stati uniti con gli immigranti di una volta non so #*si lo fanno ancora tu (.) l'inglese lo parli a scuola.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dicono no tu parli italiano come &gt;negli&lt; stati uniti con gli immigranti di una volta non so si lo fanno ancora tu (.) l'inglese lo parli a scuola.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12718,7 +12664,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a885" ANNOTATION_REF="a884">
-                <ANNOTATION_VALUE>(#_siqui siqui le guilliava le guillieba)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(siqui siqui le guilliava le guillieba)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12778,7 +12724,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a919" ANNOTATION_REF="a918">
-                <ANNOTATION_VALUE>e:: le le lo spagnolo il castiglia~ io dico spagno~ castigliano #porque casti~ #castellano che (di cervantes) che ci hanno portato i #conquistadores e abbiamo tutta l'america</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: le le lo spagnolo il castiglia~ io dico spagno~ castigliano porque casti~ castellano che (di cervantes) che ci hanno portato i conquistadores e abbiamo tutta l'america</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12788,7 +12734,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a923" ANNOTATION_REF="a922">
-                <ANNOTATION_VALUE>anche #*si l~ lo spagnolo deriva da latino però noi siamo più ispanoamericani vero americani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche si l~ lo spagnolo deriva da latino però noi siamo più ispanoamericani vero americani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12798,7 +12744,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a927" ANNOTATION_REF="a926">
-                <ANNOTATION_VALUE>come (.) non lo so #*si è successo a voi e a me sì e io ho corretto dei bambini perché da casa venivano (.) dicevano chiamano (.) anche adesso ho sentito (.) poco fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come (.) non lo so si è successo a voi e a me sì e io ho corretto dei bambini perché da casa venivano (.) dicevano chiamano (.) anche adesso ho sentito (.) poco fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12813,7 +12759,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a937" ANNOTATION_REF="a936">
-                <ANNOTATION_VALUE>#de s~ questa bambina proprio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de s~ questa bambina proprio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12848,17 +12794,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a953" ANNOTATION_REF="a952">
-                <ANNOTATION_VALUE>bravo #yanqui #los #yanquis sì bravo #los #gringos sì: sì: sì (.) #los #imperialistas addirit[tura sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bravo yanqui los yanquis sì bravo los gringos sì: sì: sì (.) los imperialistas addirit[tura sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a957" ANNOTATION_REF="a956">
-                <ANNOTATION_VALUE>#los #gringos di solito e::::h perché ti può arrivare un $estraniero di pelle oscu[ra un africano]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>los gringos di solito e::::h perché ti può arrivare un estraniero di pelle oscu[ra un africano]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a961" ANNOTATION_REF="a960">
-                <ANNOTATION_VALUE>#los #gringos sono i biondi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>los gringos sono i biondi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12933,7 +12879,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1105" ANNOTATION_REF="a1104">
-                <ANNOTATION_VALUE>l'an~ l'anno scorso °non mi° perché no:i a volte in quel #el ventotto luglio no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'an~ l'anno scorso °non mi° perché no:i a volte in quel el ventotto luglio no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12983,7 +12929,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1127" ANNOTATION_REF="a1126">
-                <ANNOTATION_VALUE>#*pero e:::h infatti non eravamo °qua no? l'anno scorso no° [(.)] vabbè eh comunque xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pero e:::h infatti non eravamo °qua no? l'anno scorso no° [(.)] vabbè eh comunque xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13058,7 +13004,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1169" ANNOTATION_REF="a1168">
-                <ANNOTATION_VALUE>quindici giorni che noi abbiamo qua a natale (.) là è ah in quell'epoca di: di: metà luglio a metà agosto no? qundici giorni di:: f~ m:h (.) #vacaciones #útiles #vacaciones della scuola vacanze della scuola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindici giorni che noi abbiamo qua a natale (.) là è ah in quell'epoca di: di: metà luglio a metà agosto no? qundici giorni di:: f~ m:h (.) vacaciones útiles vacaciones della scuola vacanze della scuola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13068,12 +13014,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1173" ANNOTATION_REF="a1172">
-                <ANNOTATION_VALUE>#el ventotto luglio ventisette già fanno le scuole fanno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el ventotto luglio ventisette già fanno le scuole fanno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1175" ANNOTATION_REF="a1174">
-                <ANNOTATION_VALUE>#márchanos vuole dire che vanno:::: m::h escono i gruppi di classi primo secondo appen~ quello che hanno scelto le scuole private o anche:: nazionali no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>márchanos vuole dire che vanno:::: m::h escono i gruppi di classi primo secondo appen~ quello che hanno scelto le scuole private o anche:: nazionali no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13083,7 +13029,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1179" ANNOTATION_REF="a1178">
-                <ANNOTATION_VALUE>no la parata militare la #otro la mh dei ragazzi con la divisa con la ban[die]ra il #papillón #nacional la bandiera più [importa]nte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no la parata militare la otro la mh dei ragazzi con la divisa con la ban[die]ra il papillón nacional la bandiera più [importa]nte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13093,12 +13039,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1187" ANNOTATION_REF="a1186">
-                <ANNOTATION_VALUE>#el:::::: ventino~ #el ventotto #el è così (.) piazza d'armi a tori~ a perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>el:::::: ventino~ el ventotto el è così (.) piazza d'armi a tori~ a perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1189" ANNOTATION_REF="a1188">
-                <ANNOTATION_VALUE>c'è qua il palazzo #palacio #de #gobierno a ca~ sta:: e::h c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è qua il palazzo palacio de gobierno a ca~ sta:: e::h c'è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13108,17 +13054,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1193" ANNOTATION_REF="a1192">
-                <ANNOTATION_VALUE>la #catedral</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la catedral</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1195" ANNOTATION_REF="a1194">
-                <ANNOTATION_VALUE>del comune più importante no? e:h l'(#alcaldía) #y:::: (.) c'è la costa più grande di di del (.) del perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del comune più importante no? e:h l'(alcaldía) y:::: (.) c'è la costa più grande di di del (.) del perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1197" ANNOTATION_REF="a1196">
-                <ANNOTATION_VALUE>quindi #el: ((sospira)) #el presidente con la mo:glie con con col #gabinete escono (.) attraversano girano a piedi vanno lì a</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi el: ((sospira)) el presidente con la mo:glie con con col gabinete escono (.) attraversano girano a piedi vanno lì a</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13148,12 +13094,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1210" ANNOTATION_REF="a1208">
-                <ANNOTATION_VALUE>#asamblean (.) #como: (.) un preparano,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>asamblean (.) como: (.) un preparano,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1212" ANNOTATION_REF="a1211">
-                <ANNOTATION_VALUE>eh vicino sempre al centro del perù (.) al campo #de marte che sarebbe (.) un parco grande #como la pellerina an[cora di] più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh vicino sempre al centro del perù (.) al campo de marte che sarebbe (.) un parco grande como la pellerina an[cora di] più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13163,12 +13109,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1218" ANNOTATION_REF="a1217">
-                <ANNOTATION_VALUE>[vittorio ema]nuele così che le schiudono allestiscono (.) per far la #parada #militar</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vittorio ema]nuele così che le schiudono allestiscono (.) per far la parada militar</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1224" ANNOTATION_REF="a1223">
-                <ANNOTATION_VALUE>no a tutte: le: la: l'aeronautica l'esercito la marina militare (.) sfilano ecco con tutto eh fanno vedere i (.) i #tanques</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no a tutte: le: la: l'aeronautica l'esercito la marina militare (.) sfilano ecco con tutto eh fanno vedere i (.) i tanques</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13208,7 +13154,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1250" ANNOTATION_REF="a1249">
-                <ANNOTATION_VALUE>la #libreta #militar (.) che adesso la fanno come qua come in #espana come qua tutte le x</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la libreta militar (.) che adesso la fanno come qua come in espana come qua tutte le x</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13248,7 +13194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1268" ANNOTATION_REF="a1267">
-                <ANNOTATION_VALUE>e #*si:: è sporco #*si pulirlo da ehm dipingerli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e si:: è sporco si pulirlo da ehm dipingerli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13268,7 +13214,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1280" ANNOTATION_REF="a1279">
-                <ANNOTATION_VALUE>e::h infatti io fino (.) adesso non mi ha detto niente nessuno ma #en mio balcone tutto eh x questa volta è stato #casi un anno avevo messo la bandiera peruviana [con #el]::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h infatti io fino (.) adesso non mi ha detto niente nessuno ma en mio balcone tutto eh x questa volta è stato casi un anno avevo messo la bandiera peruviana [con el]::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13283,7 +13229,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1288" ANNOTATION_REF="a1287">
-                <ANNOTATION_VALUE>e poi le feste (.) si fanno le feste xxxx di natale xx i pranzi le cene #y tanta tanta birra no alcol due tre giorni (vediamo eh) si mettono le famiglie le comunità</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi le feste (.) si fanno le feste xxxx di natale xx i pranzi le cene y tanta tanta birra no alcol due tre giorni (vediamo eh) si mettono le famiglie le comunità</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13308,7 +13254,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1302" ANNOTATION_REF="a1301">
-                <ANNOTATION_VALUE>e::::h o #en ogni piano (.) e::h tre famiglie (.) quindi io ho cercato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::h o en ogni piano (.) e::h tre famiglie (.) quindi io ho cercato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13348,7 +13294,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1324" ANNOTATION_REF="a1323">
-                <ANNOTATION_VALUE>o #*si era chiusa suonavano il campanello (.) e mandavano i piccolini eh ah i piccolini sì sono i camerieri sono: i fattorini di tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o si era chiusa suonavano il campanello (.) e mandavano i piccolini eh ah i piccolini sì sono i camerieri sono: i fattorini di tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13368,7 +13314,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1336" ANNOTATION_REF="a1335">
-                <ANNOTATION_VALUE>è andata aprire e ha urlato che x cosa è successo chi #estaba (.) suonando il campanello questa è una parentesi un pochino (.) triste (.) non dire brutta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è andata aprire e ha urlato che x cosa è successo chi estaba (.) suonando il campanello questa è una parentesi un pochino (.) triste (.) non dire brutta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13378,7 +13324,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1340" ANNOTATION_REF="a1339">
-                <ANNOTATION_VALUE>con questo ladro che la teneva (.) #y #el poliziotto che l~ che [che la puntava]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con questo ladro che la teneva (.) y el poliziotto che l~ che [che la puntava]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13393,7 +13339,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1348" ANNOTATION_REF="a1347">
-                <ANNOTATION_VALUE>purtroppo era uno che noi $coscieva~ conoscevamo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>purtroppo era uno che noi coscieva~ conoscevamo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13418,7 +13364,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1368" ANNOTATION_REF="a1367">
-                <ANNOTATION_VALUE>l'abbiamo persuaso e:::::::::h s'è messo a piangere #*se l'hanno portato via</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'abbiamo persuaso e:::::::::h s'è messo a piangere se l'hanno portato via</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13453,12 +13399,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1385" ANNOTATION_REF="a1383">
-                <ANNOTATION_VALUE>com'è che si chiami #jita che aveva il mega[fono],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è che si chiami jita che aveva il mega[fono],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1389" ANNOTATION_REF="a1388">
-                <ANNOTATION_VALUE>[#el] grammo~ bravissima</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[el] grammo~ bravissima</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13503,12 +13449,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1415" ANNOTATION_REF="a1414">
-                <ANNOTATION_VALUE>però è già una cosa che viene da noi (.) e un'altra cosa che anche #*si hai dei figli piccoli o nipoti &gt;così&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però è già una cosa che viene da noi (.) e un'altra cosa che anche si hai dei figli piccoli o nipoti &gt;così&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1417" ANNOTATION_REF="a1416">
-                <ANNOTATION_VALUE>cinque sei sette otto anni, (.) è finita la birra come ci sono ancora da noi le: le questi negozietti la #bodega no? la #bodeguita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cinque sei sette otto anni, (.) è finita la birra come ci sono ancora da noi le: le questi negozietti la bodega no? la bodeguita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13528,7 +13474,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1427" ANNOTATION_REF="a1426">
-                <ANNOTATION_VALUE>#y:::: c'è molto ma~ maschilismo machismo nella nostra so~ società peruviana</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>y:::: c'è molto ma~ maschilismo machismo nella nostra so~ società peruviana</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13563,7 +13509,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1445" ANNOTATION_REF="a1444">
-                <ANNOTATION_VALUE>e: e non va bene io un'altra cosa che per il maschilismo succede anche qua purtroppo le famiglie che si anche #*si son venute piccole queste bambine peruviane che poi trovano il ragazzo peruviano eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: e non va bene io un'altra cosa che per il maschilismo succede anche qua purtroppo le famiglie che si anche si son venute piccole queste bambine peruviane che poi trovano il ragazzo peruviano eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13588,7 +13534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1457" ANNOTATION_REF="a1456">
-                <ANNOTATION_VALUE>e lo trattano ma il maschio non deve portar ni nia~ ni #d[e ques]to portarlo qua no nie[nte (.) #el] principino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lo trattano ma il maschio non deve portar ni nia~ ni d[e ques]to portarlo qua no nie[nte (.) el] principino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13628,7 +13574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1481" ANNOTATION_REF="a1480">
-                <ANNOTATION_VALUE>no? (.) tutte queste situazioni che::: m::::h purtroppo si vivevano ancora con &gt;con il&lt; ci per carità [ci sono tante] cose belle che come dicevo in questo quartiere san paolo non so #*si</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no? (.) tutte queste situazioni che::: m::::h purtroppo si vivevano ancora con &gt;con il&lt; ci per carità [ci sono tante] cose belle che come dicevo in questo quartiere san paolo non so si</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13648,7 +13594,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1493" ANNOTATION_REF="a1492">
-                <ANNOTATION_VALUE>questo di:::: senso di comunità di non $lasciarte di preoccuparsi veramente per il prossimo no? (.) soprattutto per il tuo pasio~ per il tuo paesano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo di:::: senso di comunità di non lasciarte di preoccuparsi veramente per il prossimo no? (.) soprattutto per il tuo pasio~ per il tuo paesano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13658,7 +13604,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1497" ANNOTATION_REF="a1496">
-                <ANNOTATION_VALUE>per aiutarlo #en tante cose:: (.) sì c'è quello che si approfitta magari però questo è un'altra #historia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per aiutarlo en tante cose:: (.) sì c'è quello che si approfitta magari però questo è un'altra historia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13733,7 +13679,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1537" ANNOTATION_REF="a1536">
-                <ANNOTATION_VALUE>ho &gt;conosciuto&lt; famiglia a genova per esempio #sin salire a torino che (.) #el ultimo figlio che è arrivato che aveva</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho &gt;conosciuto&lt; famiglia a genova per esempio sin salire a torino che (.) el ultimo figlio che è arrivato che aveva</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13828,7 +13774,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1588" ANNOTATION_REF="a1586">
-                <ANNOTATION_VALUE>cercando il #macho ha fatto quattro figli (.) loro due sei come (.) fai,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cercando il macho ha fatto quattro figli (.) loro due sei come (.) fai,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13908,7 +13854,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1630" ANNOTATION_REF="a1629">
-                <ANNOTATION_VALUE>io lo dico sempre non solo per i::l condominio il quartiere indipendentemente #de (.) essere o meno migrante o italiano perché (.) anche nella parola del signore dice per dio non c'è né giudeo né greco né bianco né nero né né libero né né schiavo no siamo tutti uguali</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io lo dico sempre non solo per i::l condominio il quartiere indipendentemente de (.) essere o meno migrante o italiano perché (.) anche nella parola del signore dice per dio non c'è né giudeo né greco né bianco né nero né né libero né né schiavo no siamo tutti uguali</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13953,7 +13899,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1654" ANNOTATION_REF="a1653">
-                <ANNOTATION_VALUE>abbiamo visto un po' di di di m:h (.) trambusto no? (.) che e:h ambulanza carabinie~ in estate #*te ricordi? in estate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abbiamo visto un po' di di di m:h (.) trambusto no? (.) che e:h ambulanza carabinie~ in estate te ricordi? in estate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13968,7 +13914,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1666" ANNOTATION_REF="a1665">
-                <ANNOTATION_VALUE>capito e e che chi come #si (#sabe) da uno per la puzza #y due per (.) che un parente lontano la cercava per parlargli no,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>capito e e che chi come si (sabe) da uno per la puzza y due per (.) che un parente lontano la cercava per parlargli no,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13988,7 +13934,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1676" ANNOTATION_REF="a1675">
-                <ANNOTATION_VALUE>#contexto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>contexto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14003,7 +13949,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1684" ANNOTATION_REF="a1683">
-                <ANNOTATION_VALUE>e come #le #digo a mio marito i:o chiamatemi pazza ma: no no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e come le digo a mio marito i:o chiamatemi pazza ma: no no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14013,7 +13959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1688" ANNOTATION_REF="a1687">
-                <ANNOTATION_VALUE>vado al parco perché un'altra cosa che avendo un parco vicino c'è il:: (.) #turet no? per dell'acqua eh (.) io prendo lì l'acqua mi piace molto per bere cucinare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vado al parco perché un'altra cosa che avendo un parco vicino c'è il:: (.) turet no? per dell'acqua eh (.) io prendo lì l'acqua mi piace molto per bere cucinare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14058,7 +14004,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1710" ANNOTATION_REF="a1709">
-                <ANNOTATION_VALUE>mi ha trattato come un essere umano (.) no #como una [migrante neanche #como una che]: che che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi ha trattato come un essere umano (.) no como una [migrante neanche como una che]: che che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14088,7 +14034,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1728" ANNOTATION_REF="a1727">
-                <ANNOTATION_VALUE>come turista #ya ti finisce tu:tto ti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come turista ya ti finisce tu:tto ti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14098,17 +14044,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1734" ANNOTATION_REF="a1733">
-                <ANNOTATION_VALUE>no però non avevo bisogno #de visto era tutto e:::hm [o~ o~] orale come #se #dice $parlado</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no però non avevo bisogno de visto era tutto e:::hm [o~ o~] orale come se dice parlado</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1738" ANNOTATION_REF="a1737">
-                <ANNOTATION_VALUE>tu come vien~ #de turista ah sì (quanto) io avevo v:::enti dollari in tasca (.) perché c'è mio (.) mio:: (.) m::h sorella suo marito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tu come vien~ de turista ah sì (quanto) io avevo v:::enti dollari in tasca (.) perché c'è mio (.) mio:: (.) m::h sorella suo marito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1740" ANNOTATION_REF="a1739">
-                <ANNOTATION_VALUE>poi::: quanto tempo è durato, quando x #el novan~ eh novembre del novantacinque millenovecentonovantacinque</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi::: quanto tempo è durato, quando x el novan~ eh novembre del novantacinque millenovecentonovantacinque</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14143,7 +14089,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1760" ANNOTATION_REF="a1759">
-                <ANNOTATION_VALUE>#bueno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bueno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14248,12 +14194,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1812" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>e di lì (.) come (vidi) qua io a lei poi raccontando un po' la mia #historia che e~ già cresciuta si è interessata di più [anche a] noi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e di lì (.) come (vidi) qua io a lei poi raccontando un po' la mia historia che e~ già cresciuta si è interessata di più [anche a] noi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1816" ANNOTATION_REF="a1815">
-                <ANNOTATION_VALUE>le ho detto la mia #historia è dalla clandestinità alla cittadinanza perché con questa famiglia sono x lei lei mi diceva molto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le ho detto la mia historia è dalla clandestinità alla cittadinanza perché con questa famiglia sono x lei lei mi diceva molto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14273,7 +14219,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1826" ANNOTATION_REF="a1825">
-                <ANNOTATION_VALUE>e:: e l'ho ottenuto così (.) infatti a le~ a le~ scherzando a lei (e anche) xx (.) che lo:ro hanno fatto non lo so #*si: m::h xx raccontato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: e l'ho ottenuto così (.) infatti a le~ a le~ scherzando a lei (e anche) xx (.) che lo:ro hanno fatto non lo so si: m::h xx raccontato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14328,7 +14274,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1852" ANNOTATION_REF="a1851">
-                <ANNOTATION_VALUE>e::: anche loro uh cinque figli ma uno::: (.) dietro l'altro come #le dico a mio marito tu tu voi siete cinque fratelli che uno purtroppo il m:h quello di mezzo è mancato il terzo (.) che è al::: cimitero sud di torino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: anche loro uh cinque figli ma uno::: (.) dietro l'altro come le dico a mio marito tu tu voi siete cinque fratelli che uno purtroppo il m:h quello di mezzo è mancato il terzo (.) che è al::: cimitero sud di torino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14358,12 +14304,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1870" ANNOTATION_REF="a1869">
-                <ANNOTATION_VALUE>e io insisto molto $correggeteme #*si #*si #*si sbaglio voi che siete professori di dell'università</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e io insisto molto correggeteme si si si sbaglio voi che siete professori di dell'università</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1876" ANNOTATION_REF="a1875">
-                <ANNOTATION_VALUE>e::::hm #en #el fatto della lingua perché io [ci te]ngo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::hm en el fatto della lingua perché io [ci te]ngo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14398,7 +14344,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1894" ANNOTATION_REF="a1893">
-                <ANNOTATION_VALUE>uhm posso dirle tu sì che guarda che m::h i tuoi antenati sono gli #incas o tu se~ &gt;cioè&lt; un po' mi perdo perché</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uhm posso dirle tu sì che guarda che m::h i tuoi antenati sono gli incas o tu se~ &gt;cioè&lt; un po' mi perdo perché</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14458,7 +14404,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1922" ANNOTATION_REF="a1921">
-                <ANNOTATION_VALUE>li rovinate poi nel futuro #*si loro vogliono fare liceo università:: dottorato non lo so se (.) perché io ripeto no lavorando solo con queste professoresse #*si no #ya vedendo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>li rovinate poi nel futuro si loro vogliono fare liceo università:: dottorato non lo so se (.) perché io ripeto no lavorando solo con queste professoresse si no ya vedendo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14473,7 +14419,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1934" ANNOTATION_REF="a1933">
-                <ANNOTATION_VALUE>e poi magari ripeto #*si #ya purtroppo hai dei nonni che magari hanno:: neanche la terza media purtroppo che vengono qua a dare una mano ai genitori o questo l'altro che ti parlano in gergo che ti parlano con le parolacce: e ti parlano male::: x x il castigliano piuttosto non in:::sistere no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi magari ripeto si ya purtroppo hai dei nonni che magari hanno:: neanche la terza media purtroppo che vengono qua a dare una mano ai genitori o questo l'altro che ti parlano in gergo che ti parlano con le parolacce: e ti parlano male::: x x il castigliano piuttosto non in:::sistere no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14528,7 +14474,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1970" ANNOTATION_REF="a1969">
-                <ANNOTATION_VALUE>e infatti a lei le #digo sì abbiamo siamo riusciti ad acquistare questa casa (.) questo mutuo che benedetto che il signore ci aiuta di ancora</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e infatti a lei le digo sì abbiamo siamo riusciti ad acquistare questa casa (.) questo mutuo che benedetto che il signore ci aiuta di ancora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14548,17 +14494,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1982" ANNOTATION_REF="a1981">
-                <ANNOTATION_VALUE>[a]desso per esempio che gioca::: è un calciatore della juventus l'avevano offerto #como allenato:re tutta una #historia anche di lu[:i]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a]desso per esempio che gioca::: è un calciatore della juventus l'avevano offerto como allenato:re tutta una historia anche di lu[:i]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1986" ANNOTATION_REF="a1985">
-                <ANNOTATION_VALUE>è la: m:h è una #academy juve adesso (.) [l'anno] scorso era (.) a pinerolo #en la:::: juniores nazionale no? (.) lui lo fanno gi[rare adesso] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è la: m:h è una academy juve adesso (.) [l'anno] scorso era (.) a pinerolo en la:::: juniores nazionale no? (.) lui lo fanno gi[rare adesso] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1992" ANNOTATION_REF="a1991">
-                <ANNOTATION_VALUE>sì adesso per esempio $estanno puntando su (di lui) e adesso (è la) prima squadra accademia juve della sisport</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì adesso per esempio estanno puntando su (di lui) e adesso (è la) prima squadra accademia juve della sisport</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14628,7 +14574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2034" ANNOTATION_REF="a2033">
-                <ANNOTATION_VALUE>[s]ì sì infatti lui mi ha detto sono $estato al real madrid #creo, (.) parlava bene l::o spagnolo e mi fa signora &gt;non si&lt; preoccupi parlo io:: con il: con lo spagnolo xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[s]ì sì infatti lui mi ha detto sono estato al real madrid creo, (.) parlava bene l::o spagnolo e mi fa signora &gt;non si&lt; preoccupi parlo io:: con il: con lo spagnolo xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14653,12 +14599,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2046" ANNOTATION_REF="a2045">
-                <ANNOTATION_VALUE>perché noi almeno io gli ho detto guarda (.) tu ti devi plo~ diplomare quest'anno la più cosa più importante per me è questa (.) [#el diplo]ma poi la università se riesci a far~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché noi almeno io gli ho detto guarda (.) tu ti devi plo~ diplomare quest'anno la più cosa più importante per me è questa (.) [el diplo]ma poi la università se riesci a far~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2050" ANNOTATION_REF="a2049">
-                <ANNOTATION_VALUE>e loro già lo stanno m:h cercando di conquistare con:: la tessera di allenatore per la juventus mandarlo:: nel #camp mandarlo all'estero</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e loro già lo stanno m:h cercando di conquistare con:: la tessera di allenatore per la juventus mandarlo:: nel camp mandarlo all'estero</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14673,7 +14619,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2062" ANNOTATION_REF="a2061">
-                <ANNOTATION_VALUE>guarda che: #*si tu puoi continuare con questa [passion]e:: sarebbe importante</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guarda che: si tu puoi continuare con questa [passion]e:: sarebbe importante</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14718,7 +14664,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2092" ANNOTATION_REF="a2091">
-                <ANNOTATION_VALUE>di::: infermieri~ e::h scienze infermieristiche #secretariado segretariato è no? se[gretaria]to medico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di::: infermieri~ e::h scienze infermieristiche secretariado segretariato è no? se[gretaria]to medico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14733,7 +14679,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2106" ANNOTATION_REF="a2105">
-                <ANNOTATION_VALUE>[no io mi] mi piaceva molto $estudiare ma studiare come dico a lei studiare studiare no che adesso sei davanti al compu:ter ti prendi di qua la ricerca di andare ne~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no io mi] mi piaceva molto estudiare ma studiare come dico a lei studiare studiare no che adesso sei davanti al compu:ter ti prendi di qua la ricerca di andare ne~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14753,7 +14699,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2116" ANNOTATION_REF="a2115">
-                <ANNOTATION_VALUE>qualcuno potevi portare a casa qualcuno no [a fare ricerche] e scrivi #*te queste cose,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qualcuno potevi portare a casa qualcuno no [a fare ricerche] e scrivi te queste cose,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14763,7 +14709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2126" ANNOTATION_REF="a2125">
-                <ANNOTATION_VALUE>vedere che (.) magari il ru~ no come qua no ma~ solo per stampare che a volte (.) a volte vedo a casa che l'inchiostro che [la carta] (.) però no sì la (.) #cinta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vedere che (.) magari il ru~ no come qua no ma~ solo per stampare che a volte (.) a volte vedo a casa che l'inchiostro che [la carta] (.) però no sì la (.) cinta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14793,7 +14739,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2146" ANNOTATION_REF="a2145">
-                <ANNOTATION_VALUE>nazionali no #*se *dice dello stato [xxx] no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nazionali no se *dice dello stato [xxx] no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14803,7 +14749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2156" ANNOTATION_REF="a2155">
-                <ANNOTATION_VALUE>e::h #en perù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h en perù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14833,7 +14779,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2170" ANNOTATION_REF="a2169">
-                <ANNOTATION_VALUE>e::h privata (.) #*si no no no (che) penso che avrei fino a vent'anni con tutte queste situazioni delle scuole pubbliche lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h privata (.) si no no no (che) penso che avrei fino a vent'anni con tutte queste situazioni delle scuole pubbliche lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14888,7 +14834,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2194" ANNOTATION_REF="a2193">
-                <ANNOTATION_VALUE>sono $estate mo::lto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono estate mo::lto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14898,7 +14844,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2200" ANNOTATION_REF="a2199">
-                <ANNOTATION_VALUE>quante morti di tutto e di più di giornalisti che andavano a indagare di di tutto di tutto da da un p~ (.) uno passava carissimo passava per la strada così x abbiam fatto noi (come fa) (.) tu non sapevi #*si</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quante morti di tutto e di più di giornalisti che andavano a indagare di di tutto di tutto da da un p~ (.) uno passava carissimo passava per la strada così x abbiam fatto noi (come fa) (.) tu non sapevi si</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14908,7 +14854,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2204" ANNOTATION_REF="a2203">
-                <ANNOTATION_VALUE>uscivi di casa al mattino non sapevi la tua famiglia #*si tornava la sera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uscivi di casa al mattino non sapevi la tua famiglia si tornava la sera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14928,12 +14874,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2212" ANNOTATION_REF="a2211">
-                <ANNOTATION_VALUE>una signora mi diceva (.) per si parlava #de questo che sta succedendo negli stati uniti [(.)] coi migranti (.) soprattutto messicani</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una signora mi diceva (.) per si parlava de questo che sta succedendo negli stati uniti [(.)] coi migranti (.) soprattutto messicani</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2216" ANNOTATION_REF="a2215">
-                <ANNOTATION_VALUE>e fa o: adesso cominceranno a venire tutti qua ((ride)) tutti ((ride)) (.) o vedi la peruviani che #ya anche lei è anni qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e fa o: adesso cominceranno a venire tutti qua ((ride)) tutti ((ride)) (.) o vedi la peruviani che ya anche lei è anni qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14948,7 +14894,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2222" ANNOTATION_REF="a2221">
-                <ANNOTATION_VALUE>una #esperanza::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una esperanza::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14998,7 +14944,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2250" ANNOTATION_REF="a2249">
-                <ANNOTATION_VALUE>un po' la #historia della:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' la historia della:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15083,7 +15029,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2304" ANNOTATION_REF="a2303">
-                <ANNOTATION_VALUE>di zio: #de #de: quando arrivano gli stati uniti il zio tom no? [che con i soldi xx (.) invece n:o è zio pape]rone</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di zio: de de: quando arrivano gli stati uniti il zio tom no? [che con i soldi xx (.) invece n:o è zio pape]rone</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15123,7 +15069,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2334" ANNOTATION_REF="a2333">
-                <ANNOTATION_VALUE>guardiamo il bicchiere (.) #el bicchiere mezzo pieno no mezzo vuoto [perché arrivi]amo purtroppo arriverà sempre del marcio #como il buono #como il giorno e la notte non so come è successo anche a noi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guardiamo il bicchiere (.) el bicchiere mezzo pieno no mezzo vuoto [perché arrivi]amo purtroppo arriverà sempre del marcio como il buono como il giorno e la notte non so come è successo anche a noi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15133,7 +15079,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2340" ANNOTATION_REF="a2339">
-                <ANNOTATION_VALUE>come ci hanno (.) sanguinato ci hanno portato proprio (.) eh tutti i nostri minerali l'oro l'argento tutto anche adesso in #españa di tutto e di più</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come ci hanno (.) sanguinato ci hanno portato proprio (.) eh tutti i nostri minerali l'oro l'argento tutto anche adesso in españa di tutto e di più</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15153,7 +15099,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2348" ANNOTATION_REF="a2347">
-                <ANNOTATION_VALUE>#*si no appoggiamo come fate voi con queste::: con questi progetti (.) e questi ragazzi che vengono veramente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si no appoggiamo come fate voi con queste::: con questi progetti (.) e questi ragazzi che vengono veramente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15218,12 +15164,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2384" ANNOTATION_REF="a2383">
-                <ANNOTATION_VALUE>che a volte dico ma questi che (cosa son), (.) come una volta ho detto ma questa è un'altra: #historia di un: (.) penso che anche voi la capirete meglio questa #historia di</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che a volte dico ma questi che (cosa son), (.) come una volta ho detto ma questa è un'altra: historia di un: (.) penso che anche voi la capirete meglio questa historia di</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2387" ANNOTATION_REF="a2385">
-                <ANNOTATION_VALUE>#_ de los gitanos</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de los gitanos</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15233,7 +15179,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2393" ANNOTATION_REF="a2392">
-                <ANNOTATION_VALUE>#de rom</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de rom</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15263,7 +15209,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2407" ANNOTATION_REF="a2406">
-                <ANNOTATION_VALUE>de~ $dignifica molto:: l'essere umano il lavoro qualunque tipo di lavoro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de~ dignifica molto:: l'essere umano il lavoro qualunque tipo di lavoro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15283,12 +15229,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2419" ANNOTATION_REF="a2418">
-                <ANNOTATION_VALUE>ci siamo io parlo come $migrata lo~ adesso no? (.) peruviana n::~ a torino neanche no dico (quale)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci siamo io parlo come migrata lo~ adesso no? (.) peruviana n::~ a torino neanche no dico (quale)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2421" ANNOTATION_REF="a2420">
-                <ANNOTATION_VALUE>che succede non so #*si l'avete visto però l'ho visto io</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che succede non so si l'avete visto però l'ho visto io</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15318,7 +15264,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2433" ANNOTATION_REF="a2432">
-                <ANNOTATION_VALUE>non se avete sentito #esta frase noi lavor~ noi facciamo #el lavoro me l'hanno detto tante famiglie italiane</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non se avete sentito esta frase noi lavor~ noi facciamo el lavoro me l'hanno detto tante famiglie italiane</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15353,12 +15299,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2451" ANNOTATION_REF="a2450">
-                <ANNOTATION_VALUE>noi possiamo $dichiararte venticinque ore #de tal ora a tal ora tal giorno a tal giorno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>noi possiamo dichiararte venticinque ore de tal ora a tal ora tal giorno a tal giorno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2453" ANNOTATION_REF="a2452">
-                <ANNOTATION_VALUE>#*si vengono i controlli tu devi dire questo °tu devi xxxx°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si vengono i controlli tu devi dire questo °tu devi xxxx°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15378,7 +15324,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2465" ANNOTATION_REF="a2464">
-                <ANNOTATION_VALUE>dico ci sta perché io trentatré anni a torino non sono $estata invano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dico ci sta perché io trentatré anni a torino non sono estata invano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15438,7 +15384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2491" ANNOTATION_REF="a2490">
-                <ANNOTATION_VALUE>magari forse all'altezza #de #de #de questi paesi #de #de del primo mondo no? degli stati uniti russia non so come dirlo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari forse all'altezza de de de questi paesi de de del primo mondo no? degli stati uniti russia non so come dirlo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15468,7 +15414,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2503" ANNOTATION_REF="a2502">
-                <ANNOTATION_VALUE>perché:::: mi sento che:: m:::h (.) ho lavorato #*se può dire combattuto #*se può dire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché:::: mi sento che:: m:::h (.) ho lavorato se può dire combattuto se può dire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15478,7 +15424,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2507" ANNOTATION_REF="a2506">
-                <ANNOTATION_VALUE>per tutto quello che mi dicevano fai così pe~ per il bene #digo (.) non fare co~ così seguivo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per tutto quello che mi dicevano fai così pe~ per il bene digo (.) non fare co~ così seguivo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15488,7 +15434,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2511" ANNOTATION_REF="a2510">
-                <ANNOTATION_VALUE>infatti a mio figlio per esempio quando esce #*si con chi esce con chi fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>infatti a mio figlio per esempio quando esce si con chi esce con chi fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15498,7 +15444,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2515" ANNOTATION_REF="a2514">
-                <ANNOTATION_VALUE>non li consiglia~ o $esconsigli~ consigliamo a loro due soprattutto lui perché lei è più riservata no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non li consiglia~ o esconsigli~ consigliamo a loro due soprattutto lui perché lei è più riservata no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15513,7 +15459,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2525" ANNOTATION_REF="a2524">
-                <ANNOTATION_VALUE>e quando sia il momento andrà a conoscere:::: il perù:: xx i paesi baschi in #españa per (.) per i su~ trisnonni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quando sia il momento andrà a conoscere:::: il perù:: xx i paesi baschi in españa per (.) per i su~ trisnonni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15523,7 +15469,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2533" ANNOTATION_REF="a2532">
-                <ANNOTATION_VALUE>io spero che::: non solo con m::h (.) solo i miei figli #sino anche tante famiglie (e) ragazzi mi auguro che siano di più (.) quelli che si comportano bene fanno del bene (.) e non &gt;quelli che fanno&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io spero che::: non solo con m::h (.) solo i miei figli sino anche tante famiglie (e) ragazzi mi auguro che siano di più (.) quelli che si comportano bene fanno del bene (.) e non &gt;quelli che fanno&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15538,7 +15484,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2539" ANNOTATION_REF="a2538">
-                <ANNOTATION_VALUE>perché #*si io sono li mandiamo la scuola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché si io sono li mandiamo la scuola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15548,7 +15494,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2543" ANNOTATION_REF="a2542">
-                <ANNOTATION_VALUE>vedere uno che è nato qua eh? seconda generazione no? che è nato qua non dico quelli che arrivano poi convalidano i corsi che fanno qua estudia~ sono #enfermera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vedere uno che è nato qua eh? seconda generazione no? che è nato qua non dico quelli che arrivano poi convalidano i corsi che fanno qua estudia~ sono enfermera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15558,7 +15504,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2547" ANNOTATION_REF="a2546">
-                <ANNOTATION_VALUE>come #*se può dire un capo: dei chirurghi? (.) nell'ospedale principale di torino, (.) lo #digo:: u~ un un presidente ma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come se può dire un capo: dei chirurghi? (.) nell'ospedale principale di torino, (.) lo digo:: u~ un un presidente ma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15593,7 +15539,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2571" ANNOTATION_REF="a2570">
-                <ANNOTATION_VALUE>[ah grazie] qualunque cosa &gt;come io l'ho xx&lt; io mi offro pe:r per tutto anche per #*si volete conoscere magari quando (.) che mio cognato vi parla di questo che ora ha creato poi ha continuato nel te:mpo poi [questo]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah grazie] qualunque cosa &gt;come io l'ho xx&lt; io mi offro pe:r per tutto anche per si volete conoscere magari quando (.) che mio cognato vi parla di questo che ora ha creato poi ha continuato nel te:mpo poi [questo]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15603,7 +15549,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2581" ANNOTATION_REF="a2580">
-                <ANNOTATION_VALUE>[e tante cose io] posso parlare no anche tu perché più carino perché #si no mi dice g~ tu perché mio co~ mio cognato è: (del)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e tante cose io] posso parlare no anche tu perché più carino perché si no mi dice g~ tu perché mio co~ mio cognato è: (del)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15678,22 +15624,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2685" ANNOTATION_REF="a2684">
-                <ANNOTATION_VALUE>e:h fa mamma cosa vuol dire che e #està #en #bola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h fa mamma cosa vuol dire che e està en bola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2687" ANNOTATION_REF="a2686">
-                <ANNOTATION_VALUE>[#bola è una palla no]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bola è una palla no]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2691" ANNOTATION_REF="a2690">
-                <ANNOTATION_VALUE>una palla la #pelota la #en #bola) [una #bo]la</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una palla la pelota la en bola) [una bo]la</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2697" ANNOTATION_REF="a2696">
-                <ANNOTATION_VALUE>una cosa rotonda no? #en #bola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una cosa rotonda no? en bola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15713,7 +15659,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2712" ANNOTATION_REF="a2710">
-                <ANNOTATION_VALUE>#_ oh esa muchacha está en bola (.) esa chic~ esa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh esa muchacha está en bola (.) esa chic~ esa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15723,7 +15669,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2722" ANNOTATION_REF="a2721">
-                <ANNOTATION_VALUE>[attento] eh quando dice #està #en #bola che sta in #cinta incinta #perdón incinta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[attento] eh quando dice està en bola che sta in cinta incinta perdón incinta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15748,7 +15694,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2742" ANNOTATION_REF="a2741">
-                <ANNOTATION_VALUE>io #*me giro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io me giro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15758,12 +15704,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2746" ANNOTATION_REF="a2745">
-                <ANNOTATION_VALUE>cosa vuol dire non in spagnolo #en::: (.) peruviano chiamiamolo così (.) #empilarse $impilarse #empilarse (.) è ubriacarsi no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cosa vuol dire non in spagnolo en::: (.) peruviano chiamiamolo così (.) empilarse impilarse empilarse (.) è ubriacarsi no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2752" ANNOTATION_REF="a2751">
-                <ANNOTATION_VALUE>quindi ((ride)) #te #ha #empilado #te #ha #empilado #te #ha #te #ha #borrachi::to eu~ e:h #està un po': (.) ubriaco &gt;si dice no&lt;? ubriaco un po' brillo no no per dire c~ un po' bril[lo xx] (.) un po' allegro #empilado quando (&gt;così&lt;) &gt;#te #ha&lt; #empilado sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi ((ride)) te ha empilado te ha empilado te ha te ha borrachi::to eu~ e:h està un po': (.) ubriaco &gt;si dice no&lt;? ubriaco un po' brillo no no per dire c~ un po' bril[lo xx] (.) un po' allegro empilado quando (&gt;così&lt;) &gt;te ha&lt; empilado sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15783,7 +15729,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2779" ANNOTATION_REF="a2778">
-                <ANNOTATION_VALUE>(ta~ mh) ah ecco #*quando #estás #así #pero #no #de #borracho [#sino] (.) #*quando #estás #así (#eres #esto::) mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(ta~ mh) ah ecco quando estás así pero no de borracho [sino] (.) quando estás así (eres esto::) mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15798,12 +15744,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2792" ANNOTATION_REF="a2790">
-                <ANNOTATION_VALUE>eh no? (.) #y:: #y viene e &gt;#nos #dice&lt; #pongas (#las) #pilas #ponga[s (#las) #pila]s (.) no #o #sea:: lavorare lavorare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh no? (.) y:: y viene e &gt;nos dice&lt; pongas (las) pilas ponga[s (las) pila]s (.) no o sea:: lavorare lavorare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2798" ANNOTATION_REF="a2797">
-                <ANNOTATION_VALUE>#pilas #pilas #pilas per le:: bat[terie per] le co~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pilas pilas pilas per le:: bat[terie per] le co~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15813,12 +15759,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2806" ANNOTATION_REF="a2805">
-                <ANNOTATION_VALUE>vuole andare in bagno no #en perù arrivavano con queste cose</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vuole andare in bagno no en perù arrivavano con queste cose</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2808" ANNOTATION_REF="a2807">
-                <ANNOTATION_VALUE>io dico #los #malcriados no? quelli che sono monelli per[ò nel] senso buono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io dico los malcriados no? quelli che sono monelli per[ò nel] senso buono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15828,12 +15774,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2814" ANNOTATION_REF="a2813">
-                <ANNOTATION_VALUE>come &gt;si chiama&lt; il bagno #en #inglés?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come &gt;si chiama&lt; il bagno en inglés?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2818" ANNOTATION_REF="a2817">
-                <ANNOTATION_VALUE>no #en inglese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no en inglese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15843,12 +15789,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2826" ANNOTATION_REF="a2825">
-                <ANNOTATION_VALUE>allora loro dicevano $pichiroom</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora loro dicevano pichiroom</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2828" ANNOTATION_REF="a2827">
-                <ANNOTATION_VALUE>#porque la pipì è [la #pichi no capito]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>porque la pipì è [la pichi no capito]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15858,7 +15804,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2836" ANNOTATION_REF="a2835">
-                <ANNOTATION_VALUE>ti vien~ come posso dire? #*no so #*si c'è una parola qualcuno ha $estudiato questo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti vien~ come posso dire? no so si c'è una parola qualcuno ha estudiato questo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15868,12 +15814,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2842" ANNOTATION_REF="a2841">
-                <ANNOTATION_VALUE>#de #de #de tra di noi tra tra tra di noi dico #porque io son peruviana [nata in] perù che (.) loro già m:eno perché sento e &gt;dicono&lt; no mamma o dici bagno o dici #toilette no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de de de tra di noi tra tra tra di noi dico porque io son peruviana [nata in] perù che (.) loro già m:eno perché sento e &gt;dicono&lt; no mamma o dici bagno o dici toilette no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2846" ANNOTATION_REF="a2845">
-                <ANNOTATION_VALUE>o o vado a fare i miei bisogni non lo so però ti viene già: m:h (.) e non dico qua #el $itañol</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o o vado a fare i miei bisogni non lo so però ti viene già: m:h (.) e non dico qua el itañol</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15883,7 +15829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2854" ANNOTATION_REF="a2853">
-                <ANNOTATION_VALUE>infatti #*si:: preparatevi #*si [(.) pa]rlate con mio cognato che::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>infatti si:: preparatevi si [(.) pa]rlate con mio cognato che::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15928,7 +15874,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2890" ANNOTATION_REF="a2889">
-                <ANNOTATION_VALUE>#equipo no #*se chiama:, (.) [squadra di calcio]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>equipo no se chiama:, (.) [squadra di calcio]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15943,12 +15889,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2898" ANNOTATION_REF="a2897">
-                <ANNOTATION_VALUE>è: che dicono molto (.) e prima di partire ti dice la famiglia no? stai attento perché #el #peor #enemigo di un #peruano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è: che dicono molto (.) e prima di partire ti dice la famiglia no? stai attento perché el peor enemigo di un peruano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2901" ANNOTATION_REF="a2899">
-                <ANNOTATION_VALUE>#_ es otro peruano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>es otro peruano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16053,12 +15999,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2988" ANNOTATION_REF="a2986">
-                <ANNOTATION_VALUE>#_ mi casa es vuestra casa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi casa es vuestra casa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2994" ANNOTATION_REF="a2993">
-                <ANNOTATION_VALUE>[no] davvero qualunque cosa anche o #*si facciamo un pochettino più avanti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no] davvero qualunque cosa anche o si facciamo un pochettino più avanti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16098,22 +16044,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3022" ANNOTATION_REF="a3021">
-                <ANNOTATION_VALUE>non lo so se ha mangiato ha sentito il #ceviche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non lo so se ha mangiato ha sentito il ceviche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3028" ANNOTATION_REF="a3027">
-                <ANNOTATION_VALUE>[e]cco ecco il #ceviche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e]cco ecco il ceviche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3030" ANNOTATION_REF="a3029">
-                <ANNOTATION_VALUE>quando andiamo: al ristorante peruviano: &gt;lui dice&lt; poco piccante e senza piccante #el piccante x</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando andiamo: al ristorante peruviano: &gt;lui dice&lt; poco piccante e senza piccante el piccante x</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3036" ANNOTATION_REF="a3035">
-                <ANNOTATION_VALUE>però non lo toccano (.) poi [se io] cucino peruviano devo farlo come dico io #light</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però non lo toccano (.) poi [se io] cucino peruviano devo farlo come dico io light</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16128,7 +16074,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3054" ANNOTATION_REF="a3053">
-                <ANNOTATION_VALUE>c'è no eh #el #pollo #a #la #brasa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è no eh el pollo a la brasa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16143,7 +16089,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3064" ANNOTATION_REF="a3063">
-                <ANNOTATION_VALUE>che ti danno anche #el: insieme #el riso cantonese (.) [peruvia]no (.) patatine fritte #pollo #a #la #brasa l'insalata le salse a (un) buon prezzo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che ti danno anche el: insieme el riso cantonese (.) [peruvia]no (.) patatine fritte pollo a la brasa l'insalata le salse a (un) buon prezzo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16153,17 +16099,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3076" ANNOTATION_REF="a3075">
-                <ANNOTATION_VALUE>anche il #pollo #broaster</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche il pollo broaster</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3080" ANNOTATION_REF="a3079">
-                <ANNOTATION_VALUE>[lo] conoscete il #pollo [#bros~ è tipo kappa effe] ci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[lo] conoscete il pollo [bros~ è tipo kappa effe] ci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3084" ANNOTATION_REF="a3083">
-                <ANNOTATION_VALUE>[tipo: kentucky] tipo però [sempre] (.) e so~ #el pollo è ugua~ [#el po~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tipo: kentucky] tipo però [sempre] (.) e so~ el pollo è ugua~ [el po~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16173,12 +16119,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3096" ANNOTATION_REF="a3095">
-                <ANNOTATION_VALUE>però u:: #arroz #chaufa #*se chiama</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però u:: arroz chaufa se chiama</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3102" ANNOTATION_REF="a3101">
-                <ANNOTATION_VALUE>[#arroz]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[arroz]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16188,7 +16134,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3106" ANNOTATION_REF="a3105">
-                <ANNOTATION_VALUE>perché noi abbiamo eh questa è un'altra #historia #*de m::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché noi abbiamo eh questa è un'altra historia de m::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16198,7 +16144,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3116" ANNOTATION_REF="a3115">
-                <ANNOTATION_VALUE>[che sono] venuti come schia:vi [come (loro)] (.) xx #conquis~ #conquistadores no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che sono] venuti come schia:vi [come (loro)] (.) xx conquis~ conquistadores no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16218,7 +16164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3134" ANNOTATION_REF="a3133">
-                <ANNOTATION_VALUE>perché visto che si interessano per questo a me &gt;#*me&lt; emoziona molto che l~ l~ il buon cuore la buona volontà vostra di questo (.) e per qualunque come fate con: me anche #*si trovate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché visto che si interessano per questo a me &gt;me&lt; emoziona molto che l~ l~ il buon cuore la buona volontà vostra di questo (.) e per qualunque come fate con: me anche si trovate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16258,7 +16204,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3174" ANNOTATION_REF="a3173">
-                <ANNOTATION_VALUE>e::: sempre per aiutare lì non si vede #*si se se hai bisogno basta non si vede #*si sei africano i[taliano pie]montese siciliano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: sempre per aiutare lì non si vede si se se hai bisogno basta non si vede si sei africano i[taliano pie]montese siciliano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16293,7 +16239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3206" ANNOTATION_REF="a3205">
-                <ANNOTATION_VALUE>molti vanno a machu picchu però è que[sta (.) ci]ttà però (.) #*si uno già va:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>molti vanno a machu picchu però è que[sta (.) ci]ttà però (.) si uno già va:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16343,12 +16289,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3230" ANNOTATION_REF="a3229">
-                <ANNOTATION_VALUE>lei ci portava cose ricordi del perù addirittura i soldi fa guarda non sono riuscita ho spe~ u::h (.) cambiato i dollari non sono riuscita ti do questi duecento #soles duecen~ (.) cinquanta #soles sarebbe: già:: quasi cinquanta dollari</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lei ci portava cose ricordi del perù addirittura i soldi fa guarda non sono riuscita ho spe~ u::h (.) cambiato i dollari non sono riuscita ti do questi duecento soles duecen~ (.) cinquanta soles sarebbe: già:: quasi cinquanta dollari</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3236" ANNOTATION_REF="a3235">
-                <ANNOTATION_VALUE>eh no a quel tempo sì perché costava tre: #soles #el: no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh no a quel tempo sì perché costava tre: soles el: no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19276,7 +19222,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1081" ANNOTATION_REF="a1080">
-                <ANNOTATION_VALUE>o che sentivo con lei &gt;parlare&lt; in spagnolo che sentivo a casa che parlavano in spagnolo e quindi &gt;cioè&lt; sempre questa cosa #*de</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o che sentivo con lei &gt;parlare&lt; in spagnolo che sentivo a casa che parlavano in spagnolo e quindi &gt;cioè&lt; sempre questa cosa de</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

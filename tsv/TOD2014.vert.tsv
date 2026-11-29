@@ -3217,7 +3217,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 456-1	TO071	456	1	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 456-2	TO071	456	2	di	di	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 456-3	TO071	456	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-456-4	TO071	456	4	<descrivermele>	descrivermele	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-13(0)	_	_
+456-4	TO071	456	4	<descrivermele>	descrivermele	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-13	_	_
 456-5	TO071	456	5	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 456-6	TO071	456	6	stanno	stanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 456-7	TO071	456	7	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -17225,23 +17225,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PSB133" PARENT_REF="ref@PSB133">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a182" ANNOTATION_REF="a181">
-                <ANNOTATION_VALUE>quando lavoravo un po' lontano tornavo a casa facevo anche i turni di notte tornavo</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3438" ANNOTATION_REF="a3437">
-                <ANNOTATION_VALUE>ah non lo so puoi vedere se è qui non so</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3448" ANNOTATION_REF="a3447">
-                <ANNOTATION_VALUE>ah prego</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PSB133" PARENT_REF="ref@PSB133">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
@@ -17490,7 +17473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a183" ANNOTATION_REF="a181">
-                <ANNOTATION_VALUE># quando tor~ lavoravo un po' lontano tornavo a ca~ casa facevo anche gli #shift di notte tornavo:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando tor~ lavoravo un po' lontano tornavo a ca~ casa facevo anche gli shift di notte tornavo:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17750,7 +17733,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a517" ANNOTATION_REF="a516">
-                <ANNOTATION_VALUE># la salute mentale è all'orlo e ci sono (.) come dire i #mass #shooting lì a scuola c(io)è per dirti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la salute mentale è all'orlo e ci sono (.) come dire i mass shooting lì a scuola c(io)è per dirti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18445,7 +18428,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1233" ANNOTATION_REF="a1232">
-                <ANNOTATION_VALUE>[nu]lla di ciò mi ha affascinato così tan~ &gt;[cioè forse] la magazzineria in amazon era bello&lt; so[lo che sti qui so]n furbi fanno quella cosa del $ciclaggio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[nu]lla di ciò mi ha affascinato così tan~ &gt;[cioè forse] la magazzineria in amazon era bello&lt; so[lo che sti qui so]n furbi fanno quella cosa del ciclaggio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19560,7 +19543,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1955" ANNOTATION_REF="a1954">
-                <ANNOTATION_VALUE># sì è: e:h è molto anche come #black #hum[or politicamen]te scorretto quindi c'ha delle</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì è: e:h è molto anche come black hum[or politicamen]te scorretto quindi c'ha delle</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21105,7 +21088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3349" ANNOTATION_REF="a3348">
-                <ANNOTATION_VALUE>c(io)è c'è una certa #black #humor [ma (.) perché c(io)è]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è c'è una certa black humor [ma (.) perché c(io)è]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21225,17 +21208,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3424" ANNOTATION_REF="a3423">
-                <ANNOTATION_VALUE>#_ eh what?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh what?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3431" ANNOTATION_REF="a3430">
-                <ANNOTATION_VALUE>#_ reading? if you want you can sit there if you want to [read]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>reading? if you want you can sit there if you want to [read]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3439" ANNOTATION_REF="a3437">
-                <ANNOTATION_VALUE>#_ ah e:h i don't know e:h you can w~ see if there i~ it's here i don't know</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah e:h i don't know e:h you can w~ see if there i~ it's here i don't know</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21245,7 +21228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3449" ANNOTATION_REF="a3447">
-                <ANNOTATION_VALUE>#_ ah welcome</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah welcome</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21645,7 +21628,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4023" ANNOTATION_REF="a4022">
-                <ANNOTATION_VALUE># #human #trafficking non so come dire</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>human trafficking non so come dire</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22324,7 +22307,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3433" ANNOTATION_REF="a3432">
-                <ANNOTATION_VALUE>#_ leggere? se vuoi puoi sederti lì se vuoi leggere</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>leggere? se vuoi puoi sederti lì se vuoi leggere</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25778,12 +25761,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2839" ANNOTATION_REF="a2838">
-                <ANNOTATION_VALUE>[#strong #believer] qual è?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[strong believer] qual è?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2843" ANNOTATION_REF="a2842">
-                <ANNOTATION_VALUE>#strong #believer xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>strong believer xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26753,7 +26736,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4435" ANNOTATION_REF="a4434">
-                <ANNOTATION_VALUE>secondo me una #strong #believer n~ (.) al sud o comunque in altre zone anche del nord non la troviamo facilmente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo me una strong believer n~ (.) al sud o comunque in altre zone anche del nord non la troviamo facilmente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26839,28 +26822,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@??" PARENT_REF="ref@??">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3421" ANNOTATION_REF="a3420">
-                <ANNOTATION_VALUE>dove leggere xx?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3428" ANNOTATION_REF="a3427">
-                <ANNOTATION_VALUE>leggere lì?</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3435" ANNOTATION_REF="a3434">
-                <ANNOTATION_VALUE>no sto cercando un posto xx</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a3441" ANNOTATION_REF="a3440">
-                <ANNOTATION_VALUE>ah grazie</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2039" ANNOTATION_REF="a2038">
@@ -26874,22 +26835,22 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3422" ANNOTATION_REF="a3420">
-                <ANNOTATION_VALUE>#_ (e:h where reading xx?)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(e:h where reading xx?)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3429" ANNOTATION_REF="a3427">
-                <ANNOTATION_VALUE>#_ reading there?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>reading there?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3436" ANNOTATION_REF="a3434">
-                <ANNOTATION_VALUE>#_ [no] i am searching for a place xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no] i am searching for a place xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3442" ANNOTATION_REF="a3440">
-                <ANNOTATION_VALUE>#_ [ah xx thank] you</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah xx thank] you</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

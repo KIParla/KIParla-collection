@@ -141,8 +141,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 41-0	PKP085	41	0	brutto	brutto	_	_	_	_	_	linguistic	_	_	_	Begin=48.958	_	_	_	_
 41-1	PKP085	41	1	questo?	questo	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=49.612	_	_	_	_
 42-0	PKP083	42	0	co~?	co~	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Interrupted=Yes	Begin=50.422|End=50.719	_	_	_	_
-43-0	PKP085	43	0	>questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=50.89	_	Fast=0-6(0)	_	_
-43-1	PKP085	43	1	qua<	qua	_	_	_	_	_	linguistic	_	_	_	End=51.191	_	Fast=0-3(0)	_	_
+43-0	PKP085	43	0	>questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=50.89	_	Fast=0-6	_	_
+43-1	PKP085	43	1	qua<	qua	_	_	_	_	_	linguistic	_	_	_	End=51.191	_	Fast=0-3	_	_
 44-0	PKP083	44	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=51.191	_	_	_	_
 44-1	PKP083	44	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 44-2	PKP083	44	2	differenza	differenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -373,7 +373,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 107-4	PKP083	107	4	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 107-5	PKP083	107	5	dato?	dato	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=150.884	_	_	_	_
 108-0	PKP084	108	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=151.407	_	_	_	_
-108-1	PKP084	108	1	<scatola>	scatola	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+108-1	PKP084	108	1	<scatola>	scatola	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 108-2	PKP084	108	2	piena	piena	_	_	_	_	_	linguistic	_	_	_	End=152.402	_	_	_	_
 109-0	PKP085	109	0	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=155.371	_	_	_	_
 109-1	PKP085	109	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -468,19 +468,19 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 129-3	PKP084	129	3	ma~	ma~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 129-4	PKP084	129	4	fai	fai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 129-5	PKP084	129	5	risottare	risottare	_	_	_	_	_	linguistic	_	_	_	End=199.299	_	_	_	_
-130-0	PKP084	130	0	# [binu	binu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=199.74	_	_	_	0-4(20)
-130-1	PKP084	130	1	di	di	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	0-2(20)
-130-2	PKP084	130	2	'o]llisi?	'ollisi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Intonation=Rising|Truncated=Yes	End=200.783	_	_	_	0-2(20)
+130-0	PKP084	130	0	[binu	binu	_	_	_	_	_	linguistic	_	_	_	Begin=199.74	_	_	_	0-4(20)
+130-1	PKP084	130	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(20)
+130-2	PKP084	130	2	'o]llisi?	'ollisi	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=200.783	_	_	_	0-2(20)
 131-0	PKP085	131	0	[perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=199.74	_	_	_	0-6(20)
 131-1	PKP085	131	1	tu]	tu	_	_	_	_	_	linguistic	_	_	_	End=200.267	_	_	_	0-2(20)
-132-0	PKP085	132	0	# du	du	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=201.344	_	_	_	_
-132-1	PKP085	132	1	'ollu	'ollu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Truncated=Yes	End=201.82	_	_	_	_
+132-0	PKP085	132	0	du	du	_	_	_	_	_	linguistic	_	_	_	Begin=201.344	_	_	_	_
+132-1	PKP085	132	1	'ollu	'ollu	_	_	_	_	_	linguistic	_	_	Truncated=Yes	End=201.82	_	_	_	_
 133-0	PKP085	133	0	gra[zie]	grazie	_	_	_	_	_	linguistic	_	_	_	Begin=203.745|End=204.1	_	_	_	3-6(21)
 134-0	PKP083	134	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=203.986|End=204.347	_	_	_	0-2(21)
 135-0	PKP085	135	0	perché:	perché	_	_	_	_	_	linguistic	_	_	_	Begin=204.704|End=205.258	5x1	_	_	_
-136-0	PKP084	136	0	# binu	binu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=205.738	_	_	_	_
-136-1	PKP084	136	1	di	di	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-136-2	PKP084	136	2	'ollisi?	'ollisi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Intonation=Rising|Truncated=Yes	End=206.598	_	_	_	_
+136-0	PKP084	136	0	binu	binu	_	_	_	_	_	linguistic	_	_	_	Begin=205.738	_	_	_	_
+136-1	PKP084	136	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+136-2	PKP084	136	2	'ollisi?	'ollisi	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=206.598	_	_	_	_
 137-0	PKP083	137	0	quello	quello	_	_	_	_	_	linguistic	_	_	_	Begin=206.618	_	_	_	_
 137-1	PKP083	137	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 137-2	PKP083	137	2	buono	buono	_	_	_	_	_	linguistic	_	_	_	End=207.235	_	_	_	_
@@ -559,11 +559,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 151-2	PKP084	151	2	d[isaronn]o	disaronno	_	_	_	_	_	linguistic	_	_	_	End=224.698	_	_	_	1-8(25)
 152-0	PKP083	152	0	[attaccato]	attaccato	_	_	_	_	_	linguistic	_	_	_	Begin=224.091|End=224.603	_	_	_	0-9(25)
 153-0	PKP084	153	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=225.088	_	_	_	_
-153-1	PKP084	153	1	<disaronno>	disaronno	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9(0)	_	_
-153-2	PKP084	153	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-153-3	PKP084	153	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-153-4	PKP084	153	4	dici	dici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-153-5	PKP084	153	5	<s>	s	_	_	_	_	_	linguistic	_	_	_	End=227.013	_	Slow=0-1(1)	_	_
+153-1	PKP084	153	1	<disaronno>	disaronno	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9	_	_
+153-2	PKP084	153	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+153-3	PKP084	153	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+153-4	PKP084	153	4	dici	dici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+153-5	PKP084	153	5	<s>	s	_	_	_	_	_	linguistic	_	_	_	End=227.013	_	Slow=0-1	_	_
 154-0	PKP084	154	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=227.211	_	_	_	_
 154-1	PKP084	154	1	esse	esse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-2	PKP084	154	2	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	_
@@ -950,9 +950,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 236-6	PKP085	236	6	va~	va~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 236-7	PKP085	236	7	deu	deu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-8	PKP085	236	8	seu	seu	_	_	_	_	_	linguistic	_	_	_	End=337.421	_	_	_	_
-237-0	PKP085	237	0	>in	in	_	_	_	_	_	linguistic	_	_	_	Begin=337.603	_	Fast=0-2(0)	_	_
-237-1	PKP085	237	1	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-237-2	PKP085	237	2	sarebbe<	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+237-0	PKP085	237	0	>in	in	_	_	_	_	_	linguistic	_	_	_	Begin=337.603	_	Fast=0-2	_	_
+237-1	PKP085	237	1	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+237-2	PKP085	237	2	sarebbe<	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 237-3	PKP085	237	3	deu	deu	_	_	_	_	_	linguistic	_	_	_	End=338.335	_	_	_	_
 238-0	PKP085	238	0	seu	seu	_	_	_	_	_	linguistic	_	_	_	Begin=338.73|End=339.179	_	_	_	_
 239-0	PKP084	239	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=339.445|End=339.858	_	_	_	_
@@ -988,13 +988,13 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 244-2	PKP085	244	2	[da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(45)
 244-3	PKP085	244	3	vocale	vocale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(45)
 244-4	PKP085	244	4	o]vviame~	ovviame~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=351.357	_	_	_	0-1(45)
-245-0	PKP084	245	0	# [mischinu]	mischinu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=350.549|End=351.107	_	_	_	0-8(45)
+245-0	PKP084	245	0	[mischinu]	mischinu	_	_	_	_	_	linguistic	_	_	_	Begin=350.549|End=351.107	_	_	_	0-8(45)
 246-0	PKP085	246	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=351.381	_	_	_	_
 246-1	PKP085	246	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-2	PKP085	246	2	vocale	vocale	_	_	_	_	_	linguistic	_	_	_	End=352.039	_	_	_	_
 247-0	PKP084	247	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=352.652|End=352.987	_	_	_	_
 248-0	PKP084	248	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=355.834|End=356.451	_	_	_	_
-249-0	PKP083	249	0	# puresciu	puresciu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=361.665|End=362.195	_	_	_	_
+249-0	PKP083	249	0	puresciu	puresciu	_	_	_	_	_	linguistic	_	_	_	Begin=361.665|End=362.195	_	_	_	_
 250-0	PKP083	250	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=363.213|End=363.65	_	_	_	_
 251-0	PKP085	251	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=363.421	_	_	_	_
 251-1	PKP085	251	1	vocale	vocale	_	_	_	_	_	linguistic	_	_	_	End=364.208	_	_	_	_
@@ -1023,7 +1023,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 260-2	PKP085	260	2	[ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(48)
 260-3	PKP085	260	3	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(48)
 260-4	PKP085	260	4	s~]	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=379.296	_	_	_	0-2(48)
-261-0	PKP084	261	0	# [dessi]u	dessiu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=378.809|End=379.526	_	_	_	0-5(48)
+261-0	PKP084	261	0	[dessi]u	dessiu	_	_	_	_	_	linguistic	_	_	_	Begin=378.809|End=379.526	_	_	_	0-5(48)
 262-0	PKP085	262	0	preceduta	preceduta	_	_	_	_	_	linguistic	_	_	_	Begin=382.182	_	_	_	_
 262-1	PKP085	262	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 262-2	PKP085	262	2	seguita	seguita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1049,11 +1049,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 266-8	PKP085	266	8	caso	caso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-9	PKP085	266	9	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=391.393	_	_	_	_
 267-0	PKP084	267	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=391.529|End=391.785	_	_	_	_
-268-0	PKP085	268	0	# e	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=391.786	_	_	_	_
-268-1	PKP085	268	1	x	x	_	_	_	_	_	unknown	_	ContainsVariation=Yes	Syllables=1	_	_	_	_	_
-268-2	PKP085	268	2	non	non	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-268-3	PKP085	268	3	diresti	diresti	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-268-4	PKP085	268	4	dessiu	dessiu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=392.867	_	_	_	_
+268-0	PKP085	268	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=391.786	_	_	_	_
+268-1	PKP085	268	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	_
+268-2	PKP085	268	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+268-3	PKP085	268	3	diresti	diresti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+268-4	PKP085	268	4	dessiu	dessiu	_	_	_	_	_	linguistic	_	_	_	End=392.867	_	_	_	_
 269-0	PKP083	269	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=397.707	_	_	_	_
 269-1	PKP083	269	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 269-2	PKP083	269	2	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1324,7 +1324,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 321-2	PKP084	321	2	ragione]	ragione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(61)
 321-3	PKP084	321	3	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 321-4	PKP084	321	4	museu	museu	_	_	_	_	_	linguistic	_	_	_	End=494.154	_	_	_	_
-322-0	PKP085	322	0	<poesia>	poesia	_	_	_	_	_	linguistic	_	_	_	Begin=494.638|End=495.292	_	Slow=0-6(0)	_	_
+322-0	PKP085	322	0	<poesia>	poesia	_	_	_	_	_	linguistic	_	_	_	Begin=494.638|End=495.292	_	Slow=0-6	_	_
 323-0	PKP084	323	0	museu	museu	_	_	_	_	_	linguistic	_	_	_	Begin=495.339|End=495.844	_	_	_	_
 324-0	PKP083	324	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=496.342	_	_	_	_
 324-1	PKP083	324	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1345,11 +1345,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 326-5	PKP084	326	5	sb]a~	sba~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(62)
 326-6	PKP084	326	6	sbaglia	sbaglia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 326-7	PKP084	326	7	lui	lui	_	_	_	_	_	linguistic	_	_	_	End=501.753	_	_	_	_
-327-0	PKP085	327	0	[<poesia>	poesia	_	_	_	_	_	linguistic	_	_	_	Begin=499.755	_	Slow=0-6(0)	_	0-6(62)
+327-0	PKP085	327	0	[<poesia>	poesia	_	_	_	_	_	linguistic	_	_	_	Begin=499.755	_	Slow=0-6	_	0-6(62)
 327-1	PKP085	327	1	dice]	dice	_	_	_	_	_	linguistic	_	_	_	End=500.673	_	_	_	0-4(62)
 328-0	PKP083	328	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=502.614	_	_	_	_
 328-1	PKP083	328	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-328-2	PKP083	328	2	<MUSEO>	museo	_	_	_	_	_	linguistic	_	_	Volume=High	End=503.868	_	Slow=0-5(0)	_	_
+328-2	PKP083	328	2	<MUSEO>	museo	_	_	_	_	_	linguistic	_	_	Volume=High	End=503.868	_	Slow=0-5	_	_
 329-0	PKP085	329	0	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=503.92	_	_	_	_
 329-1	PKP085	329	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 329-2	PKP085	329	2	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1528,9 +1528,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 367-9	PKP085	367	9	tanti[ssimo	tantissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	5-10(75)
 367-10	PKP085	367	10	la]	la	_	_	_	_	_	linguistic	_	_	_	End=556.233	_	_	_	0-2(75)
 368-0	PKP083	368	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=554.4	_	_	_	0-2(74)
-368-1	PKP083	368	1	<cosa>]	cosa	_	_	_	_	_	linguistic	_	_	_	End=555.141	_	Slow=0-4(0)	_	0-4(74)
+368-1	PKP083	368	1	<cosa>]	cosa	_	_	_	_	_	linguistic	_	_	_	End=555.141	_	Slow=0-4	_	0-4(74)
 369-0	PKP084	369	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=555.8	_	_	_	0-2(75)
-369-1	PKP084	369	1	<cos]a>	cosa	_	_	_	_	_	linguistic	_	_	_	End=556.433	_	Slow=0-4(0)	_	0-3(75)
+369-1	PKP084	369	1	<cos]a>	cosa	_	_	_	_	_	linguistic	_	_	_	End=556.433	_	Slow=0-4	_	0-3(75)
 370-0	PKP083	370	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=556.652	_	_	_	_
 370-1	PKP083	370	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=557.382	_	_	_	_
 371-0	PKP085	371	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=557.544	_	_	_	_
@@ -1582,12 +1582,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 375-6	PKP083	375	6	appunt]o	appunto	_	_	_	_	_	linguistic	_	_	_	End=570.313	_	_	_	0-6(76)
 376-0	PKP084	376	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=569.08	_	_	_	0-2(76)
 376-1	PKP084	376	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(76)
-376-2	PKP084	376	2	<cosa>]	cosa	_	_	_	_	_	linguistic	_	_	_	End=570.195	_	Slow=0-4(0)	_	0-4(76)
+376-2	PKP084	376	2	<cosa>]	cosa	_	_	_	_	_	linguistic	_	_	_	End=570.195	_	Slow=0-4	_	0-4(76)
 377-0	PKP085	377	0	eh	eh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=570.515	_	_	_	_
 377-1	PKP085	377	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 377-2	PKP085	377	2	dici	dici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 377-3	PKP085	377	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-377-4	PKP085	377	4	<cosa>	cosa	_	_	_	_	_	linguistic	_	_	_	End=571.693	_	Slow=0-4(0)	_	_
+377-4	PKP085	377	4	<cosa>	cosa	_	_	_	_	_	linguistic	_	_	_	End=571.693	_	Slow=0-4	_	_
 378-0	PKP083	378	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=573.772	_	_	_	_
 378-1	PKP083	378	1	particolarità	particolarità	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 378-2	PKP083	378	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1657,7 +1657,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 387-1	PKP085	387	1	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 387-2	PKP085	387	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-3	PKP085	387	3	sardegna	sardegna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-387-4	PKP085	387	4	<tende>	tende	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+387-4	PKP085	387	4	<tende>	tende	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 387-5	PKP085	387	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-6	PKP085	387	6	usarle	usarle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-7	PKP085	387	7	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1736,14 +1736,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 397-9	PKP085	397	9	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 397-10	PKP085	397	10	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 397-11	PKP085	397	11	leghiamo	leghiamo	_	_	_	_	_	linguistic	_	_	_	End=615.389	_	_	_	_
-398-0	PKP085	398	0	# per	per	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=615.447	_	_	_	_
-398-1	PKP085	398	1	esempio	esempio	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-398-2	PKP085	398	2	deu	deu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-398-3	PKP085	398	3	seu	seu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-398-4	PKP085	398	4	diventa	diventa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	PauseAfter=Yes	_	_	_	_	_
-398-5	PKP085	398	5	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-398-6	PKP085	398	6	deu	deu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	_	_	_	_	_
-398-7	PKP085	398	7	seu	seu	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	End=617.125	_	_	_	_
+398-0	PKP085	398	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=615.447	_	_	_	_
+398-1	PKP085	398	1	esempio	esempio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+398-2	PKP085	398	2	deu	deu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+398-3	PKP085	398	3	seu	seu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+398-4	PKP085	398	4	diventa	diventa	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
+398-5	PKP085	398	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+398-6	PKP085	398	6	deu	deu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+398-7	PKP085	398	7	seu	seu	_	_	_	_	_	linguistic	_	_	_	End=617.125	_	_	_	_
 399-0	PKP083	399	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=617.273|End=617.558	_	_	_	_
 400-0	PKP085	400	0	capito?	capito	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=617.758|End=618.142	_	_	_	_
 401-0	PKP084	401	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=618.323	_	_	_	_
@@ -1912,8 +1912,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 441-0	PKP084	441	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=676.566|End=676.787	_	_	_	_
 442-0	PKP083	442	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=676.897|End=677.043	_	_	_	_
 443-0	PKP085	443	0	guarda	guarda	_	_	_	_	_	linguistic	_	_	_	Begin=677.066	_	_	_	_
-443-1	PKP085	443	1	>guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-443-2	PKP085	443	2	guarda<	guarda	_	_	_	_	_	linguistic	_	_	_	End=677.844	_	Fast=0-6(0)	_	_
+443-1	PKP085	443	1	>guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+443-2	PKP085	443	2	guarda<	guarda	_	_	_	_	_	linguistic	_	_	_	End=677.844	_	Fast=0-6	_	_
 444-0	PKP085	444	0	nell'	nell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=678.063	_	_	_	_
 444-1	PKP085	444	1	italia	italia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 444-2	PKP085	444	2	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2100,8 +2100,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 477-0	PKP085	477	0	lazio	lazio	_	_	_	_	_	linguistic	_	_	_	Begin=736.153	_	_	_	_
 477-1	PKP085	477	1	settentrionale:	settentrionale	_	_	_	_	_	linguistic	_	_	_	_	13x1	_	_	_
 477-2	PKP085	477	2	umbria	umbria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-477-3	PKP085	477	3	>eccetera	eccetera	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
-477-4	PKP085	477	4	eccetera<	eccetera	_	_	_	_	_	linguistic	_	_	_	End=738.405	_	Fast=0-8(0)	_	_
+477-3	PKP085	477	3	>eccetera	eccetera	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
+477-4	PKP085	477	4	eccetera<	eccetera	_	_	_	_	_	linguistic	_	_	_	End=738.405	_	Fast=0-8	_	_
 478-0	PKP085	478	0	dove	dove	_	_	_	_	_	linguistic	_	_	_	Begin=739.089	_	_	_	_
 478-1	PKP085	478	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-2	PKP085	478	2	esse	esse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2400,7 +2400,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 547-0	PKP084	547	0	[però	però	_	_	_	_	_	linguistic	_	_	_	Begin=852.773	_	_	_	0-4(104)
 547-1	PKP084	547	1	prima]	prima	_	_	_	_	_	linguistic	_	_	_	End=853.329	_	_	_	0-5(104)
 548-0	PKP084	548	0	prima	prima	_	_	_	_	_	linguistic	_	_	_	Begin=853.508	_	_	_	_
-548-1	PKP084	548	1	>era<	era	_	_	_	_	_	linguistic	_	_	_	End=853.909	_	Fast=0-3(0)	_	_
+548-1	PKP084	548	1	>era<	era	_	_	_	_	_	linguistic	_	_	_	End=853.909	_	Fast=0-3	_	_
 549-0	PKP084	549	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=854.286	_	_	_	_
 549-1	PKP084	549	1	marinato	marinato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 549-2	PKP084	549	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=855.15	_	_	_	_
@@ -2564,7 +2564,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 590-1	PKP084	590	1	perde	perde	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(110)
 590-2	PKP084	590	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(110)
 590-3	PKP084	590	3	sapo~]	sapo~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=913.932	_	_	_	0-5(110)
-591-0	PKP084	591	0	<anche>	anche	_	_	_	_	_	linguistic	_	_	_	Begin=914.687	_	Slow=0-5(0)	_	_
+591-0	PKP084	591	0	<anche>	anche	_	_	_	_	_	linguistic	_	_	_	Begin=914.687	_	Slow=0-5	_	_
 591-1	PKP084	591	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 591-2	PKP084	591	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 591-3	PKP084	591	3	carne	carne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2621,8 +2621,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 600-2	PKP085	600	2	settanta	settanta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(113)
 600-3	PKP085	600	3	grad]i?	gradi	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=928.533	_	_	_	0-4(113)
 601-0	PKP084	601	0	[perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=929.846	_	_	_	0-6(114)
-601-1	PKP084	601	1	>settanta	settanta	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	0-8(114)
-601-2	PKP084	601	2	gradi<]	gradi	_	_	_	_	_	linguistic	_	_	_	End=930.592	_	Fast=0-5(0)	_	0-5(114)
+601-1	PKP084	601	1	>settanta	settanta	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	0-8(114)
+601-2	PKP084	601	2	gradi<]	gradi	_	_	_	_	_	linguistic	_	_	_	End=930.592	_	Fast=0-5	_	0-5(114)
 602-0	PKP085	602	0	[hai	hai	_	_	_	_	_	linguistic	_	_	_	Begin=929.863	_	_	_	0-3(?)
 602-1	PKP085	602	1	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(?)
 602-2	PKP085	602	2	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	0-1(?)
@@ -2844,7 +2844,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 648-6	PKP083	648	6	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 648-7	PKP083	648	7	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 648-8	PKP083	648	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-648-9	PKP083	648	9	<grossa>	grossa	_	_	_	_	_	linguistic	_	_	_	End=987.675	_	Slow=0-6(0)	_	_
+648-9	PKP083	648	9	<grossa>	grossa	_	_	_	_	_	linguistic	_	_	_	End=987.675	_	Slow=0-6	_	_
 649-0	PKP084	649	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=987.863	_	_	_	_
 649-1	PKP084	649	1	e~	e~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 649-2	PKP084	649	2	p~	p~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -3066,7 +3066,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 694-5	PKP085	694	5	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 694-6	PKP085	694	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1054.582	_	_	_	_
 695-0	PKP083	695	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1054.115|End=1055.057	_	_	_	_
-696-0	PKP084	696	0	<mannaggia>	mannaggia	_	_	_	_	_	linguistic	_	_	_	Begin=1056.756|End=1058.004	_	Slow=0-9(0)	_	_
+696-0	PKP084	696	0	<mannaggia>	mannaggia	_	_	_	_	_	linguistic	_	_	_	Begin=1056.756|End=1058.004	_	Slow=0-9	_	_
 697-0	PKP085	697	0	friggi	friggi	_	_	_	_	_	linguistic	_	_	_	Begin=1059.358	_	_	_	_
 697-1	PKP085	697	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 697-2	PKP085	697	2	tuorlo	tuorlo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3311,7 +3311,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 753-0	PKP083	753	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1139.285	_	_	_	0-2(157)
 753-1	PKP083	753	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(157)
 753-2	PKP083	753	2	pre]go	prego	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(157)
-753-3	PKP083	753	3	<con>	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
+753-3	PKP083	753	3	<con>	con	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 753-4	PKP083	753	4	l[a:	la	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	1-2(158)
 753-5	PKP083	753	5	crosta	crosta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(158)
 753-6	PKP083	753	6	di]	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(158)
@@ -3476,7 +3476,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 790-3	PKP083	790	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-4	PKP083	790	4	fe~	fe~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 790-5	PKP083	790	5	il:	il	_	_	_	_	_	linguistic	_	_	_	End=1190.848	1x1	_	_	_
-791-0	PKP083	791	0	<la>	la	_	_	_	_	_	linguistic	_	_	_	Begin=1190.939	_	Slow=0-2(0)	_	_
+791-0	PKP083	791	0	<la>	la	_	_	_	_	_	linguistic	_	_	_	Begin=1190.939	_	Slow=0-2	_	_
 791-1	PKP083	791	1	feta?	feta	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1191.598	_	_	_	_
 792-0	PKP083	792	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1191.863	_	_	_	_
 792-1	PKP083	792	1	fe~	fe~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_
@@ -3619,7 +3619,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 832-2	PKP083	832	2	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-3	PKP083	832	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-4	PKP083	832	4	salutarla	salutarla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-832-5	PKP083	832	5	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+832-5	PKP083	832	5	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 832-6	PKP083	832	6	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-7	PKP083	832	7	torna	torna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 832-8	PKP083	832	8	lunedì	lunedì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3770,7 +3770,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 869-7	PKP084	869	7	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 869-8	PKP084	869	8	metà	metà	_	_	_	_	_	linguistic	_	_	_	End=1339.69	_	_	_	_
 870-0	PKP084	870	0	un[o]	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1341.447|End=1341.773	_	_	_	2-3(174)
-871-0	PKP083	871	0	[<bra]vo>	bravo	_	_	_	_	_	linguistic	_	_	_	Begin=1341.563|End=1342.208	_	Slow=0-5(0)	_	0-3(174)
+871-0	PKP083	871	0	[<bra]vo>	bravo	_	_	_	_	_	linguistic	_	_	_	Begin=1341.563|End=1342.208	_	Slow=0-5	_	0-3(174)
 872-0	PKP084	872	0	ho	ho	_	_	_	_	_	linguistic	_	_	_	Begin=1342.907	_	_	_	_
 872-1	PKP084	872	1	preso	preso	_	_	_	_	_	linguistic	_	_	_	End=1343.509	_	_	_	_
 873-0	PKP084	873	0	salsiccia	salsiccia	_	_	_	_	_	linguistic	_	_	_	Begin=1346.588|End=1347.291	_	_	_	_
@@ -3782,7 +3782,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 876-1	PKP084	876	1	po[rtare	portare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-7(175)
 876-2	PKP084	876	2	su]?	su	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1350.323	_	_	_	0-2(175)
 877-0	PKP083	877	0	[io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1349.937	_	_	_	0-2(175)
-877-1	PKP083	877	1	<pr]en[do>]	prendo	_	_	_	_	_	linguistic	_	_	_	End=1350.853	_	Slow=0-6(0)	_	0-2(175),4-6(176)
+877-1	PKP083	877	1	<pr]en[do>]	prendo	_	_	_	_	_	linguistic	_	_	_	End=1350.853	_	Slow=0-6	_	0-2(175),4-6(176)
 878-0	PKP085	878	0	[io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1350.512	_	_	_	0-2(176)
 878-1	PKP085	878	1	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(176)
 878-2	PKP085	878	2	ho]	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(176)
@@ -4602,7 +4602,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1072-0	PKP083	1072	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=1695.784	_	_	_	_
 1072-1	PKP083	1072	1	semi	semi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1072-2	PKP083	1072	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1072-3	PKP083	1072	3	<mela>	mela	_	_	_	_	_	linguistic	_	_	_	End=1696.739	_	Slow=0-4(0)	_	_
+1072-3	PKP083	1072	3	<mela>	mela	_	_	_	_	_	linguistic	_	_	_	End=1696.739	_	Slow=0-4	_	_
 1073-0	PKP084	1073	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1697.898	_	_	_	_
 1073-1	PKP084	1073	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1073-2	PKP084	1073	2	[problema]	problema	_	_	_	_	_	linguistic	_	_	_	End=1698.815	_	_	_	0-8(216)
@@ -4628,7 +4628,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1077-4	PKP084	1077	4	co~	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1702.289	_	_	_	_
 1078-0	PKP084	1078	0	delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=1702.348	_	_	_	_
 1078-1	PKP084	1078	1	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1078-2	PKP084	1078	2	<normalmente>	normalmente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-11(0)	_	_
+1078-2	PKP084	1078	2	<normalmente>	normalmente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-11	_	_
 1078-3	PKP084	1078	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1078-4	PKP084	1078	4	contengono	contengono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1078-5	PKP084	1078	5	sostanze	sostanze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5304,7 +5304,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1205-1	PKP083	1205	1	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1205-2	PKP083	1205	2	mar	mar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1205-3	PKP083	1205	3	adriatico	adriatico	_	_	_	_	_	linguistic	_	_	_	End=1951.123	_	_	_	_
-1206-0	PKP084	1206	0	<sì>	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1951.409|End=1951.809	_	Slow=0-2(0)	_	_
+1206-0	PKP084	1206	0	<sì>	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1951.409|End=1951.809	_	Slow=0-2	_	_
 1207-0	PKP084	1207	0	ques[to	questo	_	_	_	_	_	linguistic	_	_	_	Begin=1952.014	_	_	_	4-6(239)
 1207-1	PKP084	1207	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(239)
 1207-2	PKP084	1207	2	dice]	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(239)
@@ -5497,7 +5497,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1242-0	PKP084	1242	0	figurati	figurati	_	_	_	_	_	linguistic	_	_	_	Begin=2005.804|End=2006.334	_	_	_	_
 1243-0	PKP083	1243	0	dallo	dallo	_	_	_	_	_	linguistic	_	_	_	Begin=2006.496	_	_	_	_
 1243-1	PKP083	1243	1	sri	sri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1243-2	PKP083	1243	2	<lanka>?	lanka	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2007.587	_	Slow=0-5(0)	_	_
+1243-2	PKP083	1243	2	<lanka>?	lanka	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2007.587	_	Slow=0-5	_	_
 1244-0	PKP084	1244	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2009.868|End=2010.114	_	_	_	_
 1245-0	PKP083	1245	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2010.158	_	_	_	_
 1245-1	PKP083	1245	1	sono:	sono	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -5590,7 +5590,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1266-1	PKP084	1266	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(253)
 1266-2	PKP084	1266	2	xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=2042.414	_	_	_	0-2(253)
 1267-0	PKP083	1267	0	[così	così	_	_	_	_	_	linguistic	_	_	_	Begin=2041.418	_	_	_	0-4(253)
-1267-1	PKP083	1267	1	<come>	come	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(253)
+1267-1	PKP083	1267	1	<come>	come	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	0-4(253)
 1267-2	PKP083	1267	2	ti]po	tipo	_	_	_	_	_	linguistic	_	_	_	End=2042.648	_	_	_	0-2(253)
 1268-0	PKP083	1268	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=2042.897	_	_	_	_
 1268-1	PKP083	1268	1	robe:	robe	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_

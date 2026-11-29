@@ -2696,7 +2696,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a709">
-                <ANNOTATION_VALUE>arabo #fusḥā</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>arabo fusḥā</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5312,18 +5312,6 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
     </TIER>
-    <TIER LINGUISTIC_TYPE_REF="ft-sa" TIER_ID="ft@PST095" PARENT_REF="ref@PST095">
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a888" ANNOTATION_REF="a887">
-                <ANNOTATION_VALUE>eh mh io mi rendo conto che uso tipo passaporto visto</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a967" ANNOTATION_REF="a966">
-                <ANNOTATION_VALUE>io no che schifo io sono italiana e loro persone italiane ah ah ah</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-    </TIER>
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PST095" PARENT_REF="ref@PST095">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
@@ -5497,7 +5485,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a116" ANNOTATION_REF="a115">
-                <ANNOTATION_VALUE>e::: ho avuto abbastanza un::: #down emotivo senza fine::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: ho avuto abbastanza un::: down emotivo senza fine::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5772,7 +5760,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>non $funonzia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non funonzia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5862,7 +5850,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a300" ANNOTATION_REF="a299">
-                <ANNOTATION_VALUE>oddio e::h io parlo il marocchino (.) [#dārija]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oddio e::h io parlo il marocchino (.) [dārija]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5892,7 +5880,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a320" ANNOTATION_REF="a319">
-                <ANNOTATION_VALUE>e::::hm e quindi per comunicare mi hanno insegnato giustamente il e:::h la de~ [#dārija]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::hm e quindi per comunicare mi hanno insegnato giustamente il e:::h la de~ [dārija]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6032,7 +6020,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a392" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>e quindi mi:: mi mi fa un po' $smattare questa cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi mi:: mi mi fa un po' smattare questa cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6287,7 +6275,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a538" ANNOTATION_REF="a537">
-                <ANNOTATION_VALUE>[perché que~ mi me]tte ansia ricordarmi le cose così [non ce la $fo (.) sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perché que~ mi me]tte ansia ricordarmi le cose così [non ce la fo (.) sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6602,7 +6590,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a736" ANNOTATION_REF="a735">
-                <ANNOTATION_VALUE>legge poi spiega::: spiega la sunna e i versetti:: e tutta una serie di cose usa un arabo che è #fusḥā</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>legge poi spiega::: spiega la sunna e i versetti:: e tutta una serie di cose usa un arabo che è fusḥā</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6662,7 +6650,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a776" ANNOTATION_REF="a775">
-                <ANNOTATION_VALUE>m:::h ah no con l'alfabeto latino sì però poi parlo #dārija</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:::h ah no con l'alfabeto latino sì però poi parlo dārija</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6687,7 +6675,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a800" ANNOTATION_REF="a799">
-                <ANNOTATION_VALUE>#darija scritta la uso spesso [c(io)è la è una cosa che uso spesso] c(io)è nel senso l'arabo::: #fusḥā sì lo uso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>darija scritta la uso spesso [c(io)è la è una cosa che uso spesso] c(io)è nel senso l'arabo::: fusḥā sì lo uso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6712,7 +6700,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a818" ANNOTATION_REF="a817">
-                <ANNOTATION_VALUE>#dārija scritta sì la uso perché comunque sento parenti cugini:: [amici::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dārija scritta sì la uso perché comunque sento parenti cugini:: [amici::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6812,7 +6800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a889" ANNOTATION_REF="a887">
-                <ANNOTATION_VALUE>e:::h m:::h io mi rendo conto che uso tipo::: #passpor #vīza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h m:::h io mi rendo conto che uso tipo::: passpor vīza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6867,7 +6855,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a925" ANNOTATION_REF="a924">
-                <ANNOTATION_VALUE>e:::h era un marocchino $crasato anche quello sì e::h con l'italiano,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h era un marocchino crasato anche quello sì e::h con l'italiano,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6952,7 +6940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a968" ANNOTATION_REF="a966">
-                <ANNOTATION_VALUE>io no che schifo io sono italiana e loro #italian #people ah ah ah</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io no che schifo io sono italiana e loro italian people ah ah ah</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7447,7 +7435,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1276" ANNOTATION_REF="a1275">
-                <ANNOTATION_VALUE>io ho sviluppato la $termolo~ io non (.) c(io)è la sto sviluppando mi sto rendendo conto adesso su alcuni termini li sto imparando adesso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io ho sviluppato la termolo~ io non (.) c(io)è la sto sviluppando mi sto rendendo conto adesso su alcuni termini li sto imparando adesso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7971,7 +7959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a866" ANNOTATION_REF="a865">
-                <ANNOTATION_VALUE>non lo parlavano e quindi chiaramente in casa parlavate:: #dārija ma poi l'hanno imparato è migliorato il loro italiano oppure e rimasto::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non lo parlavano e quindi chiaramente in casa parlavate:: dārija ma poi l'hanno imparato è migliorato il loro italiano oppure e rimasto::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
