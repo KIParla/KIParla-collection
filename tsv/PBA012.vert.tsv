@@ -2812,7 +2812,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 405-0	BOR018	405	0	[effettivamente]:	effettivamente	_	_	_	_	_	linguistic	_	_	_	Begin=993.41	13x1	_	_	0-14(102)
 405-1	BOR018	405	1	io:	io	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 405-2	BOR018	405	2	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=995.96	_	_	_	_
-406-0	BOR018	406	0	>cioe<	cioe	_	_	_	_	_	linguistic	_	_	_	Begin=996.81	_	Fast=0-4	_	_
+406-0	BOR018	406	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=996.81	_	Fast=0-4	_	_
 406-1	BOR018	406	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 406-2	BOR018	406	2	riesco	riesco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 406-3	BOR018	406	3	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

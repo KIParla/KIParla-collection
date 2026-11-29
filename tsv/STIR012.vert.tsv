@@ -1315,7 +1315,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 196-1	PST211	196	1	effettivamente	effettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-2	PST211	196	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-3	PST211	196	3	una::	una	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
-196-4	PST211	196	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+196-4	PST211	196	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 196-5	PST211	196	5	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-6	PST211	196	6	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-7	PST211	196	7	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

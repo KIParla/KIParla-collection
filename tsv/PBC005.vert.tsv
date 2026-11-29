@@ -6529,7 +6529,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1011-14	BOR002	1011	14	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1011-15	BOR002	1011	15	puzza	puzza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1011-16	BOR002	1011	16	di:	di	_	_	_	_	_	linguistic	_	_	_	End=2534.35	1x1	_	_	_
-1012-0	BOR002	1012	0	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	Begin=2534.79	_	_	_	_
+1012-0	BOR002	1012	0	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=2534.79	_	_	_	_
 1012-1	BOR002	1012	1	DI	di	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1012-2	BOR002	1012	2	PIPI'	pipi'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	_	_	_	_	_
 1012-3	BOR002	1012	3	AL[MENO	almeno	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	2-6(251)
@@ -7848,7 +7848,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1232-11	BOR002	1232	11	sessantotto	sessantotto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-12	BOR002	1232	12	così	così	_	_	_	_	_	linguistic	_	_	_	End=3105.9	_	_	_	_
 1233-0	BOR002	1233	0	ehm:	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=3106.905	2x1	_	_	_
-1233-1	BOR002	1233	1	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	_	_	_	_	_
+1233-1	BOR002	1233	1	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1233-2	BOR002	1233	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1233-3	BOR002	1233	3	<consiglio>	consiglio	_	_	_	_	_	linguistic	_	_	_	End=3109.48	_	Slow=0-9	_	_
 1234-0	BOR002	1234	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=3109.96	_	_	_	_
@@ -7936,7 +7936,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1242-9	BOI014	1242	9	certo]	certo	_	_	_	_	_	linguistic	_	_	_	End=3135.81	_	_	_	0-5(282)
 1243-0	BOR002	1243	0	[MA	ma	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=3134.215	_	_	_	0-2(282)
 1243-1	BOR002	1243	1	SI'	si'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	_	_	_	_	0-3(282)
-1243-2	BOR002	1243	2	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|PauseAfter=Yes|Volume=High	_	_	_	_	0-5(282)
+1243-2	BOR002	1243	2	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	_	_	_	_	0-5(282)
 1243-3	BOR002	1243	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(282)
 1243-4	BOR002	1243	4	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(282)
 1243-5	BOR002	1243	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(282)
@@ -8232,7 +8232,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1300-22	??	1300	22	sarebbero	sarebbero	_	_	_	_	_	linguistic	_	_	_	End=3264.35	_	_	_	_
 1301-0	BOR002	1301	0	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	Begin=3264.36	_	_	_	_
 1301-1	BOR002	1301	1	giusto	giusto	_	_	_	_	_	linguistic	_	_	_	End=3265.05	_	_	_	_
-1302-0	BOI014	1302	0	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	Begin=3265.1	_	_	_	_
+1302-0	BOI014	1302	0	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=3265.1	_	_	_	_
 1302-1	BOI014	1302	1	DI	di	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1302-2	BOI014	1302	2	SEGUIRE	seguire	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1302-3	BOI014	1302	3	LA	la	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
@@ -8958,7 +8958,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1414-4	BOR002	1414	4	LA	la	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1414-5	BOR002	1414	5	PRAS~	pras~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes|Volume=High	_	_	_	_	_
 1414-6	BOR002	1414	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1414-7	BOR002	1414	7	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	_	_	_	_	_
+1414-7	BOR002	1414	7	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1414-8	BOR002	1414	8	LA	la	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1414-9	BOR002	1414	9	PRASSI	prassi	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 1414-10	BOR002	1414	10	LA	la	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
@@ -9069,7 +9069,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1431-4	BOI014	1431	4	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	End=3582.25	_	_	_	_
 1432-0	BOR002	1432	0	pensa	pensa	_	_	_	_	_	linguistic	_	_	_	Begin=3582.74	_	_	_	_
 1432-1	BOR002	1432	1	te:	te	_	_	_	_	_	linguistic	_	_	_	End=3583.635	1x1	_	_	_
-1433-0	BOR002	1433	0	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	Begin=3584.135	_	_	_	_
+1433-0	BOR002	1433	0	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=3584.135	_	_	_	_
 1433-1	BOR002	1433	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-2	BOR002	1433	2	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-3	BOR002	1433	3	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

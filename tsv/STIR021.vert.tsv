@@ -540,7 +540,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 61-10	PST052	61	10	preso	preso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 61-11	PST052	61	11	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 61-12	PST052	61	12	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-61-13	PST052	61	13	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+61-13	PST052	61	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 61-14	PST052	61	14	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 61-15	PST052	61	15	imparato	imparato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 61-16	PST052	61	16	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

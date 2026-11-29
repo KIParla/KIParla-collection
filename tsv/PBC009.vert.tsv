@@ -3472,7 +3472,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 387-12	BOI023	387	12	DEI	dei	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 387-13	BOI023	387	13	DUE	due	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 387-14	BOI023	387	14	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
-387-15	BOI023	387	15	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+387-15	BOI023	387	15	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 387-16	BOI023	387	16	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-17	BOI023	387	17	(xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	0-2(0)	_
 387-18	BOI023	387	18	insegnava)	insegnava	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-9(0)	_
@@ -4286,7 +4286,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 463-21	BOI023	463	21	perché.	perché	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1864.24	_	_	_	_
 464-0	BOI023	464	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1866.278	_	_	_	_
 464-1	BOI023	464	1	capivo:,	capivo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	5x1	_	_	_
-464-2	BOI023	464	2	CIOé	cioé	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
+464-2	BOI023	464	2	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 464-3	BOI023	464	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 464-4	BOI023	464	4	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 464-5	BOI023	464	5	eclatatante	eclatatante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -1415,7 +1415,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 275-0	PKP140	275	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=421.19	_	_	_	0-2(101)
 275-1	PKP140	275	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(101)
 275-2	PKP140	275	2	figo]	figo	_	_	_	_	_	linguistic	_	_	_	End=421.893	_	_	_	0-4(101)
-276-0	PKP140	276	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=422.11|End=422.591	_	_	_	_
+276-0	PKP140	276	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=422.11|End=422.591	_	_	_	_
 277-0	PKP136	277	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=422.591	_	_	_	_
 277-1	PKP136	277	1	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-2	PKP136	277	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1491,7 +1491,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 291-4	PKP136	291	4	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 291-5	PKP136	291	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 291-6	PKP136	291	6	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=442.669	_	_	_	_
-292-0	PKP136	292	0	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=442.89	_	Fast=0-4	_	_
+292-0	PKP136	292	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=442.89	_	Fast=0-4	_	_
 292-1	PKP136	292	1	studia	studia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-2	PKP136	292	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-3	PKP136	292	3	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=444.092	_	_	_	_
@@ -1507,7 +1507,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 297-0	PKP139	297	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=446.548	_	_	_	_
 297-1	PKP139	297	1	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 297-2	PKP139	297	2	che	che	_	_	_	_	_	linguistic	_	_	_	End=447.005	_	_	_	_
-298-0	PKP139	298	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=447.045	_	_	_	_
+298-0	PKP139	298	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=447.045	_	_	_	_
 298-1	PKP139	298	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 298-2	PKP139	298	2	dovrebbe	dovrebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 298-3	PKP139	298	3	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1519,7 +1519,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 299-1	PKP136	299	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(106)
 299-2	PKP136	299	2	po]co	poco	_	_	_	_	_	linguistic	_	_	_	End=449.649	_	_	_	0-2(106)
 300-0	PKP136	300	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=449.8	_	_	_	_
-300-1	PKP136	300	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+300-1	PKP136	300	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 300-2	PKP136	300	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 300-3	PKP136	300	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 300-4	PKP136	300	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1580,7 +1580,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 310-0	PKP140	310	0	[per]ché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=462.98	_	_	_	0-3(111)
 310-1	PKP140	310	1	disse	disse	_	_	_	_	_	linguistic	_	_	_	End=463.735	_	_	_	_
 311-0	PKP136	311	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=463.7|End=464.197	_	_	_	0-2(113)
-312-0	PKP140	312	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=463.75	_	_	_	_
+312-0	PKP140	312	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=463.75	_	_	_	_
 312-1	PKP140	312	1	>hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 312-2	PKP140	312	2	eh<	eh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 312-3	PKP140	312	3	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1638,7 +1638,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 321-7	PKP140	321	7	so]	so	_	_	_	_	_	linguistic	_	_	_	End=479.513	_	_	_	0-2(115)
 322-0	PKP136	322	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=478.47|End=479.184	_	_	_	0-4(115)
 323-0	PKP140	323	0	però::	però	_	_	_	_	_	linguistic	_	_	_	Begin=480.59	3x2	_	_	_
-323-1	PKP140	323	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+323-1	PKP140	323	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 323-2	PKP140	323	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-3	PKP140	323	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 323-4	PKP140	323	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1679,7 +1679,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 329-7	PKP139	329	7	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 329-8	PKP139	329	8	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 329-9	PKP139	329	9	in~	in~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=494.479	_	_	_	_
-330-0	PKP139	330	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=494.71	_	_	_	_
+330-0	PKP139	330	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=494.71	_	_	_	_
 330-1	PKP139	330	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-2	PKP139	330	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-3	PKP139	330	3	voleva	voleva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1752,7 +1752,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 342-3	PKP140	342	3	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 342-4	PKP140	342	4	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 342-5	PKP140	342	5	sono::	sono	_	_	_	_	_	linguistic	_	_	_	End=518.068	3x2	_	_	_
-343-0	PKP140	343	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=518.12	_	_	_	_
+343-0	PKP140	343	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=518.12	_	_	_	_
 343-1	PKP140	343	1	>si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 343-2	PKP140	343	2	eran<	eran	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 343-3	PKP140	343	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1841,7 +1841,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 360-4	PKP140	360	4	così	così	_	_	_	_	_	linguistic	_	_	_	End=542.139	_	_	_	_
 361-0	PKP140	361	0	lo	lo	_	_	_	_	_	linguistic	_	_	_	Begin=542.27	_	_	_	_
 361-1	PKP140	361	1	[guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(124)
-361-2	PKP140	361	2	c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=543.764	_	_	_	0-4(124)
+361-2	PKP140	361	2	c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=543.764	_	_	_	0-4(124)
 362-0	PKP136	362	0	[spaventatissimo]	spaventatissimo	_	_	_	_	_	linguistic	_	_	_	Begin=542.58|End=543.764	_	_	_	0-15(124)
 363-0	PKP140	363	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=543.97	_	_	_	_
 363-1	PKP140	363	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1880,7 +1880,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 368-4	PKP140	368	4	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 368-5	PKP140	368	5	so	so	_	_	_	_	_	linguistic	_	_	_	End=551.697	_	_	_	_
 369-0	PKP136	369	0	mo	mo	_	_	_	_	_	linguistic	_	_	_	Begin=551.84|End=552.239	_	_	_	_
-370-0	PKP140	370	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=552.322	_	_	_	_
+370-0	PKP140	370	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=552.322	_	_	_	_
 370-1	PKP140	370	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 370-2	PKP140	370	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 370-3	PKP140	370	3	piazza	piazza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1903,7 +1903,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 374-0	PKP136	374	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=556.75|End=557.2	_	_	_	0-2(127)
 375-0	PKP140	375	0	lascia	lascia	_	_	_	_	_	linguistic	_	_	_	Begin=557.22	_	_	_	_
 375-1	PKP140	375	1	stare	stare	_	_	_	_	_	linguistic	_	_	_	End=558.319	_	_	_	_
-376-0	PKP140	376	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=558.43	_	_	_	_
+376-0	PKP140	376	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=558.43	_	_	_	_
 376-1	PKP140	376	1	capito	capito	_	_	_	_	_	linguistic	_	_	_	End=559.176	_	_	_	_
 377-0	PKP140	377	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=559.23	_	_	_	_
 377-1	PKP140	377	1	noi:	noi	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
@@ -2136,7 +2136,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 435-3	PKP140	435	3	perché:	perché	_	_	_	_	_	linguistic	_	_	_	End=643.69	5x1	_	_	_
 436-0	PKP140	436	0	fanno	fanno	_	_	_	_	_	linguistic	_	_	_	Begin=643.73	_	_	_	_
 436-1	PKP140	436	1	schifo	schifo	_	_	_	_	_	linguistic	_	_	_	End=644.661	_	_	_	_
-437-0	PKP140	437	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=644.97	_	_	_	_
+437-0	PKP140	437	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=644.97	_	_	_	_
 437-1	PKP140	437	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 437-2	PKP140	437	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 437-3	PKP140	437	3	quelle	quelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2176,7 +2176,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 444-4	PKP140	444	4	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 444-5	PKP140	444	5	dieci	dieci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 444-6	PKP140	444	6	minuti	minuti	_	_	_	_	_	linguistic	_	_	_	End=655.752	_	_	_	_
-445-0	PKP140	445	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=655.792	_	_	_	_
+445-0	PKP140	445	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=655.792	_	_	_	_
 445-1	PKP140	445	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 445-2	PKP140	445	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 445-3	PKP140	445	3	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=656.969	_	_	_	_
@@ -2186,7 +2186,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 447-0	PKP140	447	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=659.122	_	_	_	_
 447-1	PKP140	447	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 447-2	PKP140	447	2	giuro	giuro	_	_	_	_	_	linguistic	_	_	_	End=660.15	_	_	_	_
-448-0	PKP140	448	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=661.05	_	_	_	_
+448-0	PKP140	448	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=661.05	_	_	_	_
 448-1	PKP140	448	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	End=661.742	_	_	_	_
 449-0	PKP140	449	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=661.782	_	_	_	_
 449-1	PKP140	449	1	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2330,14 +2330,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 487-5	PKP136	487	5	l]e	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(145)
 487-6	PKP136	487	6	ale[tte]	alette	_	_	_	_	_	linguistic	_	_	_	End=708.364	_	_	_	3-6(146)
 488-0	PKP140	488	0	[°infatti°]	infatti	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=707.38|End=707.93	_	_	_	0-7(145)
-489-0	PKP140	489	0	[c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=707.98	_	_	_	0-4(146)
+489-0	PKP140	489	0	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=707.98	_	_	_	0-4(146)
 489-1	PKP140	489	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	End=708.483	_	_	_	_
 490-0	PKP140	490	0	c[omunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=708.523	_	_	_	1-8(147)
 490-1	PKP140	490	1	dev~]	dev~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-4(147)
 490-2	PKP140	490	2	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 490-3	PKP140	490	3	riconver[tire	riconvertire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	8-12(148)
 490-4	PKP140	490	4	perché]	perché	_	_	_	_	_	linguistic	_	_	_	End=710.407	_	_	_	0-6(148)
-491-0	PKP139	491	0	[c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=708.68|End=709.162	_	_	_	0-4(147)
+491-0	PKP139	491	0	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=708.68|End=709.162	_	_	_	0-4(147)
 492-0	PKP136	492	0	[qual	qual	_	_	_	_	_	linguistic	_	_	_	Begin=709.66	_	_	_	0-4(148)
 492-1	PKP136	492	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(148)
 492-2	PKP136	492	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(148)
@@ -2386,7 +2386,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 500-3	PKP139	500	3	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 500-4	PKP139	500	4	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 500-5	PKP139	500	5	pelle	pelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-500-6	PKP139	500	6	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=722.422	_	_	_	_
+500-6	PKP139	500	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=722.422	_	_	_	_
 501-0	PKP139	501	0	me	me	_	_	_	_	_	linguistic	_	_	_	Begin=722.44	_	_	_	_
 501-1	PKP139	501	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 501-2	PKP139	501	2	mangio	mangio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2437,7 +2437,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 508-8	PKP136	508	8	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 508-9	PKP136	508	9	mangiare	mangiare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 508-10	PKP136	508	10	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	End=733.829	_	_	_	_
-509-0	PKP136	509	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=733.869|End=734.367	_	_	_	_
+509-0	PKP136	509	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=733.869|End=734.367	_	_	_	_
 510-0	PKP140	510	0	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	Begin=734.367|End=735.037	_	_	_	_
 511-0	PKP140	511	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=735.054	_	_	_	_
 511-1	PKP140	511	1	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2457,7 +2457,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 514-4	PKP136	514	4	ormai	ormai	_	_	_	_	_	linguistic	_	_	_	End=739.73	_	_	_	_
 515-0	PKP140	515	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=740.29|End=740.594	_	_	_	_
 516-0	PKP136	516	0	deciso	deciso	_	_	_	_	_	linguistic	_	_	_	Begin=740.594|End=741.174	_	_	_	_
-517-0	PKP140	517	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=742.57	_	_	_	_
+517-0	PKP140	517	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=742.57	_	_	_	_
 517-1	PKP140	517	1	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 517-2	PKP140	517	2	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 517-3	PKP140	517	3	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2479,7 +2479,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 521-0	PKP140	521	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=749.8	_	_	_	_
 521-1	PKP140	521	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 521-2	PKP140	521	2	anzi	anzi	_	_	_	_	_	linguistic	_	_	_	End=750.698	_	_	_	_
-522-0	PKP140	522	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=750.79	_	_	_	_
+522-0	PKP140	522	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=750.79	_	_	_	_
 522-1	PKP140	522	1	almeno	almeno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 522-2	PKP140	522	2	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 522-3	PKP140	522	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2494,7 +2494,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 524-2	PKP136	524	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 524-3	PKP136	524	3	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 524-4	PKP136	524	4	agliata	agliata	_	_	_	_	_	linguistic	_	_	_	End=754.309	_	_	_	_
-525-0	PKP140	525	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=754.3|End=754.682	_	_	_	_
+525-0	PKP140	525	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=754.3|End=754.682	_	_	_	_
 526-0	PKP136	526	0	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	Begin=754.7	_	_	_	_
 526-1	PKP136	526	1	speziata	speziata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 526-2	PKP136	526	2	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2522,7 +2522,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 531-7	PKP136	531	7	ali	ali	_	_	_	_	_	linguistic	_	_	_	End=762.768	_	_	_	_
 532-0	PKP140	532	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=764.09	_	_	_	_
 532-1	PKP140	532	1	infatti:	infatti	_	_	_	_	_	linguistic	_	_	_	End=764.791	6x1	_	_	_
-533-0	PKP140	533	0	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=764.82	_	_	_	0-4(155)
+533-0	PKP140	533	0	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=764.82	_	_	_	0-4(155)
 533-1	PKP140	533	1	xxxx]	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	End=766.108	_	_	_	0-4(155)
 534-0	PKP139	534	0	[xxxx]	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=764.82|End=766.65	_	_	_	0-4(155)
 535-0	PKP136	535	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=766.65	_	_	_	_
@@ -2684,7 +2684,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 570-8	PKP136	570	8	viaggio	viaggio	_	_	_	_	_	linguistic	_	_	_	End=815.573	_	_	_	_
 571-0	PKP136	571	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=815.9	_	_	_	_
 571-1	PKP136	571	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-571-2	PKP136	571	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+571-2	PKP136	571	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 571-3	PKP136	571	3	sarà	sarà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 571-4	PKP136	571	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 571-5	PKP136	571	5	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2969,7 +2969,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 628-8	PKP139	628	8	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 628-9	PKP139	628	9	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 628-10	PKP139	628	10	autobus	autobus	_	_	_	_	_	linguistic	_	_	_	End=906.317	_	_	_	_
-629-0	PKP139	629	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=906.37	_	_	_	_
+629-0	PKP139	629	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=906.37	_	_	_	_
 629-1	PKP139	629	1	col	col	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 629-2	PKP139	629	2	bus	bus	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 629-3	PKP139	629	3	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3231,7 +3231,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 693-7	PKP140	693	7	quella:	quella	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 693-8	PKP140	693	8	tranquilla	tranquilla	_	_	_	_	_	linguistic	_	_	_	End=996.251	_	_	_	_
 694-0	PKP136	694	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=996.251|End=996.639	_	_	_	_
-695-0	PKP140	695	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=996.646|End=997.13	_	_	_	_
+695-0	PKP140	695	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=996.646|End=997.13	_	_	_	_
 696-0	PKP140	696	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=997.62	_	_	_	_
 696-1	PKP140	696	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 696-2	PKP140	696	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3265,7 +3265,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 703-0	PKP140	703	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=1006.94	_	_	_	_
 703-1	PKP140	703	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 703-2	PKP140	703	2	pendenza	pendenza	_	_	_	_	_	linguistic	_	_	_	End=1008.038	_	_	_	_
-704-0	PKP140	704	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1008.88	_	_	_	_
+704-0	PKP140	704	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1008.88	_	_	_	_
 704-1	PKP140	704	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 704-2	PKP140	704	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 704-3	PKP140	704	3	altissima	altissima	_	_	_	_	_	linguistic	_	_	_	End=1010.495	_	_	_	_
@@ -3671,7 +3671,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 802-0	PKP140	802	0	ua	ua	_	_	_	_	_	linguistic	_	_	_	Begin=1144.1	_	_	_	_
 802-1	PKP140	802	1	ua	ua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 802-2	PKP140	802	2	ua	ua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-802-3	PKP140	802	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+802-3	PKP140	802	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 802-4	PKP140	802	4	dai	dai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 802-5	PKP140	802	5	[io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(200)
 802-6	PKP140	802	6	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(200)
@@ -3716,7 +3716,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 812-0	PKP139	812	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1158.55|End=1159.058	_	_	_	_
 813-0	PKP140	813	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1159.8	_	_	_	_
 813-1	PKP140	813	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-813-2	PKP140	813	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+813-2	PKP140	813	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 813-3	PKP140	813	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 813-4	PKP140	813	4	portarono	portarono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 813-5	PKP140	813	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3815,21 +3815,21 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 834-7	PKP140	834	7	loro	loro	_	_	_	_	_	linguistic	_	_	_	End=1193.27	_	_	_	_
 835-0	PKP136	835	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1194.4|End=1195.972	_	_	_	_
 836-0	PKP139	836	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1194.4|End=1195.972	_	_	_	_
-837-0	PKP140	837	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1194.47	_	_	_	_
+837-0	PKP140	837	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1194.47	_	_	_	_
 837-1	PKP140	837	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 837-2	PKP140	837	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 837-3	PKP140	837	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 837-4	PKP140	837	4	offende	offende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 837-5	PKP140	837	5	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 837-6	PKP140	837	6	>serie<	serie	_	_	_	_	_	linguistic	_	_	_	End=1196.525	_	Fast=0-5	_	_
-838-0	PKP140	838	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1196.68	_	_	_	_
+838-0	PKP140	838	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1196.68	_	_	_	_
 838-1	PKP140	838	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-2	PKP140	838	2	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-3	PKP140	838	3	andati	andati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-4	PKP140	838	4	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-5	PKP140	838	5	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-6	PKP140	838	6	altri	altri	_	_	_	_	_	linguistic	_	_	_	End=1198.172	_	_	_	_
-839-0	PKP140	839	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1198.212	_	_	_	_
+839-0	PKP140	839	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1198.212	_	_	_	_
 839-1	PKP140	839	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 839-2	PKP140	839	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 839-3	PKP140	839	3	ragazzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3850,7 +3850,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 843-1	PKP140	843	1	>io	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 843-2	PKP140	843	2	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 843-3	PKP140	843	3	tipo<	tipo	_	_	_	_	_	linguistic	_	_	_	End=1203.921	_	Fast=0-4	_	_
-844-0	PKP140	844	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1203.97	_	_	_	_
+844-0	PKP140	844	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1203.97	_	_	_	_
 844-1	PKP140	844	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 844-2	PKP140	844	2	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 844-3	PKP140	844	3	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3902,7 +3902,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 854-1	PKP140	854	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 854-2	PKP140	854	2	chiamava	chiamava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 854-3	PKP140	854	3	quelli	quelli	_	_	_	_	_	linguistic	_	_	_	End=1220.796	_	_	_	_
-855-0	PKP140	855	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1220.99	_	_	_	_
+855-0	PKP140	855	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1220.99	_	_	_	_
 855-1	PKP140	855	1	propri[o]	proprio	_	_	_	_	_	linguistic	_	_	_	End=1221.902	_	_	_	6-7(207)
 856-0	PKP139	856	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=1221.78	_	_	_	0-2(207)
 856-1	PKP139	856	1	guar[da]	guarda	_	_	_	_	_	linguistic	_	_	_	End=1222.474	_	_	_	4-6(208)
@@ -3940,14 +3940,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 862-7	PKP140	862	7	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 862-8	PKP140	862	8	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 862-9	PKP140	862	9	altra	altra	_	_	_	_	_	linguistic	_	_	_	End=1231.376	_	_	_	_
-863-0	PKP140	863	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1231.4	_	_	_	_
+863-0	PKP140	863	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1231.4	_	_	_	_
 863-1	PKP140	863	1	pensavamo	pensavamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 863-2	PKP140	863	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 863-3	PKP140	863	3	mettesse:	mettesse	_	_	_	_	_	linguistic	_	_	_	End=1232.551	7x1	_	_	_
 864-0	PKP140	864	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1232.72	_	_	_	_
 864-1	PKP140	864	1	minimo	minimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 864-2	PKP140	864	2	di:	di	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-864-3	PKP140	864	3	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(?)
+864-3	PKP140	864	3	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(?)
 864-4	PKP140	864	4	esa~	esa~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-4(?)
 864-5	PKP140	864	5	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(?)
 864-6	PKP140	864	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(?)
@@ -3979,7 +3979,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 870-2	PKP140	870	2	così	così	_	_	_	_	_	linguistic	_	_	_	End=1242.546	_	_	_	_
 871-0	PKP136	871	0	[ma:]	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1242.05	1x1	_	_	0-2(212)
 871-1	PKP136	871	1	da:[i:]	dai	_	_	_	_	_	linguistic	_	_	_	End=1243.775	1x1,2x1	_	_	2-3(213)
-872-0	PKP140	872	0	[c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1243.02|End=1243.612	_	_	_	0-4(213)
+872-0	PKP140	872	0	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1243.02|End=1243.612	_	_	_	0-4(213)
 873-0	PKP140	873	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1243.83	_	_	_	_
 873-1	PKP140	873	1	gita	gita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 873-2	PKP140	873	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4080,7 +4080,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 901-1	PKP140	901	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 901-2	PKP140	901	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 901-3	PKP140	901	3	amavo	amavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-901-4	PKP140	901	4	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(223)
+901-4	PKP140	901	4	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(223)
 901-5	PKP140	901	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(223)
 901-6	PKP140	901	6	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(223)
 901-7	PKP140	901	7	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(223)
@@ -4088,7 +4088,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 901-9	PKP140	901	9	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 901-10	PKP140	901	10	lei	lei	_	_	_	_	_	linguistic	_	_	_	End=1278.172	_	_	_	_
 902-0	PKP139	902	0	[a::::h]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1276.07|End=1277.386	0x4	_	_	0-2(223)
-903-0	PKP140	903	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1278.19	_	_	_	_
+903-0	PKP140	903	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1278.19	_	_	_	_
 903-1	PKP140	903	1	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	End=1278.881	_	_	_	_
 904-0	PKP136	904	0	[chi	chi	_	_	_	_	_	linguistic	_	_	_	Begin=1278.99	_	_	_	0-3(224)
 904-1	PKP136	904	1	era]	era	_	_	_	_	_	linguistic	_	_	_	End=1279.666	_	_	_	0-3(224)
@@ -4113,7 +4113,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 910-2	PKP140	910	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 910-3	PKP140	910	3	matera	matera	_	_	_	_	_	linguistic	_	_	_	End=1285.19	_	_	_	_
 911-0	PKP136	911	0	ec[co]	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=1285.19|End=1286.295	_	_	_	2-4(227)
-912-0	PKP140	912	0	[cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1285.49	_	_	_	0-4(227)
+912-0	PKP140	912	0	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1285.49	_	_	_	0-4(227)
 912-1	PKP140	912	1	la]	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(227)
 912-2	PKP140	912	2	sorella	sorella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 912-3	PKP140	912	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4138,7 +4138,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 915-2	PKP140	915	2	lei]	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(228)
 915-3	PKP140	915	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 915-4	PKP140	915	4	bravissima	bravissima	_	_	_	_	_	linguistic	_	_	_	End=1290.719	_	_	_	_
-916-0	PKP140	916	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1290.72	_	_	_	_
+916-0	PKP140	916	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1290.72	_	_	_	_
 916-1	PKP140	916	1	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 916-2	PKP140	916	2	super	super	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 916-3	PKP140	916	3	imparzia~	imparzia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1291.821	_	_	_	_
@@ -4162,7 +4162,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 920-3	PKP136	920	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(229)
 920-4	PKP136	920	4	fare:]	fare	_	_	_	_	_	linguistic	_	_	_	End=1296.505	3x1	_	_	0-4(229)
 921-0	PKP140	921	0	[esatto]	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=1295.66	_	_	_	0-6(229)
-921-1	PKP140	921	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+921-1	PKP140	921	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 921-2	PKP140	921	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	End=1296.752	_	_	_	_
 922-0	PKP140	922	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1296.792	_	_	_	_
 922-1	PKP140	922	1	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4172,11 +4172,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 922-5	PKP140	922	5	materia	materia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 922-6	PKP140	922	6	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 922-7	PKP140	922	7	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	End=1298.927	_	_	_	_
-923-0	PKP140	923	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1298.97	_	_	_	_
+923-0	PKP140	923	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1298.97	_	_	_	_
 923-1	PKP140	923	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 923-2	PKP140	923	2	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 923-3	PKP140	923	3	imparziale	imparziale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-923-4	PKP140	923	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+923-4	PKP140	923	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 923-5	PKP140	923	5	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 923-6	PKP140	923	6	dici	dici	_	_	_	_	_	linguistic	_	_	_	End=1300.62	_	_	_	_
 924-0	PKP140	924	0	questa	questa	_	_	_	_	_	linguistic	_	_	_	Begin=1300.66	_	_	_	_
@@ -4210,7 +4210,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 929-1	PKP140	929	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 929-2	PKP140	929	2	rappresentante	rappresentante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 929-3	PKP140	929	3	allora	allora	_	_	_	_	_	linguistic	_	_	_	End=1310.085	_	_	_	_
-930-0	PKP140	930	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1310.16	_	_	_	_
+930-0	PKP140	930	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1310.16	_	_	_	_
 930-1	PKP140	930	1	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 930-2	PKP140	930	2	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 930-3	PKP140	930	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4265,12 +4265,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 942-2	PKP140	942	2	vestaglia]	vestaglia	_	_	_	_	_	linguistic	_	_	_	End=1324.901	_	_	_	0-9(231)
 943-0	PKP140	943	0	dai	dai	_	_	_	_	_	linguistic	_	_	_	Begin=1325.79	_	_	_	_
 943-1	PKP140	943	1	raga	raga	_	_	_	_	_	linguistic	_	_	_	End=1326.477	_	_	_	_
-944-0	PKP140	944	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1326.92	_	_	_	_
+944-0	PKP140	944	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1326.92	_	_	_	_
 944-1	PKP140	944	1	gita	gita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 944-2	PKP140	944	2	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 944-3	PKP140	944	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 944-4	PKP140	944	4	ca~	ca~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-944-5	PKP140	944	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1328.531	_	_	_	_
+944-5	PKP140	944	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1328.531	_	_	_	_
 945-0	PKP140	945	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1328.62	_	_	_	_
 945-1	PKP140	945	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 945-2	PKP140	945	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	End=1329.412	_	_	_	_
@@ -4288,12 +4288,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 949-1	PKP139	949	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(233)
 949-2	PKP139	949	2	xxxda]	xxxda	_	_	_	_	_	linguistic	_	_	_	End=1332.63	_	_	_	0-5(233)
 950-0	PKP136	950	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1333.62	_	_	_	_
-950-1	PKP136	950	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1334.108	_	_	_	_
+950-1	PKP136	950	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1334.108	_	_	_	_
 951-0	PKP140	951	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1334.41	_	_	_	_
 951-1	PKP140	951	1	raga	raga	_	_	_	_	_	linguistic	_	_	_	End=1335.096	_	_	_	_
 952-0	PKP140	952	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1335.179	_	_	_	_
 952-1	PKP140	952	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	End=1336.009	_	_	_	_
-953-0	PKP140	953	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1336.02	_	_	_	_
+953-0	PKP140	953	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1336.02	_	_	_	_
 953-1	PKP140	953	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 953-2	PKP140	953	2	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 953-3	PKP140	953	3	rimasti	rimasti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4307,7 +4307,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 954-3	PKP140	954	3	detto	detto	_	_	_	_	_	linguistic	_	_	_	End=1339.946	_	_	_	_
 955-0	PKP140	955	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1340.27	_	_	_	_
 955-1	PKP140	955	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	End=1341.165	_	_	_	_
-956-0	PKP140	956	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1341.44|End=1342.027	_	_	_	_
+956-0	PKP140	956	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1341.44|End=1342.027	_	_	_	_
 957-0	PKP140	957	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1342.38	_	_	_	_
 957-1	PKP140	957	1	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 957-2	PKP140	957	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4605,7 +4605,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1021-8	PKP136	1021	8	faccia	faccia	_	_	_	_	_	linguistic	_	_	_	End=1429.486	_	_	_	_
 1022-0	PKP136	1022	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1429.59	_	_	_	_
 1022-1	PKP136	1022	1	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
-1022-2	PKP136	1022	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1430.749	_	_	_	_
+1022-2	PKP136	1022	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1430.749	_	_	_	_
 1023-0	PKP136	1023	0	noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=1430.76	_	_	_	_
 1023-1	PKP136	1023	1	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1023-2	PKP136	1023	2	riso	riso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4690,7 +4690,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1041-0	PKP140	1041	0	[°bot~°]	bot~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	Begin=1456.58|End=1457.061	_	_	_	0-4(259)
 1042-0	PKP136	1042	0	bottiglia	bottiglia	_	_	_	_	_	linguistic	_	_	_	Begin=1457.09|End=1457.878	_	_	_	_
 1043-0	PKP136	1043	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1458.61	0x1	_	_	_
-1043-1	PKP136	1043	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1043-1	PKP136	1043	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1043-2	PKP136	1043	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1043-3	PKP136	1043	3	f~	f~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 1043-4	PKP136	1043	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4752,7 +4752,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1051-4	PKP136	1051	4	[la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(260)
 1051-5	PKP136	1051	5	VODKA]	vodka	_	_	_	_	_	linguistic	_	_	Volume=High	End=1475.66	_	_	_	0-5(260)
 1052-0	PKP140	1052	0	[no::::::::]	no	_	_	_	_	_	linguistic	_	_	_	Begin=1474.47|End=1477.001	1x8	_	_	0-2(?)
-1053-0	PKP136	1053	0	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1475.69	_	_	_	0-4(261)
+1053-0	PKP136	1053	0	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1475.69	_	_	_	0-4(261)
 1053-1	PKP136	1053	1	pensavano	pensavano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(261)
 1053-2	PKP136	1053	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(261)
 1053-3	PKP136	1053	3	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(261)
@@ -4781,7 +4781,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1061-0	PKP136	1061	0	scherzando	scherzando	_	_	_	_	_	linguistic	_	_	_	Begin=1485.58	_	_	_	_
 1061-1	PKP136	1061	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1061-2	PKP136	1061	2	mattina	mattina	_	_	_	_	_	linguistic	_	_	_	End=1486.878	_	_	_	_
-1062-0	PKP136	1062	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1486.89	_	_	_	_
+1062-0	PKP136	1062	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1486.89	_	_	_	_
 1062-1	PKP136	1062	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1062-2	PKP136	1062	2	venuta	venuta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1062-3	PKP136	1062	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4808,7 +4808,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1067-2	PKP136	1067	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1067-3	PKP136	1067	3	cognac	cognac	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1067-4	PKP136	1067	4	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1067-5	PKP136	1067	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1496.344	_	_	_	_
+1067-5	PKP136	1067	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1496.344	_	_	_	_
 1068-0	PKP140	1068	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1495.18|End=1496.779	_	_	_	_
 1069-0	PKP139	1069	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1495.18|End=1496.779	_	_	_	_
 1070-0	PKP136	1070	0	lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=1496.4	_	_	_	_
@@ -5047,7 +5047,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1118-0	PKP136	1118	0	[divertire	divertire	_	_	_	_	_	linguistic	_	_	_	Begin=1553.45	_	_	_	_
 1118-1	PKP136	1118	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1555.083	_	_	_	_
 1119-0	PKP140	1119	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1555.12	_	_	_	_
-1119-1	PKP140	1119	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1119-1	PKP140	1119	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1119-2	PKP140	1119	2	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1119-3	PKP140	1119	3	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1119-4	PKP140	1119	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -5063,7 +5063,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1121-4	PKP140	1121	4	sta]vamo	stavamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(275)
 1121-5	PKP140	1121	5	divertendo	divertendo	_	_	_	_	_	linguistic	_	_	_	End=1559.677	_	_	_	_
 1122-0	PKP136	1122	0	[e::h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1558.27|End=1558.857	0x2	_	_	0-2(275)
-1123-0	PKP140	1123	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1559.69	_	_	_	_
+1123-0	PKP140	1123	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1559.69	_	_	_	_
 1123-1	PKP140	1123	1	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1123-2	PKP140	1123	2	andati	andati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1123-3	PKP140	1123	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5194,7 +5194,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1152-2	PKP140	1152	2	quelli	quelli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1152-3	PKP140	1152	3	[quindi]	quindi	_	_	_	_	_	linguistic	_	_	_	End=1598.396	_	_	_	0-6(285)
 1153-0	PKP136	1153	0	[certo]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1597.79|End=1598.393	_	_	_	0-5(285)
-1154-0	PKP140	1154	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1598.54	_	_	_	_
+1154-0	PKP140	1154	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1598.54	_	_	_	_
 1154-1	PKP140	1154	1	ina	ina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1154-2	PKP140	1154	2	volta	volta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1154-3	PKP140	1154	3	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	End=1599.461	_	_	_	_
@@ -5243,7 +5243,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1163-0	PKP140	1163	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=1611.91	_	_	_	_
 1163-1	PKP140	1163	1	no	no	_	_	_	_	_	linguistic	_	_	_	End=1612.396	_	_	_	_
 1164-0	PKP140	1164	0	niente	niente	_	_	_	_	_	linguistic	_	_	_	Begin=1612.56	_	_	_	_
-1164-1	PKP140	1164	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1613.458	_	_	_	_
+1164-1	PKP140	1164	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1613.458	_	_	_	_
 1165-0	PKP140	1165	0	dico	dico	_	_	_	_	_	linguistic	_	_	_	Begin=1614.1|End=1614.594	_	_	_	_
 1166-0	PKP140	1166	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1615.2	_	_	_	_
 1166-1	PKP140	1166	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5293,7 +5293,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1176-2	PKP140	1176	2	far	far	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 1176-3	PKP140	1176	3	gli	gli	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 1176-4	PKP140	1176	4	esami°	esami	_	_	_	_	_	linguistic	_	_	Volume=Low	End=1626.871	_	_	_	_
-1177-0	PKP140	1177	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1626.93	_	_	_	_
+1177-0	PKP140	1177	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1626.93	_	_	_	_
 1177-1	PKP140	1177	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1177-2	PKP140	1177	2	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1177-3	PKP140	1177	3	[mor~]	mor~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1628.17	_	_	_	0-4(290)
@@ -5308,7 +5308,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1180-1	PKP140	1180	1	interne	interne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1180-2	PKP140	1180	2	offese	offese	_	_	_	_	_	linguistic	_	_	_	End=1631.218	_	_	_	_
 1181-0	PKP136	1181	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1630.96|End=1631.965	_	_	_	_
-1182-0	PKP140	1182	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1631.67|End=1632.178	_	_	_	_
+1182-0	PKP140	1182	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1631.67|End=1632.178	_	_	_	_
 1183-0	PKP140	1183	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1632.21	_	_	_	_
 1183-1	PKP140	1183	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1183-2	PKP140	1183	2	unica	unica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5322,7 +5322,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1184-2	PKP136	1184	2	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=1635.601	_	_	_	0-2(294)
 1185-0	PKP140	1185	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1634.64	_	_	_	0-3(293)
 1185-1	PKP140	1185	1	poi]	poi	_	_	_	_	_	linguistic	_	_	_	End=1635.038	_	_	_	0-3(293)
-1186-0	PKP140	1186	0	[c](io)é	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1635.39|End=1635.778	_	_	1-3(0)	0-1(294)
+1186-0	PKP140	1186	0	[c](io)è	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1635.39|End=1635.778	_	_	1-3(0)	0-1(294)
 1187-0	PKP140	1187	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=1635.83	_	_	_	_
 1187-1	PKP140	1187	1	(u)na	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 1187-2	PKP140	1187	2	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5338,7 +5338,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1189-7	PKP140	1189	7	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1189-8	PKP140	1189	8	mettevan	mettevan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1189-9	PKP140	1189	9	dei	dei	_	_	_	_	_	linguistic	_	_	_	End=1640.498	_	_	_	_
-1190-0	PKP140	1190	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1640.58	_	_	_	_
+1190-0	PKP140	1190	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1640.58	_	_	_	_
 1190-1	PKP140	1190	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1190-2	PKP140	1190	2	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1190-3	PKP140	1190	3	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5365,7 +5365,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1195-0	PKP140	1195	0	matematica	matematica	_	_	_	_	_	linguistic	_	_	_	Begin=1648.02|End=1648.914	_	_	_	_
 1196-0	PKP136	1196	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1649.1|End=1649.682	_	_	_	_
 1197-0	PKP140	1197	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1649.682	_	_	_	_
-1197-1	PKP140	1197	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1197-1	PKP140	1197	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1197-2	PKP140	1197	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1197-3	PKP140	1197	3	rendi	rendi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1197-4	PKP140	1197	4	co~	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -5390,7 +5390,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1200-2	PKP140	1200	2	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1200-3	PKP140	1200	3	che	che	_	_	_	_	_	linguistic	_	_	_	End=1656.63	_	_	_	_
 1201-0	PKP140	1201	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1656.93|End=1657.307	_	_	_	_
-1202-0	PKP140	1202	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1657.66	_	_	_	_
+1202-0	PKP140	1202	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1657.66	_	_	_	_
 1202-1	PKP140	1202	1	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1202-2	PKP140	1202	2	avere	avere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1202-3	PKP140	1202	3	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5411,7 +5411,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1207-4	PKP140	1207	4	spaventava	spaventava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1207-5	PKP140	1207	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1207-6	PKP140	1207	6	più	più	_	_	_	_	_	linguistic	_	_	_	End=1664.125	_	_	_	_
-1208-0	PKP140	1208	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1664.3	_	_	_	_
+1208-0	PKP140	1208	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1664.3	_	_	_	_
 1208-1	PKP140	1208	1	chimica	chimica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1208-2	PKP140	1208	2	>vabbé<	vabbé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 1208-3	PKP140	1208	3	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5436,7 +5436,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1213-5	PKP140	1213	5	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1213-6	PKP140	1213	6	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1213-7	PKP140	1213	7	male	male	_	_	_	_	_	linguistic	_	_	_	End=1673.54	_	_	_	_
-1214-0	PKP140	1214	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1673.68	_	_	_	_
+1214-0	PKP140	1214	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1673.68	_	_	_	_
 1214-1	PKP140	1214	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1214-2	PKP140	1214	2	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1214-3	PKP140	1214	3	arrabbiata	arrabbiata	_	_	_	_	_	linguistic	_	_	_	End=1674.782	_	_	_	_
@@ -5759,7 +5759,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1298-1	PKP139	1298	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(323)
 1298-2	PKP139	1298	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(323)
 1298-3	PKP139	1298	3	usciva:]	usciva	_	_	_	_	_	linguistic	_	_	_	End=1762.518	5x1	_	_	0-6(323)
-1299-0	PKP140	1299	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1763.02	_	_	_	_
+1299-0	PKP140	1299	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1763.02	_	_	_	_
 1299-1	PKP140	1299	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1299-2	PKP140	1299	2	esame	esame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1299-3	PKP140	1299	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5784,7 +5784,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1303-3	PKP140	1303	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(326)
 1303-4	PKP140	1303	4	bella]	bella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(326)
 1303-5	PKP140	1303	5	sensa~	sensa~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-1303-6	PKP140	1303	6	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1303-6	PKP140	1303	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1303-7	PKP140	1303	7	dopo:	dopo	_	_	_	_	_	linguistic	_	_	_	End=1769.84	3x1	_	_	_
 1304-0	PKP136	1304	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1769.681|End=1770.464	_	_	_	_
 1305-0	PKP136	1305	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1770.5	_	_	_	_
@@ -5814,7 +5814,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1311-2	PKP139	1311	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1311-3	PKP139	1311	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1311-4	PKP139	1311	4	fontana	fontana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1311-5	PKP139	1311	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1311-5	PKP139	1311	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1311-6	PKP139	1311	6	°nel°	nel	_	_	_	_	_	linguistic	_	_	Volume=Low	End=1778.474	_	_	_	_
 1312-0	PKP136	1312	0	davve[ro]	davvero	_	_	_	_	_	linguistic	_	_	_	Begin=1778.48|End=1779.189	_	_	_	5-7(331)
 1313-0	PKP139	1313	0	[°sì°]	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1778.88|End=1779.203	_	_	_	0-2(331)
@@ -6079,7 +6079,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1382-3	PKP140	1382	3	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1382-4	PKP140	1382	4	entrata	entrata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1382-5	PKP140	1382	5	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	End=1853.739	_	_	_	_
-1383-0	PKP140	1383	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1853.789	_	_	_	_
+1383-0	PKP140	1383	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1853.789	_	_	_	_
 1383-1	PKP140	1383	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1383-2	PKP140	1383	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1383-3	PKP140	1383	3	vista	vista	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6102,7 +6102,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1386-3	PKP140	1386	3	uscita	uscita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1386-4	PKP140	1386	4	saltellavo	saltellavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1386-5	PKP140	1386	5	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	End=1861.01	_	_	_	_
-1387-0	PKP140	1387	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1861.59	_	_	_	_
+1387-0	PKP140	1387	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1861.59	_	_	_	_
 1387-1	PKP140	1387	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1387-2	PKP140	1387	2	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1387-3	PKP140	1387	3	bellissimo	bellissimo	_	_	_	_	_	linguistic	_	_	_	End=1863.021	_	_	_	_

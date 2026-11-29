@@ -4238,7 +4238,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 513-2	PKP062	513	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 513-3	PKP062	513	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 513-4	PKP062	513	4	questione	questione	_	_	_	_	_	linguistic	_	_	_	End=1629.105	_	_	_	_
-514-0	PKP057	514	0	CIOé	cioé	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=1629.105	_	_	_	_
+514-0	PKP057	514	0	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=1629.105	_	_	_	_
 514-1	PKP057	514	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 514-2	PKP057	514	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 514-3	PKP057	514	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

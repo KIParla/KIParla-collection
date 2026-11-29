@@ -1092,7 +1092,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 164-0	PKP104	164	0	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=377.465	_	_	_	_
 164-1	PKP104	164	1	ieri	ieri	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 164-2	PKP104	164	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-164-3	PKP104	164	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+164-3	PKP104	164	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 164-4	PKP104	164	4	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-5	PKP104	164	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-6	PKP104	164	6	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6603,7 +6603,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 973-0	PKP105	973	0	[ca]pi:to	capito	_	_	_	_	_	linguistic	_	_	_	Begin=1994.782|End=1995.509	3x1	_	_	0-2(308)
 974-0	PKP105	974	0	percui:	percui	_	_	_	_	_	linguistic	_	_	_	Begin=1995.815	5x1	_	_	_
 974-1	PKP105	974	1	[m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-2(?)
-974-2	PKP105	974	2	c(io)é:]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	3x1	_	_	0-4(?)
+974-2	PKP105	974	2	c(io)è:]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	3x1	_	_	0-4(?)
 974-3	PKP105	974	3	appu:nto	appunto	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 974-4	PKP105	974	4	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 974-5	PKP105	974	5	darsi	darsi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

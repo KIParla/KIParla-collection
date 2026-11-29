@@ -7238,7 +7238,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1528-4	TOI118	1528	4	roma	roma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1528-5	TOI118	1528	5	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1528-6	TOI118	1528	6	sa]i?	sai	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3425.716	_	_	_	_
-1529-0	TOR002	1529	0	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=3424.197	_	_	_	0-4(268)
+1529-0	TOR002	1529	0	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=3424.197	_	_	_	0-4(268)
 1529-1	TOR002	1529	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(268)
 1529-2	TOR002	1529	2	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(268)
 1529-3	TOR002	1529	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(268)
@@ -7660,7 +7660,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1611-1	TOR002	1611	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(288)
 1611-2	TOR002	1611	2	ma]	ma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-2(288)
 1611-3	TOR002	1611	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1611-4	TOR002	1611	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1611-4	TOR002	1611	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1611-5	TOR002	1611	5	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1611-6	TOR002	1611	6	pensa	pensa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1611-7	TOR002	1611	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8425,7 +8425,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1768-0	TOI119	1768	0	arrivano	arrivano	_	_	_	_	_	linguistic	_	_	_	Begin=3889.811|End=3890.401	_	_	_	_
 1769-0	TOR002	1769	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3890.598	_	_	_	_
 1769-1	TOR002	1769	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1769-2	TOR002	1769	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1769-2	TOR002	1769	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1769-3	TOR002	1769	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1769-4	TOR002	1769	4	[so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(339)
 1769-5	TOR002	1769	5	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(339)
@@ -8614,7 +8614,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1814-0	TOR002	1814	0	vabbé	vabbé	_	_	_	_	_	linguistic	_	_	_	Begin=3964.803	_	_	_	_
 1814-1	TOR002	1814	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1814-2	TOR002	1814	2	faceva::	faceva	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
-1814-3	TOR002	1814	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1814-3	TOR002	1814	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1814-4	TOR002	1814	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1814-5	TOR002	1814	5	é	é	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1814-6	TOR002	1814	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8759,7 +8759,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1837-2	TOI118	1837	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1837-3	TOI118	1837	3	disegni	disegni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1837-4	TOI118	1837	4	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1837-5	TOI118	1837	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1837-5	TOI118	1837	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1837-6	TOI118	1837	6	li	li	_	_	_	_	_	linguistic	_	_	_	End=4023.811	_	_	_	_
 1838-0	TOI118	1838	0	as	as	_	_	_	_	_	linguistic	_	_	_	Begin=4025.094	_	_	_	_
 1838-1	TOI118	1838	1	dà	dà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -2112,7 +2112,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 404-1	PST102	404	1	rico:rdi	ricordi	_	_	_	_	_	linguistic	_	_	_	End=1418.22	3x1	_	_	_
 405-0	PST203	405	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1420.74	_	Fast=0-4	_	_
 405-1	PST203	405	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	End=1421.32	_	_	_	_
-406-0	PST203	406	0	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1421.32	_	Fast=0-4	_	_
+406-0	PST203	406	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1421.32	_	Fast=0-4	_	_
 406-1	PST203	406	1	almeno	almeno	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 406-2	PST203	406	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 406-3	PST203	406	3	sentendo	sentendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

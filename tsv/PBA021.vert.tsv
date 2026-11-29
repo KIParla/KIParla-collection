@@ -3429,7 +3429,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 472-0	BOI090	472	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1262.413	_	_	_	_
 472-1	BOI090	472	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 472-2	BOI090	472	2	respira	respira	_	_	_	_	_	linguistic	_	_	_	End=1263.238	_	_	_	_
-473-0	BOI090	473	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1263.497	_	_	_	_
+473-0	BOI090	473	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1263.497	_	_	_	_
 473-1	BOI090	473	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1263.982	_	_	_	_
 474-0	BOI090	474	0	è:	è	_	_	_	_	_	linguistic	_	_	_	Begin=1264.058	0x1	_	_	_
 474-1	BOI090	474	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3448,7 +3448,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 477-5	BOI090	477	5	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 477-6	BOI090	477	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 477-7	BOI090	477	7	centro:	centro	_	_	_	_	_	linguistic	_	_	_	End=1271.061	5x1	_	_	_
-478-0	BOI090	478	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1271.166	_	_	_	_
+478-0	BOI090	478	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1271.166	_	_	_	_
 478-1	BOI090	478	1	nessuno	nessuno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-2	BOI090	478	2	oserebbe	oserebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-3	BOI090	478	3	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4669,7 +4669,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 661-2	BOI090	661	2	[per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(33)
 661-3	BOI090	661	3	me:]	me	_	_	_	_	_	linguistic	_	_	_	End=1729.457	1x1	_	_	0-2(33)
 662-0	BOR030	662	0	[m:h]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1728.596|End=1729.099	0x1	_	_	0-2(33)
-663-0	BOI090	663	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1730.365|End=1730.665	_	_	_	_
+663-0	BOI090	663	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1730.365|End=1730.665	_	_	_	_
 664-0	BOI090	664	0	sfregiare	sfregiare	_	_	_	_	_	linguistic	_	_	_	Begin=1731.396	_	_	_	_
 664-1	BOI090	664	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 664-2	BOI090	664	2	patrimonio	patrimonio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6493,7 +6493,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 939-1	BOR030	939	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 939-2	BOR030	939	2	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 939-3	BOR030	939	3	scelto:	scelto	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
-939-4	BOR030	939	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+939-4	BOR030	939	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 939-5	BOR030	939	5	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 939-6	BOR030	939	6	sce:lto	scelto	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 939-7	BOR030	939	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

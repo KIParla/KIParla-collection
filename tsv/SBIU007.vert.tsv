@@ -1487,7 +1487,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 438-3	PSB030	438	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 438-4	PSB030	438	4	n(u)ovo	nuovo	_	_	_	_	_	linguistic	_	_	_	End=828.0	_	_	1-2(0)	_
 439-0	PSB005	439	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=828.216	_	_	_	_
-439-1	PSB005	439	1	[cioé]	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(101)
+439-1	PSB005	439	1	[cioè]	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(101)
 439-2	PSB005	439	2	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 439-3	PSB005	439	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 439-4	PSB005	439	4	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

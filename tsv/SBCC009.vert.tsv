@@ -13446,7 +13446,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2981-4	PSB104	2981	4	perdi	perdi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2981-5	PSB104	2981	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2981-6	PSB104	2981	6	faccia	faccia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-2981-7	PSB104	2981	7	cioé:	cioé	_	_	_	_	_	linguistic	_	_	_	End=5061.301	3x1	_	_	_
+2981-7	PSB104	2981	7	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	End=5061.301	3x1	_	_	_
 2982-0	PSB104	2982	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=5061.551	_	_	_	_
 2982-1	PSB104	2982	1	riesci	riesci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2982-2	PSB104	2982	2	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -6281,7 +6281,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 917-18	PSB133	917	18	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 917-19	PSB133	917	19	vostra	vostra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 917-20	PSB133	917	20	t[esta	testa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	1-5(322)
-917-21	PSB133	917	21	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(322)
+917-21	PSB133	917	21	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(322)
 917-22	PSB133	917	22	ve	ve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(322)
 917-23	PSB133	917	23	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(322)
 917-24	PSB133	917	24	dico]	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(322)

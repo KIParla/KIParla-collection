@@ -567,7 +567,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 64-31	PKP089	64	31	NO:	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	_	1x1	_	_	_
 64-32	PKP089	64	32	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 64-33	PKP089	64	33	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-64-34	PKP089	64	34	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+64-34	PKP089	64	34	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 64-35	PKP089	64	35	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 64-36	PKP089	64	36	senso	senso	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 64-37	PKP089	64	37	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -629,7 +629,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 68-2	PKP089	68	2	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 68-3	PKP089	68	3	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 68-4	PKP089	68	4	valeria	valeria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-68-5	PKP089	68	5	cioé	cioé	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
+68-5	PKP089	68	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 68-6	PKP089	68	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 68-7	PKP089	68	7	quando:	quando	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 68-8	PKP089	68	8	pranzano	pranzano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1143,7 +1143,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 138-2	PKP089	138	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 138-3	PKP089	138	3	unica	unica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 138-4	PKP089	138	4	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-138-5	PKP089	138	5	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+138-5	PKP089	138	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 138-6	PKP089	138	6	el	el	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 138-7	PKP089	138	7	pesce	pesce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 138-8	PKP089	138	8	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1209,7 +1209,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 139-43	PKP089	139	43	cucinare	cucinare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 139-44	PKP089	139	44	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 139-45	PKP089	139	45	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-139-46	PKP089	139	46	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+139-46	PKP089	139	46	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 139-47	PKP089	139	47	soprattutto	soprattutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 139-48	PKP089	139	48	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 139-49	PKP089	139	49	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1532,7 +1532,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 182-2	PKP090	182	2	recuperarle	recuperarle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-3	PKP090	182	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-4	PKP090	182	4	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-182-5	PKP090	182	5	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+182-5	PKP090	182	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-6	PKP090	182	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-7	PKP090	182	7	mi(a)	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	2-3(0)	_
 182-8	PKP090	182	8	mamma	mamma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2538,7 +2538,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 301-10	PKP090	301	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 301-11	PKP090	301	11	lu:nghi	lunghi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 301-12	PKP090	301	12	(poi)	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(1)	_
-301-13	PKP090	301	13	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+301-13	PKP090	301	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 301-14	PKP090	301	14	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 301-15	PKP090	301	15	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 301-16	PKP090	301	16	mi(o)	mio	_	_	_	_	_	linguistic	_	_	_	_	_	_	2-3(2)	_

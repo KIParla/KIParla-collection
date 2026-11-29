@@ -4567,7 +4567,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 800-3	PSB070	800	3	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 800-4	PSB070	800	4	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
 800-5	PSB070	800	5	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
-800-6	PSB070	800	6	c(io)e	cioe	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	1-3(0)	_
+800-6	PSB070	800	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Reduced=Yes	_	_	_	_	_
 800-7	PSB070	800	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 800-8	PSB070	800	8	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 800-9	PSB070	800	9	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

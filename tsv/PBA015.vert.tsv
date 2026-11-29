@@ -4004,7 +4004,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 612-7	BOR019	612	7	piace:	piace	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 612-8	BOR019	612	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 612-9	BOR019	612	9	t~	t~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-612-10	BOR019	612	10	c(io)e	cioe	_	_	_	_	_	linguistic	_	_	_	End=1379.375	_	_	1-3(1)	_
+612-10	BOR019	612	10	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1379.375	_	_	_	_
 613-0	BOR019	613	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1379.654	_	_	_	_
 613-1	BOR019	613	1	io,	io	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
 613-2	BOR019	613	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

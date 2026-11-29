@@ -1537,7 +1537,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 634-0	PST135	634	0	sono	sono	_	_	_	_	_	linguistic	_	_	_	Begin=639.026	_	_	_	_
 634-1	PST135	634	1	tre	tre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 634-2	PST135	634	2	cognomi	cognomi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-634-3	PST135	634	3	ins~cioé	ins~cioé	_	_	_	_	_	error	_	_	_	_	_	_	_	_
+634-3	PST135	634	3	ins~cioè	ins~cioè	_	_	_	_	_	error	_	_	_	_	_	_	_	_
 634-4	PST135	634	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 634-5	PST135	634	5	cognome	cognome	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 634-6	PST135	634	6	diviso	diviso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

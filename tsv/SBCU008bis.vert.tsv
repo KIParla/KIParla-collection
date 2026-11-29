@@ -708,7 +708,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 122-6	PSB091	122	6	strass	strass	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 122-7	PSB091	122	7	ma:	ma	_	_	_	_	_	linguistic	_	_	_	End=262.601	1x1	_	_	_
 123-0	PSB005	123	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=260.251|End=260.851	_	_	_	0-4(40)
-124-0	PSB005	124	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=264.195	_	_	_	_
+124-0	PSB005	124	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=264.195	_	_	_	_
 124-1	PSB005	124	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-2	PSB005	124	2	sembrava	sembrava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-3	PSB005	124	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -763,7 +763,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 131-17	PSB091	131	17	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	End=280.11	_	_	_	_
 132-0	PSB005	132	0	[°bellismo	bellismo	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=278.699	_	_	_	0-8(45)
 132-1	PSB005	132	1	sì°]	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	End=279.601	_	_	_	0-2(45)
-133-0	PSB091	133	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=280.49	_	_	_	_
+133-0	PSB091	133	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=280.49	_	_	_	_
 133-1	PSB091	133	1	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 133-2	PSB091	133	2	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 133-3	PSB091	133	3	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1347,7 +1347,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 214-1	PSB091	214	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-2	PSB091	214	2	pensa	pensa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-3	PSB091	214	3	che	che	_	_	_	_	_	linguistic	_	_	_	End=455.361	_	_	_	_
-215-0	PSB091	215	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=456.403	_	_	_	_
+215-0	PSB091	215	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=456.403	_	_	_	_
 215-1	PSB091	215	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 215-2	PSB091	215	2	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 215-3	PSB091	215	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2010,7 +2010,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 307-3	PSB005	307	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 307-4	PSB005	307	4	del	del	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 307-5	PSB005	307	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-307-6	PSB005	307	6	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+307-6	PSB005	307	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 307-7	PSB005	307	7	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 307-8	PSB005	307	8	quaranta	quaranta	_	_	_	_	_	linguistic	_	_	_	End=657.579	_	_	_	_
 308-0	PSB005	308	0	del	del	_	_	_	_	_	linguistic	_	_	_	Begin=657.905	_	_	_	_

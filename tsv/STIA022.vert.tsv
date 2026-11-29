@@ -6949,7 +6949,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1261-9	PST144	1261	9	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1261-10	PST144	1261	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1261-11	PST144	1261	11	marocco	marocco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1261-12	PST144	1261	12	[cioé:]	cioé	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	0-4(63)
+1261-12	PST144	1261	12	[cioè:]	cioè	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	0-4(63)
 1261-13	PST144	1261	13	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1261-14	PST144	1261	14	è	è	_	_	_	_	_	linguistic	_	_	_	End=2572.904	_	_	_	_
 1262-0	PST222	1262	0	[(vado)]	vado	_	_	_	_	_	linguistic	_	_	_	Begin=2571.426|End=2572.127	_	_	0-4(0)	0-4(63)

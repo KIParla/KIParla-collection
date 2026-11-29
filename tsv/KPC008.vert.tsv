@@ -769,7 +769,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 109-13	PKP069	109	13	no,	no	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=255.287	_	_	_	_
 110-0	PKP063	110	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=252.945|End=253.275	_	_	_	0-2(39)
 111-0	PKP063	111	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=255.635|End=256.175	_	_	_	_
-112-0	PKP069	112	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=257.459	_	_	_	_
+112-0	PKP069	112	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=257.459	_	_	_	_
 112-1	PKP069	112	1	m:h	mh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	0x1	_	_	_
 112-2	PKP069	112	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 112-3	PKP069	112	3	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

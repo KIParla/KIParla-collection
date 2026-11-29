@@ -317,7 +317,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 48-6	BOI099	48	6	NO	no	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 48-7	BOI099	48	7	PERÒ:	però	_	_	_	_	_	linguistic	_	_	Volume=High	_	3x1	_	_	_
 48-8	BOI099	48	8	SÌ	sì	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
-48-9	BOI099	48	9	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+48-9	BOI099	48	9	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 48-10	BOI099	48	10	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 48-11	BOI099	48	11	carri	carri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 48-12	BOI099	48	12	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -656,7 +656,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 101-18	BOI099	101	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-19	BOI099	101	19	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-20	BOI099	101	20	piaciuto	piaciuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-101-21	BOI099	101	21	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+101-21	BOI099	101	21	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 101-22	BOI099	101	22	anzi	anzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-23	BOI099	101	23	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-24	BOI099	101	24	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1479,7 +1479,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 225-5	BOI100	225	5	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 225-6	BOI100	225	6	ferrara	ferrara	_	_	_	_	_	linguistic	_	_	_	End=508.773	_	_	_	_
 226-0	BOI099	226	0	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=508.79	_	_	_	_
-226-1	BOI099	226	1	c(io)é,	cioé	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Reduced=Yes	End=509.93	_	_	_	_
+226-1	BOI099	226	1	c(io)è,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Reduced=Yes	End=509.93	_	_	_	_
 227-0	BOI099	227	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=510.31	_	_	_	_
 227-1	BOI099	227	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 227-2	BOI099	227	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -3083,7 +3083,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 480-4	BOI099	480	4	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 480-5	BOI099	480	5	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 480-6	BOI099	480	6	palazz~	palazz~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-480-7	BOI099	480	7	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+480-7	BOI099	480	7	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 480-8	BOI099	480	8	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 480-9	BOI099	480	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 480-10	BOI099	480	10	avere,	avere	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1048.06	_	_	_	_

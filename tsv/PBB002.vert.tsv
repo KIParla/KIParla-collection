@@ -308,7 +308,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 37-3	BOI003	37	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-4	BOI003	37	4	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-5	BOI003	37	5	divers~	divers~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-37-6	BOI003	37	6	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+37-6	BOI003	37	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 37-7	BOI003	37	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-8	BOI003	37	8	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-9	BOI003	37	9	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -860,7 +860,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 107-0	BOR001	107	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=310.865|End=311.14	_	_	_	0-4(33)
 108-0	BOR001	108	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=311.533	_	_	_	_
 108-1	BOR001	108	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-108-2	BOR001	108	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+108-2	BOR001	108	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 108-3	BOR001	108	3	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 108-4	BOR001	108	4	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 108-5	BOR001	108	5	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1885,7 +1885,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 247-2	BOR001	247	2	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-3	BOR001	247	3	meno	meno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 247-4	BOR001	247	4	sicura	sicura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-247-5	BOR001	247	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=704.147	_	_	_	_
+247-5	BOR001	247	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=704.147	_	_	_	_
 248-0	BOI003	248	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=704.287	_	_	_	_
 248-1	BOI003	248	1	meno	meno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-2	BOI003	248	2	si[cura]	sicura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-6(65)
@@ -1977,7 +1977,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 259-2	BOI003	259	2	[si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(67)
 259-3	BOI003	259	3	cono]sce	conosce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(67)
 259-4	BOI003	259	4	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	End=739.557	_	_	_	_
-260-0	BOR001	260	0	[°c(io)é°]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes|Volume=Low	Begin=737.775|End=738.257	_	_	_	0-4(67)
+260-0	BOR001	260	0	[°c(io)è°]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes|Volume=Low	Begin=737.775|End=738.257	_	_	_	0-4(67)
 261-0	BOI003	261	0	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=740.166	0x1	_	_	_
 261-1	BOI003	261	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=741.68	_	_	_	_
 262-0	BOI003	262	0	°è	è	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=741.785	_	_	_	_
@@ -2448,7 +2448,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 327-10	BOI003	327	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 327-11	BOI003	327	11	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 327-12	BOI003	327	12	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-327-13	BOI003	327	13	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+327-13	BOI003	327	13	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 327-14	BOI003	327	14	turisti	turisti	_	_	_	_	_	linguistic	_	_	_	End=934.587	_	_	_	_
 328-0	BOI003	328	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=934.933	_	_	_	_
 328-1	BOI003	328	1	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2496,7 +2496,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 332-14	BOI003	332	14	più:	più	_	_	_	_	_	linguistic	_	_	_	End=953.727	2x1	_	_	_
 333-0	BOR001	333	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=953.887|End=954.3	_	_	_	_
 334-0	BOI003	334	0	verrà	verrà	_	_	_	_	_	linguistic	_	_	_	Begin=954.307	_	_	_	_
-334-1	BOI003	334	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+334-1	BOI003	334	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 334-2	BOI003	334	2	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-3	BOI003	334	3	tante	tante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-4	BOI003	334	4	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2665,7 +2665,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 358-1	BOI003	358	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-2	BOI003	358	2	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-3	BOI003	358	3	insomma:	insomma	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
-358-4	BOI003	358	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+358-4	BOI003	358	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 358-5	BOI003	358	5	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-6	BOI003	358	6	piace	piace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-7	BOI003	358	7	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2833,7 +2833,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 378-4	BOI003	378	4	villa	villa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 378-5	BOI003	378	5	spada,	spada	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 378-6	BOI003	378	6	e:	e	_	_	_	_	_	linguistic	_	_	_	End=1092.232	0x1	_	_	_
-379-0	BOI003	379	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1092.26	_	_	_	_
+379-0	BOI003	379	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1092.26	_	_	_	_
 379-1	BOI003	379	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 379-2	BOI003	379	2	verde	verde	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 379-3	BOI003	379	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3235,12 +3235,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 436-9	BOR001	436	9	coi	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 436-10	BOR001	436	10	tuoi	tuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 436-11	BOR001	436	11	amici	amici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-436-12	BOR001	436	12	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+436-12	BOR001	436	12	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 436-13	BOR001	436	13	quando:	quando	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 436-14	BOR001	436	14	eri	eri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 436-15	BOR001	436	15	adolescente	adolescente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 436-16	BOR001	436	16	ragazza	ragazza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-436-17	BOR001	436	17	°c(io)é°	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes|Volume=Low	End=1248.64	_	_	_	_
+436-17	BOR001	436	17	°c(io)è°	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes|Volume=Low	End=1248.64	_	_	_	_
 437-0	BOI003	437	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1249.074	_	_	_	_
 437-1	BOI003	437	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	End=1249.847	_	_	_	_
 438-0	BOI003	438	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1249.94	_	_	_	_
@@ -3421,7 +3421,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 458-2	BOR001	458	2	luoghi	luoghi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 458-3	BOR001	458	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 458-4	BOR001	458	4	frequentavi	frequentavi	_	_	_	_	_	linguistic	_	_	_	End=1317.74	_	_	_	_
-459-0	BOR001	459	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1317.94	_	_	_	_
+459-0	BOR001	459	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1317.94	_	_	_	_
 459-1	BOR001	459	1	esistono	esistono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 459-2	BOR001	459	2	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 459-3	BOR001	459	3	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3608,7 +3608,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 487-1	BOR001	487	1	molti::	molti	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
 487-2	BOR001	487	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-3	BOR001	487	3	lamentano	lamentano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-487-4	BOR001	487	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+487-4	BOR001	487	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 487-5	BOR001	487	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 487-6	BOR001	487	6	molti	molti	_	_	_	_	_	linguistic	_	_	_	End=1385.854	_	_	_	_
 488-0	BOR001	488	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1386.047	_	_	_	_
@@ -3938,7 +3938,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 525-1	BOI003	525	1	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 525-2	BOI003	525	2	sono:	sono	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 525-3	BOI003	525	3	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=1510.094	0x1	_	_	_
-526-0	BOI003	526	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1510.427	_	_	_	_
+526-0	BOI003	526	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1510.427	_	_	_	_
 526-1	BOI003	526	1	aspetto	aspetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 526-2	BOI003	526	2	fiduciosa	fiduciosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 526-3	BOI003	526	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4118,7 +4118,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 551-2	BOR001	551	2	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 551-3	BOR001	551	3	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 551-4	BOR001	551	4	abbasta~	abbasta~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-551-5	BOR001	551	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+551-5	BOR001	551	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 551-6	BOR001	551	6	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 551-7	BOR001	551	7	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=1586.548	_	_	_	0-3(119)
 552-0	BOI003	552	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1585.394	_	_	_	0-2(119)
@@ -4136,7 +4136,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 554-0	BOR001	554	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1591.12	_	_	_	_
 554-1	BOR001	554	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 554-2	BOR001	554	2	giovane	giovane	_	_	_	_	_	linguistic	_	_	_	End=1591.907	_	_	_	_
-555-0	BOR001	555	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1592.307	_	_	_	_
+555-0	BOR001	555	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1592.307	_	_	_	_
 555-1	BOR001	555	1	mo[lti:	molti	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	2-5(121)
 555-2	BOR001	555	2	raga]zzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(121)
 555-3	BOR001	555	3	adesso::	adesso	_	_	_	_	_	linguistic	_	_	_	End=1594.627	5x2	_	_	_
@@ -4151,7 +4151,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 559-0	BOR001	559	0	parecchio	parecchio	_	_	_	_	_	linguistic	_	_	_	Begin=1601.567	_	_	_	_
 559-1	BOR001	559	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 559-2	BOR001	559	2	[portici	portici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(122)
-559-3	BOR001	559	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(122)
+559-3	BOR001	559	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(122)
 559-4	BOR001	559	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(122)
 559-5	BOR001	559	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(122)
 559-6	BOR001	559	6	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(122)
@@ -4175,7 +4175,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 563-1	BOR001	563	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 563-2	BOR001	563	2	a~	a~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 563-3	BOR001	563	3	al	al	_	_	_	_	_	linguistic	_	_	_	End=1608.207	_	_	_	_
-564-0	BOR001	564	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1608.354	_	_	_	_
+564-0	BOR001	564	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1608.354	_	_	_	_
 564-1	BOR001	564	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 564-2	BOR001	564	2	così	così	_	_	_	_	_	linguistic	_	_	_	End=1609.134	_	_	_	_
 565-0	BOR001	565	0	anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=1609.2	_	_	_	_
@@ -4316,7 +4316,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 579-0	BOI003	579	0	eh.	eh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1659.612	_	_	_	_
 579-1	BOI003	579	1	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 579-2	BOI003	579	2	m::h	mh	_	_	_	_	_	linguistic	_	_	_	End=1661.127	0x2	_	_	_
-580-0	BOI003	580	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1661.62	_	_	_	_
+580-0	BOI003	580	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1661.62	_	_	_	_
 580-1	BOI003	580	1	vedo	vedo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 580-2	BOI003	580	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 580-3	BOI003	580	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4356,7 +4356,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 587-6	BOR001	587	6	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-7	BOR001	587	7	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-8	BOR001	587	8	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-587-9	BOR001	587	9	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+587-9	BOR001	587	9	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 587-10	BOR001	587	10	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-11	BOR001	587	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-12	BOR001	587	12	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4581,7 +4581,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 620-2	BOI003	620	2	ragazzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-3	BOI003	620	3	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-4	BOI003	620	4	andava:mo	andavamo	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
-620-5	BOI003	620	5	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+620-5	BOI003	620	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-6	BOI003	620	6	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-7	BOI003	620	7	stavi	stavi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 620-8	BOI003	620	8	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4681,7 +4681,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 632-6	BOR001	632	6	bolognesi	bolognesi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 632-7	BOR001	632	7	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 632-8	BOR001	632	8	sempre::	sempre	_	_	_	_	_	linguistic	_	_	_	End=1805.84	5x2	_	_	_
-633-0	BOR001	633	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1808.034	_	_	_	_
+633-0	BOR001	633	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1808.034	_	_	_	_
 633-1	BOR001	633	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 633-2	BOR001	633	2	riviera	riviera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 633-3	BOR001	633	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4691,7 +4691,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 633-7	BOR001	633	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 633-8	BOR001	633	8	seconda	seconda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 633-9	BOR001	633	9	casa	casa	_	_	_	_	_	linguistic	_	_	_	End=1812.425	_	_	_	_
-634-0	BOR001	634	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1812.934	_	_	_	_
+634-0	BOR001	634	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1812.934	_	_	_	_
 634-1	BOR001	634	1	abbastan~	abbastan~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1813.62	_	_	_	_
 635-0	BOI003	635	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1813.64	_	_	_	_
 635-1	BOI003	635	1	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	End=1815.18	0x2	_	_	_
@@ -4899,7 +4899,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 652-3	BOR001	652	3	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-4	BOR001	652	4	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-5	BOR001	652	5	bol~	bol~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-652-6	BOR001	652	6	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+652-6	BOR001	652	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 652-7	BOR001	652	7	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1879.594	_	_	_	_
 653-0	BOR001	653	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1880.387	_	_	_	_
 653-1	BOR001	653	1	estate	estate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5093,7 +5093,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 674-12	BOR001	674	12	temperatura	temperatura	_	_	_	_	_	linguistic	_	_	_	End=1951.067	_	_	_	_
 675-0	BOR001	675	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1951.527	_	_	_	_
 675-1	BOR001	675	1	cambiato	cambiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-675-2	BOR001	675	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+675-2	BOR001	675	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 675-3	BOR001	675	3	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-4	BOR001	675	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-5	BOR001	675	5	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5101,7 +5101,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 675-7	BOR001	675	7	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-8	BOR001	675	8	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-9	BOR001	675	9	che	che	_	_	_	_	_	linguistic	_	_	_	End=1954.647	_	_	_	_
-676-0	BOR001	676	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1954.774	_	_	_	_
+676-0	BOR001	676	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1954.774	_	_	_	_
 676-1	BOR001	676	1	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 676-2	BOR001	676	2	breve	breve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 676-3	BOR001	676	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5110,7 +5110,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 677-0	BOR001	677	0	m:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1958.32|End=1959.127	0x1	_	_	_
 678-0	BOR001	678	0	ho	ho	_	_	_	_	_	linguistic	_	_	_	Begin=1959.394	_	_	_	_
 678-1	BOR001	678	1	notato	notato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-678-2	BOR001	678	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+678-2	BOR001	678	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 678-3	BOR001	678	3	noto	noto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 678-4	BOR001	678	4	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 678-5	BOR001	678	5	differenze	differenze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5132,7 +5132,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 682-2	BOR001	682	2	piccola	piccola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 682-3	BOR001	682	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	End=1966.807	_	_	_	_
 683-0	BOR001	683	0	m:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1967.28	0x1	_	_	_
-683-1	BOR001	683	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1968.307	_	_	_	_
+683-1	BOR001	683	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1968.307	_	_	_	_
 684-0	BOR001	684	0	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=1968.514	_	_	_	_
 684-1	BOR001	684	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 684-2	BOR001	684	2	cambiato	cambiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5327,7 +5327,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 704-0	BOI003	704	0	[nevicava	nevicava	_	_	_	_	_	linguistic	_	_	_	Begin=2035.176	_	_	_	0-8(147)
 704-1	BOI003	704	1	tanti]ssimo	tantissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(147)
 704-2	BOI003	704	2	propr~	propr~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2037.66	_	_	_	_
-705-0	BOI003	705	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=2037.814	_	_	_	_
+705-0	BOI003	705	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2037.814	_	_	_	_
 705-1	BOI003	705	1	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 705-2	BOI003	705	2	tanti	tanti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 705-3	BOI003	705	3	ricordi	ricordi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5412,7 +5412,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 721-1	BOR001	721	1	anni]	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(156)
 721-2	BOR001	721	2	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 721-3	BOR001	721	3	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
-721-4	BOR001	721	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=2063.226	_	_	_	_
+721-4	BOR001	721	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=2063.226	_	_	_	_
 722-0	BOI003	722	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=2060.594	_	_	_	0-1(156)
 722-1	BOI003	722	1	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(156)
 722-2	BOI003	722	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=2061.507	_	_	_	0-2(156)
@@ -5454,7 +5454,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 725-9	BOI003	725	9	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 725-10	BOI003	725	10	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 725-11	BOI003	725	11	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-725-12	BOI003	725	12	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+725-12	BOI003	725	12	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 725-13	BOI003	725	13	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 725-14	BOI003	725	14	impraticabile	impraticabile	_	_	_	_	_	linguistic	_	_	_	End=2077.656	_	_	_	_
 726-0	BOI003	726	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2077.83	_	_	_	_
@@ -5502,7 +5502,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 737-5	BOR001	737	5	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=2099.654	_	_	_	0-2(158)
 738-0	BOI003	738	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2098.44|End=2099.027	_	_	_	0-2(157)
 739-0	BOI003	739	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2099.267|End=2099.654	_	_	_	0-2(158)
-740-0	BOR001	740	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=2099.767	_	_	_	_
+740-0	BOR001	740	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=2099.767	_	_	_	_
 740-1	BOR001	740	1	vivi	vivi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 740-2	BOR001	740	2	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 740-3	BOR001	740	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5572,7 +5572,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 753-0	BOI003	753	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2127.347	_	_	_	_
 753-1	BOI003	753	1	piace	piace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 753-2	BOI003	753	2	ritorn~	ritorn~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-753-3	BOI003	753	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+753-3	BOI003	753	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 753-4	BOI003	753	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 753-5	BOI003	753	5	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 753-6	BOI003	753	6	vedere	vedere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

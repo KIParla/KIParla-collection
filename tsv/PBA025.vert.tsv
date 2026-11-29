@@ -4094,7 +4094,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 631-9	BOI096	631	9	c~	c~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1639.16	_	_	_	_
 632-0	BOI096	632	0	dico	dico	_	_	_	_	_	linguistic	_	_	_	Begin=1639.266	_	_	_	_
 632-1	BOI096	632	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-632-2	BOI096	632	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1640.007	_	_	_	_
+632-2	BOI096	632	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1640.007	_	_	_	_
 633-0	BOI096	633	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1640.332	_	_	_	_
 633-1	BOI096	633	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 633-2	BOI096	633	2	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

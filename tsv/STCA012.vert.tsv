@@ -3602,7 +3602,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 686-13	PST158	686	13	liberi	liberi	_	_	_	_	_	linguistic	_	_	_	End=1124.798	_	_	_	_
 687-0	PST214	687	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1125.154	_	_	_	_
 687-1	PST214	687	1	oka[y]	okay	_	_	_	_	_	linguistic	_	_	_	End=1125.85	_	_	_	3-4(130)
-688-0	PST158	688	0	[cioé]:	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1125.56	3x1	_	_	0-4(130)
+688-0	PST158	688	0	[cioè]:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1125.56	3x1	_	_	0-4(130)
 688-1	PST158	688	1	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 688-2	PST158	688	2	po:chi	pochi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 688-3	PST158	688	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

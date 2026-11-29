@@ -413,7 +413,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 90-11	BO051	90	11	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-12	BO051	90	12	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-13	BO051	90	13	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-90-14	BO051	90	14	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+90-14	BO051	90	14	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-15	BO051	90	15	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-16	BO051	90	16	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 90-17	BO051	90	17	vivo	vivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1040,7 +1040,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 167-27	BO051	167	27	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-28	BO051	167	28	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-29	BO051	167	29	me,	me	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-167-30	BO051	167	30	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+167-30	BO051	167	30	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-31	BO051	167	31	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-32	BO051	167	32	stanza	stanza	_	_	_	_	_	linguistic	_	_	_	End=422.08	_	_	_	_
 168-0	BO049	168	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=422.08|End=422.47	_	_	_	_

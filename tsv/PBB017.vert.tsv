@@ -8317,7 +8317,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1230-9	BOR011	1230	9	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-10	BOR011	1230	10	nean~	nean~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 1230-11	BOR011	1230	11	neanche	neanche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1230-12	BOR011	1230	12	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1230-12	BOR011	1230	12	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-13	BOR011	1230	13	lontano	lontano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-14	BOR011	1230	14	dalle	dalle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-15	BOR011	1230	15	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8355,7 +8355,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1232-7	BOI050	1232	7	giovani	giovani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-8	BOI050	1232	8	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-9	BOI050	1232	9	stude:n~	studen~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	4x1	_	_	_
-1232-10	BOI050	1232	10	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1232-10	BOI050	1232	10	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-11	BOI050	1232	11	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-12	BOI050	1232	12	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1232-13	BOI050	1232	13	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8760,7 +8760,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1291-1	BOI050	1291	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1291-2	BOI050	1291	2	carino	carino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1291-3	BOI050	1291	3	non:	non	_	_	_	_	_	linguistic	_	_	_	End=3048.716	2x1	_	_	_
-1292-0	BOR011	1292	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=3050.64	_	_	_	_
+1292-0	BOR011	1292	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3050.64	_	_	_	_
 1292-1	BOR011	1292	1	(a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 1292-2	BOR011	1292	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
 1292-3	BOR011	1292	3	in)	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
@@ -9368,7 +9368,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1364-10	BOI050	1364	10	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1364-11	BOI050	1364	11	potremmo	potremmo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1364-12	BOI050	1364	12	tornare	tornare	_	_	_	_	_	linguistic	_	_	_	End=3275.03	_	_	_	_
-1365-0	BOI050	1365	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=3275.94	_	_	_	_
+1365-0	BOI050	1365	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3275.94	_	_	_	_
 1365-1	BOI050	1365	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1365-2	BOI050	1365	2	andremo	andremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1365-3	BOI050	1365	3	insi[eme]	insieme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-7(325)
@@ -9536,7 +9536,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1389-1	BOR011	1389	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-2	BOR011	1389	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-3	BOR011	1389	3	puoi~	puoi~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-1389-4	BOR011	1389	4	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1389-4	BOR011	1389	4	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-5	BOR011	1389	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-6	BOR011	1389	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-7	BOR011	1389	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9570,7 +9570,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1391-7	BOR011	1391	7	geograficamente	geograficamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1391-8	BOR011	1391	8	scomodo	scomodo	_	_	_	_	_	linguistic	_	_	_	End=3345.44	_	_	_	_
 1392-0	BOI050	1392	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=3345.94|End=3346.3	_	_	_	_
-1393-0	BOI050	1393	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=3346.52	_	_	_	_
+1393-0	BOI050	1393	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3346.52	_	_	_	_
 1393-1	BOI050	1393	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1393-2	BOI050	1393	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1393-3	BOI050	1393	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10174,7 +10174,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1466-2	BOR011	1466	2	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1466-3	BOR011	1466	3	é	é	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1466-4	BOR011	1466	4	altro.	altro	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3587.19	_	_	_	_
-1467-0	BOI050	1467	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=3587.74	_	_	_	_
+1467-0	BOI050	1467	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3587.74	_	_	_	_
 1467-1	BOI050	1467	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1467-2	BOI050	1467	2	massimo	massimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1467-3	BOI050	1467	3	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10299,7 +10299,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1482-8	BOI050	1482	8	stressante	stressante	_	_	_	_	_	linguistic	_	_	_	End=3637.97	_	_	_	_
 1483-0	BOI050	1483	0	perché:	perché	_	_	_	_	_	linguistic	_	_	_	Begin=3638.72	5x1	_	_	_
 1483-1	BOI050	1483	1	uhm:	uhm	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-1483-2	BOI050	1483	2	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1483-2	BOI050	1483	2	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1483-3	BOI050	1483	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1483-4	BOI050	1483	4	vedi	vedi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1483-5	BOI050	1483	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10815,7 +10815,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1535-10	BOI050	1535	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1535-11	BOI050	1535	11	passato	passato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1535-12	BOI050	1535	12	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1535-13	BOI050	1535	13	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1535-13	BOI050	1535	13	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1535-14	BOI050	1535	14	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1535-15	BOI050	1535	15	[passando]	passando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(356)
 1535-16	BOI050	1535	16	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

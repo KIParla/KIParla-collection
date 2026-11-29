@@ -1453,7 +1453,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 250-2	TOR001	250	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 250-3	TOR001	250	3	po(sto)	posto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	2-5(0)	_
 250-4	TOR001	250	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-250-5	TOR001	250	5	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+250-5	TOR001	250	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 250-6	TOR001	250	6	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 250-7	TOR001	250	7	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 250-8	TOR001	250	8	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -4630,7 +4630,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 639-6	BOR001	639	6	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 639-7	BOR001	639	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 639-8	BOR001	639	8	sera,	sera	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1268.334	_	_	_	_
-640-0	BOR001	640	0	ci(o)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes|PauseAfter=Yes	Begin=1268.737	_	_	_	_
+640-0	BOR001	640	0	ci(o)è	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Reduced=Yes	Begin=1268.737	_	_	_	_
 640-1	BOR001	640	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 640-2	BOR001	640	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 640-3	BOR001	640	3	avevo::	avevo	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
@@ -5983,7 +5983,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 795-7	BOR001	795	7	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 795-8	BOR001	795	8	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 795-9	BOR001	795	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-795-10	BOR001	795	10	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(344)
+795-10	BOR001	795	10	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(344)
 795-11	BOR001	795	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(344)
 795-12	BOR001	795	12	so:]	so	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(344)
 795-13	BOR001	795	13	milano	milano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9496,7 +9496,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1230-11	BOI015	1230	11	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-12	BOI015	1230	12	sedici	sedici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-13	BOI015	1230	13	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1230-14	BOI015	1230	14	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1230-14	BOI015	1230	14	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1230-15	BOI015	1230	15	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-16	BOI015	1230	16	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1230-17	BOI015	1230	17	arrivi	arrivi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9829,7 +9829,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1276-6	BOR001	1276	6	condizione	condizione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1276-7	BOR001	1276	7	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1276-8	BOR001	1276	8	famiglie	famiglie	_	_	_	_	_	linguistic	_	_	_	End=2712.625	_	_	_	_
-1277-0	BOR001	1277	0	c(io)[é	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=2712.75	_	_	1-3(0)	3-4(557)
+1277-0	BOR001	1277	0	c(io)[è	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2712.75	_	_	1-3(0)	3-4(557)
 1277-1	BOR001	1277	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(557)
 1277-2	BOR001	1277	2	dire	dire	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(557)
 1277-3	BOR001	1277	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(557)
@@ -9891,7 +9891,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1282-4	BOR001	1282	4	studia	studia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1282-5	BOR001	1282	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1282-6	BOR001	1282	6	basta	basta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1282-7	BOR001	1282	7	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+1282-7	BOR001	1282	7	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 1282-8	BOR001	1282	8	[concentrati	concentrati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(561)
 1282-9	BOR001	1282	9	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(561)
 1282-10	BOR001	1282	10	quello]	quello	_	_	_	_	_	linguistic	_	_	_	End=2728.309	_	_	_	0-6(561)
@@ -10169,7 +10169,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1317-13	BOI015	1317	13	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1317-14	BOI015	1317	14	piace	piace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1317-15	BOI015	1317	15	benissimo	benissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1317-16	BOI015	1317	16	[c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(573)
+1317-16	BOI015	1317	16	[c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(573)
 1317-17	BOI015	1317	17	per]	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(573)
 1317-18	BOI015	1317	18	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1317-19	BOI015	1317	19	amor	amor	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

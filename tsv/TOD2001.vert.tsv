@@ -669,7 +669,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 75-7	TO082	75	7	ordinata.	ordinata	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=248.214	_	_	_	_
 76-0	TO082	76	0	sono	sono	_	_	_	_	_	linguistic	_	_	_	Begin=248.255	_	_	_	_
 76-1	TO082	76	1	pulita	pulita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-76-2	TO082	76	2	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+76-2	TO082	76	2	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 76-3	TO082	76	3	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 76-4	TO082	76	4	preferisco:	preferisco	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	_
 76-5	TO082	76	5	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

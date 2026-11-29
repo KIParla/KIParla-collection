@@ -3269,7 +3269,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 654-5	PSB094	654	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-6	PSB094	654	6	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-7	PSB094	654	7	mentono:	mentono	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
-654-8	PSB094	654	8	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+654-8	PSB094	654	8	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 654-9	PSB094	654	9	possono	possono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-10	PSB094	654	10	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-11	PSB094	654	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

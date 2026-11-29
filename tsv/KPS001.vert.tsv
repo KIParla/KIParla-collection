@@ -1601,7 +1601,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 391-3	PKP101	391	3	alla]	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(112)
 391-4	PKP101	391	4	cavi:glia	caviglia	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 391-5	PKP101	391	5	>insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
-391-6	PKP101	391	6	c(io)é<	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	Fast=0-4	_	_
+391-6	PKP101	391	6	c(io)è<	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	Fast=0-4	_	_
 391-7	PKP101	391	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-8	PKP101	391	8	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 391-9	PKP101	391	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2807,7 +2807,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 613-7	PKP100	613	7	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 613-8	PKP100	613	8	riscaldame:nto	riscaldamento	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	_
 613-9	PKP100	613	9	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-613-10	PKP100	613	10	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=858.71	_	_	_	_
+613-10	PKP100	613	10	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=858.71	_	_	_	_
 614-0	PKP100	614	0	e:::	e	_	_	_	_	_	linguistic	_	_	_	Begin=859.549|End=860.363	0x3	_	_	_
 615-0	PKP100	615	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=862.985	_	_	_	_
 615-1	PKP100	615	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3031,7 +3031,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 656-12	PKP103	656	12	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 656-13	PKP103	656	13	prepara:va	preparava	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
 656-14	PKP103	656	14	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-656-15	PKP103	656	15	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+656-15	PKP103	656	15	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 656-16	PKP103	656	16	ve:di,	vedi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x1	_	_	_
 656-17	PKP103	656	17	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 656-18	PKP103	656	18	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16055,7 +16055,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 3106-2	PKP102	3106	2	[x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	0-1(1468)
 3106-3	PKP102	3106	3	x]	x	_	_	_	_	_	unknown	_	_	Syllables=1	End=4613.105	_	_	_	0-1(1468)
 3107-0	PKP100	3107	0	°[s::ì°]	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=4612.619|End=4613.0	0x2	_	_	0-2(1468)
-3108-0	PKP101	3108	0	[c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=4612.704|End=4612.94	_	_	_	0-4(1468)
+3108-0	PKP101	3108	0	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=4612.704|End=4612.94	_	_	_	0-4(1468)
 3109-0	PKP101	3109	0	[°no]vanta:°	novanta	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=4613.271|End=4613.783	6x1	_	_	0-2(1113)
 3110-0	PKP103	3110	0	[e]	e	_	_	_	_	_	linguistic	_	_	_	Begin=4613.271|End=4613.435	_	_	_	0-1(1113)
 3111-0	PKP103	3111	0	io:	io	_	_	_	_	_	linguistic	_	_	_	Begin=4613.779	1x1	_	_	_

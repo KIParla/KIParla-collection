@@ -2379,7 +2379,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 216-3	BOR010	216	3	immagino:	immagino	_	_	_	_	_	linguistic	_	_	_	_	7x1	_	_	_
 216-4	BOR010	216	4	comunque:	comunque	_	_	_	_	_	linguistic	_	_	_	End=945.749	7x1	_	_	_
 217-0	BOR010	217	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=946.56	_	_	_	_
-217-1	BOR010	217	1	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+217-1	BOR010	217	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 217-2	BOR010	217	2	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 217-3	BOR010	217	3	con~	con~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 217-4	BOR010	217	4	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -6165,7 +6165,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 635-1	BOI036	635	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 635-2	BOI036	635	2	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 635-3	BOI036	635	3	pieno	pieno	_	_	_	_	_	linguistic	_	_	_	End=2482.11	_	_	_	_
-636-0	BOR010	636	0	quindi:>cioé<	quindicioé	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=2484.0	5x1	Fast=6-10	_	_
+636-0	BOR010	636	0	quindi:>cioè<	quindicioé	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=2484.0	5x1	Fast=6-10	_	_
 636-1	BOR010	636	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 636-2	BOR010	636	2	nonostante	nonostante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 636-3	BOR010	636	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

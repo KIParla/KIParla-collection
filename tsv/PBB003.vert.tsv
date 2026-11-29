@@ -1719,7 +1719,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 200-5	BOI004	200	5	lo	lo	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 200-6	BOI004	200	6	so°	so	_	_	_	_	_	linguistic	_	_	Volume=Low	End=678.962	_	_	_	_
 201-0	BOI004	201	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=679.607	0x1	_	_	_
-201-1	BOI004	201	1	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+201-1	BOI004	201	1	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 201-2	BOI004	201	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 201-3	BOI004	201	3	vien	vien	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 201-4	BOI004	201	4	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3170,7 +3170,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 346-5	BOI004	346	5	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 346-6	BOI004	346	6	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 346-7	BOI004	346	7	fighetti	fighetti	_	_	_	_	_	linguistic	_	_	_	End=1227.6	_	_	_	_
-347-0	BOI004	347	0	cioe:	cioe	_	_	_	_	_	linguistic	_	_	_	Begin=1227.62	3x1	_	_	_
+347-0	BOI004	347	0	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1227.62	3x1	_	_	_
 347-1	BOI004	347	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 347-2	BOI004	347	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 347-3	BOI004	347	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

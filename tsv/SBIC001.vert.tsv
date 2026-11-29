@@ -5166,7 +5166,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1603-0	PSB002	1603	0	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=2087.44	_	_	_	_
 1603-1	PSB002	1603	1	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 1603-2	PSB002	1603	2	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
-1603-3	PSB002	1603	3	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1603-3	PSB002	1603	3	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1603-4	PSB002	1603	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1603-5	PSB002	1603	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1603-6	PSB002	1603	6	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

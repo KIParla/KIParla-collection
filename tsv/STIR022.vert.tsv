@@ -1577,7 +1577,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 291-3	PST211	291	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 291-4	PST211	291	4	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 291-5	PST211	291	5	avete::	avete	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
-291-6	PST211	291	6	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+291-6	PST211	291	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 291-7	PST211	291	7	mh:	mh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
 291-8	PST211	291	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 291-9	PST211	291	9	frequentate	frequentate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

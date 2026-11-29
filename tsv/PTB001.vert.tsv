@@ -8372,7 +8372,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1384-6	TOI022	1384	6	pagati	pagati	_	_	_	_	_	linguistic	_	_	_	End=2513.19	_	_	_	_
 1385-0	TOI023	1385	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2512.047|End=2512.257	0x1	_	_	0-2(284)
 1386-0	TOI023	1386	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2513.383|End=2513.623	0x2	_	_	_
-1387-0	TOI022	1387	0	cioé:	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=2513.614	3x1	_	_	_
+1387-0	TOI022	1387	0	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2513.614	3x1	_	_	_
 1387-1	TOI022	1387	1	i~	i~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 1387-2	TOI022	1387	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1387-3	TOI022	1387	3	[lavoro]	lavoro	_	_	_	_	_	linguistic	_	_	_	End=2514.444	_	_	_	0-6(287)

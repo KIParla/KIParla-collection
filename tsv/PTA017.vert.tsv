@@ -1027,7 +1027,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 159-4	TOR006	159	4	venuta	venuta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 159-5	TOR006	159	5	questa::	questa	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
 159-6	TOR006	159	6	idea	idea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-159-7	TOR006	159	7	>c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	Fast=0-4	_	_
+159-7	TOR006	159	7	>c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	Fast=0-4	_	_
 159-8	TOR006	159	8	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 159-9	TOR006	159	9	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 159-10	TOR006	159	10	io<	io	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	Fast=0-2	_	_
@@ -1325,7 +1325,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 198-3	TOI034	198	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-4	TOI034	198	4	diverse	diverse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-5	TOI034	198	5	mamme	mamme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-198-6	TOI034	198	6	c(io)é:	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	3x1	_	_	_
+198-6	TOI034	198	6	c(io)è:	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	3x1	_	_	_
 198-7	TOI034	198	7	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-8	TOI034	198	8	profilo	profilo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-9	TOI034	198	9	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1846,7 +1846,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 273-1	TOR006	273	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 273-2	TOR006	273	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 273-3	TOR006	273	3	stra~	stra~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-273-4	TOR006	273	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+273-4	TOR006	273	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 273-5	TOR006	273	5	>qualcosa	qualcosa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
 273-6	TOR006	273	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 273-7	TOR006	273	7	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
@@ -2419,7 +2419,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 349-10	TOI034	349	10	protetta	protetta	_	_	_	_	_	linguistic	_	_	_	End=837.607	_	_	_	_
 350-0	TOR006	350	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=838.01	_	_	_	_
 350-1	TOR006	350	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-350-2	TOR006	350	2	c(io)é:	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=839.526	3x1	_	_	_
+350-2	TOR006	350	2	c(io)è:	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=839.526	3x1	_	_	_
 351-0	TOR006	351	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=840.11	_	_	_	_
 351-1	TOR006	351	1	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-2	TOR006	351	2	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2722,7 +2722,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 398-0	TOR006	398	0	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=948.98|End=949.601	5x1	_	_	_
 399-0	TOR006	399	0	mh	mh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=949.91	_	_	_	_
 399-1	TOR006	399	1	spiegami	spiegami	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-399-2	TOR006	399	2	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+399-2	TOR006	399	2	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 399-3	TOR006	399	3	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 399-4	TOR006	399	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 399-5	TOR006	399	5	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

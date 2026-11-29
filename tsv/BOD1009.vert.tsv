@@ -1153,7 +1153,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 112-4	BO102	112	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-5	BO102	112	5	alcuni	alcuni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-6	BO102	112	6	demografi	demografi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-112-7	BO102	112	7	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+112-7	BO102	112	7	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-8	BO102	112	8	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-9	BO102	112	9	branco	branco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 112-10	BO102	112	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1219,7 +1219,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 117-16	BO102	117	16	parziaissimo,	parziaissimo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=636.396	_	_	_	_
 118-0	BO102	118	0	originale	originale	_	_	_	_	_	linguistic	_	_	_	Begin=636.416	_	_	_	_
 118-1	BO102	118	1	storicamente,	storicamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-118-2	BO102	118	2	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+118-2	BO102	118	2	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 118-3	BO102	118	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 118-4	BO102	118	4	europa,	europa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 118-5	BO102	118	5	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1733,7 +1733,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 150-3	BO102	150	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-4	BO102	150	4	vista	vista	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-5	BO102	150	5	nostro,	nostro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-150-6	BO102	150	6	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+150-6	BO102	150	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-7	BO102	150	7	politico,	politico	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=886.783	_	_	_	_
 151-0	BO102	151	0	internazionalistico,	internazionalistico	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=886.993	_	_	_	_
 151-1	BO102	151	1	ça	ça	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2156,7 +2156,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 188-8	BO102	188	8	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-9	BO102	188	9	largo	largo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 188-10	BO102	188	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-188-11	BO102	188	11	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+188-11	BO102	188	11	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-12	BO102	188	12	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-13	BO102	188	13	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-14	BO102	188	14	spazio,	spazio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1122.687	_	_	_	_
@@ -2489,7 +2489,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 218-10	BO102	218	10	terra	terra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 218-11	BO102	218	11	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 218-12	BO102	218	12	mare	mare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-218-13	BO102	218	13	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+218-13	BO102	218	13	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 218-14	BO102	218	14	tashkent	tashkent	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 218-15	BO102	218	15	a:	a	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 218-16	BO102	218	16	samarcanda,	samarcanda	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1285.891	_	_	_	_
@@ -2567,7 +2567,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 226-11	BO102	226	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 226-12	BO102	226	12	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 226-13	BO102	226	13	intrappolato.	intrappolato	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1325.11	_	_	_	_
-227-0	BO102	227	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1326.62	_	_	_	_
+227-0	BO102	227	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1326.62	_	_	_	_
 227-1	BO102	227	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 227-2	BO102	227	2	se	se	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 227-3	BO102	227	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -3178,7 +3178,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 292-4	BO102	292	4	fra	fra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-5	BO102	292	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-6	BO102	292	6	mappa,	mappa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-292-7	BO102	292	7	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+292-7	BO102	292	7	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-8	BO102	292	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-9	BO102	292	9	rappresentazione	rappresentazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-10	BO102	292	10	politica	politica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3271,7 +3271,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 301-2	BO102	301	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 301-3	BO102	301	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 301-4	BO102	301	4	rilevante.	rilevante	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1691.168	_	_	_	_
-302-0	BO102	302	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1692.4	_	_	_	_
+302-0	BO102	302	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1692.4	_	_	_	_
 302-1	BO102	302	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 302-2	BO102	302	2	la	la	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 302-3	BO102	302	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

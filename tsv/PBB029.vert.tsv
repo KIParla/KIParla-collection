@@ -4072,7 +4072,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 545-0	BOR036	545	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1373.288	_	_	_	_
 545-1	BOR036	545	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 545-2	BOR036	545	2	certo	certo	_	_	_	_	_	linguistic	_	_	_	End=1374.23	_	_	_	_
-546-0	BOI101	546	0	c(io)é:	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1374.482	3x1	_	_	_
+546-0	BOI101	546	0	c(io)è:	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=1374.482	3x1	_	_	_
 546-1	BOI101	546	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 546-2	BOI101	546	2	han~	han~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 546-3	BOI101	546	3	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

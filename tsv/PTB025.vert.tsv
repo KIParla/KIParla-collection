@@ -38,7 +38,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 6-3	TOI116	6	3	riescono:	riescono	_	_	_	_	_	linguistic	_	_	_	_	7x1	_	_	_
 6-4	TOI116	6	4	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 6-5	TOI116	6	5	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=12.591	_	_	_	_
-7-0	TOI116	7	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=12.767	_	_	_	_
+7-0	TOI116	7	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=12.767	_	_	_	_
 7-1	TOI116	7	1	per~	per~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=13.55	_	_	_	_
 8-0	TOI116	8	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=13.947	_	_	_	_
 8-1	TOI116	8	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

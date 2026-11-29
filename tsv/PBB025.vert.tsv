@@ -491,7 +491,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 50-2	BOI092	50	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-3	BOI092	50	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-4	BOI092	50	4	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-50-5	BOI092	50	5	cioe	cioe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+50-5	BOI092	50	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-6	BOI092	50	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-7	BOI092	50	7	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-8	BOI092	50	8	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

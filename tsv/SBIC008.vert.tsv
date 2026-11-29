@@ -2564,7 +2564,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 451-0	PSB038	451	0	>quindi<	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1197.164	_	Fast=0-6	_	_
 451-1	PSB038	451	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 451-2	PSB038	451	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-451-3	PSB038	451	3	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+451-3	PSB038	451	3	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 451-4	PSB038	451	4	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=1199.36	_	_	_	0-2(85)
 452-0	PSB005	452	0	[ma]	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1199.06	_	_	_	0-2(85)
 452-1	PSB005	452	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

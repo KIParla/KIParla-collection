@@ -5697,7 +5697,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 863-2	TOI010	863	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 863-3	TOI010	863	3	risorse.	risorse	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1863.257	_	_	_	_
 864-0	TOR001	864	0	mhmh.	mhmh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1863.257|End=1863.641	_	_	_	_
-865-0	TOI010	865	0	cioé:	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1864.365	3x1	_	_	_
+865-0	TOI010	865	0	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1864.365	3x1	_	_	_
 865-1	TOI010	865	1	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 865-2	TOI010	865	2	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 865-3	TOI010	865	3	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

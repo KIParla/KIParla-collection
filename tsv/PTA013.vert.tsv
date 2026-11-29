@@ -8508,7 +8508,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1600-6	TOI001	1600	6	possibilità	possibilità	_	_	_	_	_	linguistic	_	_	_	End=2527.801	_	_	_	_
 1601-0	TOI001	1601	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2528.031	_	_	_	_
 1601-1	TOI001	1601	1	capacità:	capacità	_	_	_	_	_	linguistic	_	_	_	End=2529.061	7x1	_	_	_
-1602-0	TOI001	1602	0	cioé:	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=2529.141|End=2529.471	3x1	_	_	_
+1602-0	TOI001	1602	0	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2529.141|End=2529.471	3x1	_	_	_
 1603-0	TOI001	1603	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=2529.531	_	_	_	_
 1603-1	TOI001	1603	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1603-2	TOI001	1603	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

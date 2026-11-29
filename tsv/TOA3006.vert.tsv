@@ -120,8 +120,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 15-1	TO054	15	1	posti].	posti	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=35.422	_	_	_	0-5(7)
 16-0	TO030	16	0	[no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=34.777	_	_	_	0-2(7)
 16-1	TO030	16	1	xx].	xx	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=35.423	_	_	_	0-2(7)
-17-0	TO054	17	0	(cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=36.019	_	_	0-4(0)	_
-17-1	TO054	17	1	cioé)	cioé	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	0-4(0)	_
+17-0	TO054	17	0	(cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=36.019	_	_	0-4(0)	_
+17-1	TO054	17	1	cioè)	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	0-4(0)	_
 17-2	TO054	17	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 17-3	TO054	17	3	manco	manco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 17-4	TO054	17	4	in	in	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_

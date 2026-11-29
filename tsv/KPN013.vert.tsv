@@ -5116,7 +5116,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 994-24	PKP058	994	24	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 994-25	PKP058	994	25	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 994-26	PKP058	994	26	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-994-27	PKP058	994	27	CIOE'	cioe'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Volume=High	End=1957.999	_	_	_	_
+994-27	PKP058	994	27	CIOÈ	cioè	_	_	_	_	_	linguistic	_	_	Volume=High	End=1957.999	_	_	_	_
 995-0	PKP058	995	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1959.13	_	_	_	_
 995-1	PKP058	995	1	lei	lei	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 995-2	PKP058	995	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

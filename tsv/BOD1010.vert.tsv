@@ -9727,7 +9727,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1181-20	BO103	1181	20	estate	estate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1181-21	BO103	1181	21	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1181-22	BO103	1181	22	cinquantasette.	cinquantasette	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=5530.39	_	_	_	_
-1182-0	BO103	1182	0	cioe	cioe	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=5531.31	_	_	_	_
+1182-0	BO103	1182	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=5531.31	_	_	_	_
 1182-1	BO103	1182	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1182-2	BO103	1182	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1182-3	BO103	1182	3	quartetto	quartetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -640,7 +640,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 117-8	TO086	117	8	follemente:	follemente	_	_	_	_	_	linguistic	_	_	_	End=329.406	9x1	_	_	_
 118-0	TO086	118	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=329.771	_	_	_	_
 118-1	TO086	118	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-118-2	TO086	118	2	no::[>cioé::<]	nocioé	_	_	_	_	_	linguistic	_	_	_	End=331.822	1x2,5x2	Fast=2-6	_	2-6(22)
+118-2	TO086	118	2	no::[>cioè::<]	nocioé	_	_	_	_	_	linguistic	_	_	_	End=331.822	1x2,5x2	Fast=2-6	_	2-6(22)
 119-0	TO085	119	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=331.119	_	_	_	0-2(22)
 119-1	TO085	119	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=331.822	_	_	_	0-2(22)
 120-0	TO085	120	0	no::	no	_	_	_	_	_	linguistic	_	_	_	Begin=336.225	1x2	_	_	_

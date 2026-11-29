@@ -498,7 +498,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 63-0	BOI032	63	0	<grano,	grano	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=180.82	_	Slow=0-5	_	_
 63-1	BOI032	63	1	canapa,	canapa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Slow=0-6	_	_
 63-2	BOI032	63	2	[vigna]	vigna	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	0-5(15)
-63-3	BOI032	63	3	c(io)é>	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=184.1	_	Slow=0-4	_	_
+63-3	BOI032	63	3	c(io)è>	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=184.1	_	Slow=0-4	_	_
 64-0	BOR008	64	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=182.533|End=183.666	_	_	_	0-4(15)
 65-0	BOI032	65	0	f~	f~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=184.3	_	_	_	_
 65-1	BOI032	65	1	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1465,7 +1465,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 164-15	BOI032	164	15	andavo	andavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-16	BOI032	164	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-17	BOI032	164	17	lavorare	lavorare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-164-18	BOI032	164	18	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=484.022	_	_	_	_
+164-18	BOI032	164	18	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=484.022	_	_	_	_
 165-0	BOR008	165	0	esat[to]	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=484.9|End=485.414	_	_	_	4-6(59)
 166-0	BOI032	166	0	[è]	è	_	_	_	_	_	linguistic	_	_	_	Begin=485.254|End=485.751	_	_	_	0-1(59)
 167-0	BOI032	167	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=487.005	_	_	_	_
@@ -1543,7 +1543,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 175-0	BOI032	175	0	NO	no	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=514.26	_	_	_	_
 175-1	BOI032	175	1	opportunità	opportunità	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-2	BOI032	175	2	giu:sta	giusta	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-175-3	BOI032	175	3	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+175-3	BOI032	175	3	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 175-4	BOI032	175	4	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-5	BOI032	175	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-6	BOI032	175	6	e:h	eh	_	_	_	_	_	linguistic	_	_	_	End=517.258	0x1	_	_	_
@@ -2153,7 +2153,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 240-3	BOI032	240	3	chiacchiera	chiacchiera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-4	BOI032	240	4	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-5	BOI032	240	5	capito?	capito	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
-240-6	BOI032	240	6	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+240-6	BOI032	240	6	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 240-7	BOI032	240	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-8	BOI032	240	8	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	End=731.618	_	_	_	_
 241-0	BOI032	241	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=732.132	_	_	_	_
@@ -2226,7 +2226,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 248-1	BOI032	248	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-2	BOI032	248	2	cinema	cinema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-3	BOI032	248	3	medica	medica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-248-4	BOI032	248	4	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+248-4	BOI032	248	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 248-5	BOI032	248	5	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 248-6	BOI032	248	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 248-7	BOI032	248	7	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2257,7 +2257,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 254-4	BOI032	254	4	fosse	fosse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 254-5	BOI032	254	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 254-6	BOI032	254	6	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-254-7	BOI032	254	7	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+254-7	BOI032	254	7	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 254-8	BOI032	254	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 254-9	BOI032	254	9	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 254-10	BOI032	254	10	dava	dava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3212,7 +3212,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 362-8	BOI032	362	8	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=1070.49	0x1	_	_	_
 363-0	BOI032	363	0	una:	una	_	_	_	_	_	linguistic	_	_	_	Begin=1071.091	2x1	_	_	_
 363-1	BOI032	363	1	sensa~	sensa~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-363-2	BOI032	363	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+363-2	BOI032	363	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 363-3	BOI032	363	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 363-4	BOI032	363	4	sono	sono	_	_	_	_	_	linguistic	_	_	_	End=1073.993	_	_	_	_
 364-0	BOI032	364	0	pre~	pre~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1074.627	_	_	_	_
@@ -4117,7 +4117,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 463-8	BOI032	463	8	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-9	BOI032	463	9	vedevano	vedevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-10	BOI032	463	10	volentieri	volentieri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-463-11	BOI032	463	11	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+463-11	BOI032	463	11	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-12	BOI032	463	12	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-13	BOI032	463	13	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-14	BOI032	463	14	scuola	scuola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

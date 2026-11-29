@@ -3796,7 +3796,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 789-0	PKP014	789	0	[più	più	_	_	_	_	_	linguistic	_	_	_	Begin=1242.21	_	_	_	0-3(?)
 789-1	PKP014	789	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(?)
 789-2	PKP014	789	2	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(?)
-789-3	PKP014	789	3	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(?)
+789-3	PKP014	789	3	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(?)
 789-4	PKP014	789	4	sono::]	sono	_	_	_	_	_	linguistic	_	_	_	End=1243.53	3x2	_	_	0-4(?)
 790-0	PKP018	790	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1243.24	_	_	_	0-1(237)
 790-1	PKP018	790	1	poi]	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(237)

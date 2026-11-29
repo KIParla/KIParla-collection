@@ -4636,7 +4636,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 764-6	PKP141	764	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 764-7	PKP141	764	7	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 764-8	PKP141	764	8	so'	so'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-764-9	PKP141	764	9	impegna:te)c(io)é)	impegnatecioé	_	_	_	_	_	linguistic	_	_	_	End=1399.154	6x1	_	_	_
+764-9	PKP141	764	9	impegna:te)c(io)è)	impegnatecioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1399.154	6x1	_	_	_
 765-0	PKP136	765	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1399.154	_	_	_	_
 765-1	PKP136	765	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 765-2	PKP136	765	2	genera:le	generale	_	_	_	_	_	linguistic	_	_	_	End=1400.321	5x1	_	_	_
@@ -5812,7 +5812,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 931-8	PKP136	931	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 931-9	PKP136	931	9	cuore	cuore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 931-10	PKP136	931	10	ape:rto	aperto	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-931-11	PKP136	931	11	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1708.77	_	_	_	_
+931-11	PKP136	931	11	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=1708.77	_	_	_	_
 932-0	PKP136	932	0	senza::	senza	_	_	_	_	_	linguistic	_	_	_	Begin=1708.875	4x2	_	_	_
 932-1	PKP136	932	1	sotterfu:gi,	sotterfugi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	7x1	_	_	_
 932-2	PKP136	932	2	gioche:tti::,	giochetti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	5x1,8x2	_	_	_

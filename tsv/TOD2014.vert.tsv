@@ -2283,7 +2283,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 327-6	TO060	327	6	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 327-7	TO060	327	7	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 327-8	TO060	327	8	scuole.	scuole	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=734.222	_	_	_	_
-328-0	TO060	328	0	(°cioé::°)	cioé	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=734.357	3x2	_	0-4(0)	_
+328-0	TO060	328	0	(°cioè::°)	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=734.357	3x2	_	0-4(0)	_
 328-1	TO060	328	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 328-2	TO060	328	2	and~	and~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 328-3	TO060	328	3	arrivare	arrivare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

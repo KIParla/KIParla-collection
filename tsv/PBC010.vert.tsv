@@ -3661,10 +3661,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 335-6	BOR001	335	6	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-7	BOR001	335	7	sottile	sottile	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 335-8	BOR001	335	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-335-9	BOR001	335	9	[cioé:]	cioé	_	_	_	_	_	linguistic	_	_	_	End=1432.62	3x1	_	_	0-4(65)
+335-9	BOR001	335	9	[cioè:]	cioè	_	_	_	_	_	linguistic	_	_	_	End=1432.62	3x1	_	_	0-4(65)
 336-0	BOI029	336	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1432.19	_	_	_	0-2(65)
 336-1	BOI029	336	1	sì]	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(65)
-336-2	BOI029	336	2	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+336-2	BOI029	336	2	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 336-3	BOI029	336	3	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 336-4	BOI029	336	4	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 336-5	BOI029	336	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3702,7 +3702,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 337-19	BOI029	337	19	scritta	scritta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 337-20	BOI029	337	20	indifferenza	indifferenza	_	_	_	_	_	linguistic	_	_	_	End=1444.02	_	_	_	_
 338-0	BOI029	338	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1444.569	_	_	_	_
-338-1	BOI029	338	1	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+338-1	BOI029	338	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 338-2	BOI029	338	2	nessuno::	nessuno	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
 338-3	BOI029	338	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 338-4	BOI029	338	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3949,7 +3949,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 368-8	BOR001	368	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 368-9	BOR001	368	9	abbia	abbia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 368-10	BOR001	368	10	lavorato::	lavorato	_	_	_	_	_	linguistic	_	_	_	End=1556.2	7x2	_	_	_
-369-0	BOR001	369	0	>cioé<	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1556.52	_	Fast=0-4	_	_
+369-0	BOR001	369	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1556.52	_	Fast=0-4	_	_
 369-1	BOR001	369	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 369-2	BOR001	369	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 369-3	BOR001	369	3	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4326,7 +4326,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 411-0	BOI029	411	0	[certo]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1717.24	_	_	_	0-5(77)
 411-1	BOI029	411	1	poi:i	poii	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 411-2	BOI029	411	2	ca~	ca~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-411-3	BOI029	411	3	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+411-3	BOI029	411	3	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 411-4	BOI029	411	4	posso	posso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 411-5	BOI029	411	5	dire,	dire	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 411-6	BOI029	411	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4354,7 +4354,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 413-0	BOR001	413	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1726.56	_	_	_	_
 413-1	BOR001	413	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 413-2	BOR001	413	2	diver~	diver~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1726.91	_	_	_	_
-414-0	BOI029	414	0	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=1727.06	_	_	_	_
+414-0	BOI029	414	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1727.06	_	_	_	_
 414-1	BOI029	414	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 414-2	BOI029	414	2	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 414-3	BOI029	414	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6338,7 +6338,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 643-3	BOR001	643	3	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 643-4	BOR001	643	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 643-5	BOR001	643	5	proge~	proge~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-643-6	BOR001	643	6	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+643-6	BOR001	643	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 643-7	BOR001	643	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 643-8	BOR001	643	8	vari	vari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 643-9	BOR001	643	9	progetti	progetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

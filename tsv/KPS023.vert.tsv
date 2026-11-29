@@ -90,7 +90,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 21-2	PKP130	21	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-3	PKP130	21	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-4	PKP130	21	4	pianto	pianto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-21-5	PKP130	21	5	c(io)e	cioe	_	_	_	_	_	linguistic	_	_	_	_	_	_	1-3(0)	_
+21-5	PKP130	21	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 21-6	PKP130	21	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-7	PKP130	21	7	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 21-8	PKP130	21	8	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

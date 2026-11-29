@@ -2080,7 +2080,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 230-14	PSB010	230	14	pro[getti]	progetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-8(73)
 230-15	PSB010	230	15	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 230-16	PSB010	230	16	sono:	sono	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
-230-17	PSB010	230	17	cioé	cioé	_	_	_	_	_	linguistic	_	_	_	End=740.264	_	_	_	_
+230-17	PSB010	230	17	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	End=740.264	_	_	_	_
 231-0	PSB005	231	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=733.514	_	_	_	0-2(74)
 231-1	PSB005	231	1	sicuramente]	sicuramente	_	_	_	_	_	linguistic	_	_	_	End=734.819	_	_	_	0-11(74)
 232-0	PSB005	232	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=738.639|End=739.139	_	_	_	0-4(73)

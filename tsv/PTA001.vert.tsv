@@ -7868,7 +7868,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1408-0	TOI001	1408	0	m:::h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2705.11	0x3	_	_	_
 1408-1	TOI001	1408	1	sì:	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
 1408-2	TOI001	1408	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1408-3	TOI001	1408	3	c(io)é:	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=2708.41	3x1	_	_	_
+1408-3	TOI001	1408	3	c(io)è:	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	End=2708.41	3x1	_	_	_
 1409-0	TOR002	1409	0	credo	credo	_	_	_	_	_	linguistic	_	_	_	Begin=2708.41	_	_	_	_
 1409-1	TOR002	1409	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1409-2	TOR002	1409	2	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=2709.0	_	_	_	0-2(356)

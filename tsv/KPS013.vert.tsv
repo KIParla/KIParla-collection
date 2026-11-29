@@ -1935,7 +1935,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 259-8	PKP053	259	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-9	PKP053	259	9	l	l	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-10	PKP053	259	10	libro	libro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-259-11	PKP053	259	11	cioe	cioe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+259-11	PKP053	259	11	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-12	PKP053	259	12	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-13	PKP053	259	13	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-14	PKP053	259	14	libro	libro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

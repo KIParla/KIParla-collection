@@ -266,7 +266,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 69-0	TOI044	69	0	il:	il	_	_	_	_	_	linguistic	_	_	_	Begin=135.505	1x1	_	_	_
 69-1	TOI044	69	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 69-2	TOI044	69	2	murales	murales	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-69-3	TOI044	69	3	[c(io)é]	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(17)
+69-3	TOI044	69	3	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	0-4(17)
 69-4	TOI044	69	4	(no)	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 69-5	TOI044	69	5	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	End=138.61	_	_	_	_
 70-0	TOR001	70	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=137.49	_	_	_	0-2(17)

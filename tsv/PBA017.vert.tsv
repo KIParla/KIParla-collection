@@ -1134,7 +1134,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 188-13	BOI080	188	13	fuori	fuori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-14	BOI080	188	14	da:	da	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
 188-15	BOI080	188	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-188-16	BOI080	188	16	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+188-16	BOI080	188	16	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 188-17	BOI080	188	17	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-18	BOI080	188	18	nuovo	nuovo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 188-19	BOI080	188	19	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2090,7 +2090,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 362-0	BOI080	362	0	[xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=677.378	_	_	_	0-3(105)
 362-1	BOI080	362	1	pian	pian	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(105)
 362-2	BOI080	362	2	piano]	piano	_	_	_	_	_	linguistic	_	_	_	End=678.045	_	_	_	0-5(105)
-363-0	BOI080	363	0	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=678.441	_	_	_	_
+363-0	BOI080	363	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=678.441	_	_	_	_
 363-1	BOI080	363	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 363-2	BOI080	363	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 363-3	BOI080	363	3	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2256,7 +2256,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 391-3	BOI081	391	3	compariamo	compariamo	_	_	_	_	_	linguistic	_	_	_	End=730.495	_	_	_	_
 392-0	BOI080	392	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=730.603	_	_	_	_
 392-1	BOI080	392	1	basta	basta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-392-2	BOI080	392	2	c(io)é	cioé	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
+392-2	BOI080	392	2	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 392-3	BOI080	392	3	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-4	BOI080	392	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-5	BOI080	392	5	trovo	trovo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

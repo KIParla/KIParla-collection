@@ -11972,7 +11972,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2285-4	PSB073	2285	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2285-5	PSB073	2285	5	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2285-6	PSB073	2285	6	che:	che	_	_	_	_	_	linguistic	_	_	_	End=4217.172	2x1	_	_	_
-2286-0	PSB074	2286	0	[cioe]	cioe	_	_	_	_	_	linguistic	_	_	_	Begin=4214.856|End=4215.323	_	_	_	0-4(602)
+2286-0	PSB074	2286	0	[cioè]	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=4214.856|End=4215.323	_	_	_	0-4(602)
 2287-0	PSB073	2287	0	chi	chi	_	_	_	_	_	linguistic	_	_	_	Begin=4217.534	_	_	_	_
 2287-1	PSB073	2287	1	mangia	mangia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2287-2	PSB073	2287	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
