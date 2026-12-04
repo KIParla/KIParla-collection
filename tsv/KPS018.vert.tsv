@@ -5631,8 +5631,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 990-7	PKP138	990	_	_	7	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 990-8	PKP138	990	_	_	8	gra:nde	grande	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 990-9	PKP138	990	_	_	9	e:	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x1	_	_	_
-990-10	PKP138	990	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-990-11	PKP138	990	_	_	11	[non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(237)
+990-10	PKP138	990	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(237)
+990-11	PKP138	990	_	_	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(237)
 990-12	PKP138	990	_	_	12	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(237)
 990-13	PKP138	990	_	_	13	pote]vamo	potevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(237)
 990-14	PKP138	990	_	_	14	tene:re	tenere	_	_	_	_	_	linguistic	_	_	_	End=2023.712	3x1	_	_	_

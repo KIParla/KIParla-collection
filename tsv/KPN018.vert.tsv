@@ -35,8 +35,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 9-0	PKP145	9	_	_	0	[non	non	_	_	_	_	_	linguistic	_	_	_	Begin=16.96	_	_	_	0-3(1)
 9-1	PKP145	9	_	_	1	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(1)
 9-2	PKP145	9	_	_	2	più]	più	_	_	_	_	_	linguistic	_	_	_	End=17.84	_	_	_	0-3(1)
-10-0	PKP146	10	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=16.99	_	_	_	0-2(1)
-10-1	PKP146	10	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+10-0	PKP146	10	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=16.99	_	_	_	0-2(1)
+10-1	PKP146	10	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(1)
 10-2	PKP146	10	_	_	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 10-3	PKP146	10	_	_	3	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 10-4	PKP146	10	_	_	4	pareva	pareva	_	_	_	_	_	linguistic	_	_	_	End=18.71	_	_	_	_
@@ -231,8 +231,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 37-7	PKP145	37	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 37-8	PKP145	37	_	_	8	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(8)
 37-9	PKP145	37	_	_	9	la~]	la~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=84.74	_	_	_	0-3(8)
-38-0	PKP146	38	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=84.21	_	_	_	0-2(8)
-38-1	PKP146	38	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+38-0	PKP146	38	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=84.21	_	_	_	0-2(8)
+38-1	PKP146	38	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(8)
 38-2	PKP146	38	_	_	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 38-3	PKP146	38	_	_	3	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 38-4	PKP146	38	_	_	4	lavora	lavora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -423,8 +423,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 63-1	PKP146	63	_	_	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-2	PKP146	63	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-3	PKP146	63	_	_	3	scrivania	scrivania	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-63-4	PKP146	63	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-63-5	PKP146	63	_	_	5	[<ottanta>]	ottanta	_	_	_	_	_	linguistic	_	_	_	End=135.31	_	Slow=0-7	_	0-7(22)
+63-4	PKP146	63	_	_	4	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(22)
+63-5	PKP146	63	_	_	5	<ottanta>]	ottanta	_	_	_	_	_	linguistic	_	_	_	End=135.31	_	Slow=0-7	_	0-7(22)
 64-0	PKP145	64	_	_	0	[sarà::	sarà	_	_	_	_	_	linguistic	_	_	_	Begin=133.78	3x2	_	_	0-4(22)
 64-1	PKP145	64	_	_	1	ottanta]	ottanta	_	_	_	_	_	linguistic	_	_	_	End=135.32	_	_	_	0-7(22)
 65-0	PKP106	65	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=136.8	_	_	_	_
@@ -498,8 +498,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 72-8	PKP146	72	_	_	8	di	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 72-9	PKP146	72	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 72-10	PKP146	72	_	_	10	(dronalin)	dronalin	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	0-8(1)	_
-72-11	PKP146	72	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-72-12	PKP146	72	_	_	12	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(24)
+72-11	PKP146	72	_	_	11	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(24)
+72-12	PKP146	72	_	_	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(24)
 72-13	PKP146	72	_	_	13	assorbe]	assorbe	_	_	_	_	_	linguistic	_	_	_	End=157.35	_	_	_	0-7(24)
 73-0	PKP106	73	_	_	0	[altre	altre	_	_	_	_	_	linguistic	_	_	_	Begin=155.91	_	_	_	0-5(24)
 73-1	PKP106	73	_	_	1	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(24)
@@ -1526,8 +1526,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 209-3	PKP145	209	_	_	3	a	a	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 209-4	PKP145	209	_	_	4	farglielo	farglielo	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 209-5	PKP145	209	_	_	5	fare?°	fare	_	_	_	_	_	linguistic	_	Intonation=Rising|PauseAfter=Yes|Volume=Low	_	_	_	_	_	_
-209-6	PKP145	209	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-209-7	PKP145	209	_	_	7	[dev]ono	devono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
+209-6	PKP145	209	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(56)
+209-7	PKP145	209	_	_	7	dev]ono	devono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
 209-8	PKP145	209	_	_	8	crearsi	crearsi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 209-9	PKP145	209	_	_	9	loro,	loro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 209-10	PKP145	209	_	_	10	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2930,7 +2930,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 372-11	PKP145	372	_	_	11	la:	la	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 372-12	PKP145	372	_	_	12	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 372-13	PKP145	372	_	_	13	lezioni	lezioni	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-372-14	PKP145	372	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+372-14	PKP145	372	_	_	14	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(86)
 372-15	PKP145	372	_	_	15	<fuggiamo>	fuggiamo	_	_	_	_	_	linguistic	_	_	_	End=1104.0	_	Slow=0-8	_	_
 373-0	PKP106	373	_	_	0	[fuggiamo]?	fuggiamo	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=1102.4|End=1103.14	_	_	_	0-8(86)
 374-0	PKP145	374	_	_	0	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1105.18	_	_	_	_
@@ -2938,8 +2938,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 374-2	PKP145	374	_	_	2	pendere	pendere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-3	PKP145	374	_	_	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-4	PKP145	374	_	_	4	palline	palline	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-374-5	PKP145	374	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-374-6	PKP145	374	_	_	6	[di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(87)
+374-5	PKP145	374	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(87)
+374-6	PKP145	374	_	_	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(87)
 374-7	PKP145	374	_	_	7	na]tale	natale	_	_	_	_	_	linguistic	_	_	_	End=1108.75	_	_	_	0-2(87)
 375-0	PKP106	375	_	_	0	[di	di	_	_	_	_	_	linguistic	_	_	_	Begin=1107.1	_	_	_	0-2(87)
 375-1	PKP106	375	_	_	1	natale]?	natale	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1108.14	_	_	_	0-6(87)

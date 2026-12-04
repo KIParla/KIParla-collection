@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2010.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2010.mp3" />
     </HEADER>
@@ -4639,7 +4639,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a204" ANNOTATION_REF="a203">
-                <ANNOTATION_VALUE>e::: quindi sarà difficile trovare qualcuno all'altezza però:: ci proviamo si spera (.) [si spe~ s~ esatto. si spera di vivere un al]tro anno tranquillo e affiatato come questo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: quindi sarà difficile trovare qualcuno all'altezza però:: ci proviamo si spera [(.) si spe~ s~ esatto. si spera di vivere un al]tro anno tranquillo e affiatato come questo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4919,7 +4919,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a418" ANNOTATION_REF="a417">
-                <ANNOTATION_VALUE>e::: perché: è stato anche un discorso di mettersi in gioco, essendo [che a] fine anno c'è stato il saggio, con tutta (.) con tutto il nostro team=e: si è trattato di fare anche il saggio,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: perché: è stato anche un discorso di mettersi in gioco, essendo [che a] fine anno c'è stato il saggio, con tutta [(.)] con tutto il nostro team=e: si è trattato di fare anche il saggio,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5109,7 +5109,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a546" ANNOTATION_REF="a545">
-                <ANNOTATION_VALUE>e quindi faccio solo a rana. son diventato bravissimo a rana. cioè son~ &gt;secondo me&lt; potrei tentare le olimpiadi tranquillamente faccio dei [tempi incredibi~] (.) solo in rana.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi faccio solo a rana. son diventato bravissimo a rana. cioè son~ &gt;secondo me&lt; potrei tentare le olimpiadi tranquillamente faccio dei [tempi incredibi~ (.)] solo in rana.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5129,7 +5129,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a558" ANNOTATION_REF="a557">
-                <ANNOTATION_VALUE>ma perché è simile alla rana. quindi (.) [esat]to.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma perché è simile alla rana. quindi [(.) esat]to.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5164,7 +5164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a582" ANNOTATION_REF="a581">
-                <ANNOTATION_VALUE>e::: unito alla sforzo fisico, ti permette di:: di dahrti. la carica per[=eh] per combatterli e uscire di lì con, [con::] uno spirito diverso ((ride)) (.) [una carica nuo]va:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: unito alla sforzo fisico, ti permette di:: di dahrti. la carica per[=eh] per combatterli e uscire di lì con, [con::] uno spirito diverso ((ride)) [(.) una carica nuo]va:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5309,12 +5309,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a692" ANNOTATION_REF="a691">
-                <ANNOTATION_VALUE>[ho ancora un a:nno::, sì], sì dai ho ancora:, molti esami (.) [poi pensa::re ancora alla] te:si a cui pensa:re: tante cose quindi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ho ancora un a:nno::, sì], sì dai ho ancora:, molti esami [(.) poi pensa::re ancora alla] te:si a cui pensa:re: tante cose quindi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a698" ANNOTATION_REF="a697">
-                <ANNOTATION_VALUE>esami solo più quello d~ quelli del terzo anno che:: sono ta:nti. quindi:: (.) da[ranno::] daranno modo di:: tenerci occupati,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esami solo più quello d~ quelli del terzo anno che:: sono ta:nti. quindi:: [(.)] da[ranno::] daranno modo di:: tenerci occupati,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5364,7 +5364,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a742" ANNOTATION_REF="a741">
-                <ANNOTATION_VALUE>complicato da (.) [com]plicato da dire::: c'è chi:: mi definisce:: psicopatico.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>complicato da [(.) com]plicato da dire::: c'è chi:: mi definisce:: psicopatico.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5489,7 +5489,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a828" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>[essendo psicopatico esattamente mi è anche più facile, fare queste variazioni, sì esatto], (.) e:::h poi non lo so. trovo che:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[essendo psicopatico esattamente mi è anche più facile, fare queste variazioni, sì esatto, (.)] e:::h poi non lo so. trovo che:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

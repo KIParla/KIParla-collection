@@ -4900,8 +4900,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 971-7	PKP013	971	_	_	7	nei	nei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 971-8	PKP013	971	_	_	8	posti::	posti	_	_	_	_	_	linguistic	_	_	_	End=1532.9	4x2	_	_	_
 972-0	PKP015	972	_	_	0	[°così°]	così	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1533.04|End=1533.45	_	_	_	0-4(301)
-973-0	PKP013	973	_	_	0	[così]	così	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1533.25	_	_	_	0-4(301)
-973-1	PKP013	973	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+973-0	PKP013	973	_	_	0	[così	così	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1533.25	_	_	_	0-4(301)
+973-1	PKP013	973	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(301)
 973-2	PKP013	973	_	_	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=1534.21	_	_	_	_
 974-0	PKP018	974	_	_	0	°se	se	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1535.86	_	_	_	_
 974-1	PKP018	974	_	_	1	vi	vi	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
@@ -7887,8 +7887,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1481-2	PKP018	1481	_	_	2	è	è	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-1(469)
 1481-3	PKP018	1481	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(469)
 1481-4	PKP018	1481	_	_	4	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(469)
-1481-5	PKP018	1481	_	_	5	ascoltami]	ascoltami	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-9(469)
-1481-6	PKP018	1481	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1481-5	PKP018	1481	_	_	5	ascoltami	ascoltami	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-9(469)
+1481-6	PKP018	1481	_	_	6	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(469)
 1481-7	PKP018	1481	_	_	7	bisogna	bisogna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1481-8	PKP018	1481	_	_	8	>fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=2423.715	_	Fast=0-4	_	_
 1482-0	PKP013	1482	_	_	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2421.155	_	_	_	0-2(469)

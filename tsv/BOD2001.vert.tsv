@@ -524,7 +524,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 50-5	BO014	50	_	_	5	anno	anno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-6	BO014	50	_	_	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-7	BO014	50	_	_	7	salisburgo,	salisburgo	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-50-8	BO014	50	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+50-8	BO014	50	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(15)
 50-9	BO014	50	_	_	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-10	BO014	50	_	_	10	austria	austria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-11	BO014	50	_	_	11	pe:r	per	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_

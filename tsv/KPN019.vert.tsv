@@ -1799,8 +1799,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 240-3	PKP030	240	_	_	3	li]vello	livello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(97)
 240-4	PKP030	240	_	_	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-5	PKP030	240	_	_	5	commercio	commercio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-240-6	PKP030	240	_	_	6	sicurame[nte]	sicuramente	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	8-11(98)
-240-7	PKP030	240	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+240-6	PKP030	240	_	_	6	sicurame[nte	sicuramente	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	8-11(98)
+240-7	PKP030	240	_	_	7	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(98)
 240-8	PKP030	240	_	_	8	°ci	ci	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 240-9	PKP030	240	_	_	9	hanno	hanno	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 240-10	PKP030	240	_	_	10	marciato	marciato	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
@@ -2940,8 +2940,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 402-19	PKP009	402	_	_	19	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(142)
 402-20	PKP009	402	_	_	20	che]	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(142)
 402-21	PKP009	402	_	_	21	che	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-402-22	PKP009	402	_	_	22	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-402-23	PKP009	402	_	_	23	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(143)
+402-22	PKP009	402	_	_	22	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(143)
+402-23	PKP009	402	_	_	23	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(143)
 402-24	PKP009	402	_	_	24	ghe	ghe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(143)
 402-25	PKP009	402	_	_	25	tagia	tagia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(143)
 402-26	PKP009	402	_	_	26	el	el	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(143)
@@ -2975,8 +2975,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 404-18	PKP030	404	_	_	18	inverso	inverso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 404-19	PKP030	404	_	_	19	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 404-20	PKP030	404	_	_	20	fette	fette	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-404-21	PKP030	404	_	_	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-404-22	PKP030	404	_	_	22	[>perch]é	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	0-5(144)
+404-21	PKP030	404	_	_	21	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(144)
+404-22	PKP030	404	_	_	22	>perch]é	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	0-5(144)
 404-23	PKP030	404	_	_	23	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 404-24	PKP030	404	_	_	24	no<	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 404-25	PKP030	404	_	_	25	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

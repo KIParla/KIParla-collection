@@ -610,8 +610,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 107-14	TOR009	107	_	_	14	extracomunitari	extracomunitari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 107-15	TOR009	107	_	_	15	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 107-16	TOR009	107	_	_	16	[hanno]	hanno	_	_	_	_	_	linguistic	_	_	_	End=307.606	_	_	_	0-5(37)
-108-0	TOI070	108	_	_	0	[mah]	mah	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=307.015	_	_	_	0-3(37)
-108-1	TOI070	108	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+108-0	TOI070	108	_	_	0	[mah	mah	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=307.015	_	_	_	0-3(37)
+108-1	TOI070	108	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(37)
 108-2	TOI070	108	_	_	2	sapess[e::::]	sapesse	_	_	_	_	_	linguistic	_	_	_	End=309.401	6x4	_	_	6-7(38)
 109-0	TOR009	109	_	_	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=308.606	_	_	_	0-4(38)
 109-1	TOR009	109	_	_	1	adesso]	adesso	_	_	_	_	_	linguistic	_	_	_	End=309.401	_	_	_	0-6(38)
@@ -1709,8 +1709,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 294-2	TOI070	294	_	_	2	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 294-3	TOI070	294	_	_	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 294-4	TOI070	294	_	_	4	fiat	fiat	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-294-5	TOI070	294	_	_	5	[eh]	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(96)
-294-6	TOI070	294	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+294-5	TOI070	294	_	_	5	[eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(96)
+294-6	TOI070	294	_	_	6	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(96)
 294-7	TOI070	294	_	_	7	nient'	nient'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 294-8	TOI070	294	_	_	8	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 294-9	TOI070	294	_	_	9	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6249,8 +6249,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 992-6	TOI069	992	_	_	6	che::::	che	_	_	_	_	_	linguistic	_	_	_	_	2x4	_	_	_
 992-7	TOI069	992	_	_	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 992-8	TOI069	992	_	_	8	che	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-992-9	TOI069	992	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-992-10	TOI069	992	_	_	10	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(268)
+992-9	TOI069	992	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(268)
+992-10	TOI069	992	_	_	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(268)
 992-11	TOI069	992	_	_	11	capit]ava	capitava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(268)
 992-12	TOI069	992	_	_	12	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 992-13	TOI069	992	_	_	13	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6350,8 +6350,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1007-3	TOI069	1007	_	_	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1007-4	TOI069	1007	_	_	4	famiglia	famiglia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1007-5	TOI069	1007	_	_	5	giù	giù	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1007-6	TOI069	1007	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1007-7	TOI069	1007	_	_	7	[infat]ti	infatti	_	_	_	_	_	linguistic	_	_	_	End=2793.606	_	_	_	0-5(270)
+1007-6	TOI069	1007	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(270)
+1007-7	TOI069	1007	_	_	7	infat]ti	infatti	_	_	_	_	_	linguistic	_	_	_	End=2793.606	_	_	_	0-5(270)
 1008-0	TOR009	1008	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2792.606	_	_	_	0-2(270)
 1008-1	TOR009	1008	_	_	1	é	é	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(270)
 1008-2	TOR009	1008	_	_	2	vero]	vero	_	_	_	_	_	linguistic	_	_	_	End=2793.307	_	_	_	0-4(270)

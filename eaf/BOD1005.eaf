@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD1005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD1005.mp3" />
     </HEADER>
@@ -7678,7 +7678,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a64" ANNOTATION_REF="a63">
-                <ANNOTATION_VALUE>su::l mhmh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>su::l mmh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8033,7 +8033,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a210" ANNOTATION_REF="a209">
-                <ANNOTATION_VALUE>eh vi sentite tutti molto famigliari con</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh vi sentite tutti molto familiare con</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8188,7 +8188,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a278" ANNOTATION_REF="a277">
-                <ANNOTATION_VALUE>non ics uguale a y</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ics uguale a ipsilon</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8463,7 +8463,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a390" ANNOTATION_REF="a389">
-                <ANNOTATION_VALUE>e esitono esa~ esistono al massimo due studenti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e esistono esa~ esistono al massimo due studenti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8498,7 +8498,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a404" ANNOTATION_REF="a403">
-                <ANNOTATION_VALUE>emme di ipsilon quindi questo mi dice che esitono due studenti che mandano messaggi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>emme di ipsilon quindi questo mi dice che esistono due studenti che mandano messaggi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8508,7 +8508,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a408" ANNOTATION_REF="a407">
-                <ANNOTATION_VALUE>son distinti e ics è diverso quindi esitono almeno due fino a qui ho detto che esitono (almeno) due</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>son distinti e ics è diverso quindi esistono almeno due fino a qui ho detto che esistono (almeno) due</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8603,7 +8603,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a446" ANNOTATION_REF="a445">
-                <ANNOTATION_VALUE>anche in filosofia del linguaggio quindi chunque di voi faccia un corso in filosofia del linguaggio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche in filosofia del linguaggio quindi chiunque di voi faccia un corso in filosofia del linguaggio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8613,7 +8613,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a450" ANNOTATION_REF="a449">
-                <ANNOTATION_VALUE>e le abbiamo fatte non mi riordo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e le abbiamo fatte non mi ricordo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8758,7 +8758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a508" ANNOTATION_REF="a507">
-                <ANNOTATION_VALUE>che è quello che abbiamofatto finora nela nostro linguaggio costanti individuali.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che è quello che abbiamo fatto finora nela nostro linguaggio costanti individuali.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8813,7 +8813,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>è dicimo così all'interno del contesto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è diciamo così all'interno del contesto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8873,7 +8873,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a554" ANNOTATION_REF="a553">
-                <ANNOTATION_VALUE>però m:=e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però m:h=e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8898,7 +8898,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a564" ANNOTATION_REF="a563">
-                <ANNOTATION_VALUE>dei temrini molto complessi va bene dei termini iota</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dei termini molto complessi va bene dei termini iota</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8993,7 +8993,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a602" ANNOTATION_REF="a601">
-                <ANNOTATION_VALUE>nel linguaggio naturale se midicono il re di francia è calvo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nel linguaggio naturale se mi dicono il re di francia è calvo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9013,7 +9013,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a610" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>la costruzione linguistica più compelssa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la costruzione linguistica più complessa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9693,7 +9693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a884" ANNOTATION_REF="a883">
-                <ANNOTATION_VALUE>(tipiche di) un'azione piuttosto che xx di unxxx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(tipiche di) un'azione piuttosto che xx di un xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9753,7 +9753,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a908" ANNOTATION_REF="a907">
-                <ANNOTATION_VALUE>e avete gli appunti il concetto di scrittura pe run linguaggio erre uno,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e avete gli appunti il concetto di scrittura per un linguaggio erre uno,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9793,7 +9793,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a924" ANNOTATION_REF="a923">
-                <ANNOTATION_VALUE>seomantica per un linguaggio erre uno,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>semantica per un linguaggio erre uno,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9928,7 +9928,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a978" ANNOTATION_REF="a977">
-                <ANNOTATION_VALUE>eh lo vuole spiegare lei il (processo fondazionale) della mtematica della massima importanza no: almeno allora ascolti.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh lo vuole spiegare lei il (processo fondazionale) della matematica della massima importanza no: almeno allora ascolti.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10273,7 +10273,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1116" ANNOTATION_REF="a1115">
-                <ANNOTATION_VALUE>può temrinare con zero uguale a uno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>può terminare con zero uguale a uno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10783,12 +10783,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1320" ANNOTATION_REF="a1319">
-                <ANNOTATION_VALUE>vabbè è centrale ecco è centrale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbe è centrale ecco è centrale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1322" ANNOTATION_REF="a1321">
-                <ANNOTATION_VALUE>nell'atività e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nell'attività e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10863,7 +10863,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1352" ANNOTATION_REF="a1351">
-                <ANNOTATION_VALUE>però chi ha già qualche domanda ora si rispone.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però chi ha già qualche domanda ora si risponde.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11593,7 +11593,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1648" ANNOTATION_REF="a1647">
-                <ANNOTATION_VALUE>ics non occorra in b.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ics non occorra in bi.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11793,7 +11793,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1728" ANNOTATION_REF="a1727">
-                <ANNOTATION_VALUE>d'ccordo?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>d'accordo?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11913,7 +11913,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1776" ANNOTATION_REF="a1775">
-                <ANNOTATION_VALUE>allora esiste un ipsilono esiste un xx eh xx uguali eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora esiste un ipsilon esiste un xx eh xx uguali eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12178,17 +12178,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1882" ANNOTATION_REF="a1881">
-                <ANNOTATION_VALUE>come con le forze logiche le forze logiche riguardano no end e o.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come con le forze logiche le forze logiche riguardano not and e o.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1884" ANNOTATION_REF="a1883">
-                <ANNOTATION_VALUE>e allroa qui voi cosa fareste?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e allora qui voi cosa fareste?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1886" ANNOTATION_REF="a1885">
-                <ANNOTATION_VALUE>semplicemente sotituite</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>semplicemente sostituite</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12413,12 +12413,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1982" ANNOTATION_REF="a1981">
-                <ANNOTATION_VALUE>lei può applicare quello che vuole l'importante è che il risultato finale contenga solo i connettivi bureani.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lei può applicare quello che vuole l'importante è che il risultato finale contenga solo i connettivi booleani.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1984" ANNOTATION_REF="a1983">
-                <ANNOTATION_VALUE>not end or.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>not and or.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12543,7 +12543,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2038" ANNOTATION_REF="a2037">
-                <ANNOTATION_VALUE>benisismo fino a qui ci siamo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>benissimo. fino a qui ci siamo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12733,7 +12733,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2114" ANNOTATION_REF="a2113">
-                <ANNOTATION_VALUE>e::h sugli atomi me ne sono quasi liberata perché io ho gli atomi e la negazione degli atomi e poi combino con gli operatori end e o va bene?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h sugli atomi me ne sono quasi liberata perché io ho gli atomi e la negazione degli atomi e poi combino con gli operatori and e or va bene?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12863,7 +12863,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2166" ANNOTATION_REF="a2165">
-                <ANNOTATION_VALUE>facciamo cinque minuti di intervallopoi riprendiamo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>facciamo cinque minuti di intervallo poi riprendiamo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -12982,7 +12982,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1364" ANNOTATION_REF="a1363">
-                <ANNOTATION_VALUE>((domanda_incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((uno_studente_fa_una_domanda_incomprensibile))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12992,27 +12992,27 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1898" ANNOTATION_REF="a1897">
-                <ANNOTATION_VALUE>((incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((parla_uno_studente))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1902" ANNOTATION_REF="a1901">
-                <ANNOTATION_VALUE>((incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((parla_uno_studente))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1980" ANNOTATION_REF="a1979">
-                <ANNOTATION_VALUE>((domanda_incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((una_studentessa_fa_una_domanda))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1986" ANNOTATION_REF="a1985">
-                <ANNOTATION_VALUE>((domanda_incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((una_studentessa_fa_una_domanda))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1998" ANNOTATION_REF="a1997">
-                <ANNOTATION_VALUE>((domanda_incomprensibile))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((una_studentessa_fa_una_domanda))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

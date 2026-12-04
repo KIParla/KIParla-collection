@@ -5816,7 +5816,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1030-1	BOI078	1030	_	_	1	con]	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(371)
 1030-2	BOI078	1030	_	_	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1030-3	BOI078	1030	_	_	3	coinquiline	coinquiline	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1030-4	BOI078	1030	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1030-4	BOI078	1030	_	_	4	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(464)
 1030-5	BOI078	1030	_	_	5	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1030-6	BOI078	1030	_	_	6	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1030-7	BOI078	1030	_	_	7	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5824,8 +5824,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1030-9	BOI078	1030	_	_	9	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1030-10	BOI078	1030	_	_	10	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1030-11	BOI078	1030	_	_	11	conqui[lini]	conquilini	_	_	_	_	_	linguistic	_	_	_	End=1652.006	_	_	_	6-10(373)
-1031-0	BOR020	1031	_	_	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1650.577|End=1650.854	0x1	_	_	0-2(373)
-1032-0	BOR020	1032	_	_	0	[appu]nto	appunto	_	_	_	_	_	linguistic	_	_	_	Begin=1651.791	_	_	_	0-4(372)
+1031-0	BOR020	1031	_	_	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1650.577|End=1650.854	0x1	_	_	0-2(464)
+1032-0	BOR020	1032	_	_	0	[appu]nto	appunto	_	_	_	_	_	linguistic	_	_	_	Begin=1651.791	_	_	_	0-4(373)
 1032-1	BOR020	1032	_	_	1	>dico<	dico	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 1032-2	BOR020	1032	_	_	2	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1032-3	BOR020	1032	_	_	3	futuro?	futuro	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1653.33	_	_	_	_

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:52+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA3008.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA3008.mp3" />
     </HEADER>
@@ -8151,7 +8151,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>non ho la la fase intemedia che hanno tutti prima di tornare seri.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ho la la fase intermedia che hanno tutti prima di tornare seri.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8336,7 +8336,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a366" ANNOTATION_REF="a365">
-                <ANNOTATION_VALUE>e:h e allora praticamente: uno degli organizzatori italiani m'(ha detto che potevo dormire da lui quella notte,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h e allora praticamente: uno degli organizzatori italiani m'ha detto che potevo dormire da lui quella notte,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8636,7 +8636,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a538" ANNOTATION_REF="a537">
-                <ANNOTATION_VALUE>[°x~ xx] talmente che xx io mi sono cagato addosso perché xx cioè una figura di merda x una persona (inespressiva).°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[°x xx] talmente che xx io mi sono cagato addosso perché xx cioè una figura di merda x una persona (inespressiva).°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9241,7 +9241,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a978" ANNOTATION_REF="a977">
-                <ANNOTATION_VALUE>eh ha detto che era giacomo noventa e invece era giacomo magrini ma era chiaro che tanto è stato un brusio nella platea (.) lui si è dovuto interrompere ha detto prego e qualcuno ha gridato &lt;è magrini:&gt;,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ha detto che era giacomo noventa e invece era giacomo magrini ma era chiaro che tanto, è stato un brusio nella platea (.) lui si è dovuto interrompere ha detto prego e qualcuno ha gridato &lt;è magrini:&gt;,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9576,7 +9576,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1218" ANNOTATION_REF="a1217">
-                <ANNOTATION_VALUE>[però: (.) per~] no io sono a~ eh andato via pensando che quello fosse una frecciatina che verdi mi avess~ mi avesse smerdato e nessuno mi avev mi avesse fatto mh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però: (.) per~] no io sono a~ eh andato via pensando che quello fosse una frecciatina che verdi mi avess~ mi avesse smerdato e nessuno mi avev~ mi avesse fatto mh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10096,12 +10096,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1568" ANNOTATION_REF="a1567">
-                <ANNOTATION_VALUE>e quindi ho pensato che alla fine erano erano troppe segne mentali.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi ho pensato che alla fine erano erano troppe seghe mentali.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1570" ANNOTATION_REF="a1569">
-                <ANNOTATION_VALUE>perché io su x~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché io su x</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10196,7 +10196,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1688" ANNOTATION_REF="a1687">
-                <ANNOTATION_VALUE>sei un nerovso:: creativo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sei un nervoso:: creativo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10256,7 +10256,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1748" ANNOTATION_REF="a1747">
-                <ANNOTATION_VALUE>xx~ è giusto no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx è giusto no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10446,7 +10446,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1922" ANNOTATION_REF="a1921">
-                <ANNOTATION_VALUE>[il xxcci i]l x[x~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il xxcci i]l x[x]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10521,7 +10521,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2000" ANNOTATION_REF="a1999">
-                <ANNOTATION_VALUE>fa la barba (.) a chi non se la fa da sè.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fa la barba (.) a chi non se la fa da sé.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10536,7 +10536,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2008" ANNOTATION_REF="a2007">
-                <ANNOTATION_VALUE>un barbiere (.) fa la barba a chi non si fa la barba da sè.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un barbiere (.) fa la barba a chi non si fa la barba da sé.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10571,7 +10571,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2042" ANNOTATION_REF="a2041">
-                <ANNOTATION_VALUE>[no perché lui la fa a chi non se la fa da sè].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no perché lui la fa a chi non se la fa da sé].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10686,7 +10686,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2148" ANNOTATION_REF="a2147">
-                <ANNOTATION_VALUE>praticamernte c~ eh ne ne nei primi del [novecento],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>praticamente c~ eh ne ne nei primi del [novecento],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11501,7 +11501,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3150" ANNOTATION_REF="a3149">
-                <ANNOTATION_VALUE>klar klaus in realtà non è è: u:nn,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>klar klaus in realtà non è è: u:n:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11926,7 +11926,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3756" ANNOTATION_REF="a3755">
-                <ANNOTATION_VALUE>e::h=la cacca e la p~ la pipì: (.) sono x~ invece di essere as~ e::h=mh un posto (.) unico,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h=la cacca e la p~ la pipì: (.) sono x invece di essere as~ e::h=mh un posto (.) unico,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12126,7 +12126,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3998" ANNOTATION_REF="a3997">
-                <ANNOTATION_VALUE>&lt;papà&gt;,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;papà&gt;.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15990,7 +15990,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a276" ANNOTATION_REF="a275">
-                <ANNOTATION_VALUE>[no dai il cove]gno IL CONVEGNO.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no dai il conve]gno IL CONVEGNO.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16055,7 +16055,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a376" ANNOTATION_REF="a375">
-                <ANNOTATION_VALUE>[a:h]carini.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a:h] carini.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16080,7 +16080,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a434" ANNOTATION_REF="a433">
-                <ANNOTATION_VALUE>[x]x x[x]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[x]x x[x] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16140,7 +16140,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a502" ANNOTATION_REF="a501">
-                <ANNOTATION_VALUE>paura della (.) xx~ ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>paura della (.) xx ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16690,7 +16690,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1454" ANNOTATION_REF="a1453">
-                <ANNOTATION_VALUE>[che bello che ci sei arrivato] a ventanni xx xx sei arrivato.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che bello che ci sei arrivato] a vent'anni xx xx sei arrivato.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16970,12 +16970,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1874" ANNOTATION_REF="a1873">
-                <ANNOTATION_VALUE>ma è la sin[drome dell'impostore] io te lo [dico da ventanni sì].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma è la sin[drome dell'impostore] io te lo [dico da vent'anni sì].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1880" ANNOTATION_REF="a1879">
-                <ANNOTATION_VALUE>[sì si xx sindrome] dell'impostore (.) io e lui siamo (proprio) prototipici malati da [sindrome dell'impostore].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì sì xx sindrome] dell'impostore (.) io e lui siamo (proprio) prototipici malati da [sindrome dell'impostore].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16995,7 +16995,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1902" ANNOTATION_REF="a1901">
-                <ANNOTATION_VALUE>erao i sofi[sti].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>erano i sofi[sti].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17825,7 +17825,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2800" ANNOTATION_REF="a2799">
-                <ANNOTATION_VALUE>e:h nien~ cioè e::h=m:h vabbè x~ (.) cosa xx cosa?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h nien~ cioè e::h=m:h vabbè x (.) cosa xx cosa?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18400,7 +18400,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3296" ANNOTATION_REF="a3295">
-                <ANNOTATION_VALUE>[&lt;co]mpletamente banale&gt; senza il minino di,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&lt;co]mpletamente banale&gt; senza il minimo di,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18490,7 +18490,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3346" ANNOTATION_REF="a3345">
-                <ANNOTATION_VALUE>bravo a lilla premioil nobel per la letteratura l'anno prossimo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bravo a lilla premio nobel per la letteratura l'anno prossimo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18590,7 +18590,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3414" ANNOTATION_REF="a3413">
-                <ANNOTATION_VALUE>no non gli xxx~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no non gli xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18655,7 +18655,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3470" ANNOTATION_REF="a3469">
-                <ANNOTATION_VALUE>m:h vedi che sono soltanto state ((ride)) alle sue parole mh c'è una ingenuità incredibile se uno non contenutalizzasse,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h vedi che sono soltanto state ((ride)) alle sue parole mh c'è una ingenuità incredibile se uno non contestualizzasse,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18665,7 +18665,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3474" ANNOTATION_REF="a3473">
-                <ANNOTATION_VALUE>c'è una [xxx~],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è una [xxx],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18850,7 +18850,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3684" ANNOTATION_REF="a3683">
-                <ANNOTATION_VALUE>ma x~ da dove viene proctologo?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma x da dove viene proctologo?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18970,7 +18970,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3868" ANNOTATION_REF="a3867">
-                <ANNOTATION_VALUE>è: dovuto al fatto che squirting cioè il liquido dello squirting non esce dallo stesso buco. anche se è diffiicle capire.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è: dovuto al fatto che squirting cioè il liquido dello squirting non esce dallo stesso buco. anche se è diffiicile capire.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22369,7 +22369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1752" ANNOTATION_REF="a1751">
-                <ANNOTATION_VALUE>xxx~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22479,7 +22479,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1894" ANNOTATION_REF="a1893">
-                <ANNOTATION_VALUE>[quella è (phatos) logico].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[quella è (pathos) logico].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22569,17 +22569,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2028" ANNOTATION_REF="a2027">
-                <ANNOTATION_VALUE>cioè chi se la fa da sè prima che lui faccia la barba.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè chi se la fa da sé prima che lui faccia la barba.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2032" ANNOTATION_REF="a2031">
-                <ANNOTATION_VALUE>[cioè (.) lui fa la barba a chi non se la fa da sè quin]di (.) se non se la fa da sè lui fa la barba una volta che ha fatto la barba l'a[zione è passa]ta.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè (.) lui fa la barba a chi non se la fa da sé quin]di (.) se non se la fa da sé lui fa la barba una volta che ha fatto la barba l'a[zione è passa]ta.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2038" ANNOTATION_REF="a2037">
-                <ANNOTATION_VALUE>e no pe[rò lu:i ha questa cosa ha questa: legge che lui la fa da sè].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e no pe[rò lu:i ha questa cosa ha questa: legge che lui la fa da sé].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22614,12 +22614,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2070" ANNOTATION_REF="a2069">
-                <ANNOTATION_VALUE>a chi non la fa da sè.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a chi non la fa da sé.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2074" ANNOTATION_REF="a2073">
-                <ANNOTATION_VALUE>quando la persona non la fa da sè?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando la persona non la fa da sé?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22629,7 +22629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2078" ANNOTATION_REF="a2077">
-                <ANNOTATION_VALUE>quindi immagino il barbiere che controlla se lui ti fa la barba da: mh da te, da sè come si dice.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi immagino il barbiere che controlla se lui ti fa la barba da: mh da te, da sé come si dice.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23224,7 +23224,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3006" ANNOTATION_REF="a3005">
-                <ANNOTATION_VALUE>su x~ su antigone non c'è il n[umero].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>su x su antigone non c'è il n[umero].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23784,7 +23784,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3814" ANNOTATION_REF="a3813">
-                <ANNOTATION_VALUE>na=mh esce sempre da x~ [è solo mh xx xx xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>na=mh esce sempre da x [è solo mh xx xx xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

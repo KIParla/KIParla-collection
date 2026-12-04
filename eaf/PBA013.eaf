@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T20:30:44+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:26+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBA013.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBA013.mp3" />
     </HEADER>
@@ -7054,7 +7054,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>quant'è? nemmeno tre anni, (.) però da una parte già ti capisco perché (.) per me</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quant'è? nemmeno tre anni, [(.)] però da una parte già ti capisco perché (.) per me</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9479,7 +9479,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3350" ANNOTATION_REF="a3349">
-                <ANNOTATION_VALUE>gianni (.) [pin]o</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gianni [(.) pin]o</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9564,7 +9564,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3406" ANNOTATION_REF="a3405">
-                <ANNOTATION_VALUE>ruba (.) il pezzo lo [va a i]ncidere (.) [e lui] ((ride)) praticamente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ruba (.) il pezzo lo [va a i]ncidere [(.) e lui] ((ride)) praticamente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9824,7 +9824,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3682" ANNOTATION_REF="a3681">
-                <ANNOTATION_VALUE>[è (.) è segre]ta (.) [nascosta]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è (.) è segre]ta [(.) nascosta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14948,7 +14948,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a150" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>esatto [lì maga~ ecco lì ma]ga[ri] (.) ecco se piazza verdi (.) e:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>esatto [lì maga~ ecco lì ma]ga[ri (.)] ecco se piazza verdi (.) e:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15508,7 +15508,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a590" ANNOTATION_REF="a589">
-                <ANNOTATION_VALUE>[&gt;allora&lt; (.) io questa] (.) io questa gliela posso anche concedere (.) i tortellini no.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;allora&lt; (.) io questa (.)] io questa gliela posso anche concedere (.) i tortellini no.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16913,7 +16913,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1520" ANNOTATION_REF="a1519">
-                <ANNOTATION_VALUE>(che) sono i nostri abba (.) ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(che) sono i nostri abba [(.)] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19023,7 +19023,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3470" ANNOTATION_REF="a3469">
-                <ANNOTATION_VALUE>[ah] lui no (.) [l~] lui è capo trap (.) lui è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah] lui no [(.) l~] lui è capo trap (.) lui è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19263,7 +19263,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3690" ANNOTATION_REF="a3689">
-                <ANNOTATION_VALUE>xx (.) [dentro alle] (.) alle carceri italiane (.) o è vero eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx [(.) dentro alle] (.) alle carceri italiane (.) o è vero eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21742,7 +21742,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1504" ANNOTATION_REF="a1503">
-                <ANNOTATION_VALUE>[a:::h è v]ero non me lo ricor[davo (.) poi ti]po quand'è l'anno scorso facevano tipo i (.) i concerti con gli ologrammi (.) [degli a]bba, mi ricordo tipo a londra,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a:::h è v]ero non me lo ricor[davo (.) poi ti]po quand'è l'anno scorso facevano tipo i (.) i concerti con gli ologrammi [(.) degli a]bba, mi ricordo tipo a londra,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21807,7 +21807,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1620" ANNOTATION_REF="a1619">
-                <ANNOTATION_VALUE>&gt;cioè&lt; sono cambiati i membri originali, se ci pensate i cugini di campagna [hanno] (.) un ricambio generazionale che non finirà mai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;cioè&lt; sono cambiati i membri originali, se ci pensate i cugini di campagna [hanno (.)] un ricambio generazionale che non finirà mai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

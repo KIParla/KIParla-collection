@@ -126,7 +126,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 18-7	TOR009	18	_	_	7	vive?	vive	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=37.366	_	_	_	_
 19-0	TOI067	19	_	_	0	barriera	barriera	_	_	_	_	_	linguistic	_	_	_	Begin=38.345	_	_	_	_
 19-1	TOI067	19	_	_	1	milano	milano	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-19-2	TOI067	19	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+19-2	TOI067	19	_	_	2	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(9)
 19-3	TOI067	19	_	_	3	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	End=40.396	_	_	_	_
 20-0	TOR009	20	_	_	0	[°okay°]	okay	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=39.237|End=39.649	_	_	_	0-4(9)
 21-0	TOR009	21	_	_	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=40.579	_	_	_	_

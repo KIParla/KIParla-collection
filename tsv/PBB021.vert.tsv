@@ -1605,8 +1605,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 175-10	BOR023	175	_	_	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-11	BOR023	175	_	_	11	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-12	BOR023	175	_	_	12	cosa	cosa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-175-13	BOR023	175	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-175-14	BOR023	175	_	_	14	[diciamo]	diciamo	_	_	_	_	_	linguistic	_	_	_	End=624.22	_	_	_	0-7(47)
+175-13	BOR023	175	_	_	13	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(47)
+175-14	BOR023	175	_	_	14	diciamo]	diciamo	_	_	_	_	_	linguistic	_	_	_	End=624.22	_	_	_	0-7(47)
 176-0	BOI085	176	_	_	0	[allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=620.81	_	_	_	0-6(46)
 176-1	BOI085	176	_	_	1	io~	io~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-3(46)
 176-2	BOI085	176	_	_	2	io]	io	_	_	_	_	_	linguistic	_	_	_	End=621.92	_	_	_	0-2(46)

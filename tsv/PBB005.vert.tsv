@@ -1922,8 +1922,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 269-10	BOI015	269	_	_	10	c[osa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	1-4(112)
 269-11	BOI015	269	_	_	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(112)
 269-12	BOI015	269	_	_	12	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(112)
-269-13	BOI015	269	_	_	13	e~]	e~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-2(112)
-269-14	BOI015	269	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+269-13	BOI015	269	_	_	13	e~	e~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-2(112)
+269-14	BOI015	269	_	_	14	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(112)
 269-15	BOI015	269	_	_	15	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=552.707	_	_	_	_
 270-0	BOI016	270	_	_	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=551.717	_	_	_	0-2(112)
 270-1	BOI016	270	_	_	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(112)

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:27+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3001.mp3" />
     </HEADER>
@@ -7618,7 +7618,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a52" ANNOTATION_REF="a51">
-                <ANNOTATION_VALUE>però non ti voglio tirar dentro co relazioni a dis[tanza]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però non ti voglio tirar dentro co~ relazioni a dis[tanza]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7658,7 +7658,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a76" ANNOTATION_REF="a75">
-                <ANNOTATION_VALUE>che poi si è messa co un altro, (.) e l'ha trattato mali:s[simo]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che poi si è messa co(n) un altro, (.) e l'ha trattato mali:s[simo]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7893,7 +7893,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>sì (.) quando s'è lasciata col mio ragazzo (.) se li è fatti &lt;tutti&gt;.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì (.) quando s'è lasciata col mio ragazzo [(.)] se li è fatti &lt;tutti&gt;.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8438,7 +8438,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a656" ANNOTATION_REF="a655">
-                <ANNOTATION_VALUE>oggi c'era.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oggi c'[era].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8628,7 +8628,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a844" ANNOTATION_REF="a843">
-                <ANNOTATION_VALUE>beh (.) effetivamente ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>beh (.) effettivamente ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8833,7 +8833,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1072" ANNOTATION_REF="a1071">
-                <ANNOTATION_VALUE>[e] ci crehdo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e] ci credo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8858,7 +8858,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1088" ANNOTATION_REF="a1087">
-                <ANNOTATION_VALUE>mh mi fa guarda questa è la &lt;ex:&gt; e io ero xxx okay ti odio solo: anchhe. se non ti conosco (.) ti odio già</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh mi fa guarda questa è la &lt;ex:&gt; e io ero xxx okay ti odio solo: anche. se non ti conosco (.) ti odio già</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9193,7 +9193,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1322" ANNOTATION_REF="a1321">
-                <ANNOTATION_VALUE>io (.) non ti dico che quando ti scrivi co uno contratto [di matrimonio e tutto]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io (.) non ti dico che quando ti scrivi co(n) uno contratto [di matrimonio e tutto]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10023,7 +10023,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2014" ANNOTATION_REF="a2013">
-                <ANNOTATION_VALUE>col suo scudo lo lancia, (.) s~ giù dalla scali[nata],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>col suo scudo lo lancia, [(.)] s~ giù dalla scali[nata],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10078,7 +10078,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2064" ANNOTATION_REF="a2063">
-                <ANNOTATION_VALUE>invece il fatto che [orlando bloom] è figo già di suo (.) poi lo fai interpretare (.) uno fi:go, è figo, all'enesima potehnza.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece il fatto che [orlando bloom] è figo già di suo (.) poi lo fai interpretare (.) uno fi:go, è figo, all'ennesima potenza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10168,7 +10168,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2154" ANNOTATION_REF="a2153">
-                <ANNOTATION_VALUE>[stupe~ io xx~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[stupe~ io xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10303,7 +10303,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2260" ANNOTATION_REF="a2259">
-                <ANNOTATION_VALUE>invece johhny depp fa come il vino (.) [più invehcchia] più è bono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece johhny depp fa come il vino (.) [più invecchia] più è bono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10348,7 +10348,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2294" ANNOTATION_REF="a2293">
-                <ANNOTATION_VALUE>[è:: è: sì lho. so::] loro hanno fatto::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è:: è: sì lo. so::] loro hanno fatto::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10623,7 +10623,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2528" ANNOTATION_REF="a2527">
-                <ANNOTATION_VALUE>cioè, diciamo. nei film di harry potter, nel sesto e nel settimo, faceva abbastahanza. schifo ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè, diciamo. nei film di harry potter, nel sesto e nel settimo, faceva abbastanza schifo ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10638,7 +10638,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2538" ANNOTATION_REF="a2537">
-                <ANNOTATION_VALUE>[sì]&gt;secondo me&lt; [sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì] &gt;secondo me&lt; [sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10808,7 +10808,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2690" ANNOTATION_REF="a2689">
-                <ANNOTATION_VALUE>ah ecco un'a:ltra &gt;ora xxx di&lt; (.) emma watson</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah ecco un'a:ltra &gt;ora xxx di&lt; [(.)] emma watson</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11563,7 +11563,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3388" ANNOTATION_REF="a3387">
-                <ANNOTATION_VALUE>ma quelle: o, [&lt;morte::&gt;] di: eh:: che (.) sbavano per eh:: (.) robert eh::come si chiama. lui,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma quelle: o, [&lt;morte::&gt;] di: eh:: che (.) sbavano per eh:: (.) robert eh:: come si chiama. lui,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11588,7 +11588,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3408" ANNOTATION_REF="a3407">
-                <ANNOTATION_VALUE>ci avevano scritto (.) no, cedric, ti prego, non andare a twilighht. rimani con noi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci avevano scritto (.) no, cedric, ti prego, non andare a twilight. rimani con noi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11723,7 +11723,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3506" ANNOTATION_REF="a3505">
-                <ANNOTATION_VALUE>e mezza. [x~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e mezza. [x]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16587,7 +16587,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>no ma anche col mio. tanto dopo:: [devo &gt;comunque&lt; ricaricar]lo. sì sì (.) così non perdi il tre gi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no ma anche col mio. tanto dopo:: [devo &gt;comunque&lt; ricaricar]lo. sì sì (.) così non perdi il tregi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17242,7 +17242,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a758" ANNOTATION_REF="a757">
-                <ANNOTATION_VALUE>era anche lu~ era una persona normale (.) però &gt;lui vive&lt; in america (.) e non mi ricordo come ci ero finita [sì sopra a sta x~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era anche lu~ era una persona normale (.) però &gt;lui vive&lt; in america (.) e non mi ricordo come ci ero finita [sì sopra a sta x]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17267,7 +17267,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a774" ANNOTATION_REF="a773">
-                <ANNOTATION_VALUE>grandissimo. lui ne aveva tipo trantase:i</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>grandissimo. lui ne aveva tipo trentase:i</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17902,7 +17902,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1240" ANNOTATION_REF="a1239">
-                <ANNOTATION_VALUE>[che ansiha].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che ansia.]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17937,7 +17937,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1270" ANNOTATION_REF="a1269">
-                <ANNOTATION_VALUE>[sì (.) ci divertiahm~]. ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì (.) ci divertiam~] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18192,7 +18192,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1488" ANNOTATION_REF="a1487">
-                <ANNOTATION_VALUE>[in bi]blioteca ci son tutti=in biblioteca. in bi[blioteca possiamo beccare] (.) [tu~ tutti]. (.) andrea. (.) ((matteo)) (.) la marta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[in bi]blioteca ci son tutti=in biblioteca. in bi[blioteca possiamo beccare] (.) [tu~ tutti]. (.) andrea. (.) matteo [(.)] la marta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19377,7 +19377,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2372" ANNOTATION_REF="a2371">
-                <ANNOTATION_VALUE>che anche [lì sta con] penelope cruz (.) nel film</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che anche [lì sta con] penelope cruz [(.)] nel film</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19387,7 +19387,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2386" ANNOTATION_REF="a2385">
-                <ANNOTATION_VALUE>anche mia mahmma.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche mia mamma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19507,7 +19507,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2462" ANNOTATION_REF="a2461">
-                <ANNOTATION_VALUE>mh: cioè non è invecchiato ma~ &gt;cioè&lt; mh nohn. loh. soh.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh: cioè non è invecchiato ma~ &gt;cioè&lt; mh non lo so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19922,7 +19922,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2772" ANNOTATION_REF="a2771">
-                <ANNOTATION_VALUE>poi si vede proprio il passaggio &gt;perché&lt; passa dall'essere tutta strucca:ta::, (.) vestita da mamma::, così:, &gt;intanto&lt; le perde vent'anni ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi si vede proprio il passaggio &gt;perché&lt; passa dall'essere tutta strucca:ta::, (.) vestita da mamma::, così:, &gt;intanto&lt; le~:: perde vent'anni ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20057,7 +20057,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2866" ANNOTATION_REF="a2865">
-                <ANNOTATION_VALUE>anche &gt;luiè p~&lt; non &lt;poteva&gt; fare altro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche &gt;lui&lt; &gt;è p~&lt; non &lt;poteva&gt; fare altro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20467,7 +20467,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3160" ANNOTATION_REF="a3159">
-                <ANNOTATION_VALUE>bianca, &gt;e adess~ non è che io sia abbron~non è che io sia&lt; mulatta però così.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>bianca, &gt;e adess~ non è che io sia abbron~&lt; &gt;non è che io sia&lt; mulatta però così.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20956,7 +20956,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a646" ANNOTATION_REF="a645">
-                <ANNOTATION_VALUE>scusate posso chiedervi una cosa? [ho sentito] che voi fate linguistica genera:[le con] la verdi (.) ma oggi c'era? (.) [ah okay] grazie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>scusate posso chiedervi una cosa? [ho sentito] che voi fate linguistica genera:[le con] la verdi (.) ma oggi c'era? [(.)] ah [okay] grazie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

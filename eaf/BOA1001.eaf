@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-27T15:23:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA1001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA1001.mp3" />
     </HEADER>
@@ -4329,7 +4329,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a402" ANNOTATION_REF="a401">
-                <ANNOTATION_VALUE>e::h il numero di ore:: dell~=m:h [cioè il il] mh lo spazio che la disciplina occupa nella programmazione nei programmi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h il numero di ore:: del=m:h [cioè il il] mh lo spazio che la disciplina occupa nella programmazione nei programmi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5024,7 +5024,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a914" ANNOTATION_REF="a913">
-                <ANNOTATION_VALUE>[però questa è una] sono ri~ considerazioni impressionistiche che noi facciamo perché le abbiamo sentito: ne=mh da~ [dagli insegnanti, è diverso è diverso] dal fare u~ una ricognizione (.) sistematica.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però questa è una] sono ri~ considerazioni impressionistiche che noi facciamo perché le abbiamo sentito: ne=mh da [dagli insegnanti, è diverso è diverso] dal fare u~ una ricognizione (.) sistematica.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5304,7 +5304,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1064" ANNOTATION_REF="a1063">
-                <ANNOTATION_VALUE>e::h di fare delle proposte: che (.) sono fondamentalmente di di: educazione lingustica integrata.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h di fare delle proposte: che (.) sono fondamentalmente di di: educazione linguistica integrata.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5389,7 +5389,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1114" ANNOTATION_REF="a1113">
-                <ANNOTATION_VALUE>[ecco lì ci sar~] ci sono diversi materali nel corso degli anni insomma,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ecco lì ci sar~] ci sono diversi materiali nel corso degli anni insomma,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5609,7 +5609,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1224" ANNOTATION_REF="a1223">
-                <ANNOTATION_VALUE>e:h elle è &gt;educazione linguistica liguistica educativa&lt;.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h elle è &gt;educazione linguistica linguistica educativa&lt;.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5674,7 +5674,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1256" ANNOTATION_REF="a1255">
-                <ANNOTATION_VALUE>ai suo~ al suo scopo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ai suo al suo scopo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6039,7 +6039,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1494" ANNOTATION_REF="a1493">
-                <ANNOTATION_VALUE>perché sui profili lingusitici secondo me può trovare delle: delle informazioni.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché sui profili linguistici secondo me può trovare delle: delle informazioni.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8373,7 +8373,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>e:h c'è una percentuale c' è c'è un (sacco) abbastanza=mh [più],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h c'è una percentuale c'è c'è un (sacco) abbastanza=mh [più],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9693,7 +9693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1354" ANNOTATION_REF="a1353">
-                <ANNOTATION_VALUE>[°~kay.°]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[°(o)kay.°]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9738,7 +9738,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1428" ANNOTATION_REF="a1427">
-                <ANNOTATION_VALUE>beh sì sicuramente hanno anche] l' inglese,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>beh sì sicuramente hanno anche] l'inglese,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

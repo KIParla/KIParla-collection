@@ -710,7 +710,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 114-5	BOI009	114	_	_	5	rimasto	rimasto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 114-6	BOI009	114	_	_	6	sempre:	sempre	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 114-7	BOI009	114	_	_	7	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-114-8	BOI009	114	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+114-8	BOI009	114	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(47)
 114-9	BOI009	114	_	_	9	fermo	fermo	_	_	_	_	_	linguistic	_	_	_	End=230.9	_	_	_	_
 115-0	BOR001	115	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=230.05|End=230.368	_	_	_	0-2(47)
 116-0	BOR001	116	_	_	0	>quindi<	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=230.909	_	Fast=0-6	_	_
@@ -7926,7 +7926,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1205-0	BOI009	1205	_	_	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=2554.84|End=2555.6	_	_	_	0-2(439)
 1206-0	BOR001	1206	_	_	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=2556.606	_	Fast=0-4	_	_
 1206-1	BOR001	1206	_	_	1	così:	così	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	_
-1206-2	BOR001	1206	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1206-2	BOR001	1206	_	_	2	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(441)
 1206-3	BOR001	1206	_	_	3	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1206-4	BOR001	1206	_	_	4	andavi	andavi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1206-5	BOR001	1206	_	_	5	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8130,8 +8130,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1236-9	BOI010	1236	_	_	9	giocano	giocano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1236-10	BOI010	1236	_	_	10	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1236-11	BOI010	1236	_	_	11	cio[è:]	cioè	_	_	_	_	_	linguistic	_	_	_	End=2619.4	3x1	_	_	3-4(452)
-1237-0	BOI009	1237	_	_	0	[[comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=2618.908	_	_	_	_
-1237-1	BOI009	1237	_	_	1	io]	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1237-0	BOI009	1237	_	_	0	[[comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=2618.908	_	_	_	0-8(452)
+1237-1	BOI009	1237	_	_	1	io]	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(452)
 1237-2	BOI009	1237	_	_	2	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1237-3	BOI009	1237	_	_	3	storiella	storiella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1237-4	BOI009	1237	_	_	4	de:	de	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -8146,7 +8146,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1237-13	BOI009	1237	_	_	13	imparata	imparata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1237-14	BOI009	1237	_	_	14	da:	da	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 1237-15	BOI009	1237	_	_	15	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1237-16	BOI009	1237	_	_	16	si[mona]	simona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1237-16	BOI009	1237	_	_	16	si[mona]	simona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-6(453)
 1237-17	BOI009	1237	_	_	17	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1237-18	BOI009	1237	_	_	18	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1237-19	BOI009	1237	_	_	19	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9489,9 +9489,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1476-6	BOR001	1476	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1476-7	BOR001	1476	_	_	7	non:	non	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x1	_	_	_
 1476-8	BOR001	1476	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1476-9	BOR001	1476	_	_	9	[sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1476-10	BOR001	1476	_	_	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1476-11	BOR001	1476	_	_	11	bolo]gna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1476-9	BOR001	1476	_	_	9	[sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(549)
+1476-10	BOR001	1476	_	_	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(549)
+1476-11	BOR001	1476	_	_	11	bolo]gna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(549)
 1476-12	BOR001	1476	_	_	12	così]	così	_	_	_	_	_	linguistic	_	_	_	End=3035.3	_	_	_	_
 1477-0	BOI010	1477	_	_	0	[te	te	_	_	_	_	_	linguistic	_	_	_	Begin=3033.75	_	_	_	0-2(549)
 1477-1	BOI010	1477	_	_	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(549)

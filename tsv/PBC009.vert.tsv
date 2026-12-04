@@ -1900,7 +1900,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 228-5	BOI022	228	_	_	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 228-6	BOI022	228	_	_	6	punto	punto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 228-7	BOI022	228	_	_	7	importante	importante	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-228-8	BOI022	228	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+228-8	BOI022	228	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(43)
 228-9	BOI022	228	_	_	9	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 228-10	BOI022	228	_	_	10	vado	vado	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 228-11	BOI022	228	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -6063,8 +6063,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 636-0	BOI023	636	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2670.005|End=2670.42	_	_	_	_
 637-0	BOI022	637	_	_	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=2670.66	_	_	_	_
 637-1	BOI022	637	_	_	1	è	è	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-637-2	BOI022	637	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-637-3	BOI022	637	_	_	3	[un]	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(116)
+637-2	BOI022	637	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(116)
+637-3	BOI022	637	_	_	3	un]	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(116)
 637-4	BOI022	637	_	_	4	merito	merito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 637-5	BOI022	637	_	_	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 637-6	BOI022	637	_	_	6	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8692,8 +8692,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 834-6	BOI022	834	_	_	6	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-7	BOI022	834	_	_	7	tedeschi	tedeschi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-8	BOI022	834	_	_	8	di	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-834-9	BOI022	834	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-834-10	BOI022	834	_	_	10	[di]	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(163)
+834-9	BOI022	834	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(163)
+834-10	BOI022	834	_	_	10	di]	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(163)
 834-11	BOI022	834	_	_	11	entrare	entrare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-12	BOI022	834	_	_	12	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-13	BOI022	834	_	_	13	[roma]	roma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(164)
@@ -8824,8 +8824,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 843-12	BOI022	843	_	_	12	maggio	maggio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-13	BOI022	843	_	_	13	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-14	BOI022	843	_	_	14	<quarantaquattro>	quarantaquattro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Slow=0-15	_	_
-843-15	BOI022	843	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-843-16	BOI022	843	_	_	16	[sui]	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(165)
+843-15	BOI022	843	_	_	15	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(165)
+843-16	BOI022	843	_	_	16	sui]	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(165)
 843-17	BOI022	843	_	_	17	nostri	nostri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-18	BOI022	843	_	_	18	appennini	appennini	_	_	_	_	_	linguistic	_	_	_	End=3895.57	_	_	_	_
 844-0	BOR002	844	_	_	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=3894.28|End=3894.65	_	_	_	0-4(165)
@@ -9173,8 +9173,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 866-7	BOI022	866	_	_	7	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-8	BOI022	866	_	_	8	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-9	BOI022	866	_	_	9	do	do	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-866-10	BOI022	866	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-866-11	BOI022	866	_	_	11	[que]llo	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(167)
+866-10	BOI022	866	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(167)
+866-11	BOI022	866	_	_	11	que]llo	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(167)
 866-12	BOI022	866	_	_	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-13	BOI022	866	_	_	13	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 866-14	BOI022	866	_	_	14	dato	dato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10406,7 +10406,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 997-21	BOI023	997	_	_	21	sapevamo	sapevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 997-22	BOI023	997	_	_	22	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 997-23	BOI023	997	_	_	23	già:	già	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x1	_	_	_
-997-24	BOI023	997	_	_	24	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+997-24	BOI023	997	_	_	24	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(214)
 997-25	BOI023	997	_	_	25	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=4573.53	_	_	_	_
 998-0	BOR002	998	_	_	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=4572.41|End=4572.76	_	_	_	0-4(214)
 999-0	BOI023	999	_	_	0	PERÒ:	però	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=4574.24	3x1	_	_	_
@@ -10465,7 +10465,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1002-12	BOI023	1002	_	_	12	eran>	eran	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	_
 1002-13	BOI023	1002	_	_	13	fatti	fatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1002-14	BOI023	1002	_	_	14	personali:	personali	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	8x1	_	_	_
-1002-15	BOI023	1002	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1002-15	BOI023	1002	_	_	15	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(215)
 1002-16	BOI023	1002	_	_	16	mai	mai	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 1002-17	BOI023	1002	_	_	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1002-18	BOI023	1002	_	_	18	mai	mai	_	_	_	_	_	linguistic	_	_	_	End=4603.57	_	_	_	_

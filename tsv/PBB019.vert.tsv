@@ -4574,7 +4574,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 550-13	BOR009	550	_	_	13	ideale	ideale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 550-14	BOR009	550	_	_	14	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 550-15	BOR009	550	_	_	15	io	io	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-550-16	BOR009	550	_	_	16	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+550-16	BOR009	550	_	_	16	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(10)
 550-17	BOR009	550	_	_	17	penso	penso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 550-18	BOR009	550	_	_	18	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 550-19	BOR009	550	_	_	19	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

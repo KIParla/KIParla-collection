@@ -289,7 +289,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 51-13	TOI048	51	_	_	13	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 51-14	TOI048	51	_	_	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-15	TOI048	51	_	_	15	nulla	nulla	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-51-16	TOI048	51	_	_	16	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+51-16	TOI048	51	_	_	16	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(10)
 51-17	TOI048	51	_	_	17	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 51-18	TOI048	51	_	_	18	niente	niente	_	_	_	_	_	linguistic	_	_	_	End=109.37	_	_	_	_
 52-0	TOR001	52	_	_	0	[mhmhmh]	mhmhmh	_	_	_	_	_	linguistic	_	_	_	Begin=108.0|End=108.837	_	_	_	0-6(10)
@@ -1051,8 +1051,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 174-3	TOR001	174	_	_	3	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 174-4	TOR001	174	_	_	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 174-5	TOR001	174	_	_	5	proble[ma:::]	problema	_	_	_	_	_	linguistic	_	_	_	End=358.531	7x3	_	_	6-8(46)
-175-0	TOI048	175	_	_	0	[no].	no	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=357.581	_	_	_	0-2(46)
-175-1	TOI048	175	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+175-0	TOI048	175	_	_	0	[no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=357.581	_	_	_	0-2(46)
+175-1	TOI048	175	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(46)
 175-2	TOI048	175	_	_	2	penso	penso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-3	TOI048	175	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-4	TOI048	175	_	_	4	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1523,7 +1523,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 256-0	TOR001	256	_	_	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=507.816	_	_	_	_
 256-1	TOR001	256	_	_	1	parte	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-2	TOR001	256	_	_	2	però	però	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-256-3	TOR001	256	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+256-3	TOR001	256	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(73)
 256-4	TOR001	256	_	_	4	santa	santa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-5	TOR001	256	_	_	5	giulia	giulia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-6	TOR001	256	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	End=509.656	_	_	_	_

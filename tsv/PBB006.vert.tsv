@@ -2967,7 +2967,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 366-1	BOI020	366	_	_	1	facoltà	facoltà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 366-2	BOI020	366	_	_	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 366-3	BOI020	366	_	_	3	ingegneria	ingegneria	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-366-4	BOI020	366	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+366-4	BOI020	366	_	_	4	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(58)
 366-5	BOI020	366	_	_	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 366-6	BOI020	366	_	_	6	frequentazione	frequentazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 366-7	BOI020	366	_	_	7	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3135,7 +3135,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 386-0	BOI020	386	_	_	0	muse:o:	museo	_	_	_	_	_	linguistic	_	_	_	Begin=1449.081	3x1,4x1	_	_	_
 386-1	BOI020	386	_	_	1	no?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	_	_	_	_	_
 386-2	BOI020	386	_	_	2	ehm	ehm	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-386-3	BOI020	386	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+386-3	BOI020	386	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(35)
 386-4	BOI020	386	_	_	4	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 386-5	BOI020	386	_	_	5	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	End=1452.44	_	_	_	_
 387-0	BOR002	387	_	_	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1450.952|End=1451.595	_	_	_	0-4(35)

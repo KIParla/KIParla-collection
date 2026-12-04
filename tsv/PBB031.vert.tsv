@@ -340,8 +340,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 71-10	BOI108	71	_	_	10	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 71-11	BOI108	71	_	_	11	forse	forse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 71-12	BOI108	71	_	_	12	così	così	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-71-13	BOI108	71	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-71-14	BOI108	71	_	_	14	[tu]ristica	turistica	_	_	_	_	_	linguistic	_	_	_	End=119.13	_	_	_	0-2(24)
+71-13	BOI108	71	_	_	13	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(24)
+71-14	BOI108	71	_	_	14	tu]ristica	turistica	_	_	_	_	_	linguistic	_	_	_	End=119.13	_	_	_	0-2(24)
 72-0	BOR031	72	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=118.128|End=118.395	_	_	_	0-2(24)
 73-0	BOR031	73	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=119.17|End=119.49	_	_	_	_
 74-0	BOR031	74	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=119.59|End=120.01	_	_	_	_

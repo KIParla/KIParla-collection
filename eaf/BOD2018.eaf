@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2018.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2018.mp3" />
     </HEADER>
@@ -1993,7 +1993,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a172" ANNOTATION_REF="a171">
-                <ANNOTATION_VALUE>[si: anch'io]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì: anch'io]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2118,7 +2118,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a300" ANNOTATION_REF="a299">
-                <ANNOTATION_VALUE>si.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2133,7 +2133,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a332" ANNOTATION_REF="a331">
-                <ANNOTATION_VALUE>mh mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mhmh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2148,7 +2148,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a338" ANNOTATION_REF="a337">
-                <ANNOTATION_VALUE>e:: anche a me m'(ha fatto un sacco la differenza:.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: anche a me m'ha fatto un sacco la differenza:.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2173,7 +2173,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a360" ANNOTATION_REF="a359">
-                <ANNOTATION_VALUE>[si].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2228,7 +2228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a400" ANNOTATION_REF="a399">
-                <ANNOTATION_VALUE>[che poi] sta cosa è anche difficile a bologna in genera:le se stai in centro perché ovunque vai c'è qualcuno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che poi] 'sta cosa è anche difficile a bologna in genera:le se stai in centro perché ovunque vai c'è qualcuno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2293,7 +2293,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a460" ANNOTATION_REF="a459">
-                <ANNOTATION_VALUE>[si].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2358,7 +2358,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a514" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>dove m'(hanno ospitato cioè a pistoia questa ragazza: abitava::: abbastanza lontana dal centro di pistoia &gt;cioè c'abbiamo&lt; messo:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dove m'hanno ospitato cioè a pistoia questa ragazza: abitava::: abbastanza lontana dal centro di pistoia &gt;cioè c'abbiamo&lt; messo:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2368,7 +2368,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a518" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>e le:i sta in campagna però in realtà se vuole un po': cioè se: mh:: il sabato c'ha voglia de fa' una passeggiata in centro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e le:i sta in campagna però in realtà se vuole un po' cioè se: mh:: il sabato c'ha voglia de fa' una passeggiata in centro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2383,7 +2383,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a526" ANNOTATION_REF="a525">
-                <ANNOTATION_VALUE>però: come zo:na: più o meno è limitrofa: a: un centro un po' più gra:nde,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però: come zo:na: più o meno è limitrofa: a: un centro un po' più gra:nde.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2468,7 +2468,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a626" ANNOTATION_REF="a625">
-                <ANNOTATION_VALUE>[ma] in realtà anche a bologna stanno a fa' un po' sto lavoro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma] in realtà anche a bologna stanno a fa' un po' 'sto lavoro.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2488,7 +2488,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a666" ANNOTATION_REF="a665">
-                <ANNOTATION_VALUE>mh mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mhmh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2498,7 +2498,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a678" ANNOTATION_REF="a677">
-                <ANNOTATION_VALUE>mh mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mhmh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2648,7 +2648,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a806" ANNOTATION_REF="a805">
-                <ANNOTATION_VALUE>si che è [molto buona] anche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì che è [molto buona] anche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2663,7 +2663,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a822" ANNOTATION_REF="a821">
-                <ANNOTATION_VALUE>però tutti me dicevano se devi sceglie' tra ancona o macerata o ancona e urbino assolutamente non anda' ad ancona perché non c'è niente non c'è niente</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però tutti me dicevano se devi sceglie tra ancona o macerata o ancona e urbino assolutamente non anda' ad ancona perché non c'è niente non c'è niente</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2673,17 +2673,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a826" ANNOTATION_REF="a825">
-                <ANNOTATION_VALUE>e un'altra volta:: così dovevamo anda:' vincenzo doveva anda' a consegna' dei documenti,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e un'altra volta:: così dovevamo anda' vincenzo doveva anda' a consegna' dei documenti,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a828" ANNOTATION_REF="a827">
-                <ANNOTATION_VALUE>ehm:::: però è cari:na cioè sarà che c'è il ma:re: a me m'(è piaciuta.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm:::: però è cari:na cioè sarà che c'è il ma:re: a me m'è piaciuta.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a830" ANNOTATION_REF="a829">
-                <ANNOTATION_VALUE>certo no~ non penso che ci vivrei tutti i giorni là è un po': un mortorio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>certo no~ non penso che ci vivrei tutti i giorni là è un po' un mortorio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2723,7 +2723,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a856" ANNOTATION_REF="a855">
-                <ANNOTATION_VALUE>[no si effettivamente] non ci stanno: edifici che m'(hanno lasciato oddio che bella ancona forse,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no sì effettivamente] non ci stanno: edifici che m'hanno lasciato oddio che bella ancona forse,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2743,7 +2743,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a866" ANNOTATION_REF="a865">
-                <ANNOTATION_VALUE>forse le facoltà: tipo la facoltà d'economi:a che c'ha sto:: prato enorme dava:nti che è fatta tipo a ferro de cavallo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse le facoltà: tipo la facoltà d'economi:a che c'ha 'sto:: prato enorme dava:nti che è fatta tipo a ferro de cavallo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4172,7 +4172,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a48" ANNOTATION_REF="a47">
-                <ANNOTATION_VALUE>fino a:: mh trent'anni fa: io non lo so ma ho visto dalle foto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fino a:: mh trent'anni fa: io non lo so ma ho visto delle foto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4222,7 +4222,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a76" ANNOTATION_REF="a75">
-                <ANNOTATION_VALUE>si. cioè diciamo che io ho sempre vissuto:: fin da piccola con lo:ro perché fan parte della mia famiglia:: non sono paren~ cioè non: è una parentela di primo grado ma comunque di secron~ di secondo grado quindi i fi:gli:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì. cioè diciamo che io ho sempre vissuto:: fin da piccola con lo:ro perché fan parte della mia famiglia:: non sono paren~ cioè non: è una parentela di primo grado ma comunque di secron~ di secondo grado quindi i fi:gli:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4337,7 +4337,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a152" ANNOTATION_REF="a151">
-                <ANNOTATION_VALUE>non ci sono piste ciclabili: o: cioè non c'è possibilità di prender la bici o::: cioè andare a piedi si ma durante il giorno è possibile perché poi di sera comunque:: son delle strade: abbastanza buie:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ci sono piste ciclabili: o: cioè non c'è possibilità di prender la bici o::: cioè andare a piedi sì ma durante il giorno è possibile perché poi di sera comunque:: son delle strade: abbastanza buie:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4362,7 +4362,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a164" ANNOTATION_REF="a163">
-                <ANNOTATION_VALUE>[sì:]: ce ne sono pochi:: e passano tipo ogni quaranti minuti, ogni mezz'o:ra così quindi in realtà è un po' scomodo spostarsi in autobus.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì:]: ce ne sono pochi:: e passano tipo ogni quaranta minuti, ogni mezz'o:ra così quindi in realtà è un po' scomodo spostarsi in autobus.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4542,7 +4542,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a278" ANNOTATION_REF="a277">
-                <ANNOTATION_VALUE>tutto quello che sta fuori diciamo da:: cioè fuori proprio no via irnerio zona irnerio così: sono più:: si anni cinquanta credo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutto quello che sta fuori diciamo da:: cioè fuori proprio no via irnerio zona irnerio così: sono più:: sì anni cinquanta credo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4722,7 +4722,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a408" ANNOTATION_REF="a407">
-                <ANNOTATION_VALUE>di spazi pubblici?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di spazi pubblici</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4732,7 +4732,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a416" ANNOTATION_REF="a415">
-                <ANNOTATION_VALUE>sì=sì=sì=sì assolutamente vabbè quello è un po': il centro:: il centro di tutte le città.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì=sì=sì=sì assolutamente vabbè quello è un po' il centro:: il centro di tutte le città.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4912,7 +4912,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a550" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE>[si]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5122,7 +5122,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a668" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>quindi: mh:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi: mh:|</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5182,7 +5182,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>e pesaro diciamo che è un po' l[a:: la cioè la] sìùÁ il compromesso giusto: perché: ti offre tanto di più: e allo stesso tempo è comunque una piccola città: e: in cui vivi bene: e:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e pesaro diciamo che è un po' l[a:: la cioè la] sì il compromesso giusto: perché: ti offre tanto di più: e allo stesso tempo è comunque una piccola città: e: in cui vivi bene: e:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5202,7 +5202,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a718" ANNOTATION_REF="a717">
-                <ANNOTATION_VALUE>[si:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5287,7 +5287,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a782" ANNOTATION_REF="a781">
-                <ANNOTATION_VALUE>[però anche fermo dovrebbe esser~ a no è cameri]no che c'ha università fermo non c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però anche fermo dovrebbe esser~ ah no è cameri]no che c'ha università fermo non c'è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

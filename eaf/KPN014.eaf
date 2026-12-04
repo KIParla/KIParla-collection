@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T11:07:14+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPN014.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPN014.mp3" />
     </HEADER>
@@ -3824,7 +3824,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a336" ANNOTATION_REF="a335">
-                <ANNOTATION_VALUE>[sto]malissimo (.) facci una foto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sto] malissimo (.) facci una foto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4149,7 +4149,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a652" ANNOTATION_REF="a651">
-                <ANNOTATION_VALUE>hai un poì di patata sul: sul lì ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hai un po' di patata sul: sul lì ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7468,7 +7468,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a90" ANNOTATION_REF="a89">
-                <ANNOTATION_VALUE>e ho dormito ancora perché non mi ero alzato abbaztanza tardi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e ho dormito ancora perché non mi ero alzato abbastanza tardi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7558,7 +7558,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a150" ANNOTATION_REF="a149">
-                <ANNOTATION_VALUE>ci porteresti una bottiglia di:vino,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci porteresti una bottiglia di: vino,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7828,7 +7828,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a376" ANNOTATION_REF="a375">
-                <ANNOTATION_VALUE>si sta proprio bene xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì sta proprio bene xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7888,7 +7888,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a426" ANNOTATION_REF="a425">
-                <ANNOTATION_VALUE>casa di: sua n~ ex casa di sua nonna</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>casa di: sua n~ excasa di sua nonna</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8068,7 +8068,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a542" ANNOTATION_REF="a541">
-                <ANNOTATION_VALUE>eh: ero con: un mio ex compagno di liceo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh: ero con: un mio excompagno di liceo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8338,7 +8338,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a712" ANNOTATION_REF="a711">
-                <ANNOTATION_VALUE>e i lati non erano tagliati a zig zag con la con la classica rotella da sfoglia ma eran dritti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e i lati non erano tagliati a zigzag con la con la classica rotella da sfoglia ma eran dritti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8393,7 +8393,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a754" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>con ottanta fino a uno circia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con ottanta fino a uno circa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

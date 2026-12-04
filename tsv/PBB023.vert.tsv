@@ -401,7 +401,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 54-8	BOI087	54	_	_	8	servita	servita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 54-9	BOI087	54	_	_	9	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 54-10	BOI087	54	_	_	10	eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-54-11	BOI087	54	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+54-11	BOI087	54	_	_	11	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(9)
 54-12	BOI087	54	_	_	12	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 54-13	BOI087	54	_	_	13	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 54-14	BOI087	54	_	_	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -958,8 +958,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 125-15	BOI088	125	_	_	15	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 125-16	BOI088	125	_	_	16	farò	farò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 125-17	BOI088	125	_	_	17	questo	questo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-125-18	BOI088	125	_	_	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-125-19	BOI088	125	_	_	19	[dono]	dono	_	_	_	_	_	linguistic	_	_	_	End=330.124	_	_	_	0-4(33)
+125-18	BOI088	125	_	_	18	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(280)
+125-19	BOI088	125	_	_	19	dono]	dono	_	_	_	_	_	linguistic	_	_	_	End=330.124	_	_	_	0-4(280)
 126-0	BOR026	126	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=329.09	_	_	_	_
 126-1	BOR026	126	_	_	1	bello	bello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 126-2	BOR026	126	_	_	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=330.12	_	_	_	_
@@ -2060,8 +2060,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 256-7	BOR026	256	_	_	7	voi	voi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-8	BOR026	256	_	_	8	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-9	BOR026	256	_	_	9	insomma:	insomma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	6x1	_	_	_
-256-10	BOR026	256	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-256-11	BOR026	256	_	_	11	[li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(73)
+256-10	BOR026	256	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(73)
+256-11	BOR026	256	_	_	11	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(73)
 256-12	BOR026	256	_	_	12	portate	portate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(73)
 256-13	BOR026	256	_	_	13	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(73)
 256-14	BOR026	256	_	_	14	casa]	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(73)

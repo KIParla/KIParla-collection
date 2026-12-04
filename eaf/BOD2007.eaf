@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2007.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2007.mp3" />
     </HEADER>
@@ -2526,7 +2526,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a36" ANNOTATION_REF="a35">
-                <ANNOTATION_VALUE>è una casa grande::[o:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è una casa grande::[:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2761,7 +2761,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a286" ANNOTATION_REF="a285">
-                <ANNOTATION_VALUE>[e tu come] come ti muovi per @nomepaese?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e tu come] ti muovi per @nomepaese?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3246,7 +3246,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a762" ANNOTATION_REF="a761">
-                <ANNOTATION_VALUE>[e e] li vai a trovare ogni tanto sono anche [loro a @nomepaese]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e e] li vai a trovare ogni tanto sono anche [loro a @nomepaese]?,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3506,7 +3506,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1024" ANNOTATION_REF="a1023">
-                <ANNOTATION_VALUE>e adesso:: inizi le leziono tra poco opp[ure::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e adesso:: inizi le lezioni tra poco opp[ure::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5680,7 +5680,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a46" ANNOTATION_REF="a45">
-                <ANNOTATION_VALUE>[si::mh] diciamo intorno agli ottanta metri quadrati (.) per essere precisi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì:: mh] diciamo intorno agli ottanta metri quadrati (.) per essere precisi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6115,12 +6115,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a320" ANNOTATION_REF="a319">
-                <ANNOTATION_VALUE>[la] la bicicletta mi piace tantissimo (.) cioè::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[la~] bicicletta mi piace tantissimo (.) cioè::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>[è il me~] il mezzo preferito poi sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è il me~] mezzo preferito poi sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6305,7 +6305,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a446" ANNOTATION_REF="a445">
-                <ANNOTATION_VALUE>poi si sembra anche abbastanza &gt;cioè&lt; (.) magari con mia sorella: (.) avrebbero cambiato idea (.) però::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi si sembra anche abbastanza &gt;cioè&lt; (.) magari con mia sorella: (.) avrebbero cambiato idea [(.)] però::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6465,7 +6465,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a550" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE>no ma coi miei::&gt;coi miei amici&lt; stavamo pensando di andare a abitare:: cioè sempre qui a @nomepaese, (.) però in casa:: in casa per conto [nostro],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no ma coi miei:: &gt;coi miei amici&lt; stavamo pensando di andare a abitare:: cioè sempre qui a @nomepaese, [(.)] però in casa:: in casa per conto [nostro],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6535,7 +6535,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a600" ANNOTATION_REF="a599">
-                <ANNOTATION_VALUE>cioè per esempio la::la casa di carlo, &gt;cioè&lt; [loro sono in due] (.) però la casa a me sembra mol~ cioè &gt;insomma&lt; (.) mi [ha dato un'impres]sione:: [cioè è una casa] col soffitto molto basso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè per esempio la:: la casa di carlo, &gt;cioè&lt; [loro sono in due] (.) però la casa a me sembra mol~ cioè &gt;insomma&lt; (.) mi [ha dato un'impres]sione:: [cioè è una casa] col soffitto molto basso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6595,12 +6595,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a648" ANNOTATION_REF="a647">
-                <ANNOTATION_VALUE>no ma alla fine io m'(adatto molto &gt;cioè&lt; alle situazioni quindi::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no ma alla fine io m'adatto molto &gt;cioè&lt; alle situazioni quindi::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a652" ANNOTATION_REF="a651">
-                <ANNOTATION_VALUE>cioè è chiaro che: insomma (.) se devo stare: se devo patire il freddo in inverno:: magari no (.) però::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè è chiaro che: insomma (.) se devo stare: se devo partire il freddo in inverno:: magari no (.) però::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6670,7 +6670,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a700" ANNOTATION_REF="a699">
-                <ANNOTATION_VALUE>però cioè @nomeluogo alla fine t'(ho detto è un quartiere:: (.) è un quartiere molto gra::nde poi si è~ si è espanso ancora di più quindi::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però cioè @nomeluogo alla fine t'ho detto è un quartiere:: (.) è un quartiere molto gra::nde poi si è~ si è espanso ancora di più quindi::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6800,7 +6800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a790" ANNOTATION_REF="a789">
-                <ANNOTATION_VALUE>ci troviamo spesso da mia nonna, (.) giù perché alla fine il piano [terra] è si, abbastanza spazioso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci troviamo spesso da mia nonna, [(.)] giù perché alla fine il piano [terra] è si, abbastanza spazioso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6860,7 +6860,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a838" ANNOTATION_REF="a837">
-                <ANNOTATION_VALUE>abbiamo vissuto in una casa (.) Áun airbnb (.) abbiam fatto una settimana (.) e poi, (.) che era la prima volta che andavamo via: insieme eh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abbiamo vissuto in una casa (.) un airbnb (.) abbiam fatto una settimana (.) e poi, (.) che era la prima volta che andavamo via: insieme eh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6870,7 +6870,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a844" ANNOTATION_REF="a843">
-                <ANNOTATION_VALUE>[subito c'erano: c'era un po' di lott] mh c'era una lotta per: per accaparrarsi il letto più bello, [ovviamente], però poi per il resto &gt;insomma&lt; (.) ci siamo adattati comunque</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[subito c'erano: c'era un po' di lotta] mh c'era una lotta per: per accaparrarsi il letto più bello, [ovviamente], però poi per il resto &gt;insomma&lt; (.) ci siamo adattati comunque</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6920,7 +6920,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a884" ANNOTATION_REF="a883">
-                <ANNOTATION_VALUE>più che su cosa mangiareo su cioè più o meno, i gusti sono:: son gli stessi per tutti diciamo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>più che su cosa mangiare o su cioè più o meno, i gusti sono:: son gli stessi per tutti diciamo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6990,7 +6990,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a932" ANNOTATION_REF="a931">
-                <ANNOTATION_VALUE>no. (.) più che altro un mio amico guidava un molto forte questo sì (.) Á ma lui è fatto un po' così e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no. (.) più che altro un mio amico guidava un molto forte questo sì (.) ma lui è fatto un po' così e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7170,7 +7170,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1032" ANNOTATION_REF="a1031">
-                <ANNOTATION_VALUE>però comunque a lettere siamo un po' più fortunati perché riusciamo a darli anche durante l'anno (.) cioè ho appelli a ottobre, novembre,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però comunque a lettere siamo un po' più fortunati perché riusciamo a darli anche durante l'anno [(.)] cioè ho appelli a ottobre, novembre,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7180,7 +7180,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1040" ANNOTATION_REF="a1039">
-                <ANNOTATION_VALUE>cioè mi manc~ dopo se riesco a dare sti due qua a settembre dopo me ne mancano due (.) quindi insomma (.) mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè mi manc~ dopo se riesco a dare sti due qua a settembre dopo me ne mancano due [(.)] quindi insomma (.) mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7435,7 +7435,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1222" ANNOTATION_REF="a1221">
-                <ANNOTATION_VALUE>&gt;no da quel punto di vista lì&lt; @nomepaese è::: è una città dalle::dalle giuste grandezze secondo me</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;no da quel punto di vista lì&lt; @nomepaese è::: è una città dalle:: giuste grandezze secondo me</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

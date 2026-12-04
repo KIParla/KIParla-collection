@@ -1654,8 +1654,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 122-11	TOI111	122	_	_	11	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 122-12	TOI111	122	_	_	12	trasferita.	trasferita	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=705.846	_	_	_	_
 123-0	TOI111	123	_	_	0	°mh°	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Volume=Low	_	Begin=706.124	_	_	_	_
-123-1	TOI111	123	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-123-2	TOI111	123	_	_	2	[questo]	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(8)
+123-1	TOI111	123	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(8)
+123-2	TOI111	123	_	_	2	questo]	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(8)
 123-3	TOI111	123	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-4	TOI111	123	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-5	TOI111	123	_	_	5	successo.	successo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=708.648	_	_	_	_

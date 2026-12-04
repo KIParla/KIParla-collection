@@ -2241,8 +2241,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 385-5	BOI080	385	_	_	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-6	BOI080	385	_	_	6	chiamata:::	chiamata	_	_	_	_	_	linguistic	_	_	_	End=723.81	7x3	_	_	_
 386-0	BOI080	386	_	_	0	x	x	_	_	_	_	_	unknown	_	PauseAfter=Yes|Syllables=1	_	Begin=724.828	_	_	_	_
-386-1	BOI080	386	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-386-2	BOI080	386	_	_	2	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=725.738	_	_	_	0-2(113)
+386-1	BOI080	386	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(113)
+386-2	BOI080	386	_	_	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=725.738	_	_	_	0-2(113)
 387-0	BOI081	387	_	_	0	[dove	dove	_	_	_	_	_	linguistic	_	_	_	Begin=724.882	_	_	_	0-4(113)
 387-1	BOI081	387	_	_	1	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(113)
 387-2	BOI081	387	_	_	2	(moviola)]?	moviola	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=725.745	_	_	0-7(0)	0-7(113)
@@ -2290,8 +2290,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 396-2	BOI080	396	_	_	2	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 396-3	BOI080	396	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 396-4	BOI080	396	_	_	4	quello	quello	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-396-5	BOI080	396	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-396-6	BOI080	396	_	_	6	[c(io)è]	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	End=740.206	_	_	_	0-4(312)
+396-5	BOI080	396	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(312)
+396-6	BOI080	396	_	_	6	c(io)è]	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	End=740.206	_	_	_	0-4(312)
 397-0	BOR022	397	_	_	0	[lettera]lmente	letteralmente	_	_	_	_	_	linguistic	_	_	_	Begin=739.894|End=740.586	_	_	_	0-7(312)
 398-0	BOR022	398	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=740.611|End=741.38	_	_	_	_
 399-0	BOI081	399	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=740.677|End=741.272	_	_	_	_
@@ -5419,8 +5419,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1005-7	BOI080	1005	_	_	7	sbagliato	sbagliato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1005-8	BOI080	1005	_	_	8	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1005-9	BOI080	1005	_	_	9	c(io)è	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes|PauseAfter=Yes	_	_	_	_	_	_
-1005-10	BOI080	1005	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1005-11	BOI080	1005	_	_	11	[non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(251)
+1005-10	BOI080	1005	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(251)
+1005-11	BOI080	1005	_	_	11	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(251)
 1005-12	BOI080	1005	_	_	12	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(251)
 1005-13	BOI080	1005	_	_	13	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(251)
 1005-14	BOI080	1005	_	_	14	pro]blema	problema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(251)

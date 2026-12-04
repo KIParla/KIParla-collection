@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:32+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:19+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOC1002.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOC1002.mp3" />
     </HEADER>
@@ -1478,7 +1478,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a116" ANNOTATION_REF="a115">
-                <ANNOTATION_VALUE>secondo me sta pensando a cose complicate, (.) e non alla cosa più semplice del mondo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo me sta pensando a cose complicate, [(.)] e non alla cosa più semplice del mondo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2028,7 +2028,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a520" ANNOTATION_REF="a519">
-                <ANNOTATION_VALUE>però, (.) l~ l'assetto attuale della della sittuazione, è questo. che un amministratore che si prende piena responsabilità di quello che fa, e l'assemblea che, eventualmente lo sanziona, (.) ma non può comandarlo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però, (.) l~ l'assetto attuale della della sittuazione, è questo. che un amministratore che si prende piena responsabilità di quello che fa, e l'assemblea che, eventualmente lo sanziona, [(.)] ma non può comandarlo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3252,7 +3252,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a414" ANNOTATION_REF="a413">
-                <ANNOTATION_VALUE>n~ n~ no. (.) l'amministratore può essere revocato, in qualsiasi momento, [dal=e:h da=eh eh eh dall'assemblea, anche senza giusta causa. e a (.) a descri]zione del=eh (.) &gt;dell'assemblea&lt;.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>n~ n~ no. (.) l'amministratore può essere revocato, in qualsiasi momento, [dal=e:h da=eh eh eh dall'assemblea, anche senza giusta causa. e a (.) a descri]zione del=eh [(.)] &gt;dell'assemblea&lt;.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3322,7 +3322,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a472" ANNOTATION_REF="a471">
-                <ANNOTATION_VALUE>un=e::h un danno:: grave:: (attuo), u~ un danno grave alla: (.) un danno, (.) alla::, alla (.) alla società.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un=e::h un danno:: grave:: (attuo), u~ un danno grave alla: [(.)] un danno, (.) alla::, alla (.) alla società.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

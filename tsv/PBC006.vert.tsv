@@ -1246,8 +1246,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 151-15	BOI017	151	_	_	15	>ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 151-16	BOI017	151	_	_	16	poteva	poteva	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 151-17	BOI017	151	_	_	17	consentire	consentire	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10	_	_
-151-18	BOI017	151	_	_	18	[di<]	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-2	_	0-2(36)
-151-19	BOI017	151	_	_	19	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+151-18	BOI017	151	_	_	18	[di<	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-2	_	0-2(344)
+151-19	BOI017	151	_	_	19	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(344)
 151-20	BOI017	151	_	_	20	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 151-21	BOI017	151	_	_	21	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 151-22	BOI017	151	_	_	22	questo	questo	_	_	_	_	_	linguistic	_	_	_	End=500.214	_	_	_	_
@@ -1866,8 +1866,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 251-2	BOI018	251	_	_	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 251-3	BOI018	251	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-4	BOI018	251	_	_	4	riuscire	riuscire	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-251-5	BOI018	251	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-251-6	BOI018	251	_	_	6	[a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(58)
+251-5	BOI018	251	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(58)
+251-6	BOI018	251	_	_	6	a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(58)
 251-7	BOI018	251	_	_	7	ricevere	ricevere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-8	BOI018	251	_	_	8	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-9	BOI018	251	_	_	9	scolare:sche	scolaresche	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
@@ -5309,7 +5309,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 784-5	BOI018	784	_	_	5	pe]nsava	pensava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(244)
 784-6	BOI018	784	_	_	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 784-7	BOI018	784	_	_	7	come	come	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-784-8	BOI018	784	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+784-8	BOI018	784	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(338)
 784-9	BOI018	784	_	_	9	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 784-10	BOI018	784	_	_	10	[i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(245)
 784-11	BOI018	784	_	_	11	fasc]isti	fascisti	_	_	_	_	_	linguistic	_	_	_	End=1962.45	_	_	_	0-4(245)
@@ -5601,8 +5601,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 838-0	BOI018	838	_	_	0	lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=2066.632	_	_	_	_
 838-1	BOI018	838	_	_	1	vedr[à]	vedrà	_	_	_	_	_	linguistic	_	_	_	End=2067.36	_	_	_	4-5(260)
 839-0	BOR004	839	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2067.06|End=2067.33	_	_	_	0-2(260)
-840-0	BOI018	840	_	_	0	[che]	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2067.713	_	_	_	0-3(261)
-840-1	BOI018	840	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+840-0	BOI018	840	_	_	0	[che	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2067.713	_	_	_	0-3(261)
+840-1	BOI018	840	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(261)
 840-2	BOI018	840	_	_	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 840-3	BOI018	840	_	_	3	racconto	racconto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 840-4	BOI018	840	_	_	4	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8171,8 +8171,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1243-0	BOI018	1243	_	_	0	[prima:]	prima	_	_	_	_	_	linguistic	_	_	_	Begin=3098.35	4x1	_	_	0-5(320)
 1243-1	BOI018	1243	_	_	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1243-2	BOI018	1243	_	_	2	abba[ndono]	abbandono	_	_	_	_	_	linguistic	_	_	_	End=3099.81	_	_	_	4-9(321)
-1244-0	BOI017	1244	_	_	0	[er~]	er~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=3099.27	_	_	_	0-3(321)
-1244-1	BOI017	1244	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1244-0	BOI017	1244	_	_	0	[er~	er~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=3099.27	_	_	_	0-3(321)
+1244-1	BOI017	1244	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(321)
 1244-2	BOI017	1244	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1244-3	BOI017	1244	_	_	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1244-4	BOI017	1244	_	_	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

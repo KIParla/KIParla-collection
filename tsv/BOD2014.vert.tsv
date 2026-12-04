@@ -3110,7 +3110,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 451-1	BO113	451	_	_	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 451-2	BO113	451	_	_	2	porta.	porta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1259.896	_	_	_	_
 452-0	BO115	452	_	_	0	a:h.	ah	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=1262.138	0x1	_	_	_
-452-1	BO115	452	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+452-1	BO115	452	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(48)
 452-2	BO115	452	_	_	2	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1263.47	_	_	_	_
 453-0	BO113	453	_	_	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1262.411|End=1263.091	0x1	_	_	0-2(48)
 454-0	BO115	454	_	_	0	ma:::	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1264.703	1x3	_	_	_

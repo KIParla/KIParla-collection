@@ -5944,8 +5944,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 979-4	BOR012	979	_	_	4	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 979-5	BOR012	979	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 979-6	BOR012	979	_	_	6	difficile	difficile	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-979-7	BOR012	979	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-979-8	BOR012	979	_	_	8	[sis]temare	sistemare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(272)
+979-7	BOR012	979	_	_	7	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(272)
+979-8	BOR012	979	_	_	8	sis]temare	sistemare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(272)
 979-9	BOR012	979	_	_	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 979-10	BOR012	979	_	_	10	pavimento	pavimento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 979-11	BOR012	979	_	_	11	che	che	_	_	_	_	_	linguistic	_	_	_	End=2205.431	_	_	_	_
@@ -6060,8 +6060,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1003-0	BOR012	1003	_	_	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=2261.803	_	_	_	_
 1003-1	BOR012	1003	_	_	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1003-2	BOR012	1003	_	_	2	autobus?	autobus	_	_	_	_	_	linguistic	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_	_
-1003-3	BOR012	1003	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1003-4	BOR012	1003	_	_	4	[ecco]	ecco	_	_	_	_	_	linguistic	_	_	_	End=2263.553	_	_	_	0-4(277)
+1003-3	BOR012	1003	_	_	3	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(277)
+1003-4	BOR012	1003	_	_	4	ecco]	ecco	_	_	_	_	_	linguistic	_	_	_	End=2263.553	_	_	_	0-4(277)
 1004-0	BOI051	1004	_	_	0	[autobus]	autobus	_	_	_	_	_	linguistic	_	_	_	Begin=2262.566|End=2263.566	_	_	_	0-7(277)
 1005-0	BOR012	1005	_	_	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2263.993	0x1	_	_	_
 1005-1	BOR012	1005	_	_	1	situazione	situazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6815,8 +6815,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1142-6	BOI051	1142	_	_	6	andata	andata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1142-7	BOI051	1142	_	_	7	tanti	tanti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1142-8	BOI051	1142	_	_	8	anni	anni	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1142-9	BOI051	1142	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1142-10	BOI051	1142	_	_	10	[sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(316)
+1142-9	BOI051	1142	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(316)
+1142-10	BOI051	1142	_	_	10	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(316)
 1142-11	BOI051	1142	_	_	11	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(316)
 1142-12	BOI051	1142	_	_	12	sì]	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(316)
 1142-13	BOI051	1142	_	_	13	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7335,7 +7335,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1254-4	BOR012	1254	_	_	4	sport	sport	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1254-5	BOR012	1254	_	_	5	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1254-6	BOR012	1254	_	_	6	tira	tira	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1254-7	BOR012	1254	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1254-7	BOR012	1254	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(346)
 1254-8	BOR012	1254	_	_	8	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	End=2758.14	_	_	_	_
 1255-0	BOI051	1255	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2757.599|End=2757.857	_	_	_	0-2(346)
 1256-0	BOI051	1256	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2758.182	_	_	_	_
@@ -7650,7 +7650,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1302-19	BOI051	1302	_	_	19	buco	buco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1302-20	BOI051	1302	_	_	20	da	da	_	_	_	_	_	linguistic	_	_	_	End=2863.837	_	_	_	_
 1303-0	BOR012	1303	_	_	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2863.96	_	_	_	_
-1303-1	BOR012	1303	_	_	1	[sì]]?	sì	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2864.629	_	_	_	_
+1303-1	BOR012	1303	_	_	1	[sì]]?	sì	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2864.629	_	_	_	0-2(361)
 1304-0	BOI051	1304	_	_	0	[ai~	ai~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2864.22	_	_	_	0-3(361)
 1304-1	BOI051	1304	_	_	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(361)
 1304-2	BOI051	1304	_	_	2	u]n'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-1(361)

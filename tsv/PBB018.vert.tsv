@@ -695,12 +695,12 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 101-4	BOI052	101	_	_	4	momento	momento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-5	BOI052	101	_	_	5	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 101-6	BOI052	101	_	_	6	purtroppo	purtroppo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-101-7	BOI052	101	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+101-7	BOI052	101	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(136)
 101-8	BOI052	101	_	_	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-9	BOI052	101	_	_	9	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-10	BOI052	101	_	_	10	e:	e	_	_	_	_	_	linguistic	_	_	_	End=281.563	0x1	_	_	_
-102-0	BOR013	102	_	_	0	[°mh°]	mh	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=277.048|End=277.208	_	_	_	0-2(26)
-103-0	BOR013	103	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=280.043|End=280.303	_	_	_	0-2(27)
+102-0	BOR013	102	_	_	0	[°mh°]	mh	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=277.048|End=277.208	_	_	_	0-2(27)
+103-0	BOR013	103	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=280.043|End=280.303	_	_	_	0-2(136)
 104-0	BOI052	104	_	_	0	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=282.543	_	_	_	_
 104-1	BOI052	104	_	_	1	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 104-2	BOI052	104	_	_	2	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

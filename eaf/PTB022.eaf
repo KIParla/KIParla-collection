@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PTB022.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PTB022.mp3" />
     </HEADER>
@@ -3633,7 +3633,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1744" ANNOTATION_REF="a1743">
-                <ANNOTATION_VALUE>[io] (.) ho chiesto tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io (.)] ho chiesto tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7551,7 +7551,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a86" ANNOTATION_REF="a85">
-                <ANNOTATION_VALUE>sapete dov'è la chiesa (.) di maria ausiliatrice?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sapete dov'è la chiesa [(.)] di maria ausiliatrice?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7571,7 +7571,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a104" ANNOTATION_REF="a103">
-                <ANNOTATION_VALUE>mah quando sono nato non ((ride)) non ricordo (.) [esatta]mente.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mah quando sono nato non ((ride)) non ricordo [(.) esatta]mente.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7616,7 +7616,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a132" ANNOTATION_REF="a131">
-                <ANNOTATION_VALUE>che si chiama x piazza maria teresa (.) considerato un quartiere molto chic.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che si chiama x piazza maria teresa [(.)] considerato un quartiere molto chic.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7766,7 +7766,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a212" ANNOTATION_REF="a211">
-                <ANNOTATION_VALUE>operai, artigiani, (.) (così nel) genere</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>operai, artigiani, [(.)] (così nel) genere</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9336,7 +9336,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1096" ANNOTATION_REF="a1095">
-                <ANNOTATION_VALUE>del veneto eh c'è stato un tempo che dal veneto c'è stata molta immigrazione verso (.) torino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del veneto eh c'è stato un tempo che dal veneto c'è stata molta immigrazione verso [(.)] torino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

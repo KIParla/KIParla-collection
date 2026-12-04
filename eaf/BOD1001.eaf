@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD1001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD1001.mp3" />
     </HEADER>
@@ -3311,7 +3311,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a176" ANNOTATION_REF="a175">
-                <ANNOTATION_VALUE>sì sì sì per un di vu di di una partita di calcio eran cinquanta e passa euro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì sì sì per un divudi di una partita di calcio eran cinquanta e passa euro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10325,7 +10325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a274" ANNOTATION_REF="a273">
-                <ANNOTATION_VALUE>cioè::mh vabbè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè:: mh vabbè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10380,7 +10380,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a296" ANNOTATION_REF="a295">
-                <ANNOTATION_VALUE>e c'è il di vu di</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e c'è il divudi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10410,7 +10410,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a310" ANNOTATION_REF="a309">
-                <ANNOTATION_VALUE>io le formatto:: windows le penne u esse bi per leggerle per tutto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io le formatto:: windows le penne uessebi per leggerle per tutto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10475,7 +10475,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a342" ANNOTATION_REF="a341">
-                <ANNOTATION_VALUE>c'è il di vu di e:h il di vu di c'è:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è il divudi e:h il divudi c'è:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10525,7 +10525,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a366" ANNOTATION_REF="a365">
-                <ANNOTATION_VALUE>a meno che non siano di quelle nuo::ve:: le u esse bi ci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a meno che non siano di quelle nuo::ve:: le uessebi ci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10865,7 +10865,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a506" ANNOTATION_REF="a505">
-                <ANNOTATION_VALUE>iorno appresso verso le quattro di dopo pranzo 'a mamma' lo lavò lo pettinò e lo vestì bono ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>iorno appresso verso le quattro di dopo pranzo a mammà lo lavò lo pettinò e lo vestì bono ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11040,17 +11040,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a576" ANNOTATION_REF="a575">
-                <ANNOTATION_VALUE>padre burruano accavallò le gambe e s'(addrummò una sigaretta serraglio ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>padre burruano accavallò le gambe e s'addrummò una sigaretta serraglio ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a578" ANNOTATION_REF="a577">
-                <ANNOTATION_VALUE>le stesse che fumava 'u papà e che costavano ca:re. non parlò (.) non disse nenti ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le stesse che fumava u papà e che costavano ca:re. non parlò (.) non disse nenti ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>dopo tanticchia comparse 'a mammà con la faccia prioccupata perchi l'aspettava fori dalla chiesa ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dopo tanticchia comparse a mammà con la faccia prioccupata perchi l'aspettava fori dalla chiesa ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11075,7 +11075,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a590" ANNOTATION_REF="a589">
-                <ANNOTATION_VALUE>'a mammà arrussicò ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a mammà arrussicò ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11265,7 +11265,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a666" ANNOTATION_REF="a665">
-                <ANNOTATION_VALUE>si fermo, davanti a gesù croci~ crucifisso ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si fermò, davanti a gesù croci~ crucifisso ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11275,7 +11275,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a670" ANNOTATION_REF="a669">
-                <ANNOTATION_VALUE>che la co::lpa di tutto quel sangue che gli inisci:va dal costato ferito dalla la::ncia, di quella corona di spi:ne ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che la co::lpa di tutto quel sangue che gli nisci:va dal costato ferito dalla la::ncia, di quella corona di spi:ne ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11325,12 +11325,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a690" ANNOTATION_REF="a689">
-                <ANNOTATION_VALUE>s'(agginucchiò (.) principiò a prigari e prigando grosse lacrime, gli calavano dall'occhi ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'agginucchiò (.) principiò a prigari e prigando grosse lacrime, gli calavano dall'occhi ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a692" ANNOTATION_REF="a691">
-                <ANNOTATION_VALUE>dopo capì che doviva esseri passata una mezz'orata e 'a mamma' ancora non si vedeva ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dopo capì che doviva esseri passata una mezz'orata e a mammà ancora non si vedeva ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11345,7 +11345,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a698" ANNOTATION_REF="a697">
-                <ANNOTATION_VALUE>s'(arrampicò, sulla balaustra sistimata davanti alla statua si mise dritto in quilibrio e sputò in faccia al santo ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'arrampicò, sulla balaustra sistimata davanti alla statua si mise dritto in quilibrio e sputò in faccia al santo ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11360,12 +11360,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>'a mammà lo trovò accussì si l'abbrazzà e niscirono fora dalla chiesa ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a mammà lo trovò accussì si l'abbrazzà e niscirono fora dalla chiesa ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a706" ANNOTATION_REF="a705">
-                <ANNOTATION_VALUE>'a mammà, era russa in faccia ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a mammà, era russa in faccia ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11375,7 +11375,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a710" ANNOTATION_REF="a709">
-                <ANNOTATION_VALUE>michilino s'(addunò che alla mamma' c'amancavano du buttuna della cammisetta ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>michilino s'addunò che alla mammà c'amancavano du buttuna della cammisetta ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11385,7 +11385,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a714" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>a' mamma' arrussicò di più ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a mammà arrussicò di più ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11490,7 +11490,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a756" ANNOTATION_REF="a755">
-                <ANNOTATION_VALUE>e si misi a spiegari qu' era diu ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e si misi a spiegari cu era diu ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11500,7 +11500,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a760" ANNOTATION_REF="a759">
-                <ANNOTATION_VALUE>pirchì non c'erano altri dii ma cari se dicivano di esserci ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pirchì non c'erano altri dii macari se dicivano di esserci ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11520,7 +11520,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a768" ANNOTATION_REF="a767">
-                <ANNOTATION_VALUE>s'(addruvò l'asserraglio. ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'addruvò l'asserraglio. ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11565,7 +11565,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a786" ANNOTATION_REF="a785">
-                <ANNOTATION_VALUE>si cado e mi n'esce il sangue da un ginocchiu certo che me lo tocco ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si cado e mi nesce il sangue da un ginocchiu certo che me lo tocco ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11585,7 +11585,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a794" ANNOTATION_REF="a793">
-                <ANNOTATION_VALUE>tagliando dalla parte dell'aciddruzzo come lo chiamava 'a mammà ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tagliando dalla parte dell'aciddruzzo come lo chiamava a mammà ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11640,7 +11640,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a816" ANNOTATION_REF="a815">
-                <ANNOTATION_VALUE>'u parrinu tastiò con la mano l'acciggiuzzo. parse sorpreso ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u parrinu tastiò con la mano l'acciggiuzzo. parse sorpreso ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11665,7 +11665,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a826" ANNOTATION_REF="a825">
-                <ANNOTATION_VALUE>cari::ssima principiò. (.) non ho tempo mi scusi disse 'a mammà (.) michilino andiamo via buongiorno ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cari::ssima principiò. (.) non ho tempo mi scusi disse a mammà (.) michilino andiamo via buongiorno ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11845,7 +11845,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a898" ANNOTATION_REF="a897">
-                <ANNOTATION_VALUE>di carezzedi baci di effusività, almeno un pochino eh?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di carezze di baci di effusività, almeno un pochino eh?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11920,7 +11920,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a928" ANNOTATION_REF="a927">
-                <ANNOTATION_VALUE>giusto fece 'a mammà ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>giusto fece a mammà ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12005,7 +12005,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a962" ANNOTATION_REF="a961">
-                <ANNOTATION_VALUE>quando il babbo va a caccia e prende un coniglio e poi te lo fa io:::eh che ti piace così tanto in agrodolce non fa un peccato? e ci mancherebbe è per mangia::re</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando il babbo va a caccia e prende un coniglio e poi te lo fa io::: eh che ti piace così tanto in agrodolce non fa un peccato? e ci mancherebbe è per mangia::re</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12140,7 +12140,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1016" ANNOTATION_REF="a1015">
-                <ANNOTATION_VALUE>u papà si susì di scatto ittò il tovagliolo supra il tavolino ne iscì murmuriando ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u papà si susì di scatto ittò il tovagliolo supra il tavolino nescì murmuriando ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12170,7 +12170,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1028" ANNOTATION_REF="a1027">
-                <ANNOTATION_VALUE>chi le face:va. s'(innicalava dritto dritto all'anfernu. con tutte le scarpi e abbrusciava vivo pi l'eternità ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chi le face:va. si ni calava dritto dritto all'anfernu. con tutte le scarpi e abbrusciava vivo pi l'eternità ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12260,7 +12260,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1064" ANNOTATION_REF="a1063">
-                <ANNOTATION_VALUE>ma non era detto che restassero calate a longo dopo a tanticchia, capace che uno s'(arisbigliava ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma non era detto che restassero calate a longo dopo a tanticchia, capace che uno s'arisbigliava ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12400,12 +12400,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1120" ANNOTATION_REF="a1119">
-                <ANNOTATION_VALUE>a runfulia:re ((legge)) (.) il babbo appena terminato il dovere coniugale s'(addormenta subito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a runfulia:re ((legge)) (.) il babbo appena terminato il dovere coniugale s'addormenta subito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1122" ANNOTATION_REF="a1121">
-                <ANNOTATION_VALUE>due notti appresso a mammà ripigliò a spiare. michilino dormi? ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>due notti appresso a mammà ripigliò a spiare michilino dormi? ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12565,12 +12565,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1186" ANNOTATION_REF="a1185">
-                <ANNOTATION_VALUE>ed era lei sta volta a dare i colpi. si susiva, e s'(assittava si susiva, e s'(asittava e u papà ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ed era lei sta volta a dare i colpi. si susiva, e s'assittava si susiva, e s'asittava e u papà ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1188" ANNOTATION_REF="a1187">
-                <ANNOTATION_VALUE>posandole la mano sulle minne ammatula cercava d'ammutarla dal re ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>posandole la mano sulle minne ammatula cercava d'ammutarla darrè ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12965,7 +12965,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1346" ANNOTATION_REF="a1345">
-                <ANNOTATION_VALUE>chiuì la porta s'(assittò sulla cattidra e raprì il registro ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chiuì la porta s'assittò sulla cattidra e raprì il registro ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13110,7 +13110,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1404" ANNOTATION_REF="a1403">
-                <ANNOTATION_VALUE>il signor maraventano niscì calmo calmo (.) il maestro s'(assittò si risusì scinnì da la cattidra, niscì in corridoio ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il signor maraventano niscì calmo calmo (.) il maestro s'assittò si risusì scinnì da la cattidra, niscì in corridoio ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13125,12 +13125,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1410" ANNOTATION_REF="a1409">
-                <ANNOTATION_VALUE>s'(assittò, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'assittò, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1412" ANNOTATION_REF="a1411">
-                <ANNOTATION_VALUE>ancora aviva tanticchia di trimulizzo s'(asciucò la fronti col fazzoletto (.) un tremito di rabbia ovviamente non di paura ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ancora aviva tanticchia di trimulizzo s'asciucò la fronti col fazzoletto (.) un tremito di rabbia ovviamente non di paura ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13180,7 +13180,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1432" ANNOTATION_REF="a1431">
-                <ANNOTATION_VALUE>s'(arribbillò e tirò una pitrata agli ostrechi. ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'arribbillò e tirò una pitrata agli ostrechi. ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13275,7 +13275,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1470" ANNOTATION_REF="a1469">
-                <ANNOTATION_VALUE>'contami quello che è capitato ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>contami quello che è capitato ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13315,7 +13315,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1486" ANNOTATION_REF="a1485">
-                <ANNOTATION_VALUE>non esiste, dovrebbe esistere una scuola~ non esiste &gt;comunisti insomma ecco&lt; mi ricorda qualcuno questa cosa non lo so boh, (.) vedete voi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non esiste, dovrebbe esistere una scuola non esiste &gt;comunisti insomma ecco&lt; mi ricorda qualcuno questa cosa non lo so boh, (.) vedete voi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13375,7 +13375,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1510" ANNOTATION_REF="a1509">
-                <ANNOTATION_VALUE>u papà s'(arrabbiò ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u papà s'arrabbiò ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13395,7 +13395,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1518" ANNOTATION_REF="a1517">
-                <ANNOTATION_VALUE>di questi comunisti (.) e che totò maraventa:no 'u sarto. è il peggio di tutti ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di questi comunisti (.) e che totò maraventa:no u sarto. è il peggio di tutti ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13490,7 +13490,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1556" ANNOTATION_REF="a1555">
-                <ANNOTATION_VALUE>lui passata qualichi simanata s'(arripiglia (.) e torna peggio di prima ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lui passata qualichi simanata s'arripiglia (.) e torna peggio di prima ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13660,7 +13660,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1624" ANNOTATION_REF="a1623">
-                <ANNOTATION_VALUE>i compagnuzzi si misero a ridiri il maestro panzeca s'(arraggiò ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i compagnuzzi si misero a ridiri il maestro panzeca s'arraggiò ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13870,7 +13870,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1708" ANNOTATION_REF="a1707">
-                <ANNOTATION_VALUE>sta volta, il signor direttori s'(ammostrò intiressato si levò magari il sigaro dalla vucca ((legge)) il sigaro eh. il sicaro è il sigaro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sta volta, il signor direttori s'ammostrò intiressato si levò magari il sigaro dalla vucca ((legge)) il sigaro eh. il sicaro è il sigaro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13890,7 +13890,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1716" ANNOTATION_REF="a1715">
-                <ANNOTATION_VALUE>il maestro ebbe appe~ appena~ appena il tempo di dire alla classi, in piedi ma il signor direttore (.) era già nisciuto ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il maestro ebbe appe~ appena appena il tempo di dire alla classi, in piedi ma il signor direttore (.) era già nisciuto ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13935,7 +13935,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1734" ANNOTATION_REF="a1733">
-                <ANNOTATION_VALUE>fece n'zinga di sì con la testa ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fece nzinga di sì con la testa ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13975,7 +13975,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1750" ANNOTATION_REF="a1749">
-                <ANNOTATION_VALUE>nisciuno s'(azzardò a battere le mano ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nisciuno s'azzardò a battere le mano ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14040,7 +14040,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1776" ANNOTATION_REF="a1775">
-                <ANNOTATION_VALUE>quando si furono assittati a mamà tornò dalla cucina co la minestra e u papà disse a la mamà ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando si furono assittati a mamà tornò dalla cucina co(n) la minestra e u papà disse a la mamà ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14100,7 +14100,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1800" ANNOTATION_REF="a1799">
-                <ANNOTATION_VALUE>sono andato a parlare col direttore della scola m'(ha detto che nostro figlio è tro:ppo bravo (.) troppo avanti, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono andato a parlare col direttore della scola m'ha detto che nostro figlio è tro:ppo bravo (.) troppo avanti, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14165,7 +14165,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1826" ANNOTATION_REF="a1825">
-                <ANNOTATION_VALUE>si ma il direttore dice che gorgerino è un pozzo di scienza ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì ma il direttore dice che gorgerino è un pozzo di scienza ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14305,7 +14305,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1882" ANNOTATION_REF="a1881">
-                <ANNOTATION_VALUE>mi scusi signora, pensavo che ad accompagnare il picciriggo (.) sarebbe stato gio gio ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mi scusi signora, pensavo che ad accompagnare il picciriggo (.) sarebbe stato giogiò ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14325,7 +14325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1890" ANNOTATION_REF="a1889">
-                <ANNOTATION_VALUE>li fece trasìre nello studio~ tràsire nello studio era una cammara grande con un divano largo du pultrune quattro segge una scrivania di libri xxx di libra e carti ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>li fece trasìre nello studio tràsire nello studio era una cammara grande con un divano largo du pultrune quattro segge una scrivania di libri xxx di libra e carti ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14370,7 +14370,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1908" ANNOTATION_REF="a1907">
-                <ANNOTATION_VALUE>u profissori gorgerino non è maritato non ha nisciuno che ci duna a denzia ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u profissori gorgerino non è maritato non ha nisciuno che ci duna adenzia ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14380,7 +14380,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1912" ANNOTATION_REF="a1911">
-                <ANNOTATION_VALUE>che ci duna a denzia ((legge)) cioè che gli da aiuto non ha una domestica eh? che gli pulisce casa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che ci duna adenzia ((legge)) cioè che gli da aiuto non ha una domestica eh? che gli pulisce casa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14420,7 +14420,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1928" ANNOTATION_REF="a1927">
-                <ANNOTATION_VALUE>non a: mo dare lezioni private quelle rare volte che l'ho fatto i miei allievi sono stati sempre promossi però, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non a:mo dare lezioni private quelle rare volte che l'ho fatto i miei allievi sono stati sempre promossi però, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14510,7 +14510,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1964" ANNOTATION_REF="a1963">
-                <ANNOTATION_VALUE>e po', pirchì tutti s'(ammaravigliavano della ciddrizza so'? ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e po', pirchì tutti s'ammaravigliavano della ciddrizza so'? ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14600,7 +14600,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2000" ANNOTATION_REF="a1999">
-                <ANNOTATION_VALUE>passò un dito sul fi:lo lui è il primo ad accorgersi che michelino ha provveduto a far diventare la baionetta del suomoschetto, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>passò un dito sul fi:lo lui è il primo ad accorgersi che michelino ha provveduto a far diventare la baionetta del suo moschetto, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14665,7 +14665,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2026" ANNOTATION_REF="a2025">
-                <ANNOTATION_VALUE>il professore s'(acculò all'altizza di michilino (.) lo taliò fisso negli occhi ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il professore s'acculò all'altizza di michilino (.) lo taliò fisso negli occhi ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14685,7 +14685,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2034" ANNOTATION_REF="a2033">
-                <ANNOTATION_VALUE>gorgerino arridì sempre taliandolo fisso co i so' occhi cilestri ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gorgerino arridì sempre taliandolo fisso co(n) i so' occhi cilestri ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14755,7 +14755,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2062" ANNOTATION_REF="a2061">
-                <ANNOTATION_VALUE>il profissori s'(assittò sul divano e taliò michilino mentre si spogliava doppo disse vieni sulle mie ginocchia ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il profissori s'assittò sul divano e taliò michilino mentre si spogliava doppo disse vieni sulle mie ginocchia ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14765,7 +14765,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2066" ANNOTATION_REF="a2065">
-                <ANNOTATION_VALUE>stette tanticchia a cussì e po' principiò a parlare stranio ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stette tanticchia accussì e po' principiò a parlare stranio ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14815,7 +14815,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2086" ANNOTATION_REF="a2085">
-                <ANNOTATION_VALUE>suspirò pigliò nel pugno chiuso a tubo l'accidruzzo e principiò a fargli scorrere la pelle avanti e in arrè ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>suspirò pigliò nel pugno chiuso a tubo l'accidruzzo e principiò a fargli scorrere la pelle avanti e narrè ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14825,7 +14825,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2090" ANNOTATION_REF="a2089">
-                <ANNOTATION_VALUE>a tia non t'(attisa ancora? ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a tia non t'attisa ancora? ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14910,7 +14910,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2124" ANNOTATION_REF="a2123">
-                <ANNOTATION_VALUE>'u sartu il gran fituso comunista (.) ma non era in carzaro? ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>u sartu il gran fituso comunista (.) ma non era in carzaro? ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14935,7 +14935,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2134" ANNOTATION_REF="a2133">
-                <ANNOTATION_VALUE>michilino all'offisa saltò in arrè di un passo si taliò torno torno (.) gli ha fatto (.) una, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>michilino all'offisa saltò narrè di un passo si taliò torno torno (.) gli ha fatto (.) una, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14950,7 +14950,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2140" ANNOTATION_REF="a2139">
-                <ANNOTATION_VALUE>quanno divento granni t'(ammazzo disse a voce vascia michilino ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quanno divento granni t'ammazzo disse a voce vascia michilino ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15205,7 +15205,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2242" ANNOTATION_REF="a2241">
-                <ANNOTATION_VALUE>eh? la guerra coloniale con il vecchio~ con la vecchia giustificazione che andiamo a portare la civilità eh?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh? la guerra coloniale con il vecchio con la vecchia giustificazione che andiamo a portare la civilità eh?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15260,7 +15260,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2264" ANNOTATION_REF="a2263">
-                <ANNOTATION_VALUE>alle tre del iorno appresso u papà si mise la divisa fascista con la camm isa nivura ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>alle tre del iorno appresso u papà si mise la divisa fascista con la cammisa nivura ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15330,7 +15330,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2292" ANNOTATION_REF="a2291">
-                <ANNOTATION_VALUE>pur' o michilino venne vestuto in divisa e in spalla, si mise il moschetto però a mamà disse ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>puro michilino venne vestuto in divisa e in spalla, si mise il moschetto però a mamà disse ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15365,7 +15365,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2306" ANNOTATION_REF="a2305">
-                <ANNOTATION_VALUE>pinsò, che si era fatta, la pipì per l'emozione ma passando una mano supra i calzu:na, s'(addunò che era asciutto ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pinsò, che si era fatta, la pipì per l'emozione ma passando una mano supra i calzu:na, s'addunò che era asciutto ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15520,7 +15520,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2368" ANNOTATION_REF="a2367">
-                <ANNOTATION_VALUE>s'(apprioccupò (.) non voliva che la genti lo vidisse in quelle condizioni ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'apprioccupò (.) non voliva che la genti lo vidisse in quelle condizioni ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15590,7 +15590,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2396" ANNOTATION_REF="a2395">
-                <ANNOTATION_VALUE>appena il parrino s'(allontanò, quattro o cinque signore circondarono a mamà ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>appena il parrino s'allontanò, quattro o cinque signore circondarono a mamà ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15630,7 +15630,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2412" ANNOTATION_REF="a2411">
-                <ANNOTATION_VALUE>pirchì l'acidruzzo m'(attisò, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>pirchì l'acidruzzo m'attisò, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15645,7 +15645,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2418" ANNOTATION_REF="a2417">
-                <ANNOTATION_VALUE>qu è la signora clementina? ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cu è la signora clementina? ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15675,7 +15675,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2430" ANNOTATION_REF="a2429">
-                <ANNOTATION_VALUE>&lt;a mamà aspetto tanticchia prima d'arispunniri&gt; ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;a mamà aspettò tanticchia prima d'arispunniri&gt; ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15735,7 +15735,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2454" ANNOTATION_REF="a2453">
-                <ANNOTATION_VALUE>che nisciunoci poteva livare dalla testa a michilino che si trattava di un bissino ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che nisciuno ci poteva livare dalla testa a michilino che si trattava di un bissino ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15775,7 +15775,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2470" ANNOTATION_REF="a2469">
-                <ANNOTATION_VALUE>s'(arriposò e doppo ripigliò il travaglio tempo una mezz'orata e riniscì a fare un pirtu::so nel pedi della statua, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'arriposò e doppo ripigliò il travaglio tempo una mezz'orata e riniscì a fare un pirtu::so nel pedi della statua, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15815,7 +15815,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2486" ANNOTATION_REF="a2485">
-                <ANNOTATION_VALUE>alla luce dei lampioni michilino s'(addunò, ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>alla luce dei lampioni michilino s'addunò, ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15870,7 +15870,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2508" ANNOTATION_REF="a2507">
-                <ANNOTATION_VALUE>po' disse m'(ha detto che se' bravo assa' (.) e che sei pronto per la comunioni. ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>po' disse m'ha detto che se' bravo assa' (.) e che sei pronto per la comunioni. ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15930,7 +15930,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2532" ANNOTATION_REF="a2531">
-                <ANNOTATION_VALUE>dei~ dei piedi bucati dai chiodi della croce di gesù</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dei dei piedi bucati dai chiodi della croce di gesù</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16075,7 +16075,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2590" ANNOTATION_REF="a2589">
-                <ANNOTATION_VALUE>poi disse profissori lo sapi, m'(attisò ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi disse profissori lo sapi, m'attisò ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16210,7 +16210,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2644" ANNOTATION_REF="a2643">
-                <ANNOTATION_VALUE>io (.) di qui a lunedì cerco di caricare sul sito a emme esse tutto: il materiale che trovo e che posso darvi va bene?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io (.) di qui a lunedì cerco di caricare sul sito aemmeesse tutto: il materiale che trovo e che posso darvi va bene?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16230,7 +16230,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2662" ANNOTATION_REF="a2661">
-                <ANNOTATION_VALUE>io come pi di effe ce l'ho quello lì, quello lì è pi di effe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io come pidieffe ce l'ho quello lì, quello lì è pidieffe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16240,7 +16240,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2668" ANNOTATION_REF="a2667">
-                <ANNOTATION_VALUE>le duecento pagine in pi di effe?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le duecento pagine in pidieffe?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16290,7 +16290,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2702" ANNOTATION_REF="a2701">
-                <ANNOTATION_VALUE>no io il pi di effe io non ho nessun problema di darvi il pi di effe della roba dicevo solo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no io il pidieffe io non ho nessun problema di darvi il pidieffe della roba dicevo solo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16380,7 +16380,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2770" ANNOTATION_REF="a2769">
-                <ANNOTATION_VALUE>quella settimana lì dal~ dal nove in poi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quella settimana lì dal dal nove in poi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

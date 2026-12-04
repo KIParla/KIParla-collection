@@ -1817,8 +1817,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 243-0	PKP053	243	_	_	0	[si	si	_	_	_	_	_	linguistic	_	_	_	Begin=787.006	_	_	_	0-2(47)
 243-1	PKP053	243	_	_	1	vabbe:]	vabbe	_	_	_	_	_	linguistic	_	_	_	End=787.989	4x1	_	_	0-5(47)
 244-0	PKP043	244	_	_	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=787.013	_	_	_	0-2(47)
-244-1	PKP043	244	_	_	1	esatto]	esatto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(47)
-244-2	PKP043	244	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+244-1	PKP043	244	_	_	1	esatto	esatto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(47)
+244-2	PKP043	244	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(47)
 244-3	PKP043	244	_	_	3	pensa	pensa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 244-4	PKP043	244	_	_	4	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 244-5	PKP043	244	_	_	5	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

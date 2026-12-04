@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBC020.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBC020.mp3" />
     </HEADER>
@@ -2307,7 +2307,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>no no (.) [ti] do del tu ((ride)) certo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no [(.) ti] do del tu ((ride)) certo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4241,7 +4241,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a428" ANNOTATION_REF="a427">
-                <ANNOTATION_VALUE>quindi ecco voglio dire (.) e:h (.) &gt;la la&lt; (.) l~ la favola per cui questi era un movimento di sinistra va un po' va un po' (.) va un po' ridimensionata (.) a bologna in particola(re)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi ecco voglio dire (.) e:h (.) &gt;la la&lt; (.) l~ la favola per cui questi era un movimento di sinistra va un po' va un po' (.) va un po' ridimensionata [(.)] a bologna in particola(re)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4486,7 +4486,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a816" ANNOTATION_REF="a815">
-                <ANNOTATION_VALUE>è (.) è stata vinta (.) [s]ia pure con e:h (.) qualche: diciamo così limite</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è (.) è stata vinta [(.) s]ia pure con e:h (.) qualche: diciamo così limite</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6280,7 +6280,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>molte [cose] (.) non tutt(o)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>molte [cose (.)] non tutt(o)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6675,7 +6675,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>poi dopo si è &lt;andato a&gt; ricondurre al centro (.) [i g]randi eventi lasciando le periferie</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi dopo si è &lt;andato a&gt; ricondurre al centro [(.) i g]randi eventi lasciando le periferie</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6830,7 +6830,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a866" ANNOTATION_REF="a865">
-                <ANNOTATION_VALUE>per la prima volta dopo tanto tem[po] (.) per la pace</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per la prima volta dopo tanto tem[po (.)] per la pace</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7135,7 +7135,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1024" ANNOTATION_REF="a1023">
-                <ANNOTATION_VALUE>[certo certo] (.) certo e poi riassumi è un po' come mi vien da dire la lingua inglese [che] e:h sintetizza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[certo certo (.)] certo e poi riassumi è un po' come mi vien da dire la lingua inglese [che] e:h sintetizza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

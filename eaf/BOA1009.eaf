@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:27+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA1009.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA1009.mp3" />
     </HEADER>
@@ -309,13 +309,13 @@
         <TIME_SLOT TIME_SLOT_ID="ts304" TIME_VALUE="376536" />
         <TIME_SLOT TIME_SLOT_ID="ts305" TIME_VALUE="381041" />
         <TIME_SLOT TIME_SLOT_ID="ts302" TIME_VALUE="382226" />
-        <TIME_SLOT TIME_SLOT_ID="ts307" TIME_VALUE="387255" />
-        <TIME_SLOT TIME_SLOT_ID="ts308" TIME_VALUE="387683" />
-        <TIME_SLOT TIME_SLOT_ID="ts309" TIME_VALUE="388111" />
+        <TIME_SLOT TIME_SLOT_ID="ts309" TIME_VALUE="387255" />
+        <TIME_SLOT TIME_SLOT_ID="ts310" TIME_VALUE="387683" />
+        <TIME_SLOT TIME_SLOT_ID="ts311" TIME_VALUE="388111" />
         <TIME_SLOT TIME_SLOT_ID="ts306" TIME_VALUE="389531" />
-        <TIME_SLOT TIME_SLOT_ID="ts311" TIME_VALUE="389715" />
-        <TIME_SLOT TIME_SLOT_ID="ts312" TIME_VALUE="390233" />
-        <TIME_SLOT TIME_SLOT_ID="ts310" TIME_VALUE="397055" />
+        <TIME_SLOT TIME_SLOT_ID="ts307" TIME_VALUE="389715" />
+        <TIME_SLOT TIME_SLOT_ID="ts308" TIME_VALUE="390233" />
+        <TIME_SLOT TIME_SLOT_ID="ts312" TIME_VALUE="397055" />
         <TIME_SLOT TIME_SLOT_ID="ts313" TIME_VALUE="397235" />
         <TIME_SLOT TIME_SLOT_ID="ts314" TIME_VALUE="398916" />
         <TIME_SLOT TIME_SLOT_ID="ts315" TIME_VALUE="400115" />
@@ -729,7 +729,7 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
-            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a315" TIME_SLOT_REF1="ts311" TIME_SLOT_REF2="ts312">
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a311" TIME_SLOT_REF1="ts307" TIME_SLOT_REF2="ts308">
                 <ANNOTATION_VALUE>157</ANNOTATION_VALUE>
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
@@ -937,7 +937,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>gli ex broke[rs].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gli ex-broke[rs].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -952,7 +952,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a154" ANNOTATION_REF="a153">
-                <ANNOTATION_VALUE>[lei con]osce lei co conosce questa scuola torine~ del piemonte dove hanno fatto un esperimento p[erò è una cosa diversa sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[lei con]osce lei co~ conosce questa scuola torine~ del piemonte dove hanno fatto un esperimento p[erò è una cosa diversa sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1042,7 +1042,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a229">
-                <ANNOTATION_VALUE>le interessa parlare con ex [xx perché] loro mh li conosc[ono],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le interessa parlare con [ex-broker perché] loro mh li conosc[ono],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1062,7 +1062,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>gi a [elle]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gi i a [elle]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1147,12 +1147,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a310" ANNOTATION_REF="a309">
-                <ANNOTATION_VALUE>[deve vedere se hanno f]atto:: delle ricerche anche a roma gli esperti della lingua dei s[egni] da x[xx e la:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[deve vedere se hanno f]atto:: delle ricerche anche a roma gli esperti della lingua dei s[egni] la vol[terra e la:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a316" ANNOTATION_REF="a315">
-                <ANNOTATION_VALUE>[ci enne erre].</ANNOTATION_VALUE>
+            <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
+                <ANNOTATION_VALUE>[cienneerre]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1608,12 +1608,12 @@
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
-            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a311" TIME_SLOT_REF1="ts307" TIME_SLOT_REF2="ts308">
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a313" TIME_SLOT_REF1="ts309" TIME_SLOT_REF2="ts310">
                 <ANNOTATION_VALUE>155</ANNOTATION_VALUE>
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
-            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a313" TIME_SLOT_REF1="ts309" TIME_SLOT_REF2="ts310">
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a315" TIME_SLOT_REF1="ts311" TIME_SLOT_REF2="ts312">
                 <ANNOTATION_VALUE>156</ANNOTATION_VALUE>
             </ALIGNABLE_ANNOTATION>
         </ANNOTATION>
@@ -1796,7 +1796,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a84" ANNOTATION_REF="a83">
-                <ANNOTATION_VALUE>[&gt;sì sì&lt; i]nfatti comunque un po' di m[ateriale usato] quello [del] corso di didattica dell'italiano [elle due],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;sì sì&lt; i]nfatti comunque un po' di m[ateriale usato] quello [del] corso di didattica dell'italiano [elledue]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1811,7 +1811,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a102" ANNOTATION_REF="a101">
-                <ANNOTATION_VALUE>materliali bibliograf[ie cose],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>materiali bibliograf[ie cose],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1951,7 +1951,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a196" ANNOTATION_REF="a195">
-                <ANNOTATION_VALUE>sì io ho già scritto una tesina per un esame che avevo fatto di lingua dei segni proprio sui coda che sono appunti questi:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì io ho già scritto una tesina per un esame che avevo fatto di lingua dei segni proprio sui coda che sono appunto questi:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2026,7 +2026,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a254" ANNOTATION_REF="a253">
-                <ANNOTATION_VALUE>gialli gi a elle elle i</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gialli gi i a elle elle i</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2076,17 +2076,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a306" ANNOTATION_REF="a305">
-                <ANNOTATION_VALUE>[e d]a quel [punto di vi]sta comunque ho tutto il materiale della scuola di lingua dei segni l'insegnanti: sia sordi c[he udenti].</ANNOTATION_VALUE>
-            </REF_ANNOTATION>
-        </ANNOTATION>
-        <ANNOTATION>
-            <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>[sì].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e d]a quel [punto di vi]sta comunque ho tutto il materiale della scuola di lingua dei segni di insegnanti: sia sordi c[he udenti].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a314" ANNOTATION_REF="a313">
-                <ANNOTATION_VALUE>[e: volevo anche mettermi in]con[tatto sia] co:n il ci enne erre che con l'istituto statale sordi che (.) se non lo chiudono a breve perché purtroppo sono un po',</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì].</ANNOTATION_VALUE>
+            </REF_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <REF_ANNOTATION ANNOTATION_ID="a316" ANNOTATION_REF="a315">
+                <ANNOTATION_VALUE>[e: volevo anche mettermi in] co:n[tatto sia] con il cienneerre che con l'istituto statale sordi che (.) se non lo chiudono a breve perché purtroppo sono un po'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

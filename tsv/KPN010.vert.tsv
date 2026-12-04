@@ -3396,8 +3396,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 638-15	PKP092	638	_	_	15	trovera:nno	troveranno	_	_	_	_	_	linguistic	_	_	_	End=1459.452	6x1	_	_	_
 639-0	PKP029	639	_	_	0	[e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1459.63	0x1	_	_	0-2(134)
 639-1	PKP029	639	_	_	1	(vero)]	vero	_	_	_	_	_	linguistic	_	_	_	End=1460.126	_	_	0-4(0)	0-4(134)
-640-0	PKP024	640	_	_	0	[ah]	ah	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1459.753	_	_	_	0-2(134)
-640-1	PKP024	640	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+640-0	PKP024	640	_	_	0	[ah	ah	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1459.753	_	_	_	0-2(134)
+640-1	PKP024	640	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(134)
 640-2	PKP024	640	_	_	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 640-3	PKP024	640	_	_	3	vuoi	vuoi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 640-4	PKP024	640	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -3516,8 +3516,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 655-2	PKP092	655	_	_	2	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-3	PKP092	655	_	_	3	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-4	PKP092	655	_	_	4	te	te	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-655-5	PKP092	655	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-655-6	PKP092	655	_	_	6	[de][cidi	decidi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(137),2-6(138)
+655-5	PKP092	655	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(137)
+655-6	PKP092	655	_	_	6	de][cidi	decidi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(137),2-6(138)
 655-7	PKP092	655	_	_	7	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(138)
 655-8	PKP092	655	_	_	8	casa]	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(138)
 655-9	PKP092	655	_	_	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

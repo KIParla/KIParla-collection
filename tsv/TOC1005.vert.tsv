@@ -786,7 +786,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 51-3	TO021	51	_	_	3	discendenti].	discendenti	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=289.121	_	_	_	0-11(23)
 52-0	TO021	52	_	_	0	benefi~	benefi~	_	_	_	_	_	linguistic	_	Interrupted=Yes|ProsodicLink=Yes	_	Begin=291.449	_	_	_	_
 52-1	TO021	52	_	_	1	eh.	eh	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	_
-52-2	TO021	52	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+52-2	TO021	52	_	_	2	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(24)
 52-3	TO021	52	_	_	3	ulteriori	ulteriori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-4	TO021	52	_	_	4	beneficiar~	beneficiar~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 52-5	TO021	52	_	_	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1078,7 +1078,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 79-4	TO024	79	_	_	4	be:ne.	bene	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=408.492	1x1	_	_	_
 80-0	TO021	80	_	_	0	[esatto].	esatto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=407.505|End=408.241	_	_	_	0-6(37)
 81-0	TO021	81	_	_	0	>riconosce<	riconosce	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=408.568	_	Fast=0-9	_	_
-81-1	TO021	81	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+81-1	TO021	81	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(38)
 81-2	TO021	81	_	_	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 81-3	TO021	81	_	_	3	problema	problema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 81-4	TO021	81	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1380,7 +1380,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 105-9	TO021	105	_	_	9	dona~	dona~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-5(48)
 105-10	TO021	105	_	_	10	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(48)
 105-11	TO021	105	_	_	11	do]nasse	donasse	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(48)
-105-12	TO021	105	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+105-12	TO021	105	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(49)
 105-13	TO021	105	_	_	13	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-14	TO021	105	_	_	14	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-15	TO021	105	_	_	15	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

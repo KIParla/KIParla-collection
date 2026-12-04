@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:26+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBA030.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBA030.mp3" />
     </HEADER>
@@ -6598,7 +6598,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a229">
-                <ANNOTATION_VALUE>okay (.) [wow]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay [(.) wow]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7153,7 +7153,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a686" ANNOTATION_REF="a685">
-                <ANNOTATION_VALUE>[cosa:] (.) cosa fanno? [e:h]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cosa: (.)] cosa fanno? [e:h]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7183,7 +7183,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a728" ANNOTATION_REF="a727">
-                <ANNOTATION_VALUE>eh attirano di pi[ù:] (.) le persone</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh attirano di pi[ù: (.)] le persone</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7863,7 +7863,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1404" ANNOTATION_REF="a1403">
-                <ANNOTATION_VALUE>mhmh e imola vi: vi p~ c~ ci andate: spesso (non so) (.) [o]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mhmh e imola vi: vi p~ c~ ci andate: spesso (non so) [(.) o]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8193,7 +8193,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1730" ANNOTATION_REF="a1729">
-                <ANNOTATION_VALUE>[e:h] (.) per i come per come è organizzata per come: non lo so m:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h (.)] per i come per come è organizzata per come: non lo so m:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8408,7 +8408,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1904" ANNOTATION_REF="a1903">
-                <ANNOTATION_VALUE>okay (.) [non ci siete mai andati]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay [(.) non ci siete mai andati]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8733,7 +8733,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2190" ANNOTATION_REF="a2189">
-                <ANNOTATION_VALUE>può darsi (.) [non lo so]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>può darsi [(.) non lo so]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8813,7 +8813,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2274" ANNOTATION_REF="a2273">
-                <ANNOTATION_VALUE>ah non è collegata: (.) [b]ene?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah non è collegata: [(.) b]ene?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8968,7 +8968,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2412" ANNOTATION_REF="a2411">
-                <ANNOTATION_VALUE>eh beh (è) scomodo (.) [c]i metti un po'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh beh (è) scomodo [(.) c]i metti un po'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16676,7 +16676,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a38" ANNOTATION_REF="a37">
-                <ANNOTATION_VALUE>me:die elementa:ri (.) [tutto a medicina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>me:die elementa:ri [(.) tutto a medicina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17071,7 +17071,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a860" ANNOTATION_REF="a859">
-                <ANNOTATION_VALUE>&lt;vabbè [nel nel ci]rconda:rio (.) [è quello] sì sì&gt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;vabbè [nel nel ci]rconda:rio [(.) è quello] sì sì&gt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17521,7 +17521,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1710" ANNOTATION_REF="a1709">
-                <ANNOTATION_VALUE>sì vabbè (.) [imo]la lugo mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì vabbè [(.) imo]la lugo mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17611,7 +17611,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1826" ANNOTATION_REF="a1825">
-                <ANNOTATION_VALUE>l'altra volta siamo andati in una rosticceria:: (.) bruttissima ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'altra volta siamo andati in una rosticceria:: [(.)] bruttissima ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17696,7 +17696,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1950" ANNOTATION_REF="a1949">
-                <ANNOTATION_VALUE>[no io mh] io non l'avevo neanche sentito proprio: (.) mai</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no io mh] io non l'avevo neanche sentito proprio: [(.)] mai</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17786,7 +17786,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2142" ANNOTATION_REF="a2141">
-                <ANNOTATION_VALUE>però scomodissima c(io)è: (.) è vecchia però scomoda perché è tutta di legno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però scomodissima c(io)è: [(.)] è vecchia però scomoda perché è tutta di legno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17991,7 +17991,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2624" ANNOTATION_REF="a2623">
-                <ANNOTATION_VALUE>[xx per]ò lo fan lo stesso (.) [(è buo]na)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xx per]ò lo fan lo stesso [(.) (è buo]na)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18096,7 +18096,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2810" ANNOTATION_REF="a2809">
-                <ANNOTATION_VALUE>[(infiliamo) medi]c[ina] (.) me~ medi[ci~ medicina in cala]bria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(infiliamo) medi]c[ina (.)] me~ medi[ci~ medicina in cala]bria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18166,7 +18166,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2956" ANNOTATION_REF="a2955">
-                <ANNOTATION_VALUE>[xx] che ne so fai: un itis eh [tecni]co (e vai) da qualche altra parte (.) [vai (a) im]ola di s[olito]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[xx] che ne so fai: un itis eh [tecni]co (e vai) da qualche altra parte [(.) vai (a) im]ola di s[olito]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

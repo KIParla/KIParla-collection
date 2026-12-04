@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T20:30:27+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:22+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPC009.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPC009.mp3" />
     </HEADER>
@@ -9629,7 +9629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2442" ANNOTATION_REF="a2441">
-                <ANNOTATION_VALUE>non ci sarei andata perché stefano era tanto tempo che non l'arvedevo: e: volevo sta' [&gt;magari&lt; più con lu(i) che co(n) ste citte:]. (.) però ho l'ho buttata là sullo sche:rzo, (.) gli ho detto a lu(i) che ci anda:vo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ci sarei andata perché stefano era tanto tempo che non l'arvedevo: e: volevo sta' [&gt;magari&lt; più con lu(i) che co(n) ste citte:. (.)] però ho l'ho buttata là sullo sche:rzo, (.) gli ho detto a lu(i) che ci anda:vo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

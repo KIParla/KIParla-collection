@@ -2603,7 +2603,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 328-4	TOI018	328	_	_	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 328-5	TOI018	328	_	_	5	quinta	quinta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 328-6	TOI018	328	_	_	6	ma:	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x1	_	_	_
-328-7	TOI018	328	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+328-7	TOI018	328	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(87)
 328-8	TOI018	328	_	_	8	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1053.979	_	_	_	_
 329-0	TOR004	329	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1052.996	_	_	_	0-1(87)
 329-1	TOR004	329	_	_	1	quindi]	quindi	_	_	_	_	_	linguistic	_	_	_	End=1053.729	_	_	_	0-6(87)
@@ -8583,8 +8583,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1088-4	TOR004	1088	_	_	4	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(94)
 1088-5	TOR004	1088	_	_	5	mare]	mare	_	_	_	_	_	linguistic	_	_	_	End=3098.012	_	_	_	0-4(94)
 1089-0	TOI018	1089	_	_	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=3099.075	_	_	_	_
-1089-1	TOI018	1089	_	_	1	[altezza]	altezza	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-7(33)
-1089-2	TOI018	1089	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1089-1	TOI018	1089	_	_	1	[altezza	altezza	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-7(33)
+1089-2	TOI018	1089	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(33)
 1089-3	TOI018	1089	_	_	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=3100.414	_	_	_	_
 1090-0	TOR004	1090	_	_	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3099.153	_	_	_	0-2(33)
 1090-1	TOR004	1090	_	_	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(33)

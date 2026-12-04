@@ -1957,8 +1957,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 325-12	BOR015	325	_	_	12	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 325-13	BOR015	325	_	_	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 325-14	BOR015	325	_	_	14	sei:	sei	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x1	_	_	_
-325-15	BOR015	325	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-325-16	BOR015	325	_	_	16	[dottoranda],	dottoranda	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1056.822	_	_	_	0-10(50)
+325-15	BOR015	325	_	_	15	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(50)
+325-16	BOR015	325	_	_	16	dottoranda],	dottoranda	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1056.822	_	_	_	0-10(50)
 326-0	BOI056	326	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1055.368	_	_	_	0-2(50)
 326-1	BOI056	326	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(50)
 326-2	BOI056	326	_	_	2	assolutamente]	assolutamente	_	_	_	_	_	linguistic	_	_	_	End=1056.822	_	_	_	0-13(50)

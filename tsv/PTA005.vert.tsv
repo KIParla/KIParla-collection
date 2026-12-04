@@ -1577,8 +1577,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 278-15	TOI005	278	_	_	15	spendi::	spendi	_	_	_	_	_	linguistic	_	_	_	End=581.823	5x2	_	_	_
 279-0	TOI005	279	_	_	0	spendi	spendi	_	_	_	_	_	linguistic	_	_	_	Begin=581.933	_	_	_	_
 279-1	TOI005	279	_	_	1	tanto	tanto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-279-2	TOI005	279	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-279-3	TOI005	279	_	_	3	[allora]	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(45)
+279-2	TOI005	279	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(45)
+279-3	TOI005	279	_	_	3	allora]	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(45)
 279-4	TOI005	279	_	_	4	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 279-5	TOI005	279	_	_	5	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 279-6	TOI005	279	_	_	6	minchia	minchia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9396,8 +9396,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1586-1	TOI005	1586	_	_	1	nonno	nonno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1586-2	TOI005	1586	_	_	2	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1586-3	TOI005	1586	_	_	3	veneto	veneto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1586-4	TOI005	1586	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1586-5	TOI005	1586	_	_	5	[e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(328)
+1586-4	TOI005	1586	_	_	4	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(328)
+1586-5	TOI005	1586	_	_	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(328)
 1586-6	TOI005	1586	_	_	6	mia]	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(328)
 1586-7	TOI005	1586	_	_	7	nonna	nonna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1586-8	TOI005	1586	_	_	8	emiliana	emiliana	_	_	_	_	_	linguistic	_	_	_	End=3308.876	_	_	_	_
@@ -11197,8 +11197,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1863-0	TOR001	1863	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3938.099	_	_	_	0-2(380)
 1863-1	TOR001	1863	_	_	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(380)
 1863-2	TOR001	1863	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(380)
-1863-3	TOR001	1863	_	_	3	infatti]	infatti	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-7(380)
-1863-4	TOR001	1863	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1863-3	TOR001	1863	_	_	3	infatti	infatti	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-7(380)
+1863-4	TOR001	1863	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(380)
 1863-5	TOR001	1863	_	_	5	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1863-6	TOR001	1863	_	_	6	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1863-7	TOR001	1863	_	_	7	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

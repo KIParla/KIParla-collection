@@ -1438,10 +1438,10 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 223-3	PKP064	223	_	_	3	parte]	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(48)
 223-4	PKP064	223	_	_	4	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 223-5	PKP064	223	_	_	5	volte	volte	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-223-6	PKP064	223	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+223-6	PKP064	223	_	_	6	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(194)
 223-7	PKP064	223	_	_	7	semp[re]	sempre	_	_	_	_	_	linguistic	_	_	_	End=567.151	_	_	_	4-6(49)
-224-0	PKP065	224	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=566.293|End=566.577	_	_	_	0-2(49)
-225-0	PKP063	225	_	_	0	[m]h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=566.985|End=567.341	_	_	_	0-1(50)
+224-0	PKP065	224	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=566.293|End=566.577	_	_	_	0-2(194)
+225-0	PKP063	225	_	_	0	[m]h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=566.985|End=567.341	_	_	_	0-1(49)
 226-0	PKP065	226	_	_	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=569.48	_	_	_	_
 226-1	PKP065	226	_	_	1	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 226-2	PKP065	226	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2139,8 +2139,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 343-4	PKP065	343	_	_	4	legge~	legge~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 343-5	PKP065	343	_	_	5	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-6	PKP065	343	_	_	6	ieri	ieri	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-343-7	PKP065	343	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-343-8	PKP065	343	_	_	8	[mattina]	mattina	_	_	_	_	_	linguistic	_	_	_	End=837.981	_	_	_	0-7(68)
+343-7	PKP065	343	_	_	7	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(68)
+343-8	PKP065	343	_	_	8	mattina]	mattina	_	_	_	_	_	linguistic	_	_	_	End=837.981	_	_	_	0-7(68)
 344-0	PKP063	344	_	_	0	[pure	pure	_	_	_	_	_	linguistic	_	_	_	Begin=836.689	_	_	_	0-4(68)
 344-1	PKP063	344	_	_	1	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(68)
 344-2	PKP063	344	_	_	2	voi	voi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(68)
@@ -2283,8 +2283,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 368-1	PKP065	368	_	_	1	malvolti	malvolti	_	_	_	_	_	linguistic	_	_	_	End=895.58	_	_	_	_
 369-0	PKP064	369	_	_	0	xxx?	xxx	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=895.954|End=896.458	_	_	_	_
 370-0	PKP065	370	_	_	0	no	no	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=896.679	_	_	_	_
-370-1	PKP065	370	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-370-2	PKP065	370	_	_	2	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=897.576	_	_	_	0-2(72)
+370-1	PKP065	370	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(72)
+370-2	PKP065	370	_	_	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=897.576	_	_	_	0-2(72)
 371-0	PKP063	371	_	_	0	[spuman]te	spumante	_	_	_	_	_	linguistic	_	_	_	Begin=896.982	_	_	_	0-6(72)
 371-1	PKP063	371	_	_	1	prosecco	prosecco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 371-2	PKP063	371	_	_	2	superiore	superiore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2752,8 +2752,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 445-0	PKP064	445	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1069.94	_	_	_	_
 445-1	PKP064	445	_	_	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 445-2	PKP064	445	_	_	2	ponte	ponte	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-445-3	PKP064	445	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-445-4	PKP064	445	_	_	4	[dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(89)
+445-3	PKP064	445	_	_	3	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(89)
+445-4	PKP064	445	_	_	4	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(89)
 445-5	PKP064	445	_	_	5	otto	otto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(89)
 445-6	PKP064	445	_	_	6	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(89)
 445-7	PKP064	445	_	_	7	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(89)
@@ -3083,7 +3083,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 493-4	PKP065	493	_	_	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-5	PKP065	493	_	_	5	lista:	lista	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 493-6	PKP065	493	_	_	6	de:	de	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x1	_	_	_
-493-7	PKP065	493	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+493-7	PKP065	493	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(100)
 493-8	PKP065	493	_	_	8	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-9	PKP065	493	_	_	9	regali	regali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-10	PKP065	493	_	_	10	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3711,8 +3711,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 565-9	PKP064	565	_	_	9	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 565-10	PKP064	565	_	_	10	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	End=1369.302	_	_	_	_
 566-0	PKP064	566	_	_	0	noi	noi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1370.787	_	_	_	_
-566-1	PKP064	566	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-566-2	PKP064	566	_	_	2	[avevamo	avevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(117)
+566-1	PKP064	566	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(117)
+566-2	PKP064	566	_	_	2	avevamo	avevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(117)
 566-3	PKP064	566	_	_	3	beccato]	beccato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(117)
 566-4	PKP064	566	_	_	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 566-5	PKP064	566	_	_	5	covid	covid	_	_	_	_	_	linguistic	_	_	_	End=1372.868	_	_	_	_

@@ -1607,8 +1607,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 202-19	BOI063	202	_	_	19	università	università	_	_	_	_	_	linguistic	_	_	_	End=663.544	_	_	_	_
 203-0	BOR019	203	_	_	0	a:	a	_	_	_	_	_	linguistic	_	_	_	Begin=663.86	0x1	_	_	_
 203-1	BOR019	203	_	_	1	okay	okay	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-203-2	BOR019	203	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-203-3	BOR019	203	_	_	3	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	End=665.205	_	_	_	0-4(48)
+203-2	BOR019	203	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(48)
+203-3	BOR019	203	_	_	3	mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	End=665.205	_	_	_	0-4(48)
 204-0	BOI063	204	_	_	0	[quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=664.786	_	_	_	0-6(48)
 204-1	BOI063	204	_	_	1	do]vrei	dovrei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(48)
 204-2	BOI063	204	_	_	2	banalmente	banalmente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

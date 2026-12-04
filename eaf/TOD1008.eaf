@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:52+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD1008.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD1008.mp3" />
     </HEADER>
@@ -15590,7 +15590,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a14" ANNOTATION_REF="a13">
-                <ANNOTATION_VALUE>forse qualcuno mi ha gia incontrato al laboratorio di scrittura (.) l'anno scorso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse qualcuno mi ha già incontrato al laboratorio di scrittura (.) l'anno scorso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16040,7 +16040,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a193">
-                <ANNOTATION_VALUE>quelle che durante gli orali io sento in abbonzanza</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quelle che durante gli orali io sento in abbondanza</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18655,7 +18655,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1240" ANNOTATION_REF="a1239">
-                <ANNOTATION_VALUE>retrival practice,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>retrieval practice,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19445,7 +19445,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1564" ANNOTATION_REF="a1563">
-                <ANNOTATION_VALUE>che è sta storia?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che è 'sta storia?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19515,7 +19515,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1592" ANNOTATION_REF="a1591">
-                <ANNOTATION_VALUE>probalimente si chia~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>probabilmente si chia~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22180,7 +22180,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2702" ANNOTATION_REF="a2701">
-                <ANNOTATION_VALUE>alllora</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22595,7 +22595,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2868" ANNOTATION_REF="a2867">
-                <ANNOTATION_VALUE>filologo sprovveduto potrebbe dire beh allora sono apposto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>filologo sprovveduto potrebbe dire beh allora sono a posto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -22845,7 +22845,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2968" ANNOTATION_REF="a2967">
-                <ANNOTATION_VALUE>i manoscritti destignati alla pubblicazione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i manoscritti destinati alla pubblicazione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23405,7 +23405,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3194" ANNOTATION_REF="a3193">
-                <ANNOTATION_VALUE>le vediamo proprio incollonnate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le vediamo proprio incolonnate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -26080,7 +26080,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4272" ANNOTATION_REF="a4271">
-                <ANNOTATION_VALUE>cappellanus continus commensalis</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cappellanus continuus commensalis</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

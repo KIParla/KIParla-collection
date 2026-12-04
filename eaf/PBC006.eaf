@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBC006.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBC006.mp3" />
     </HEADER>
@@ -7064,7 +7064,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a304" ANNOTATION_REF="a303">
-                <ANNOTATION_VALUE>e quindi: e:h e quindi appunto avevamo &gt;come dire&lt; innanzitutto una figu:ra (.) che consenti:va &gt;ci poteva consentire [di&lt;] (.) di fare questo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi: e:h e quindi appunto avevamo &gt;come dire&lt; innanzitutto una figu:ra (.) che consenti:va &gt;ci poteva consentire [di&lt; (.)] di fare questo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8954,7 +8954,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2490" ANNOTATION_REF="a2489">
-                <ANNOTATION_VALUE>[er~] (.) la la la ciminiera è un pezzo di questa che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[er~ (.)] la la la ciminiera è un pezzo di questa che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12258,7 +12258,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a504" ANNOTATION_REF="a503">
-                <ANNOTATION_VALUE>questa primavera ((ride)) di riuscire (.) [a] ricevere delle scolare:sche (e) a visitare le: nostre mostre,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa primavera ((ride)) di riuscire [(.) a] ricevere delle scolare:sche (e) a visitare le: nostre mostre,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13538,7 +13538,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1570" ANNOTATION_REF="a1569">
-                <ANNOTATION_VALUE>[probabilmente era qualcuno che la pe]nsava ((ride)) come (.) come [i fasc]isti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[probabilmente era qualcuno che la pe]nsava ((ride)) come [(.)] come [i fasc]isti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13593,7 +13593,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1682" ANNOTATION_REF="a1681">
-                <ANNOTATION_VALUE>[che] (.) il racconto del rapporto tra bologna e le acque,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che (.)] il racconto del rapporto tra bologna e le acque,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

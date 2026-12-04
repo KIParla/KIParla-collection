@@ -405,8 +405,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 64-9	TO059	64	_	_	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 64-10	TO059	64	_	_	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 64-11	TO059	64	_	_	11	po'::	po'	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x2	_	_	_
-64-12	TO059	64	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-64-13	TO059	64	_	_	13	[complesso].	complesso	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=145.385	_	_	_	0-9(17)
+64-12	TO059	64	_	_	12	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(17)
+64-13	TO059	64	_	_	13	complesso].	complesso	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=145.385	_	_	_	0-9(17)
 65-0	TO071	65	_	_	0	[(maledetta)].	maledetta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=140.79|End=141.359	_	_	0-9(0)	0-9(16)
 66-0	TO071	66	_	_	0	[(ah)	ah	_	_	_	_	_	linguistic	_	_	_	Begin=143.552	_	_	0-2(0)	0-2(17)
 66-1	TO071	66	_	_	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(17)
@@ -698,7 +698,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 101-4	TO060	101	_	_	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-5	TO060	101	_	_	5	san	san	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-6	TO060	101	_	_	6	salvario	salvario	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-101-7	TO060	101	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+101-7	TO060	101	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(29)
 101-8	TO060	101	_	_	8	quindi.	quindi	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=232.563	_	_	_	_
 102-0	TO071	102	_	_	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=231.415|End=231.738	_	_	_	0-4(29)
 103-0	TO060	103	_	_	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=233.039	_	_	_	_
@@ -1641,8 +1641,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 244-15	TO059	244	_	_	15	avuto	avuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 244-16	TO059	244	_	_	16	veramente:,	veramente	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=532.642	8x1	_	_	_
 245-0	TO059	245	_	_	0	gravi	gravi	_	_	_	_	_	linguistic	_	_	_	Begin=533.421	_	_	_	_
-245-1	TO059	245	_	_	1	problem[i]	problemi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	7-8(74)
-245-2	TO059	245	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+245-1	TO059	245	_	_	1	problem[i	problemi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	7-8(74)
+245-2	TO059	245	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(74)
 245-3	TO059	245	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 245-4	TO059	245	_	_	4	pazienza.	pazienza	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=536.238	_	_	_	_
 246-0	TO071	246	_	_	0	[di	di	_	_	_	_	_	linguistic	_	_	_	Begin=534.421	_	_	_	0-2(74)
@@ -1743,8 +1743,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 256-1	TO071	256	_	_	1	eravate	eravate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-2	TO071	256	_	_	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-3	TO071	256	_	_	3	quattro	quattro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-256-4	TO071	256	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-256-5	TO071	256	_	_	5	[là].	là	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=572.193	_	_	_	0-2(76)
+256-4	TO071	256	_	_	4	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(76)
+256-5	TO071	256	_	_	5	là].	là	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=572.193	_	_	_	0-2(76)
 257-0	TO059	257	_	_	0	[eravamo]	eravamo	_	_	_	_	_	linguistic	_	_	_	Begin=571.799	_	_	_	0-7(76)
 257-1	TO059	257	_	_	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 257-2	TO059	257	_	_	2	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2381,7 +2381,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 339-1	TO060	339	_	_	1	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 339-2	TO060	339	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 339-3	TO060	339	_	_	3	vuota	vuota	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-339-4	TO060	339	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+339-4	TO060	339	_	_	4	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(103)
 339-5	TO060	339	_	_	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 339-6	TO060	339	_	_	6	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 339-7	TO060	339	_	_	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2506,8 +2506,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 357-5	TO060	357	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 357-6	TO060	357	_	_	6	[silenzio:so].	silenzioso	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=807.552	7x1	_	_	0-10(111)
 358-0	TO071	358	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=806.351	_	_	_	0-1(111)
-358-1	TO071	358	_	_	1	sta:::]	sta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x3	_	_	0-3(111)
-358-2	TO071	358	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+358-1	TO071	358	_	_	1	sta:::	sta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x3	_	_	0-3(111)
+358-2	TO071	358	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(111)
 358-3	TO071	358	_	_	3	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-4	TO071	358	_	_	4	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-5	TO071	358	_	_	5	che	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_

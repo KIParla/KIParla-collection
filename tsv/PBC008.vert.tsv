@@ -5136,7 +5136,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 964-5	BOI021	964	_	_	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 964-6	BOI021	964	_	_	6	inaugurava	inaugurava	_	_	_	_	_	linguistic	_	_	_	End=2333.516	_	_	_	_
 965-0	??	965	_	_	0	xx	xx	_	_	_	_	_	unknown	_	PauseAfter=Yes|Syllables=2	_	Begin=2333.59	_	_	_	_
-965-1	??	965	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+965-1	??	965	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(104)
 965-2	??	965	_	_	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 965-3	??	965	_	_	3	xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=2334.887	_	_	_	_
 966-0	BOI021	966	_	_	0	[il	il	_	_	_	_	_	linguistic	_	_	_	Begin=2334.01	_	_	_	0-2(104)

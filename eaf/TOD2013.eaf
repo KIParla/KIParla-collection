@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:34+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2013.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2013.mp3" />
     </HEADER>
@@ -7039,7 +7039,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1004" ANNOTATION_REF="a1003">
-                <ANNOTATION_VALUE>da sette anni (.) eh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da sette anni [(.)] eh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8689,7 +8689,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3138" ANNOTATION_REF="a3137">
-                <ANNOTATION_VALUE>io me la sono sbobinata e me la sono trascritta se vuoi:: te:: (.) [te lo do] quello [che dice].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io me la sono sbobinata e me la sono trascritta se vuoi:: te:: [(.) te lo do] quello [che dice].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12322,7 +12322,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a464" ANNOTATION_REF="a463">
-                <ANNOTATION_VALUE>mh ad amatrice (.) e quello che facevamo era (.) e::h,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh ad amatrice [(.)] e quello che facevamo era (.) e::h,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13557,7 +13557,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1754" ANNOTATION_REF="a1753">
-                <ANNOTATION_VALUE>[sep~] (.) sì separatamente però: comunque han~ c~ la porta di fianco.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sep~ (.)] sì separatamente però: comunque han~ c~ la porta di fianco.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13872,7 +13872,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1942" ANNOTATION_REF="a1941">
-                <ANNOTATION_VALUE>mio nonno adesso non c'è più (.) però mia nonna mia nonna è ancora giù con tutti altri: zii dall'altra parte [quindi],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mio nonno adesso non c'è più [(.)] però mia nonna mia nonna è ancora giù con tutti altri: zii dall'altra parte [quindi],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14702,7 +14702,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3086" ANNOTATION_REF="a3085">
-                <ANNOTATION_VALUE>sì: cioè in real[tà vorre]:i farlo (.) [ma io non] so cosa dire cioè.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì: cioè in real[tà vorre]:i farlo [(.) ma io non] so cosa dire cioè.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14857,7 +14857,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3254" ANNOTATION_REF="a3253">
-                <ANNOTATION_VALUE>[e::h ha rag]ione però [uno] (.) [uno è anche obbligatorio (eh)],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e::h ha rag]ione però [uno (.)] [uno è anche obbligatorio (eh)],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18861,7 +18861,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1458" ANNOTATION_REF="a1457">
-                <ANNOTATION_VALUE>[e:::h] (.) dopo un mese e mezzo non ce la facevo più.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:::h (.)] dopo un mese e mezzo non ce la facevo più.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19121,7 +19121,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2106" ANNOTATION_REF="a2105">
-                <ANNOTATION_VALUE>[esa~] (.) esatto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[esa~ (.)] esatto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20066,7 +20066,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3010" ANNOTATION_REF="a3009">
-                <ANNOTATION_VALUE>te lo [dico] (.) te lo dico subito.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>te lo [dico (.)] te lo dico subito.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20121,7 +20121,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3042" ANNOTATION_REF="a3041">
-                <ANNOTATION_VALUE>con lo schema caci:[k] (.) quindi consonante vocale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con lo schema caci:[k (.)] quindi consonante vocale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20141,7 +20141,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3056" ANNOTATION_REF="a3055">
-                <ANNOTATION_VALUE>(e) io dico sempre kavi::r (.) grami::l,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(e) io dico sempre kavi::r [(.)] grami::l,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

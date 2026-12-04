@@ -2078,7 +2078,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 221-11	TO003	221	_	_	11	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 221-12	TO003	221	_	_	12	subito	subito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 221-13	TO003	221	_	_	13	così	così	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-221-14	TO003	221	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+221-14	TO003	221	_	_	14	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(56)
 221-15	TO003	221	_	_	15	immediata:	immediata	_	_	_	_	_	linguistic	_	_	_	End=816.816	8x1	_	_	_
 222-0	TO002	222	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=815.044|End=815.544	_	_	_	0-2(56)
 223-0	TO003	223	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=817.186	_	_	_	_

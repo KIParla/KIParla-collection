@@ -133,8 +133,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 13-2	PKP063	13	_	_	2	prende	prende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 13-3	PKP063	13	_	_	3	medicine:	medicine	_	_	_	_	_	linguistic	_	_	_	End=46.051	7x1	_	_	_
 14-0	PKP066	14	_	_	0	ehm:	ehm	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=46.07	2x1	_	_	_
-14-1	PKP066	14	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-14-2	PKP066	14	_	_	2	[g]li	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(7)
+14-1	PKP066	14	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(7)
+14-2	PKP066	14	_	_	2	g]li	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(7)
 14-3	PKP066	14	_	_	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-4	PKP066	14	_	_	4	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 14-5	PKP066	14	_	_	5	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD1004.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD1004.mp3" />
     </HEADER>
@@ -3944,7 +3944,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
-                <ANNOTATION_VALUE>e::h dalle nove alle undici come al solito per quelli che seguono il corsod a sei cfu,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h dalle nove alle undici come al solito per quelli che seguono il corso da sei cfu,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3954,7 +3954,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
-                <ANNOTATION_VALUE>[ride] per tu:tti,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[((ride))] per tu:tti,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3969,12 +3969,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a14" ANNOTATION_REF="a13">
-                <ANNOTATION_VALUE>e::hm perfetto così arriviamo alla lettura degli artcoli avendo trattato tutte le patologie di xx allora con la lezione di oggi iniziamo a parlare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm perfetto così arriviamo alla lettura degli articoli avendo trattato tutte le patologie di xx allora con la lezione di oggi iniziamo a parlare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a16" ANNOTATION_REF="a15">
-                <ANNOTATION_VALUE>dele dei meccanismi cellulari e molecolari che sono alla base delle loro patologie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>delle dei meccanismi cellulari e molecolari che sono alla base delle loro patologie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4014,7 +4014,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a32" ANNOTATION_REF="a31">
-                <ANNOTATION_VALUE>mentre nell'adulto sono essenzialmente tumori di origine gliale o delle cellule tendinali quindi parliamo di atrocitoma aliomi di microgliomi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre nell'adulto sono essenzialmente tumori di origine gliale o delle cellule tendinali quindi parliamo di atrocitoma gliomi di microgliomi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4024,7 +4024,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a36" ANNOTATION_REF="a35">
-                <ANNOTATION_VALUE>poi abbiamo tutta una serie di patologie dello sviluppo del sistema nervoso entrale che portano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi abbiamo tutta una serie di patologie dello sviluppo del sistema nervoso centrale che portano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4034,7 +4034,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>e qui tratteremo un o' della sindrome di down perché</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e qui tratteremo un po' della sindrome di down perché</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4049,7 +4049,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a46" ANNOTATION_REF="a45">
-                <ANNOTATION_VALUE>mentre queste altre patologie la sindrome dell'icsfasi dell'xx la neurofibromatosi la sclerosi tuberosa che soo di origine essenzialmente genetica poi l'eziologia genetica può essere diversificata,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre queste altre patologie la sindrome dell'ics fasi dell'xx la neurofibromatosi la sclerosi tuberosa che sono di origine essenzialmente genetica poi l'eziologia genetica può essere diversificata,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4059,7 +4059,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>e::h a aprlare più di tanto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h a parlare più di tanto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4094,12 +4094,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a64" ANNOTATION_REF="a63">
-                <ANNOTATION_VALUE>avevamo detto che per moltisimo tempo le uniche informazioni derivavamno proprio da questi da queste forme traumatiche a cute che andando a lesionare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>avevamo detto che per moltissimo tempo le uniche informazioni derivavano proprio da questi da queste forme traumatiche acute che andando a lesionare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a66" ANNOTATION_REF="a65">
-                <ANNOTATION_VALUE>determinate aree cerebrali portavano alla comprsa di sintomi che potevano essere usati per ricostruire quella che era la funzione primaria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>determinate aree cerebrali portavano alla comparsa di sintomi che potevano essere usati per ricostruire quella che era la funzione primaria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4149,12 +4149,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a86" ANNOTATION_REF="a85">
-                <ANNOTATION_VALUE>ehper studiare comprendere avere degli approcci e::h terapeutici in senso lato,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh per studiare comprendere avere degli approcci e::h terapeutici in senso lato,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a88" ANNOTATION_REF="a87">
-                <ANNOTATION_VALUE>e quindi ovviamente ehpossono essere un ambito di studio e di lavoro molto importante.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi ovviamente eh possono essere un ambito di studio e di lavoro molto importante.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4169,7 +4169,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a94" ANNOTATION_REF="a93">
-                <ANNOTATION_VALUE>e::hm c'è inoltre anche da ire da ricordarvi più che altro il fatto che mm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm c'è inoltre anche da dire da ricordarvi più che altro il fatto che mm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4189,7 +4189,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a102" ANNOTATION_REF="a101">
-                <ANNOTATION_VALUE>alla plasticità sinaptica che vengono alterate proprio in questa atologie e come vi ho detto parlando del ruolo fisiologico di questi processi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>alla plasticità sinaptica che vengono alterate proprio in questa patologie e come vi ho detto parlando del ruolo fisiologico di questi processi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4219,7 +4219,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a114" ANNOTATION_REF="a113">
-                <ANNOTATION_VALUE>ehrientrano anche le demenze da corpi di levi che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh rientrano anche le demenze da corpi di levi che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4244,7 +4244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a124" ANNOTATION_REF="a123">
-                <ANNOTATION_VALUE>come vi ho detto tra~ parleremo poco di sclerosi multipla e delle patologie xxxzzanti che sono un po' diverse,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come vi ho detto tra parleremo poco di sclerosi multipla e delle patologie xxxzzanti che sono un po' diverse,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4259,7 +4259,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a130" ANNOTATION_REF="a129">
-                <ANNOTATION_VALUE>ehovviamente,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ovviamente,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4284,12 +4284,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a140" ANNOTATION_REF="a139">
-                <ANNOTATION_VALUE>al contrario nel parkinson associamo la malattia di parkinson a una patologia che copisce principalmente il sistema motorio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>al contrario nel parkinson associamo la malattia di parkinson a una patologia che colpisce principalmente il sistema motorio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a142" ANNOTATION_REF="a141">
-                <ANNOTATION_VALUE>e non alla dmenza.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e non alla demenza.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4314,7 +4314,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a152" ANNOTATION_REF="a151">
-                <ANNOTATION_VALUE>il morbo di alzheimer ad un erto punto determina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il morbo di alzheimer ad un certo punto determina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4419,12 +4419,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a194" ANNOTATION_REF="a193">
-                <ANNOTATION_VALUE>ci sono moltissimi e::h associazioni che vntano la ricerca,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci sono moltissimi e::h associazioni che vantano la ricerca,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a196" ANNOTATION_REF="a195">
-                <ANNOTATION_VALUE>che si sono messi insieme stanno cercando di finanziare dei progetti che vadano prorpio a studiare dei meccanismi comuni,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che si sono messi insieme stanno cercando di finanziare dei progetti che vadano proprio a studiare dei meccanismi comuni,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4469,7 +4469,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a214" ANNOTATION_REF="a213">
-                <ANNOTATION_VALUE>non ci sono terapie curative per nessuna di queste patologie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non ci sono terapie curative per nessuna di queste patologie:.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4499,7 +4499,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a226" ANNOTATION_REF="a225">
-                <ANNOTATION_VALUE>e quindi nella prima arte della lezione noi prenderemo proprio in esame quelli che sono i meccanismi patogenetici comuni alle diverse patologie,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi nella prima parte della lezione noi prenderemo proprio in esame quelli che sono i meccanismi patogenetici comuni alle diverse patologie,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4524,7 +4524,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>m:h la prima cosa che si considera di una aptologia anche di una neuropatologia è considerare l'eziologia cioè che cosa ha causato quella patologia.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h la prima cosa che si considera di una patologia anche di una neuropatologia è considerare l'eziologia cioè che cosa ha causato quella patologia.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4544,7 +4544,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a243">
-                <ANNOTATION_VALUE>tra l'altro dobbiamo anche considerare che in questa patologia genetica nel caso delle patologie neurodegenerative croniche ci può esser eproprio un'eredità mendelliana quindi mutazioni su singoli geni che causano</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tra l'altro dobbiamo anche considerare che in questa patologia genetica nel caso delle patologie neurodegenerative croniche ci può essere proprio un'eredità mendelliana quindi mutazioni su singoli geni che causano</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4574,7 +4574,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>però ehovviamente cipuò essere una predisposizione genetica,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però eh ovviamente ci può essere una predisposizione genetica,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4614,7 +4614,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a272" ANNOTATION_REF="a271">
-                <ANNOTATION_VALUE>e in linea di massima la causagenetica rappresenta una percentuale molto piccola di solito intorno al cinque percento dei casi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e in linea di massima la causa genetica rappresenta una percentuale molto piccola di solito intorno al cinque percento dei casi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4669,7 +4669,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a294" ANNOTATION_REF="a293">
-                <ANNOTATION_VALUE>perché c'è proprio un'aterazione a carico del emtabolismo delle proteine.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché c'è proprio un'aterazione a carico del metabolismo delle proteine.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4679,7 +4679,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a298" ANNOTATION_REF="a297">
-                <ANNOTATION_VALUE>in tutti i casi del pathway di degradazionedi queste proteine.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in tutti i casi del pathway di degradazione di queste proteine.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4689,7 +4689,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a302" ANNOTATION_REF="a301">
-                <ANNOTATION_VALUE>ehper cui m:h diciamo c'è un legame molto stretto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh per cui m:h diciamo c'è un legame molto stretto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4699,7 +4699,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a306" ANNOTATION_REF="a305">
-                <ANNOTATION_VALUE>e l'alterzione dei sistemi di degradazione.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e l'alterazione dei sistemi di degradazione.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4724,7 +4724,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a316" ANNOTATION_REF="a315">
-                <ANNOTATION_VALUE>la presenza di un aggregatodetermini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la presenza di un aggregato determini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4739,7 +4739,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>oppure s el'aggregato si forma perché il pathway di degradazione non funziona.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure se l'aggregato si forma perché il pathway di degradazione non funziona.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4749,7 +4749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a326" ANNOTATION_REF="a325">
-                <ANNOTATION_VALUE>e s'(influenzino a vicenda.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e s'influenzino a vicenda.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5049,12 +5049,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a446" ANNOTATION_REF="a445">
-                <ANNOTATION_VALUE>mentre ovviamente nelle malattie da coliglutammina come l'huntington abbiamo degli aggregati di poliglutammina però queste sono un po' mh particolari,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre ovviamente nelle malattie da poliglutammina come l'huntington abbiamo degli aggregati di poliglutammina però queste sono un po' mh particolari,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a448" ANNOTATION_REF="a447">
-                <ANNOTATION_VALUE>poi abbiamo tutta una serie di patologie con aggregati di ti di pi quarantatré soprattutto nella sla e in alcune forme di demenze frontotemporali.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi abbiamo tutta una serie di patologie con aggregati di tidipi quarantatré soprattutto nella sla e in alcune forme di demenze frontotemporali.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5199,7 +5199,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a506" ANNOTATION_REF="a505">
-                <ANNOTATION_VALUE>perché fondamentlmente una caratteristica comune di tutte queste proteine che formano aggregati,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché fondamentalmente una caratteristica comune di tutte queste proteine che formano aggregati,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5229,7 +5229,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a518" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>e quindi si ehlegano fra di loro e formano gli aggregati</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi si eh legano fra di loro e formano gli aggregati</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5239,7 +5239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a522" ANNOTATION_REF="a521">
-                <ANNOTATION_VALUE>e::hm il foglietto beta non piace tanto ai sistemi di (protezione) delle proteine quindi al proteazoma soprattutto ma anche al lisosoma.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm il foglietto beta non piace tanto ai sistemi di (protezione) delle proteine quindi al proteasoma soprattutto ma anche al lisosoma.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5259,12 +5259,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>e::hm per cui nella cellula si accumulano delle proteine che hanno un folting alterato,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm per cui nella cellula si accumulano delle proteine che hanno un folding alterato,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>spesso sono ubicutinate,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>spesso sono ubiquitinate,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5299,7 +5299,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a546" ANNOTATION_REF="a545">
-                <ANNOTATION_VALUE>alterano il funzionamento del proteazoma,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>alterano il funzionamento del proteasoma,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5359,7 +5359,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a570" ANNOTATION_REF="a569">
-                <ANNOTATION_VALUE>nel momento in cui questa situaizone si protrae nel tempo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nel momento in cui questa situazione si protrae nel tempo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5384,7 +5384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>a parte quelle che hanno la causa genetica perché li se c'è una familiarità si sa prima che arriverà la malattia,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a parte quelle che hanno la causa genetica perché lì se c'è una familiarità si sa prima che arriverà la malattia,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5554,7 +5554,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a648" ANNOTATION_REF="a647">
-                <ANNOTATION_VALUE>e::h queste proteine sembrano riuscire a traferire questo folding sbagliato ad altre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h queste proteine sembrano riuscire a trasferire questo folding sbagliato ad altre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5599,7 +5599,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a666" ANNOTATION_REF="a665">
-                <ANNOTATION_VALUE>ora eh in tutte le malattie neurodegenerative le diverse proteine quindi la betamilosi per l'alzheimer, l'alfasinucleina per il parkinson, il ti di pi quarantatre per la sla e la demenza frontotemporale, e così via,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ora eh in tutte le malattie neurodegenerative le diverse proteine quindi la betamilosi per l'alzheimer, l'alfasinucleina per il parkinson, il tidipi quarantatré per la sla e la demenza frontotemporale, e così via,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5629,7 +5629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a678" ANNOTATION_REF="a677">
-                <ANNOTATION_VALUE>è stato fatto per la proteina betamiloide l'alfasinucleina la proteina tau e più recentemente per ti di pi quarantatré</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è stato fatto per la proteina betamiloide l'alfasinucleina la proteina tau e più recentemente per tidipi quarantatré</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5829,7 +5829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a764" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>una necrosi programmata la necroctosi.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una necrosi programmata la necroptosi.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5849,7 +5849,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a774" ANNOTATION_REF="a773">
-                <ANNOTATION_VALUE>questo durante lo sviluppo è chiaro che nelle malattie neurodegenerative la necroctosi contribuisce alla minore infiammazione.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo durante lo sviluppo è chiaro che nelle malattie neurodegenerative la necroptosi contribuisce alla minore infiammazione.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5874,7 +5874,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a786" ANNOTATION_REF="a785">
-                <ANNOTATION_VALUE>e sembrano veramente diciamo un continuum di tipi di morti avendo come estremi l'apoptosi e la necrosi classica e in mezzo ositutti questi tipi di morbo programmata,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e sembrano veramente diciamo un continuum di tipi di morti avendo come estremi l'apoptosi e la necrosi classica e in mezzo ositutti questi tipi di morte programmata,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5909,7 +5909,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a800" ANNOTATION_REF="a799">
-                <ANNOTATION_VALUE>o alterazioni in generale anche a carico del di enne a mitocondriale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>o alterazioni in generale anche a carico del diennea mitocondriale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5959,7 +5959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a820" ANNOTATION_REF="a819">
-                <ANNOTATION_VALUE>in queste ehp opolazioni rurali c'era un'incidenza elevatissimadi parkinson,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in queste eh popolazioni rurali c'era un'incidenza elevatissima di parkinson,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6019,7 +6019,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a844" ANNOTATION_REF="a843">
-                <ANNOTATION_VALUE>l'altro e::hm aspetto eh che è tipicamente neuronale ovviamente è il fatto che ne momento in cui ci sono queste neurofibrille,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'altro e::hm aspetto eh che è tipicamente neuronale ovviamente è il fatto che nel momento in cui ci sono queste neurofibrille,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6134,17 +6134,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a890" ANNOTATION_REF="a889">
-                <ANNOTATION_VALUE>e::hm l'ultimo aspetto che è comune alle diverse neuropatologie riguarda le cellule non neuronali del sistema nervoso centrale e principlamente microglia e assonciti.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm l'ultimo aspetto che è comune alle diverse neuropatologie riguarda le cellule non neuronali del sistema nervoso centrale e principalmente microglia e astrociti.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a892" ANNOTATION_REF="a891">
-                <ANNOTATION_VALUE>infatti eh quando abbiamo parlato ehdi questi tipi cellulaeri abbiamo detto che per molto tempo sono stati studiati solo in relazioni alle neuropatologie perché?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>infatti eh quando abbiamo parlato eh di questi tipi cellulari abbiamo detto che per molto tempo sono stati studiati solo in relazioni alle neuropatologie perché?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a894" ANNOTATION_REF="a893">
-                <ANNOTATION_VALUE>perché nelle fasi avanzate dell patologia e negli studi post mortem una caratteristica comune tra l'altro trasversale a tutte le forme delle patologie croniche,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché nelle fasi avanzate della patologia e negli studi post mortem una caratteristica comune tra l'altro trasversale a tutte le forme delle patologie croniche,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6164,7 +6164,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a902" ANNOTATION_REF="a901">
-                <ANNOTATION_VALUE>e e::h ovviamente una flubosi e quindi attivazioni infiammatoria delle cellule stesse.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e e::h ovviamente una flogosi e quindi attivazioni infiammatoria delle cellule stesse.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6174,7 +6174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a906" ANNOTATION_REF="a905">
-                <ANNOTATION_VALUE>eh come cellule cattive che venivano attivate contribuivano alla deurodegenerazione a carico delle durante le neuropatologie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh come cellule cattive che venivano attivate contribuivano alla neurodegenerazione a carico delle durante le neuropatologie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6204,7 +6204,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a918" ANNOTATION_REF="a917">
-                <ANNOTATION_VALUE>del supporto di queste cellule del ruolo fisiologico e protettivo di queste cellule e quindi si possa innescare un danno e ovviamente quando il danno è prolungato o molto diffuso a livello ditessuto nervoso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del supporto di queste cellule del ruolo fisiologico e protettivo di queste cellule e quindi si possa innescare un danno e ovviamente quando il danno è prolungato o molto diffuso a livello di tessuto nervoso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6219,7 +6219,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a924" ANNOTATION_REF="a923">
-                <ANNOTATION_VALUE>neuroprotettiva e successivamente una' attivazione emme uno neurotossica.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>neuroprotettiva e successivamente un'attivazione emme uno neurotossica.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6239,7 +6239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a932" ANNOTATION_REF="a931">
-                <ANNOTATION_VALUE>la presenza delle neurofibrille, l'alterazione del proteasoma, l'at~ l'alterazione della funzionalità mitocondriale, la produzione di radicali dell'ossigeno, non sono solo a acrico dei neuroni ma sono anche a carico di osseociti e di xxxx e questo farebbe sì che queste cellule perdano la loro capacità e innescherebbero quindi la morte a carico dei neuroni.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la presenza delle neurofibrille, l'alterazione del proteasoma, l'at~ l'alterazione della funzionalità mitocondriale, la produzione di radicali dell'ossigeno, non sono solo a carico dei neuroni ma sono anche a carico di osteociti e di xxxx e questo farebbe sì che queste cellule perdano la loro capacità e innescherebbero quindi la morte a carico dei neuroni.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6289,7 +6289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a952" ANNOTATION_REF="a951">
-                <ANNOTATION_VALUE>nel momento in cui invece la microglia invecchia e diventa seniscente e distrofica la microglia non sarebbe più in grado di controllare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nel momento in cui invece la microglia invecchia e diventa senescente e distrofica la microglia non sarebbe più in grado di controllare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6349,7 +6349,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a976" ANNOTATION_REF="a975">
-                <ANNOTATION_VALUE>questi granuli di stress contengono delle proteine che leggano il di erre enne a.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questi granuli di stress contengono delle proteine che legano il di erreennea.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6359,7 +6359,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a980" ANNOTATION_REF="a979">
-                <ANNOTATION_VALUE>ma anche altre proteine tra cui la famosa ti di pi quarantatré.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma anche altre proteine tra cui la famosa tidipi quarantatré.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6369,7 +6369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a984" ANNOTATION_REF="a983">
-                <ANNOTATION_VALUE>secondo perché la ti di pi quarantatre si trova negli aggregati intracellulari anche delle forme di sla e di demenza frontotemporale sporadiche quindi c'è un legame molto stretto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo perché la tidipi quarantatré si trova negli aggregati intracellulari anche delle forme di sla e di demenza frontotemporale sporadiche quindi c'è un legame molto stretto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6379,7 +6379,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a988" ANNOTATION_REF="a987">
-                <ANNOTATION_VALUE>e sembrano essere importanti nell'eziogenesi delle patologie perché andrebebro ad alterare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e sembrano essere importanti nell'eziogenesi delle patologie perché andrebbero ad alterare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6404,7 +6404,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a998" ANNOTATION_REF="a997">
-                <ANNOTATION_VALUE>in condizioni di stress i ribosomi associati ai trascritti e le proteine associate ai trascritti come la ti di pi quarantatré,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in condizioni di stress i ribosomi associati ai trascritti e le proteine associate ai trascritti come la tidipi quarantatré,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6534,7 +6534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1050" ANNOTATION_REF="a1049">
-                <ANNOTATION_VALUE>invece lui che è un neurologo era convintoche ci fossero delle forme di patologie che avessero una base fisica, fisiologica.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece lui che è un neurologo era convinto che ci fossero delle forme di patologie che avessero una base fisica, fisiologica.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6569,7 +6569,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1064" ANNOTATION_REF="a1063">
-                <ANNOTATION_VALUE>poi dopo si scoprì che erano le placche di betamiloide e i grovigli che erano quei grovigli neurofibrillari continenti proteina tau xxxxxxx.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi dopo si scoprì che erano le placche di betamiloide e i grovigli che erano quei grovigli neurofibrillari contenenti proteina tau xxxxxxx.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6634,7 +6634,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1090" ANNOTATION_REF="a1089">
-                <ANNOTATION_VALUE>quello che secondo me succede per lo meno in italia poi in altri paesi so che in belgio sono più diciamo c'è una diagnostica molto più avanzata visto al'ultimo congresso della: xxx sull'azheimer parkinson,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello che secondo me succede per lo meno in italia poi in altri paesi so che in belgio sono più diciamo c'è una diagnostica molto più avanzata visto all'ultimo congresso della: xxx sull'azheimer parkinson,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

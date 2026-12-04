@@ -3653,8 +3653,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 674-8	TOR001	674	_	_	8	piuttosto	piuttosto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 674-9	TOR001	674	_	_	9	vi[vo	vivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-4(216)
 674-10	TOR001	674	_	_	10	no],	no	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1183.36	_	_	_	0-2(216)
-675-0	TOI041	675	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=1182.929	_	_	_	0-2(216)
-675-1	TOI041	675	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+675-0	TOI041	675	_	_	0	[sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=1182.929	_	_	_	0-2(216)
+675-1	TOI041	675	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(216)
 675-2	TOI041	675	_	_	2	secodo	secodo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-3	TOI041	675	_	_	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 675-4	TOI041	675	_	_	4	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1184.16	_	_	_	_

@@ -1421,8 +1421,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 266-3	TOI021	266	_	_	3	arrivare	arrivare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-4	TOI021	266	_	_	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-5	TOI021	266	_	_	5	caltanissetta	caltanissetta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-266-6	TOI021	266	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-266-7	TOI021	266	_	_	7	[per]ché	perché	_	_	_	_	_	linguistic	_	_	_	End=603.912	_	_	_	0-3(47)
+266-6	TOI021	266	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(47)
+266-7	TOI021	266	_	_	7	per]ché	perché	_	_	_	_	_	linguistic	_	_	_	End=603.912	_	_	_	0-3(47)
 267-0	TOR004	267	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=603.14	_	_	_	0-2(47)
 267-1	TOR004	267	_	_	1	già]	già	_	_	_	_	_	linguistic	_	_	_	End=603.617	_	_	_	0-3(47)
 268-0	TOI021	268	_	_	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=604.556	_	_	_	_

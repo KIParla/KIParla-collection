@@ -198,8 +198,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 37-1	TOI020	37	_	_	1	casa,	casa	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=84.13	_	_	_	_
 38-0	TOI020	38	_	_	0	lo	lo	_	_	_	_	_	linguistic	_	_	_	Begin=84.425	_	_	_	_
 38-1	TOI020	38	_	_	1	parlo.	parlo	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	_
-38-2	TOI020	38	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-38-3	TOI020	38	_	_	3	[con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(17)
+38-2	TOI020	38	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(17)
+38-3	TOI020	38	_	_	3	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(17)
 38-4	TOI020	38	_	_	4	perché]:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	0-6(17)
 38-5	TOI020	38	_	_	5	sia:	sia	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 38-6	TOI020	38	_	_	6	mio	mio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

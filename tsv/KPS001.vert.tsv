@@ -5592,8 +5592,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1221-8	PKP102	1221	_	_	8	visto)	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-5(0)	_
 1221-9	PKP102	1221	_	_	9	federico,	federico	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1221-10	PKP102	1221	_	_	10	maria:nna	marianna	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	4x1	_	_	_
-1221-11	PKP102	1221	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1221-12	PKP102	1221	_	_	12	[e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(340)
+1221-11	PKP102	1221	_	_	11	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(340)
+1221-12	PKP102	1221	_	_	12	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(340)
 1221-13	PKP102	1221	_	_	13	xx]	xx	_	_	_	_	_	unknown	_	Syllables=2	_	End=1791.505	_	_	_	0-2(340)
 1222-0	PKP103	1222	_	_	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1789.051	_	_	_	0-3(340)
 1222-1	PKP103	1222	_	_	1	esame	esame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(340)

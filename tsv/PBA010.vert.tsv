@@ -584,8 +584,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 69-4	BOR019	69	_	_	4	dicevi	dicevi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 69-5	BOR019	69	_	_	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 69-6	BOR019	69	_	_	6	[vai:::]	vai	_	_	_	_	_	linguistic	_	_	_	End=217.405	2x3	_	_	0-3(25)
-70-0	BOI069	70	_	_	0	[non]	non	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=216.981	_	_	_	0-3(25)
-70-1	BOI069	70	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+70-0	BOI069	70	_	_	0	[non	non	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=216.981	_	_	_	0-3(25)
+70-1	BOI069	70	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(25)
 70-2	BOI069	70	_	_	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 70-3	BOI069	70	_	_	3	spesso	spesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 70-4	BOI069	70	_	_	4	alcune	alcune	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4566,7 +4566,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 531-0	BOI069	531	_	_	0	e:::	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1704.569	0x3	_	_	_
 531-1	BOI069	531	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 531-2	BOI069	531	_	_	2	>comunque<	comunque	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-8	_	_
-531-3	BOI069	531	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+531-3	BOI069	531	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(116)
 531-4	BOI069	531	_	_	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 531-5	BOI069	531	_	_	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 531-6	BOI069	531	_	_	6	mese	mese	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

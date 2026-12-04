@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:19+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA1001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA1001.mp3" />
     </HEADER>
@@ -2746,7 +2746,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a50" ANNOTATION_REF="a49">
-                <ANNOTATION_VALUE>e su questo trova sicuramente materiale anche (.) e::h in lavori recenti (.) e::h (.) [scritti in ambito italiano]. cortelazzo, fusco, eccetera.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e su questo trova sicuramente materiale anche (.) e::h in lavori recenti [(.)] e::h (.) [scritti in ambito italiano]. cortelazzo, fusco, eccetera.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3086,7 +3086,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a294" ANNOTATION_REF="a293">
-                <ANNOTATION_VALUE>[no p~ perché] il libro è una miscellanea no? quindi (.) è è una curatela, quindi diciamo, sono contenuti più saggi all'inter[no no]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no p~ perché] il libro è una miscellanea no? quindi [(.)] è è una curatela, quindi diciamo, sono contenuti più saggi all'inter[no no]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3341,7 +3341,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a474" ANNOTATION_REF="a473">
-                <ANNOTATION_VALUE>qui inserirei i~ aggiungerei tradizionalmente, in modo che si capisca un po' (.) la prospettiva. no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qui inserirei i~ aggiungerei tradizionalmente, in modo che si capisca un po' [(.)] la prospettiva. no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5490,7 +5490,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a56" ANNOTATION_REF="a55">
-                <ANNOTATION_VALUE>sì l'avevo:: (.) infatti nello spagnolo avevo usato un libro più recente perché:: (.) in quello c'erano:, c'era un capitolo sul=eh, sul linguaggio spagnolo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì l'avevo:: (.) infatti nello spagnolo avevo usato un libro più recente perché:: [(.)] in quello c'erano:, c'era un capitolo sul=eh, sul linguaggio spagnolo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6425,7 +6425,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a988" ANNOTATION_REF="a987">
-                <ANNOTATION_VALUE>[solo] che questo i c~ tre qua, (.) li avevo usat~ li avevo li sto scrivendo: riferiti al libro:: del duemila e cinque.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[solo] che questo i c~ tre qua, [(.)] li avevo usat~ li avevo li sto scrivendo: riferiti al libro:: del duemila e cinque.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6520,7 +6520,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1066" ANNOTATION_REF="a1065">
-                <ANNOTATION_VALUE>e poi adesso devo guardare questo qua:: (.) (e) integrarlo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi adesso devo guardare questo qua:: [(.)] (e) integrarlo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6535,7 +6535,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1080" ANNOTATION_REF="a1079">
-                <ANNOTATION_VALUE>per le analisi:: (.) e vedere come::,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per le analisi:: [(.)] e vedere come::,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

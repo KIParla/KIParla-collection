@@ -1145,7 +1145,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 197-11	TOR001	197	_	_	11	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-12	TOR001	197	_	_	12	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-13	TOR001	197	_	_	13	domande	domande	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-197-14	TOR001	197	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+197-14	TOR001	197	_	_	14	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(40)
 197-15	TOR001	197	_	_	15	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-16	TOR001	197	_	_	16	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-17	TOR001	197	_	_	17	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2383,7 +2383,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 348-4	TOI006	348	_	_	4	c(io)è	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	_	_	_	_	_
 348-5	TOI006	348	_	_	5	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-6	TOI006	348	_	_	6	fine	fine	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-348-7	TOI006	348	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+348-7	TOI006	348	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(72)
 348-8	TOI006	348	_	_	8	spingi	spingi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-9	TOI006	348	_	_	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-10	TOI006	348	_	_	10	carne	carne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2996,7 +2996,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 399-1	TOR001	399	_	_	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=1056.154	_	_	_	0-2(84)
 400-0	TOR001	400	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1058.772	_	_	_	_
 400-1	TOR001	400	_	_	1	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=1059.272	_	_	_	0-2(85)
-401-0	TOI006	401	_	_	0	[pe]rò:	però	_	_	_	_	_	linguistic	_	_	_	Begin=1058.999	3x1	_	_	0-2(86)
+401-0	TOI006	401	_	_	0	[pe]rò:	però	_	_	_	_	_	linguistic	_	_	_	Begin=1058.999	3x1	_	_	0-2(85)
 401-1	TOI006	401	_	_	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-2	TOI006	401	_	_	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-3	TOI006	401	_	_	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -3007,7 +3007,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 401-8	TOI006	401	_	_	8	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-9	TOI006	401	_	_	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-10	TOI006	401	_	_	10	bari	bari	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-401-11	TOI006	401	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+401-11	TOI006	401	_	_	11	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(86)
 401-12	TOI006	401	_	_	12	continua	continua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-13	TOI006	401	_	_	13	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 401-14	TOI006	401	_	_	14	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3952,8 +3952,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 533-5	TOI006	533	_	_	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 533-6	TOI006	533	_	_	6	grecia	grecia	_	_	_	_	_	linguistic	_	_	_	End=1377.5	_	_	_	_
 534-0	TOR002	534	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1377.654	_	_	_	_
-534-1	TOR002	534	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-534-2	TOR002	534	_	_	2	[tutti]	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(125)
+534-1	TOR002	534	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(125)
+534-2	TOR002	534	_	_	2	tutti]	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(125)
 534-3	TOR002	534	_	_	3	paesi	paesi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 534-4	TOR002	534	_	_	4	ricchi	ricchi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 534-5	TOR002	534	_	_	5	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4068,8 +4068,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 545-7	TOI006	545	_	_	7	limitare	limitare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 545-8	TOI006	545	_	_	8	all	all	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 545-9	TOI006	545	_	_	9	europa	europa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-545-10	TOI006	545	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-545-11	TOI006	545	_	_	11	[andrei	andrei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(130)
+545-10	TOI006	545	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(130)
+545-11	TOI006	545	_	_	11	andrei	andrei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(130)
 545-12	TOI006	545	_	_	12	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(130)
 545-13	TOI006	545	_	_	13	cuba],	cuba	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	0-4(130)
 545-14	TOI006	545	_	_	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9615,7 +9615,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1350-4	TOI006	1350	_	_	4	teatro,	teatro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1350-5	TOI006	1350	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1350-6	TOI006	1350	_	_	6	televisione,	televisione	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-1350-7	TOI006	1350	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1350-7	TOI006	1350	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(305)
 1350-8	TOI006	1350	_	_	8	totò	totò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1350-9	TOI006	1350	_	_	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1350-10	TOI006	1350	_	_	10	ni~	ni~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=3234.802	_	_	_	_
@@ -9914,8 +9914,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1406-0	TOR002	1406	_	_	0	[gianmaria]	gianmaria	_	_	_	_	_	linguistic	_	_	_	Begin=3333.279|End=3334.042	_	_	_	0-9(436)
 1407-0	TOI006	1407	_	_	0	[gianmaria	gianmaria	_	_	_	_	_	linguistic	_	_	_	Begin=3333.588	_	_	_	0-9(436)
 1407-1	TOI006	1407	_	_	1	testa]	testa	_	_	_	_	_	linguistic	_	_	_	End=3334.663	_	_	_	0-5(436)
-1408-0	TOR002	1408	_	_	0	[testa]	testa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=3334.054	_	_	_	0-5(318)
-1408-1	TOR002	1408	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1408-0	TOR002	1408	_	_	0	[testa	testa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=3334.054	_	_	_	0-5(443)
+1408-1	TOR002	1408	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(443)
 1408-2	TOR002	1408	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1408-3	TOR002	1408	_	_	3	morto	morto	_	_	_	_	_	linguistic	_	_	_	End=3335.25	_	_	_	_
 1409-0	TOI006	1409	_	_	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=3336.023	_	_	_	_

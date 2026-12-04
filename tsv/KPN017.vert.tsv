@@ -924,8 +924,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 158-2	PKP057	158	_	_	2	ognuno	ognuno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-3	PKP057	158	_	_	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-4	PKP057	158	_	_	4	[fa:]	fa	_	_	_	_	_	linguistic	_	_	_	End=465.995	1x1	_	_	0-2(44)
-159-0	PKP061	159	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=465.109	_	_	_	0-2(44)
-159-1	PKP061	159	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+159-0	PKP061	159	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=465.109	_	_	_	0-2(44)
+159-1	PKP061	159	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(44)
 159-2	PKP061	159	_	_	2	ala	ala	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 159-3	PKP061	159	_	_	3	propria:	propria	_	_	_	_	_	linguistic	_	_	_	End=467.218	6x1	_	_	_
 160-0	PKP057	160	_	_	0	parte	parte	_	_	_	_	_	linguistic	_	_	_	Begin=467.313	_	_	_	_
@@ -1418,8 +1418,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 236-0	PKP057	236	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=779.715	_	_	_	0-2(57)
 236-1	PKP057	236	_	_	1	>buonissimo<]	buonissimo	_	_	_	_	_	linguistic	_	_	_	End=781.006	_	Fast=0-10	_	0-10(57)
 237-0	PKP061	237	_	_	0	[ho	ho	_	_	_	_	_	linguistic	_	_	_	Begin=780.42	_	_	_	0-2(57)
-237-1	PKP061	237	_	_	1	preso]	preso	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(57)
-237-2	PKP061	237	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+237-1	PKP061	237	_	_	1	preso	preso	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(57)
+237-2	PKP061	237	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(57)
 237-3	PKP061	237	_	_	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-4	PKP061	237	_	_	4	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-5	PKP061	237	_	_	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4085,8 +4085,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 613-14	PKP057	613	_	_	14	compran	compran	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 613-15	PKP057	613	_	_	15	delle::	delle	_	_	_	_	_	linguistic	_	_	_	End=1978.874	4x2	_	_	_
 614-0	PKP057	614	_	_	0	[ciofeche]	ciofeche	_	_	_	_	_	linguistic	_	_	_	Begin=1978.967|End=1979.755	_	_	_	0-8(169)
-615-0	PKP061	615	_	_	0	[MA]	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Volume=High	_	Begin=1978.971	_	_	_	0-2(169)
-615-1	PKP061	615	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+615-0	PKP061	615	_	_	0	[MA	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Volume=High	_	Begin=1978.971	_	_	_	0-2(169)
+615-1	PKP061	615	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(169)
 615-2	PKP061	615	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 615-3	PKP061	615	_	_	3	andato	andato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 615-4	PKP061	615	_	_	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

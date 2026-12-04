@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:52+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA3006.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA3006.mp3" />
     </HEADER>
@@ -1658,7 +1658,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a60" ANNOTATION_REF="a59">
-                <ANNOTATION_VALUE>m:h=boh. eh=m::h per il politicamente corretto:, ne prendono sicuro uno [extra~],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h=boh. eh=m::h per il politicamente corretto:, ne prendono sicuro uno [extra:],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1778,7 +1778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a166" ANNOTATION_REF="a165">
-                <ANNOTATION_VALUE>[però poi c'hai i ventitré di mu:]sica:: e::::h c'haii: quei votini del cazzo di: tecniche delle scrittu:re, quelle robe lì che ti stroncano e:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però poi c'hai i ventitré di mu:]sica:: e::::h c'hai: quei votini del cazzo di: tecniche delle scrittu:re, quelle robe lì che ti stroncano e:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2363,7 +2363,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a632" ANNOTATION_REF="a631">
-                <ANNOTATION_VALUE>aveva passato la prima selezione e poi una settimana di=m::h di sta::[ge] (.) e poi l'avevano scartato, lui m'(ha detto che c'era stato malissimo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>aveva passato la prima selezione e poi una settimana di=m::h di sta::[ge] (.) e poi l'avevano scartato, lui m'ha detto che c'era stato malissimo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3432,7 +3432,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a12" ANNOTATION_REF="a11">
-                <ANNOTATION_VALUE>ci sono::: altre scuole=che, sono i teatri stabili alla fine.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci sono::: altre scuole=che sono i teatri stabili alla fine.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3632,7 +3632,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>[pur' i:]o.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[pur'i:]o.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

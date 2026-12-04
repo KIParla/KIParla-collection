@@ -18,12 +18,12 @@ BO140	è fatta in mattoni è è una casa costruita intorno agli anni cinquanta c
 BO118	okay
 BO118	e si trova in centro alla città o fuori
 BO140	no si trova fuori dalla città ma è vicina in realtà
-BO140	io abito a @nomepaese e a piedi una decina di minuti ci metto
+BO140	io abito a [TOWN_NAME] e a piedi una decina di minuti ci metto
 BO118	okay
 BO140	e è bella secondo me perché è immersa nel verde
-BO140	fino a mh trent'anni fa io non lo so ma ho visto dalle foto
+BO140	fino a mh trent'anni fa io non lo so ma ho visto delle foto
 BO140	c'era era so~ c'era solo casa mia e immersa proprio nel verde poi dopo hanno costruito delle villette sopra casa mia e quindi si è persa la percezione della strada
-BO140	eh nazionale che collega @nomepaese con altre altri paesi
+BO140	eh nazionale che collega [TOWN_NAME] con altre altri paesi
 BO118	okay
 BO118	e tipo fuori da casa tua che c'è tipo avete il giardino
 BO140	abbiamo sì me un prato c'è un grande prato
@@ -35,7 +35,7 @@ BO118	okay
 BO140	quindi ehm per questo è immer~ cioè è immersa nella natura poi si vedono i monti gli appennini è
 BO140	è bello
 BO118	ehm coi vicini avete un buon rapporto li conoscete bene
-BO140	si cioè diciamo che io ho sempre vissuto fin da piccola con loro perché fan parte della mia famiglia non sono paren~ cioè non è una parentela di primo grado ma comunque di secron~ di secondo grado quindi i figli
+BO140	sì cioè diciamo che io ho sempre vissuto fin da piccola con loro perché fan parte della mia famiglia non sono paren~ cioè non è una parentela di primo grado ma comunque di secron~ di secondo grado quindi i figli
 BO140	hanno la mia stessa età o mh siamo comunque coetanei abbiamo sempre giocato insieme fin da piccoli
 BO140	anche se non c'è un rapporto proprio
 BO140	mh stretto di parentela ma più di convenevoli e
@@ -66,24 +66,24 @@ BO118	però adesso non ce l'ho
 BO118	okay
 BO118	ehm quindi stai vicina al centro e vai spesso in centro o o resti più nella zona dove dove abiti
 BO140	sì vabbè certo
-BO140	anche perché abito diciamo in una periferia cioè @nomepaese è piccola
+BO140	anche perché abito diciamo in una periferia cioè [TOWN_NAME] è piccola
 BO140	quindi appena ti sposti un po' dal centro a meno che non sia proprio la zona residenziale nuova eh entri molto nella campagna e dove abito io appunto è un aggregato di
 BO140	cento case con la chiesetta così insomma
 BO140	non si fa niente in quella zona quindi per forza vai in centro
 BO118	okay
 BO118	per for~ quindi per forza devi prendere la macchina per anda' in centro
 BO140	sì generalmente sì perché comunque sia non mh
-BO140	non ci sono piste ciclabili o cioè non c'è possibilità di prender la bici o cioè andare a piedi si ma durante il giorno è possibile perché poi di sera comunque son delle strade abbastanza buie
+BO140	non ci sono piste ciclabili o cioè non c'è possibilità di prender la bici o cioè andare a piedi sì ma durante il giorno è possibile perché poi di sera comunque son delle strade abbastanza buie
 BO140	è brutto tornare a piedi
 BO140	e quindi sì prendo sempre la macchina
 BO140	mh è comoda e ti sposti facilmente
 BO140	invece in altri mezzi sarebbe impossibile anche con l'autobus così
 BO118	eh ce li avete gli autobus
-BO140	sì ce ne sono pochi e passano tipo ogni quaranti minuti ogni mezz'ora così quindi in realtà è un po' scomodo spostarsi in autobus
+BO140	sì ce ne sono pochi e passano tipo ogni quaranta minuti ogni mezz'ora così quindi in realtà è un po' scomodo spostarsi in autobus
 BO140	cioè l'ho fatto tante volte anche quand'ero più piccola però cioè generalmente preferisco la macchina
 BO140	anche perché cioè mi ricordo c'era un periodo in cui i miei tipo ehm vabbè lavoravano sempre dalla mattina alla sera e io la macchina a casa non ce l'avevo non uscivo quasi mai
 BO140	quindi sì sono molto legata alla macchina e agli spostamenti in macchina
-BO118	si anch'io
+BO118	sì anch'io
 BO118	infatti anch'io sto un po' fuori dal centro cioè io abito in questa frazione e anche solo per arrivare nel paese vero e proprio
 BO118	se dovessi anda' a piedi ci metterei tipo mezz'ora
 BO140	sì sì
@@ -96,7 +96,7 @@ BO118	io ho preso il patentino e non ho mai preso il motorino perché avevo paur
 BO140	ah ecco vedi
 BO140	no io lo prendevo anche quando nevicava
 BO118	mado'
-BO118	che poi @nomepaese è fatta tut~ cioè tutta in salita son scomode le strade
+BO118	che poi [TOWN_NAME] è fatta tut~ cioè tutta in salita son scomode le strade
 BO140	sì eh
 BO140	sì eh cioè diciamo che il centro è tutto salita e discesa
 BO140	però fuori tutta la periferia così cioè sono delle pendenze normali diciamo
@@ -110,7 +110,7 @@ BO118	e quante case hai cambiato fino adesso da quando stai
 BO140	due
 BO118	due okay
 BO118	la prima casa era in via
-BO140	e la prima casa era in via @nomeluogo
+BO140	e la prima casa era in via [PLACE_NAME]
 BO118	okay
 BO140	e proprio in centro nella zona universitaria
 BO140	e ci ho vissuto quattro anni in doppia
@@ -132,11 +132,11 @@ BO118	e e fuori più o meno son tutti uguali gli edifici
 BO140	sì da fuori dici
 BO118	in quella via xx in quella via
 BO140	sì sì in quella zona sì
-BO140	ma anche perché in via @nomeluogo cioè via @nomeluogo è una è una via che è stata costruita in quegli anni secondo me
+BO140	ma anche perché in via [PLACE_NAME] cioè via [PLACE_NAME] è una è una via che è stata costruita in quegli anni secondo me
 BO140	cioè le vie storiche sono
 BO140	dai zamboni castiglione san vitale insomma cioè quello è il centro piazza maggiore così
 BO118	sì
-BO140	tutto quello che sta fuori diciamo da cioè fuori proprio no via irnerio zona irnerio così sono più si anni cinquanta credo
+BO140	tutto quello che sta fuori diciamo da cioè fuori proprio no via irnerio zona irnerio così sono più sì anni cinquanta credo
 BO118	sì penso di sì
 BO140	non lo so
 BO118	poi ehm
@@ -147,12 +147,12 @@ BO140	ehm anche perché cioè cioè son tutte singole quindi è più facile
 BO118	sì
 BO140	eh che ci siano anche degli uomini mentre nell'altra comunque essendo in due doppie
 BO140	e eravamo più contente di dormire tra donne che avere un uomo in casa anche perché magari cioè nel senso si possono creare anche diversi imbarazzi
-BO118	si
+BO118	sì
 BO118	e e rispetto all'altra casa cioè quali sono le differenze tra questa casa qui e l'altra casa
 BO140	e xx
 BO118	sia internamente che come zona
 BO140	allora e come zona ho sempre amato il centro di bologna quindi fosse per me in questo momento mi ritrasferirei in centro
-BO140	perché questa casa comunque essendo zona @nomeluogo e per andare in centro ti muovi generalmen~ cioè ti devi muovere comunque o con dei mezzi o a piedi o in bicicletta ma comunque i tempi sono sempre più prolungati
+BO140	perché questa casa comunque essendo zona [PLACE_NAME] e per andare in centro ti muovi generalmen~ cioè ti devi muovere comunque o con dei mezzi o a piedi o in bicicletta ma comunque i tempi sono sempre più prolungati
 BO140	e quindi capita spesso che se sei mh indaffarato o non hai tempo di di andare in centro non hai un pomeriggio libero non ci passi mai
 BO140	mentre prima comunque studiando ingegneria io
 BO140	ogni volta che tornavo a casa mi mi cioè passavo per il centro e e il sol fatto di vedere il centro anche dieci minuti al giorno comunque mi metteva di buonumore
@@ -163,7 +163,7 @@ BO140	mh diciamo che dell'altra preferivo il fatto che fosse in centro rispetto 
 BO140	questa è molto più vecchia come casa non è stata ristrutturata mai quindi
 BO140	ehm a livello estetico l'altra è più bella ma mh
 BO140	però anche in questa sto bene ovviamente
-BO118	mh mh
+BO118	mhmh
 BO118	sì anche a me
 BO118	io ehm questo è il primo anno che sto in singola
 BO118	e anche a me m'ha fatto un sacco la differenza
@@ -177,7 +177,7 @@ BO118	okay
 BO140	e se volevo ritagliarmi anche dei momenti miei non facevo difficoltà
 BO140	però sì diciamo che crescendo hai bisogno di avere uno spazio più privato
 BO140	i primi anni son più belli si condivide sempre di più sei ancora nella fase del
-BO118	si
+BO118	sì
 BO140	siamo tutti amici
 BO118	sì che bella l'università tutti insieme
 BO140	esatto
@@ -197,7 +197,7 @@ BO140	sì di stare da sola di non parla~ di non vedere in faccia nessuno di di s
 BO118	esatto
 BO140	fatti suoi
 BO140	sì sì no per quello sì
-BO118	che poi sta cosa è anche difficile a bologna in generale se stai in centro perché ovunque vai c'è qualcuno
+BO118	che poi 'sta cosa è anche difficile a bologna in generale se stai in centro perché ovunque vai c'è qualcuno
 BO118	cioè non c'è nessun posto in cui tu stai completamente da solo o comunque stai co' poca gente
 BO140	mh in che senso dici
 BO118	cioè tipo
@@ -227,7 +227,7 @@ BO118	anche zona murri dove abita leo
 BO140	sì esatto
 BO118	cioè là io
 BO140	cioè è molto residenziale lo senti lo vedi che ci abitan delle famiglie i non studenti quindi
-BO118	si
+BO118	sì
 BO140	cioè se vuoi anche più tranquillità ti sposti verso fuori generalmente non conosco person~ famiglie che bolognesi che abitano in centro
 BO118	esatto
 BO140	comunque se abitan son rimaste nelle zone più storiche tipo
@@ -259,7 +259,7 @@ BO118	venti minuti con la macchina abbiamo fatto una strada bellissima per i mon
 BO118	e lei sta in campagna però in realtà se vuole un po' cioè se mh il sabato c'ha voglia de fa' una passeggiata in centro
 BO118	fa subito
 BO140	sì
-BO118	come magari dove abito io che okay alla fine @nomepaese non è pistoia cioè a @nomepaese non c'è assolutamente niente
+BO118	come magari dove abito io che okay alla fine [TOWN_NAME] non è pistoia cioè a [TOWN_NAME] non c'è assolutamente niente
 BO118	però come zona più o meno è limitrofa a un centro un po' più grande
 BO118	però è comunque resta comunque abbastanza isolata per sta' tranquilla
 BO140	sì sì sì
@@ -272,30 +272,30 @@ BO140	poi con tutto il traffico che c'è trovi anche cioè ci metti anche mezz'o
 BO140	in quel caso no neanche io vorrei vivere in una città così più che altro perché quando diventi grande e hai una famiglia ti cambia tanto la percezione della città cioè io
 BO118	sì xx
 BO118	poi una città come bologna che comunque è una città universitaria
-BO140	si
+BO140	sì
 BO118	cioè io non me lo immagino da grande coi miei figli fare una passeggiata per bologna con tutti studenti cioè preferisco farmi una passeggiata a firenze preferisco farmi una passeggiata
 BO140	esatto
 BO140	esatto
 BO118	a pistoia che è piccola però
 BO118	è molto più mh familiare cioè comunque ci stanno un sacco de famiglie cioè a bologna non ci stanno cioè in via zamboni non ce l'ho mai vista una famiglia
 BO140	sì sì sì
-BO140	eh per dire però allo stesso tempo non abiterei a bologna forse per tutta la mia vita ma neanche in un centro piccolo come @nomepaese
+BO140	eh per dire però allo stesso tempo non abiterei a bologna forse per tutta la mia vita ma neanche in un centro piccolo come [TOWN_NAME]
 BO118	okay
 BO140	perché non
-BO140	vabbè al di là non offre niente @nomepaese non mh cioè comunque continuano a lavorarci le persone che ci hanno lavorato da una vita ma per i giovani non c'è possibilità lavorativa a meno che non ti accontenti comunque di lavorare al bar
+BO140	vabbè al di là non offre niente [TOWN_NAME] non mh cioè comunque continuano a lavorarci le persone che ci hanno lavorato da una vita ma per i giovani non c'è possibilità lavorativa a meno che non ti accontenti comunque di lavorare al bar
 BO140	o in un ristorante insomma o se riesci a reinventarti e costruisci una tua attività
 BO140	però è è difficile insomma io da ingegnere a meno che non vado a lavorare in uno studio di ingegneria
-BO140	e comunque rinchiudere tutta la mia vita a @nomepaese e non lo vorrò mai fare perché
+BO140	e comunque rinchiudere tutta la mia vita a [TOWN_NAME] e non lo vorrò mai fare perché
 BO140	comunque mh ti offre poco a livello sia cioè offre anche poco divertimento a livello giovanile ma anche per delle famiglie
-BO140	cioè io non ho ricordi di quando son piccola che uscivo con i miei in centro a @nomepaese
+BO140	cioè io non ho ricordi di quando son piccola che uscivo con i miei in centro a [TOWN_NAME]
 BO118	no
 BO140	perché non ma pochissimi perché non
-BO118	ma in realtà anch'io a @nomepaese
-BO118	cioè non ho ricordi che uscissi a @nomepaese o a @nomepaese con i miei
+BO118	ma in realtà anch'io a [TOWN_NAME]
+BO118	cioè non ho ricordi che uscissi a [TOWN_NAME] o a [TOWN_NAME] con i miei
 BO118	forse xx più nel paesino nostro ma sempre solite cose
 BO140	sì sì sì
 BO140	sì però cioè magari ci sono pochi eventi e iniziative offerte in una città più piccola che poi non è sempre vero perché ci son tante periferie tanti piccoli borghetti che organizzano tanti eventi e la qualità della vita è è buona
-BO140	però @nomepaese secondo me per quanto sia anche una città universitaria non offre nulla
+BO140	però [TOWN_NAME] secondo me per quanto sia anche una città universitaria non offre nulla
 BO118	eh ma infatti è strano cioè comunque è un polo universitario grosso
 BO140	sì
 BO118	cioè ci viene gente dal sud veramente xx xxx
@@ -310,9 +310,9 @@ BO140	sì l'università organizzava dei concerti e lasciavano molto più liberi 
 BO118	ah
 BO140	mentre adesso gli stanno tagliando le gambe ovunque a chiunque e non c'è più niente
 BO140	quindi xx
-BO118	ma in realtà anche a bologna stanno a fa' un po' sto lavoro
+BO118	ma in realtà anche a bologna stanno a fa' un po' 'sto lavoro
 BO140	sì però bologna essendo più grande secondo me c'è più via di uscita e ne risente meno
-BO140	mentre un paesin~ un piccolo centro come @nomepaese dove c'è una piazza e ci sono boh dieci locali se a tutti tagli le gambe non c'è più via d'uscita
+BO140	mentre un paesin~ un piccolo centro come [TOWN_NAME] dove c'è una piazza e ci sono boh dieci locali se a tutti tagli le gambe non c'è più via d'uscita
 BO140	cioè ti devi spostare per forza
 BO140	e non è una città vic~ che è vicino a tante possibilità cioè la vi~ cioè la città più gran~ più grande xxx diciamo più vicina che è leggermente più grande è pesaro
 BO118	mhmh
@@ -320,7 +320,7 @@ BO140	ma comunque sia prendi la macchina per andare a pesaro ci metti tre quarti
 BO140	e cioè ti passa un po' la voglia diciamo a fare avanti e indietro comunque per questo
 BO118	pensavo fosse fosse più vicina
 BO140	no in realtà son trentacinque chilometri ma la strada è mh cioè è vecchia
-BO140	e quindi ci metti tanto tempo poi è l'unica strada che collega pesaro a @nomepaese e
+BO140	e quindi ci metti tanto tempo poi è l'unica strada che collega pesaro a [TOWN_NAME] e
 BO140	non c'hai altro modo per andare
 BO140	e devi fare unicamente quella quindi c'è anche mh abbastanza traffico
 BO118	e pesaro è più viva a livello di eventi
@@ -330,13 +330,13 @@ BO140	assolutamente cioè me ne sto accorgendo adesso con michele
 BO140	che cioè comunque si cioè si vive bene a pesaro
 BO140	perché sicuramente è anche dato dal fatto che ha un'amministrazione più ricca
 BO140	cioè è un comune ricco pesaro
-BO118	mh mh
+BO118	mhmh
 BO140	quindi mh
 BO140	cioè investono tanto nel mh in eventi cittadini anche per dire l'accensione delle luci natalizie c'erano boh migliaia di persone in piazza
 BO140	e non si passava neanche quindi
 BO118	e a pesaro ci stanno delle università
 BO140	a pesaro ci sono un paio di università due o tre facoltà insomma ma sono dei corsi di laurea di di ancona e di urbino
-BO118	mh mh
+BO118	mhmh
 BO140	cioè pesaro come città non ha un'università propria
 BO118	okay
 BO140	accoglie solo nelle sedi dei corsi
@@ -347,30 +347,30 @@ BO140	sì
 BO140	a pesaro sì
 BO140	perché ho sempre pensato di riavvicinarmi a casa
 BO140	e quindi comunque ritornare vicino ai miei alla mia famiglia
-BO140	ma allo stesso tempo per il discorso che facevo prima non mi piacerebbe vivere a @nomepaese o in un piccolo paese
+BO140	ma allo stesso tempo per il discorso che facevo prima non mi piacerebbe vivere a [TOWN_NAME] o in un piccolo paese
 BO118	okay
-BO140	e pesaro diciamo che è un po' la la cioè la sìùá il compromesso giusto perché ti offre tanto di più e allo stesso tempo è comunque una piccola città e in cui vivi bene e
+BO140	e pesaro diciamo che è un po' la la cioè la sì il compromesso giusto perché ti offre tanto di più e allo stesso tempo è comunque una piccola città e in cui vivi bene e
 BO118	il compromesso
 BO140	mh le persone si conoscono generalmente anche se
 BO140	boh non so quanti abitanti ci siano però
-BO118	non lo so no~ non pensavo nemmeno fosse più grande di @nomepaese
+BO118	non lo so no~ non pensavo nemmeno fosse più grande di [TOWN_NAME]
 BO140	centomila perlom~
-BO118	poi io non ho mai visto né pesaro né @nomepaese
-BO140	si
+BO118	poi io non ho mai visto né pesaro né [TOWN_NAME]
+BO140	sì
 BO140	no a livel~
 BO118	quindi non c'ho proprio idea
-BO140	e che no beh @nomepaese in realtà conta quindicimila abitanti
+BO140	e che no beh [TOWN_NAME] in realtà conta quindicimila abitanti
 BO118	ah pochi
 BO140	quindi sì ne fa trentamila con gli studenti universitari
 BO118	eh ecco
-BO140	e quindi sembra sì ah in realtà di @abitantipaese ce ne sono quindicimila e non ce ne son più perché scappan tutti da @nomepaese perché non ti offre più niente invece
+BO140	e quindi sembra sì ah in realtà di @abitantipaese ce ne sono quindicimila e non ce ne son più perché scappan tutti da [TOWN_NAME] perché non ti offre più niente invece
 BO140	pesaro xx la gente continua a anzi torna
 BO140	perché è una città in cui stai bene
 BO140	e
 BO140	e quindi sì abiterei a pesaro
 BO140	mi piace come città
 BO118	io sto p~ sto pensando all'equivalente de quello che potrebbe esse pesaro
-BO118	tipo vicino @nomepaese non so se tipo ancona potrebbe esse una cosa simile
+BO118	tipo vicino [TOWN_NAME] non so se tipo ancona potrebbe esse una cosa simile
 BO140	non lo so perché io ad ancona non ci son mai stata sinceramente
 BO118	ancona è carina solo che
 BO118	tipo per gli universitari è molto triste cioè anche lì ci stanno pochi eventi per i giovani che poi è strano perché comunque ci stanno una marea di facoltà scientifiche c'è medicina c'è ingegneria
@@ -388,7 +388,7 @@ BO140	ah
 BO118	adesso sto in provincia di fermo
 BO118	però a fermo non c'è niente
 BO118	cioè xxx xxxxx
-BO140	però anche fermo dovrebbe esser~ a no è camerino che c'ha università fermo non c'è
+BO140	però anche fermo dovrebbe esser~ ah no è camerino che c'ha università fermo non c'è
 BO118	camerino fermo c'è ingegneria gestionale
 BO118	che è quella che ha fatto vincenzo
 BO118	e poi c'è tipo beni culturali ah e infermieristica
@@ -400,7 +400,7 @@ BO140	ah okay
 BO118	e a ancona ci stanno quasi tutte le università tranne quelle umanistiche
 BO118	c'è architettura c'è ingegneri~
 BO140	ingegn~ ingegneria sì
-BO118	si che è molto buona anche
+BO118	sì che è molto buona anche
 BO140	io ricordo
 BO140	sì
 BO140	quando dovevo scegliere se fare ingegneria edile e architettura a bologna o ancona poi alla fine ho scelto bologna per la città in realtà
@@ -408,7 +408,7 @@ BO140	perché mi parlavano tutti bene di bologna e nessuno di bene di ancona
 BO140	quindi alla fine
 BO118	sì ancona pure a me me l'hanno un sacco sc~ a parte io mh cioè non c'era lingue
 BO118	potevo anda' solamente o a urbino o a macerata
-BO118	però tutti me dicevano se devi sceglie' tra ancona o macerata o ancona e urbino assolutamente non anda' ad ancona perché non c'è niente non c'è niente
+BO118	però tutti me dicevano se devi sceglie tra ancona o macerata o ancona e urbino assolutamente non anda' ad ancona perché non c'è niente non c'è niente
 BO118	però in realtà io l'ho vista due volte una volta so andata a una laurea
 BO118	e un'altra volta così dovevamo anda' vincenzo doveva anda' a consegna' dei documenti
 BO118	ehm però è carina cioè sarà che c'è il mare a me m'è piaciuta
@@ -425,12 +425,12 @@ BO118	non lo so
 BO118	cioè io non lo so
 BO140	è che ho cioè ho notato magari capito che delle città che hanno più storia ah più architettura
 BO118	cioè xx
-BO118	no si effettivamente non ci stanno edifici che m'hanno lasciato oddio che bella ancona forse
+BO118	no sì effettivamente non ci stanno edifici che m'hanno lasciato oddio che bella ancona forse
 BO118	giusto la zona del passetto che ci sta sta specie de tempio
 BO140	mhmh
 BO118	non so di che epoca
 BO118	e poi per il resto di edifici storici non penso ci sia niente di che
-BO118	forse le facoltà tipo la facoltà d'economia che c'ha sto prato enorme davanti che è fatta tipo a ferro de cavallo
+BO118	forse le facoltà tipo la facoltà d'economia che c'ha 'sto prato enorme davanti che è fatta tipo a ferro de cavallo
 BO118	e xx quella è un po' più particolare rispetto alle altr~ altri edifici però per il resto è tutta molto
 BO118	penso sia anni settanta xx
 BO140	sì

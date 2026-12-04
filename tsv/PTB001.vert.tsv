@@ -10726,8 +10726,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1774-2	TOI023	1774	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(624)
 1774-3	TOI023	1774	_	_	3	qui:::]	qui	_	_	_	_	_	linguistic	_	_	_	End=3198.87	2x3	_	_	0-3(624)
 1775-0	TOI022	1775	_	_	0	[beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=3198.268	_	_	_	0-3(624)
-1775-1	TOI022	1775	_	_	1	qui]	qui	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(624)
-1775-2	TOI022	1775	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1775-1	TOI022	1775	_	_	1	qui	qui	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(624)
+1775-2	TOI022	1775	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(624)
 1775-3	TOI022	1775	_	_	3	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1775-4	TOI022	1775	_	_	4	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1775-5	TOI022	1775	_	_	5	erano	erano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

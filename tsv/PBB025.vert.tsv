@@ -893,7 +893,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 100-0	BOR030	100	_	_	0	[parlando	parlando	_	_	_	_	_	linguistic	_	_	_	Begin=360.814	_	_	_	0-8(16)
 100-1	BOR030	100	_	_	1	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(16)
 100-2	BOR030	100	_	_	2	di:]	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x1	_	_	0-2(16)
-100-3	BOR030	100	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+100-3	BOR030	100	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(17)
 100-4	BOR030	100	_	_	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 100-5	BOR030	100	_	_	5	simboli	simboli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 100-6	BOR030	100	_	_	6	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1200,8 +1200,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 136-2	BOI092	136	_	_	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-3	BOI092	136	_	_	3	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-4	BOI092	136	_	_	4	giusta	giusta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-136-5	BOI092	136	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-136-6	BOI092	136	_	_	6	[come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(26)
+136-5	BOI092	136	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(26)
+136-6	BOI092	136	_	_	6	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(26)
 136-7	BOI092	136	_	_	7	an]che	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(26)
 136-8	BOI092	136	_	_	8	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-9	BOI092	136	_	_	9	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2044,7 +2044,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 238-3	BOI092	238	_	_	3	palline	palline	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 238-4	BOI092	238	_	_	4	viola:	viola	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 238-5	BOI092	238	_	_	5	lilla	lilla	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-238-6	BOI092	238	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+238-6	BOI092	238	_	_	6	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(53)
 238-7	BOI092	238	_	_	7	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 238-8	BOI092	238	_	_	8	festoni	festoni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 238-9	BOI092	238	_	_	9	dorati	dorati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

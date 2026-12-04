@@ -4707,8 +4707,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 778-8	BOR031	778	_	_	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 778-9	BOR031	778	_	_	9	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 778-10	BOR031	778	_	_	10	met~	met~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
-778-11	BOR031	778	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-778-12	BOR031	778	_	_	12	[m:h]	mh	_	_	_	_	_	linguistic	_	_	_	End=1391.88	0x1	_	_	0-2(271)
+778-11	BOR031	778	_	_	11	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(271)
+778-12	BOR031	778	_	_	12	m:h]	mh	_	_	_	_	_	linguistic	_	_	_	End=1391.88	0x1	_	_	0-2(271)
 779-0	BOI111	779	_	_	0	[beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=1390.74	_	_	_	0-3(271)
 779-1	BOI111	779	_	_	1	allora]	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(271)
 779-2	BOI111	779	_	_	2	sicuramente:	sicuramente	_	_	_	_	_	linguistic	_	_	_	_	10x1	_	_	_

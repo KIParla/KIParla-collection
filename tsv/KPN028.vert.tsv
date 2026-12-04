@@ -264,8 +264,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 62-0	PKP119	62	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=114.81	_	_	_	_
 62-1	PKP119	62	_	_	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 62-2	PKP119	62	_	_	2	coni[gli]	conigli	_	_	_	_	_	linguistic	_	_	_	End=115.71	_	_	_	4-7(14)
-63-0	PKP112	63	_	_	0	[ma]	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=115.07	_	_	_	0-2(14)
-63-1	PKP112	63	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+63-0	PKP112	63	_	_	0	[ma	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=115.07	_	_	_	0-2(14)
+63-1	PKP112	63	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(14)
 63-2	PKP112	63	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-3	PKP112	63	_	_	3	troverai	troverai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-4	PKP112	63	_	_	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

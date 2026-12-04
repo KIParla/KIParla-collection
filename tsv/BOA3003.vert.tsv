@@ -2443,8 +2443,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 492-5	BO019	492	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 492-6	BO019	492	_	_	6	studiare,	studiare	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
 492-7	BO019	492	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-492-8	BO019	492	_	_	8	[quan[to	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-492-9	BO019	492	_	_	9	par]lino	parlino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+492-8	BO019	492	_	_	8	[quan[to	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-6(592)
+492-9	BO019	492	_	_	9	par]lino	parlino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(592)
 492-10	BO019	492	_	_	10	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 492-11	BO019	492	_	_	11	mongoplet]tici	mongoplettici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 492-12	BO019	492	_	_	12	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4519,7 +4519,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 859-7	BO019	859	_	_	7	parlare	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-8	BO019	859	_	_	8	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-9	BO019	859	_	_	9	cibo.	cibo	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	_
-859-10	BO019	859	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+859-10	BO019	859	_	_	10	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(252)
 859-11	BO019	859	_	_	11	sfotterci::	sfotterci	_	_	_	_	_	linguistic	_	_	_	_	8x2	_	_	_
 859-12	BO019	859	_	_	12	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-13	BO019	859	_	_	13	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5898,7 +5898,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1096-0	BO019	1096	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1862.205	_	_	_	_
 1096-1	BO019	1096	_	_	1	arancioni,	arancioni	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1096-2	BO019	1096	_	_	2	no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	_
-1096-3	BO019	1096	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1096-3	BO019	1096	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(345)
 1096-4	BO019	1096	_	_	4	arancioni	arancioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1096-5	BO019	1096	_	_	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1096-6	BO019	1096	_	_	6	[si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(346)
@@ -6533,13 +6533,13 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1202-0	BO016	1202	_	_	0	spiaggia	spiaggia	_	_	_	_	_	linguistic	_	_	_	Begin=2014.316	_	_	_	_
 1202-1	BO016	1202	_	_	1	di	di	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
 1202-2	BO016	1202	_	_	2	mh::,	mh	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	1x2	_	_	_
-1202-3	BO016	1202	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1202-3	BO016	1202	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(593)
 1202-4	BO016	1202	_	_	4	spiaggia	spiaggia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1202-5	BO016	1202	_	_	5	di[pagine]?	dipagine	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2016.778	_	_	_	2-8(394)
 1203-0	BO019	1203	_	_	0	[[spiaggia	spiaggia	_	_	_	_	_	linguistic	_	_	_	Begin=2015.463	_	_	_	_
 1203-1	BO019	1203	_	_	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1203-2	BO019	1203	_	_	2	pagine].	pagine	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2016.119	_	_	_	_
-1204-0	BO017	1204	_	_	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=2016.455	_	_	_	0-2(395)
+1204-0	BO017	1204	_	_	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=2016.455	_	_	_	0-2(394)
 1204-1	BO017	1204	_	_	1	ragazze,	ragazze	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1204-2	BO017	1204	_	_	2	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1204-3	BO017	1204	_	_	3	ma,	ma	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
@@ -7194,7 +7194,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1287-2	BO016	1287	_	_	2	favore].	favore	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2191.877	_	_	_	0-6(426)
 1288-0	BO017	1288	_	_	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=2193.034	_	_	_	_
 1288-1	BO017	1288	_	_	1	libri?	libri	_	_	_	_	_	linguistic	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_	_
-1288-2	BO017	1288	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1288-2	BO017	1288	_	_	2	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(427)
 1288-3	BO017	1288	_	_	3	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2194.247	_	_	_	_
 1289-0	BO018	1289	_	_	0	[mh].	mh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2193.47|End=2193.811	_	_	_	0-2(427)
 1290-0	BO017	1290	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=2196.172	_	_	_	_

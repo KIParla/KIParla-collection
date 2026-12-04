@@ -656,8 +656,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 71-3	BOI048	71	_	_	3	[scusa]	scusa	_	_	_	_	_	linguistic	_	_	_	End=351.619	_	_	_	0-5(16)
 72-0	BOR006	72	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=350.941	_	_	_	_
 72-1	BOR006	72	_	_	1	no	no	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-72-2	BOR006	72	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-72-3	BOR006	72	_	_	3	[ti]	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(16)
+72-2	BOR006	72	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(16)
+72-3	BOR006	72	_	_	3	ti]	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(16)
 72-4	BOR006	72	_	_	4	do	do	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 72-5	BOR006	72	_	_	5	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 72-6	BOR006	72	_	_	6	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1208,8 +1208,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 123-7	BOR006	123	_	_	7	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 123-8	BOR006	123	_	_	8	persona	persona	_	_	_	_	_	linguistic	_	_	_	End=592.259	_	_	_	_
 124-0	BOI048	124	_	_	0	molte	molte	_	_	_	_	_	linguistic	_	_	_	Begin=592.743	_	_	_	_
-124-1	BOI048	124	_	_	1	[cose]	cose	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(30)
-124-2	BOI048	124	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+124-1	BOI048	124	_	_	1	[cose	cose	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(30)
+124-2	BOI048	124	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(30)
 124-3	BOI048	124	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-4	BOI048	124	_	_	4	tutt(o)	tutto	_	_	_	_	_	linguistic	_	_	_	End=594.41	_	_	4-5(0)	_
 125-0	BOR006	125	_	_	0	[questi	questi	_	_	_	_	_	linguistic	_	_	_	Begin=593.094	_	_	_	0-6(30)
@@ -2161,7 +2161,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 213-29	BOI047	213	_	_	29	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 213-30	BOI047	213	_	_	30	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 213-31	BOI047	213	_	_	31	ridimensionata	ridimensionata	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-213-32	BOI047	213	_	_	32	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+213-32	BOI047	213	_	_	32	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(37)
 213-33	BOI047	213	_	_	33	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 213-34	BOI047	213	_	_	34	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 213-35	BOI047	213	_	_	35	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3115,8 +3115,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 289-6	BOI048	289	_	_	6	ricondurre	ricondurre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 289-7	BOI048	289	_	_	7	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 289-8	BOI048	289	_	_	8	centro	centro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-289-9	BOI048	289	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-289-10	BOI048	289	_	_	10	[i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(46)
+289-9	BOI048	289	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(46)
+289-10	BOI048	289	_	_	10	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(46)
 289-11	BOI048	289	_	_	11	g]randi	grandi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(46)
 289-12	BOI048	289	_	_	12	eventi	eventi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 289-13	BOI048	289	_	_	13	lasciando	lasciando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4542,8 +4542,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 407-2	BOI047	407	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-3	BOI047	407	_	_	3	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-4	BOI047	407	_	_	4	vinta	vinta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-407-5	BOI047	407	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-407-6	BOI047	407	_	_	6	[s]ia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(58)
+407-5	BOI047	407	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(58)
+407-6	BOI047	407	_	_	6	s]ia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(58)
 407-7	BOI047	407	_	_	7	pure	pure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-8	BOI047	407	_	_	8	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-9	BOI047	407	_	_	9	e:h	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x1	_	_	_
@@ -4902,8 +4902,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 432-3	BOI048	432	_	_	3	volta	volta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-4	BOI048	432	_	_	4	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-5	BOI048	432	_	_	5	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-432-6	BOI048	432	_	_	6	tem[po]	tempo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	3-5(62)
-432-7	BOI048	432	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+432-6	BOI048	432	_	_	6	tem[po	tempo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	3-5(62)
+432-7	BOI048	432	_	_	7	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(62)
 432-8	BOI048	432	_	_	8	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-9	BOI048	432	_	_	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-10	BOI048	432	_	_	10	pace	pace	_	_	_	_	_	linguistic	_	_	_	End=2211.596	_	_	_	_
@@ -5690,8 +5690,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 510-11	BOR006	510	_	_	11	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(72)
 510-12	BOR006	510	_	_	12	naturalezza]	naturalezza	_	_	_	_	_	linguistic	_	_	_	End=2542.31	_	_	_	0-11(72)
 511-0	BOI048	511	_	_	0	[certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=2540.887	_	_	_	0-5(72)
-511-1	BOI048	511	_	_	1	certo]	certo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(72)
-511-2	BOI048	511	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+511-1	BOI048	511	_	_	1	certo	certo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(72)
+511-2	BOI048	511	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(72)
 511-3	BOI048	511	_	_	3	certo	certo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 511-4	BOI048	511	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 511-5	BOI048	511	_	_	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-15T14:04:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:52+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD1005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD1005.mp3" />
     </HEADER>
@@ -10758,7 +10758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a124" ANNOTATION_REF="a123">
-                <ANNOTATION_VALUE>[allora ragazze]non, c'è problema perché tanto (.) il mio corso, &gt;lo potete fare&lt; da non &gt;frequentanti&lt; e vi studiate il libro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[allora ragazze] non, c'è problema perché tanto (.) il mio corso, &gt;lo potete fare&lt; da non &gt;frequentanti&lt; e vi studiate il libro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10808,7 +10808,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a162" ANNOTATION_REF="a161">
-                <ANNOTATION_VALUE>no no ma l'arabo coranico (insomma) è (.) s(i) molto oltre anche [del sottoscritto].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no ma l'arabo coranico (insomma) è (.) s(ì) molto oltre anche [del sottoscritto].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11538,7 +11538,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a466" ANNOTATION_REF="a465">
-                <ANNOTATION_VALUE>°&gt;cioè&lt; se~ vi passo le slide così avete le pagine avete le parti da fare,°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°&gt;cioè&lt; se vi passo le slide così avete le pagine avete le parti da fare,°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11553,7 +11553,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a472" ANNOTATION_REF="a471">
-                <ANNOTATION_VALUE>e::::h=s</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::h=s~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11778,7 +11778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>&gt;(altrimenti) potremmop aver(e)&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;(altrimenti) potremmo aver(e)&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11833,7 +11833,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a604" ANNOTATION_REF="a603">
-                <ANNOTATION_VALUE>ah. poi così (.) a (il)~ a titolo (.) di curiosità.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah. poi così (.) a (il) a titolo (.) di curiosità.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12078,7 +12078,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a726" ANNOTATION_REF="a725">
-                <ANNOTATION_VALUE>lasciava presagire la (.) domanda che ho fatto prima. non un (c)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lasciava presagire la (.) domanda che ho fatto prima. non un (c~)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12378,7 +12378,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a848" ANNOTATION_REF="a847">
-                <ANNOTATION_VALUE>e lui terrà qusta lezione,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui terrà questa lezione,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12668,7 +12668,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a966" ANNOTATION_REF="a965">
-                <ANNOTATION_VALUE>dieci punti a grifon d'oro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dieci punti a grifondoro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12808,7 +12808,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1034" ANNOTATION_REF="a1033">
-                <ANNOTATION_VALUE>i diale=tti normalmente sono,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i dialetti=normalmente sono,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12933,7 +12933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1090" ANNOTATION_REF="a1089">
-                <ANNOTATION_VALUE>e::::h l'elemento geo=grafico.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::::h l'elemento geografico.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13033,7 +13033,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1134" ANNOTATION_REF="a1133">
-                <ANNOTATION_VALUE>perché dici che è una lingua indouro[pea]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché dici che è una lingua indoeuro[pea]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13103,7 +13103,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1164" ANNOTATION_REF="a1163">
-                <ANNOTATION_VALUE>dieci punti per grifon d'oro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dieci punti per grifondoro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13143,7 +13143,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1180" ANNOTATION_REF="a1179">
-                <ANNOTATION_VALUE>è un dialtto arabo nordafricano.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è un dialetto arabo nordafricano.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13233,7 +13233,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1216" ANNOTATION_REF="a1215">
-                <ANNOTATION_VALUE>la &gt;popolazione&gt; di maltaè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la &gt;popolazione&lt; di malta è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13443,7 +13443,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1300" ANNOTATION_REF="a1299">
-                <ANNOTATION_VALUE>tra lingue e dialetto per quello che ci rguarda,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tra lingue e dialetto per quello che ci riguarda,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13488,7 +13488,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1318" ANNOTATION_REF="a1317">
-                <ANNOTATION_VALUE>((questo)) è un concetto fondamentale.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questo è un concetto fondamentale.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13508,7 +13508,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1330" ANNOTATION_REF="a1329">
-                <ANNOTATION_VALUE>visto n:: non ho mai sentito nominare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>visto n~ non ho mai sentito nominare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13588,7 +13588,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1362" ANNOTATION_REF="a1361">
-                <ANNOTATION_VALUE>e~ e~ e~ e conoscere la storia la eh la le con la con:: m::h mh, la situazione politica e culturale di quel paese.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e e e e conoscere la storia la eh la le con la con:: m::h mh, la situazione politica e culturale di quel paese.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13883,7 +13883,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1482" ANNOTATION_REF="a1481">
-                <ANNOTATION_VALUE>il dialetto è un sistema lingustico che storicamente ha avuto °meno fortuna di altri°.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il dialetto è un sistema linguistico che storicamente ha avuto °meno fortuna di altri°.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14008,7 +14008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1532" ANNOTATION_REF="a1531">
-                <ANNOTATION_VALUE>ricodiamoci q:uesta,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ricordiamoci q:uesta,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14078,7 +14078,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1560" ANNOTATION_REF="a1559">
-                <ANNOTATION_VALUE>lei non mh ricordo prima ha detto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lei non m ricordo prima ha detto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14093,7 +14093,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1566" ANNOTATION_REF="a1565">
-                <ANNOTATION_VALUE>limitato nello spazio. cioè u:~ una varietà liguistica circoscritta,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>limitato nello spazio. cioè u:~ una varietà linguistica circoscritta,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14103,12 +14103,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1570" ANNOTATION_REF="a1569">
-                <ANNOTATION_VALUE>&lt;que=sto&gt; è più o meno vero.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;questo&gt;=è più o meno vero.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1572" ANNOTATION_REF="a1571">
-                <ANNOTATION_VALUE>come &lt;tu=tte&gt; tutte le lingue sono circoscritte a una certa area,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come &lt;tutte&gt;=tutte le lingue sono circoscritte a una certa area,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14348,7 +14348,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1668" ANNOTATION_REF="a1667">
-                <ANNOTATION_VALUE>io magari~ &gt;io probabilmente capisco&lt; bi:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io magari &gt;io probabilmente capisco&lt; bi:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14463,7 +14463,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1714" ANNOTATION_REF="a1713">
-                <ANNOTATION_VALUE>&gt;una stuazione di questo tipo&lt; ma anche qui,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;una situazione di questo tipo&lt; ma anche qui,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14748,7 +14748,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1830" ANNOTATION_REF="a1829">
-                <ANNOTATION_VALUE>&gt;volevo&lt; farvi vedere i punti di racco:lta ma non fa niete. allora,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;volevo&lt; farvi vedere i punti di racco:lta ma non fa niente. allora,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14968,12 +14968,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1918" ANNOTATION_REF="a1917">
-                <ANNOTATION_VALUE>(dei tip~) eh eh eh delle~ degli elementti lessicali che assomigliano no,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(dei tip~) eh eh eh delle degli elementi lessicali che assomigliano no,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1920" ANNOTATION_REF="a1919">
-                <ANNOTATION_VALUE>c'è questo: (renò)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è questo: (renard)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14988,12 +14988,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1926" ANNOTATION_REF="a1925">
-                <ANNOTATION_VALUE>(reinò),</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(renard),</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1928" ANNOTATION_REF="a1927">
-                <ANNOTATION_VALUE>(renò) eccetera eccetera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(renard) eccetera eccetera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15003,7 +15003,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1932" ANNOTATION_REF="a1931">
-                <ANNOTATION_VALUE>che naturalmente fa presuppore che questa sia stata una zona di,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che naturalmente fa presupporre che questa sia stata una zona di,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15023,7 +15023,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1940" ANNOTATION_REF="a1939">
-                <ANNOTATION_VALUE>&gt;corrispondenza dei principali ((valli_di)) alpini&lt;.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;corrispondenza dei principali valli di alpini&lt;.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15453,7 +15453,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2112" ANNOTATION_REF="a2111">
-                <ANNOTATION_VALUE>°&lt;che versione di power point è questa&gt;,°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°&lt;che versione di powerpoint è questa&gt;,°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15543,7 +15543,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2148" ANNOTATION_REF="a2147">
-                <ANNOTATION_VALUE>questa si considera essere la prma attestazione storica,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa si considera essere la prima attestazione storica,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15623,7 +15623,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2180" ANNOTATION_REF="a2179">
-                <ANNOTATION_VALUE>e:h arriavato è:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h arrivato è:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15778,7 +15778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2242" ANNOTATION_REF="a2241">
-                <ANNOTATION_VALUE>se parte qui inten~ i~ intende la~ la chiesa monastero,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se parte qui inten~ i~ intende la la chiesa monastero,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15978,7 +15978,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2322" ANNOTATION_REF="a2321">
-                <ANNOTATION_VALUE>nvece che ne so</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>invece che ne so</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15998,7 +15998,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2330" ANNOTATION_REF="a2329">
-                <ANNOTATION_VALUE>del palermitano. il palermitano dovrebbe essere un dialetto della mia lingua. lo spagnolo dovrebbe essee un'alra lingua.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>del palermitano. il palermitano dovrebbe essere un dialetto della mia lingua. lo spagnolo dovrebbe essere un'altra lingua.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16183,7 +16183,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2404" ANNOTATION_REF="a2403">
-                <ANNOTATION_VALUE>questa è (.) una~ un atto di politica linguistica.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa è (.) una un atto di politica linguistica.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16218,7 +16218,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2418" ANNOTATION_REF="a2417">
-                <ANNOTATION_VALUE>(ian) bloomer che è uno dei più grandi sociolingusti viventi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(ian) bloomer che è uno dei più grandi sociolinguisti viventi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16233,7 +16233,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2424" ANNOTATION_REF="a2423">
-                <ANNOTATION_VALUE>dialetti (.) e~ e la vediamo veramente sul terreno questa:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dialetti (.) e e la vediamo veramente sul terreno questa:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16503,7 +16503,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2536" ANNOTATION_REF="a2535">
-                <ANNOTATION_VALUE>ha qualche m:::~ millioncino~ duemi(la) non so.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha qualche m:::~ milioncino duemi(la) non so.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16743,7 +16743,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2648" ANNOTATION_REF="a2647">
-                <ANNOTATION_VALUE>quindi (.) lei dice l'arabo è~ è la lingua più parlata del gruppo semitico.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi (.) lei dice l'arabo è è la lingua più parlata del gruppo semitico.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16913,7 +16913,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2716" ANNOTATION_REF="a2715">
-                <ANNOTATION_VALUE>tu:~,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tu,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17143,7 +17143,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2814" ANNOTATION_REF="a2813">
-                <ANNOTATION_VALUE>&lt;syria&gt;,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;siria&gt;,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17178,7 +17178,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2828" ANNOTATION_REF="a2827">
-                <ANNOTATION_VALUE>tra syria e iraq,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tra siria e iraq,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17188,7 +17188,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2832" ANNOTATION_REF="a2831">
-                <ANNOTATION_VALUE>se poi si va nell'africa sub sahariana, in particolare in sudan, si trovano tutta una serie di lingue appunto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se poi si va nell'africa subsahariana, in particolare in sudan, si trovano tutta una serie di lingue appunto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17328,7 +17328,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2888" ANNOTATION_REF="a2887">
-                <ANNOTATION_VALUE>&gt;che ha l'arabo fra le sue lingue uffiiali dove&lt;,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;che ha l'arabo fra le sue lingue ufficiali dove&lt;,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17433,7 +17433,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2930" ANNOTATION_REF="a2929">
-                <ANNOTATION_VALUE>più o meno sub sahariana,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>più o meno subsahariana,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17693,7 +17693,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3034" ANNOTATION_REF="a3033">
-                <ANNOTATION_VALUE>eh~ e soprattutto i~ in,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh e soprattutto i~ in,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18038,7 +18038,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3172" ANNOTATION_REF="a3171">
-                <ANNOTATION_VALUE>e:::h una definizione geografiaca non funziona,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h una definizione geografica non funziona,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18592,7 +18592,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
-                <ANNOTATION_VALUE>vabbé l'avrei accettato anch'io</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè l'avrei accettato anch'io</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18702,7 +18702,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a72" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>no loro. [io &lt;sono&gt;], più per lin~ per le ulteriori conoscenze linguistiche (xxx) che le avevo scritto, che io ho (l'ho fatto) [per la tesi].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no loro. [io &lt;sono&gt;], più per lin~ per le ulteriori conoscenze linguistiche xxx che le avevo scritto, che io ho (l'ho fatto) [per la tesi].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18762,7 +18762,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a122" ANNOTATION_REF="a121">
-                <ANNOTATION_VALUE>p(r) cioè nel senso [sarebbe proprio::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>p(r~) cioè nel senso [sarebbe proprio::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18982,7 +18982,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1018" ANNOTATION_REF="a1017">
-                <ANNOTATION_VALUE>da~ da un istit[uto],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da da un istit[uto],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19062,7 +19062,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2570" ANNOTATION_REF="a2569">
-                <ANNOTATION_VALUE>ma viene utilizzato come [lingua scritta] si si si parla di lingua parlata bisogna parlare dei dialetti.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma viene utilizzato come [lingua scritta] se si si parla di lingua parlata bisogna parlare dei dialetti.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19072,7 +19072,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2582" ANNOTATION_REF="a2581">
-                <ANNOTATION_VALUE>(cioè) lo parla magari lo st~ la persona che deve comunicare o con un uo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(cioè) lo parla magari lo st~ la persona che deve comunicare o con un un</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

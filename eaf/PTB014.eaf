@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PTB014.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PTB014.mp3" />
     </HEADER>
@@ -9823,7 +9823,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2774" ANNOTATION_REF="a2773">
-                <ANNOTATION_VALUE>e le giornate di[ciamo invece quelle più:] (.) e:h (.) più o meno tranquille cosa facevate?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e le giornate di[ciamo invece quelle più:] [(.)] e:h (.) più o meno tranquille cosa facevate?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10058,7 +10058,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3080" ANNOTATION_REF="a3079">
-                <ANNOTATION_VALUE>[sì sì] (.) ma in realtà teniamo poi:: gli audio eh quindi:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì sì (.)] ma in realtà teniamo poi:: gli audio eh quindi:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15022,7 +15022,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a682" ANNOTATION_REF="a681">
-                <ANNOTATION_VALUE>ma. (.) [vabbé fa niente]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma. [(.) vabbé fa niente]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15517,7 +15517,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1194" ANNOTATION_REF="a1193">
-                <ANNOTATION_VALUE>gli amici [di &gt;piazza carlina&lt;] (.) di andare: in montagna e: di trovarci alle sette alla fermata</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>gli amici [di &gt;piazza carlina&lt; (.)] di andare: in montagna e: di trovarci alle sette alla fermata</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16087,7 +16087,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1586" ANNOTATION_REF="a1585">
-                <ANNOTATION_VALUE>divertirmi (.) ecco e loro: (.) e un bel giorno m:h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>divertirmi [(.)] ecco e loro: (.) e un bel giorno m:h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17412,7 +17412,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2822" ANNOTATION_REF="a2821">
-                <ANNOTATION_VALUE>[e::h] (.) no. e::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e::h (.)] no. e::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17827,7 +17827,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3790" ANNOTATION_REF="a3789">
-                <ANNOTATION_VALUE>e:::h (.) [erano quelli di::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::h [(.) erano quelli di::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24165,7 +24165,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a247">
-                <ANNOTATION_VALUE>tua mamma non c'entra niente con [te] (.) tu hai parl[ato italiano]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tua mamma non c'entra niente con [te (.)] tu hai parl[ato italiano]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24245,7 +24245,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a378" ANNOTATION_REF="a377">
-                <ANNOTATION_VALUE>[mh] (.) io il piemontese lo parl~ parlo il piemontese perché ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mh (.)] io il piemontese lo parl~ parlo il piemontese perché ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24775,7 +24775,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a892" ANNOTATION_REF="a891">
-                <ANNOTATION_VALUE>e poi dopo sei:: (.) [ti hanno licenzia]to</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi dopo sei:: [(.) ti hanno licenzia]to</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25105,7 +25105,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1916" ANNOTATION_REF="a1915">
-                <ANNOTATION_VALUE>che avevi [il tuo coman]dante zama (.) [dove] (.) che t'han raccolto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che avevi [il tuo coman]dante zama (.) [dove (.)] che t'han raccolto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -25610,7 +25610,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3108" ANNOTATION_REF="a3107">
-                <ANNOTATION_VALUE>[e:h ma la] (.) l'ha intervi[stato due o tre vol]te difatti io gli ho parlato ancora l'al~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h ma la] [(.)] l'ha intervi[stato due o tre vol]te difatti io gli ho parlato ancora l'al~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

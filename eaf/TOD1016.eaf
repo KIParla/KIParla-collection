@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:52+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD1016.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD1016.mp3" />
     </HEADER>
@@ -3244,7 +3244,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2952" ANNOTATION_REF="a2951">
-                <ANNOTATION_VALUE>no no l:: l~ l'ultima il concertato ecco</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no l~ l~ l'ultima il concertato ecco</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10828,7 +10828,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a128" ANNOTATION_REF="a127">
-                <ANNOTATION_VALUE>momenti in~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>momenti in</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11123,7 +11123,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a246" ANNOTATION_REF="a245">
-                <ANNOTATION_VALUE>ieri un: vostro compagno con orecchio fine m'(ha detto &gt;ma a me non sembrava tanto un clavicembalo ma mi sembrava un fortepiano&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ieri un: vostro compagno con orecchio fine m'ha detto &gt;ma a me non sembrava tanto un clavicembalo ma mi sembrava un fortepiano&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12413,7 +12413,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a762" ANNOTATION_REF="a761">
-                <ANNOTATION_VALUE>perché lavoravano in tempi brevissimi quindi non potevano proprio permetersi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché lavoravano in tempi brevissimi quindi non potevano proprio permettersi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12603,7 +12603,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a838" ANNOTATION_REF="a837">
-                <ANNOTATION_VALUE>la prima le nozze di figaro (.) millesettecentottantesei</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la prima le nozze di figaro (.) millesettecentottantEsei</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12643,12 +12643,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a854" ANNOTATION_REF="a853">
-                <ANNOTATION_VALUE>e un'altra ne scirverà dopo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e un'altra ne scriverà dopo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a856" ANNOTATION_REF="a855">
-                <ANNOTATION_VALUE>quella che ho citato ieri (.) e::h così fan tute,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quella che ho citato ieri (.) e::h così fan tutte,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12848,7 +12848,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a936" ANNOTATION_REF="a935">
-                <ANNOTATION_VALUE>qualità del verso per la scelt delle:: ri::me delle paro::le eccetera,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qualità del verso per la scelta delle:: ri::me delle paro::le eccetera,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13163,7 +13163,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1062" ANNOTATION_REF="a1061">
-                <ANNOTATION_VALUE>di opera metastasiana saputo che la sua bella era aveva subito un affronto sarebbe partito per lavare:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di opera metastasiana ha saputo che la sua bella era aveva subito un affronto sarebbe partito per lavare:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13348,12 +13348,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1142" ANNOTATION_REF="a1141">
-                <ANNOTATION_VALUE>ha solo: (.) ques' aria qua,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha solo: (.) ques'aria qua,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1144" ANNOTATION_REF="a1143">
-                <ANNOTATION_VALUE>e poi un'altra aria in cui: dà disposizioni metà di (.) voi qua vadano e: gli altir vadan là ma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi un'altra aria in cui: dà disposizioni metà di (.) voi qua vadano e: gli altri vadan là ma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13443,7 +13443,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1180" ANNOTATION_REF="a1179">
-                <ANNOTATION_VALUE>e proprio c'è questa idea del non avere tempo dell dell'andar di fretta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e proprio c'è questa idea del non avere tempo dell' dell'andar di fretta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13778,12 +13778,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1314" ANNOTATION_REF="a1313">
-                <ANNOTATION_VALUE>ah. don giovanni naturalmente voce di basso quindi c'è smepre quella:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah. don giovanni naturalmente voce di basso quindi c'è sempre quella:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1316" ANNOTATION_REF="a1315">
-                <ANNOTATION_VALUE>anche quella connotazione che io adesso vi: s~ vi stavolgevo lie~ lievemente ma comunque rimane identico alla::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche quella connotazione che io adesso vi: s~ vi stravolgevo lie~ lievemente ma comunque rimane identico alla::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13868,7 +13868,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1350" ANNOTATION_REF="a1349">
-                <ANNOTATION_VALUE>forse xx~ ho ho (.) ho omesso di dire la cosa fondamentale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse xx ho ho (.) ho omesso di dire la cosa fondamentale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14088,7 +14088,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1440" ANNOTATION_REF="a1439">
-                <ANNOTATION_VALUE>e le fa suonare simultaneamenrte proprio come si usava</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e le fa suonare simultaneamente proprio come si usava</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14128,7 +14128,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1456" ANNOTATION_REF="a1455">
-                <ANNOTATION_VALUE>quella tipica spvrapposizione anche acustica che mozart</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quella tipica sovrapposizione anche acustica che mozart</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14233,7 +14233,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1498" ANNOTATION_REF="a1497">
-                <ANNOTATION_VALUE>se trovi in piazza qualche ragazza teco ancor quella cerca menar e fin qua siamo andarti di seguito ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se trovi in piazza qualche ragazza teco ancor quella cerca menar e fin qua siamo andati di seguito ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14258,7 +14258,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1508" ANNOTATION_REF="a1507">
-                <ANNOTATION_VALUE>ed io frattanto dall'altro canto con questa e quella vuo' amoreggia vuo' amoreggiar vuo' amoreggiar. ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ed io frattanto dall'altro canto con questa e quella vuo' amoreggia' vuo' amoreggiar vuo' amoreggiar. ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14278,7 +14278,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1516" ANNOTATION_REF="a1515">
-                <ANNOTATION_VALUE>senza alun ordine d~ la danza sia ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>senza alcun ordine d~ la danza sia ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14298,7 +14298,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1524" ANNOTATION_REF="a1523">
-                <ANNOTATION_VALUE>d'una decina devi aumentar, d'una decina devi aumentar devi aumentar devi aumentar d:vi (.) devi aumentar. ((legge))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>d'una decina devi aumentar, d'una decina devi aumentar devi aumentar devi aumentar de:vi (.) devi aumentar. ((legge))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14393,7 +14393,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1562" ANNOTATION_REF="a1561">
-                <ANNOTATION_VALUE>che mi danno modo di ocompletare la melodia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che mi danno modo di completare la melodia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14878,7 +14878,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1756" ANNOTATION_REF="a1755">
-                <ANNOTATION_VALUE>e don giovanni è uno che quando di mette in testa un'idea non molla.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e don giovanni è uno che quando si mette in testa un'idea non molla.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14998,7 +14998,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1804" ANNOTATION_REF="a1803">
-                <ANNOTATION_VALUE>no: &gt;voi non ce l'avete ma vi voglio solo far sentire quello scivolamente sono pochi secondi&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no: &gt;voi non ce l'avete ma vi voglio solo far sentire quello scivolamento sono pochi secondi&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15033,7 +15033,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1818" ANNOTATION_REF="a1817">
-                <ANNOTATION_VALUE>qui: siamo mh di fronte a un caso particolare proprio legato alla psicologie di questo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>qui: siamo mh di fronte a un caso particolare proprio legato alla psicologia di questo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15183,7 +15183,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1878" ANNOTATION_REF="a1877">
-                <ANNOTATION_VALUE>e invece per mozart queste barriere non cisono più::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e invece per mozart queste barriere non ci sono più::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15493,7 +15493,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2002" ANNOTATION_REF="a2001">
-                <ANNOTATION_VALUE>dalla sua pace la mia dipende vedete che arrivaimo a dieci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dalla sua pace la mia dipende vedete che arriviamo a dieci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15628,7 +15628,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2056" ANNOTATION_REF="a2055">
-                <ANNOTATION_VALUE>questa qua è proprio l'esemio di un'aria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa qua è proprio l'esempio di un'aria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15638,7 +15638,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2060" ANNOTATION_REF="a2059">
-                <ANNOTATION_VALUE>sentiamola subito dunque don ottavio è una voce inveche più chiara,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sentiamola subito dunque don ottavio è una voce invece più chiara,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15743,7 +15743,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2102" ANNOTATION_REF="a2101">
-                <ANNOTATION_VALUE>quindi di una melodia continuamente istabile (.) eh?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi di una melodia continuamente instabile (.) eh?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16133,7 +16133,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2258" ANNOTATION_REF="a2257">
-                <ANNOTATION_VALUE>mo::: ((canta)) e po so~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mo::: ((canta)) e poi so~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16253,7 +16253,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2306" ANNOTATION_REF="a2305">
-                <ANNOTATION_VALUE>all'inizio prima che lui dica s'(ella sospira</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>all'inizio prima che lui dica s'ella sospira</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16653,7 +16653,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2466" ANNOTATION_REF="a2465">
-                <ANNOTATION_VALUE>intelletutale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>intellettuale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16748,7 +16748,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2504" ANNOTATION_REF="a2503">
-                <ANNOTATION_VALUE>°lo:: lo ripeto semrpe.°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°lo:: lo ripeto sempre.°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16958,7 +16958,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2588" ANNOTATION_REF="a2587">
-                <ANNOTATION_VALUE>viene espresso dall'accompagnamente e lui invece canta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>viene espresso dall'accompagnamento e lui invece canta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17113,7 +17113,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2650" ANNOTATION_REF="a2649">
-                <ANNOTATION_VALUE>&gt;questo in realtà è un quindi è un quinto. ma non può andare fino dall'alra parte&lt;,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;questo in realtà è un quindi è un quinto. ma non può andare fino dall'altra parte&lt;,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17248,7 +17248,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2708" ANNOTATION_REF="a2707">
-                <ANNOTATION_VALUE>poi ci sono le scale cromatiche le scale cromatiche sono quelle dove voi fare tutti:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi ci sono le scale cromatiche le scale cromatiche sono quelle dove voi fate tutti:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17328,7 +17328,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2740" ANNOTATION_REF="a2739">
-                <ANNOTATION_VALUE>quando:: l'accordatore prova il panofo::rte o voi vi volete scaldare le di::ta, ecco la sca~ fare le scale cromatiche è un ottimo modo e vedete che questo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quando:: l'accordatore prova il pianofo::rte o voi vi volete scaldare le di::ta, ecco la sca~ fare le scale cromatiche è un ottimo modo e vedete che questo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17383,7 +17383,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2762" ANNOTATION_REF="a2761">
-                <ANNOTATION_VALUE>usa questi didici suoni (.) alla pari (.) tutti insieme.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>usa questi dodici suoni (.) alla pari (.) tutti insieme.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17453,7 +17453,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2790" ANNOTATION_REF="a2789">
-                <ANNOTATION_VALUE>e:::: l:: m:::h</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:::: l~ m:::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17493,7 +17493,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2806" ANNOTATION_REF="a2805">
-                <ANNOTATION_VALUE>m::::h non so se ho imbroglaito ancora di più le carte o mi sono spiega:ta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m::::h non so se ho imbrogliato ancora di più le carte o mi sono spiega:ta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -17533,7 +17533,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2824" ANNOTATION_REF="a2823">
-                <ANNOTATION_VALUE>che vi ripeto non sono programma d'esame non vi chioederò mai né il totale cromatico né un'armonia,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che vi ripeto non sono programma d'esame non vi chiederò mai né il totale cromatico né un'armonia,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -10022,8 +10022,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1220-20	PKP089	1220	_	_	20	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(483)
 1220-21	PKP089	1220	_	_	21	co(n)	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	2-3(1)	0-3(483)
 1220-22	PKP089	1220	_	_	22	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(483)
-1220-23	PKP089	1220	_	_	23	citte:].	citte	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	4x1	_	_	0-5(483)
-1220-24	PKP089	1220	_	_	24	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1220-23	PKP089	1220	_	_	23	citte:.	citte	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	4x1	_	_	0-5(483)
+1220-24	PKP089	1220	_	_	24	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(483)
 1220-25	PKP089	1220	_	_	25	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1220-26	PKP089	1220	_	_	26	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1220-27	PKP089	1220	_	_	27	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

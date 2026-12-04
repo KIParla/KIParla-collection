@@ -314,8 +314,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 62-0	BOR005	62	_	_	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=110.662|End=110.893	_	_	_	_
 63-0	BOR005	63	_	_	0	an[che	anche	_	_	_	_	_	linguistic	_	_	_	Begin=111.106	_	_	_	2-5(19)
 63-1	BOR005	63	_	_	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
-63-2	BOR005	63	_	_	2	xxx]?	xxx	_	_	_	_	_	linguistic	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_	0-3(19)
-63-3	BOR005	63	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+63-2	BOR005	63	_	_	2	xxx?	xxx	_	_	_	_	_	linguistic	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_	0-3(19)
+63-3	BOR005	63	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(19)
 63-4	BOR005	63	_	_	4	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	End=112.2	_	_	_	_
 64-0	BOI025	64	_	_	0	(sì)	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=111.25	_	_	0-2(0)	_
 64-1	BOI025	64	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -1024,8 +1024,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 174-6	BOI024	174	_	_	6	(°non°)	non	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	0-3(0)	_
 174-7	BOI024	174	_	_	7	[è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(49)
 174-8	BOI024	174	_	_	8	così]	così	_	_	_	_	_	linguistic	_	_	_	End=342.477	_	_	_	0-4(49)
-175-0	BOI025	175	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=342.01	_	_	_	0-2(49)
-175-1	BOI025	175	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+175-0	BOI025	175	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=342.01	_	_	_	0-2(49)
+175-1	BOI025	175	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(49)
 175-2	BOI025	175	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-3	BOI025	175	_	_	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-4	BOI025	175	_	_	4	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=343.055	_	_	_	0-2(50)
@@ -1262,8 +1262,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 198-6	BOI025	198	_	_	6	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-7	BOI025	198	_	_	7	ben	ben	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-8	BOI025	198	_	_	8	servito	servito	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-198-9	BOI025	198	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-198-10	BOI025	198	_	_	10	[a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(56)
+198-9	BOI025	198	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(56)
+198-10	BOI025	198	_	_	10	a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(56)
 198-11	BOI025	198	_	_	11	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 198-12	BOI025	198	_	_	12	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 198-13	BOI025	198	_	_	13	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1370,8 +1370,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 212-17	BOI025	212	_	_	17	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-18	BOI025	212	_	_	18	giorno	giorno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-19	BOI025	212	_	_	19	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-212-20	BOI025	212	_	_	20	bast[a]	basta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	4-5(61)
-212-21	BOI025	212	_	_	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+212-20	BOI025	212	_	_	20	bast[a	basta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	4-5(61)
+212-21	BOI025	212	_	_	21	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(61)
 212-22	BOI025	212	_	_	22	tre	tre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-23	BOI025	212	_	_	23	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-24	BOI025	212	_	_	24	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3502,8 +3502,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 503-6	BOI024	503	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-7	BOI024	503	_	_	7	diventasse	diventasse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-8	BOI024	503	_	_	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-503-9	BOI024	503	_	_	9	[zona:]	zona	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	0-4(140)
-503-10	BOI024	503	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+503-9	BOI024	503	_	_	9	[zona:	zona	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	0-4(140)
+503-10	BOI024	503	_	_	10	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(140)
 503-11	BOI024	503	_	_	11	impraticabile	impraticabile	_	_	_	_	_	linguistic	_	_	_	End=1191.044	_	_	_	_
 504-0	BOR005	504	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1189.251	_	_	_	_
 504-1	BOR005	504	_	_	1	[ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(140)
@@ -5456,8 +5456,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 820-3	BOI025	820	_	_	3	uomo	uomo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(233)
 820-4	BOI025	820	_	_	4	simbolo]	simbolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(233)
 820-5	BOI025	820	_	_	5	del	del	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-820-6	BOI025	820	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-820-7	BOI025	820	_	_	7	[dei]	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(234)
+820-6	BOI025	820	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(234)
+820-7	BOI025	820	_	_	7	dei]	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(234)
 820-8	BOI025	820	_	_	8	portici	portici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 820-9	BOI025	820	_	_	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 820-10	BOI025	820	_	_	10	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

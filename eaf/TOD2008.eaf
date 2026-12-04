@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2008.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2008.mp3" />
     </HEADER>
@@ -5932,7 +5932,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a62" ANNOTATION_REF="a61">
-                <ANNOTATION_VALUE>m::h più vicino alla perfezione che (.) [p]ossibile e poi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m::h più vicino alla perfezione che [(.) p]ossibile e poi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6352,7 +6352,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>sono troppo genero~ (.) [credo] che siano molto ricchi come cultura se s~ se possono andare negli stati uniti.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono troppo genero~ [(.) credo] che siano molto ricchi come cultura se s~ se possono andare negli stati uniti.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6652,7 +6652,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a506" ANNOTATION_REF="a505">
-                <ANNOTATION_VALUE>[no per]ò sarebbe stato difficile perché che cosa fai: torni a casa: in cas(e) separate no di sicuro torni cioè (.) [tor]ni allo stesso momento quindi magari lei si vuole andare a prendere un caffè,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no per]ò sarebbe stato difficile perché che cosa fai: torni a casa: in cas(e) separate no di sicuro torni cioè [(.) tor]ni allo stesso momento quindi magari lei si vuole andare a prendere un caffè,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6917,7 +6917,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a666" ANNOTATION_REF="a665">
-                <ANNOTATION_VALUE>quind~ (.) [tenerissima] sì sì sì.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quind~ [(.) tenerissima] sì sì sì.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7027,7 +7027,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a740" ANNOTATION_REF="a739">
-                <ANNOTATION_VALUE>formaggio se avevo voglia di formaggio c'era il formaggio magari:: più vicino a casa [nost~], (.) cioè in [realtà no].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>formaggio se avevo voglia di formaggio c'era il formaggio magari:: più vicino a casa [nost~, (.)] cioè in [realtà no].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7607,7 +7607,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1128" ANNOTATION_REF="a1127">
-                <ANNOTATION_VALUE>anche se poi effettivamente non era proprio un[a] (.) scelta, (.) [però eran sciolti non so] mi sono fidata,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche se poi effettivamente non era proprio un[a (.)] scelta, [(.) però eran sciolti non so] mi sono fidata,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

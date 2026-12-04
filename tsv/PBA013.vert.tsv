@@ -566,8 +566,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 74-2	BOI074	74	_	_	2	maga~	maga~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-5(19)
 74-3	BOI074	74	_	_	3	ecco	ecco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(19)
 74-4	BOI074	74	_	_	4	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
-74-5	BOI074	74	_	_	5	ma]ga[ri]	magari	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(19),4-6(20)
-74-6	BOI074	74	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+74-5	BOI074	74	_	_	5	ma]ga[ri	magari	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(19),4-6(675)
+74-6	BOI074	74	_	_	6	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(675)
 74-7	BOI074	74	_	_	7	ecco	ecco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 74-8	BOI074	74	_	_	8	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 74-9	BOI074	74	_	_	9	piazza	piazza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -846,7 +846,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 105-2	BOR018	105	_	_	2	nemmeno	nemmeno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-3	BOR018	105	_	_	3	tre	tre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-4	BOR018	105	_	_	4	anni,	anni	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-105-5	BOR018	105	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+105-5	BOR018	105	_	_	5	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(24)
 105-6	BOR018	105	_	_	6	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-7	BOR018	105	_	_	7	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-8	BOR018	105	_	_	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2118,8 +2118,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 294-0	BOI074	294	_	_	0	[>allora<	allora	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=604.694	_	Fast=0-6	_	0-6(90)
 294-1	BOI074	294	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(90)
 294-2	BOI074	294	_	_	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(90)
-294-3	BOI074	294	_	_	3	questa]	questa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(90)
-294-4	BOI074	294	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+294-3	BOI074	294	_	_	3	questa	questa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(90)
+294-4	BOI074	294	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(90)
 294-5	BOI074	294	_	_	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 294-6	BOI074	294	_	_	6	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 294-7	BOI074	294	_	_	7	gliela	gliela	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5016,8 +5016,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 751-21	BOI075	751	_	_	21	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 751-22	BOI075	751	_	_	22	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 751-23	BOI075	751	_	_	23	ologrammi	ologrammi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-751-24	BOI075	751	_	_	24	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-751-25	BOI075	751	_	_	25	[degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(213)
+751-24	BOI075	751	_	_	24	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(213)
+751-25	BOI075	751	_	_	25	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(213)
 751-26	BOI075	751	_	_	26	a]bba,	abba	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	0-1(213)
 751-27	BOI075	751	_	_	27	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 751-28	BOI075	751	_	_	28	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5075,7 +5075,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 759-2	BOI074	759	_	_	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 759-3	BOI074	759	_	_	3	nostri	nostri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 759-4	BOI074	759	_	_	4	abba	abba	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-759-5	BOI074	759	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+759-5	BOI074	759	_	_	5	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(216)
 759-6	BOI074	759	_	_	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1450.479	_	_	_	_
 760-0	BOR018	760	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1448.969	_	_	_	_
 760-1	BOR018	760	_	_	1	([sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=1449.969	_	_	_	0-2(216)
@@ -5391,8 +5391,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 809-10	BOI075	809	_	_	10	cugini	cugini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 809-11	BOI075	809	_	_	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 809-12	BOI075	809	_	_	12	campagna	campagna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-809-13	BOI075	809	_	_	13	[hanno]	hanno	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(238)
-809-14	BOI075	809	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+809-13	BOI075	809	_	_	13	[hanno	hanno	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(238)
+809-14	BOI075	809	_	_	14	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(238)
 809-15	BOI075	809	_	_	15	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 809-16	BOI075	809	_	_	16	ricambio	ricambio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 809-17	BOI075	809	_	_	17	generazionale	generazionale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10652,8 +10652,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1673-7	BOR018	1673	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1673-8	BOR018	1673	_	_	8	ciro	ciro	_	_	_	_	_	linguistic	_	_	_	End=2983.087	_	_	_	_
 1674-0	BOR018	1674	_	_	0	gianni	gianni	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2983.281	_	_	_	_
-1674-1	BOR018	1674	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1674-2	BOR018	1674	_	_	2	[pin]o	pino	_	_	_	_	_	linguistic	_	_	_	End=2984.458	_	_	_	0-3(543)
+1674-1	BOR018	1674	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(543)
+1674-2	BOR018	1674	_	_	2	pin]o	pino	_	_	_	_	_	linguistic	_	_	_	End=2984.458	_	_	_	0-3(543)
 1675-0	BOI075	1675	_	_	0	[pino]	pino	_	_	_	_	_	linguistic	_	_	_	Begin=2983.857|End=2984.298	_	_	_	0-4(543)
 1676-0	BOR018	1676	_	_	0	lino	lino	_	_	_	_	_	linguistic	_	_	_	Begin=2984.887|End=2985.35	_	_	_	_
 1677-0	BOR018	1677	_	_	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2985.437|End=2985.905	0x3	_	_	_
@@ -10782,8 +10782,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1702-5	BOR018	1702	_	_	5	[va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(552)
 1702-6	BOR018	1702	_	_	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(552)
 1702-7	BOR018	1702	_	_	7	i]ncidere	incidere	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-1(552)
-1702-8	BOR018	1702	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1702-9	BOR018	1702	_	_	9	[e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(551)
+1702-8	BOR018	1702	_	_	8	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(551)
+1702-9	BOR018	1702	_	_	9	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(551)
 1702-10	BOR018	1702	_	_	10	lui]	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(551)
 1702-11	BOR018	1702	_	_	11	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 1702-12	BOR018	1702	_	_	12	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	End=3023.372	_	_	_	_
@@ -10955,8 +10955,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1734-0	BOI074	1734	_	_	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3066.539	_	_	_	0-2(563)
 1734-1	BOI074	1734	_	_	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1734-2	BOI074	1734	_	_	2	no	no	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1734-3	BOI074	1734	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1734-4	BOI074	1734	_	_	4	[l~]	l~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(564)
+1734-3	BOI074	1734	_	_	3	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(564)
+1734-4	BOI074	1734	_	_	4	l~]	l~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(564)
 1734-5	BOI074	1734	_	_	5	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1734-6	BOI074	1734	_	_	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1734-7	BOI074	1734	_	_	7	capo	capo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11550,8 +11550,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1840-1	BOR018	1840	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(599)
 1840-2	BOR018	1840	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(599)
 1840-3	BOR018	1840	_	_	3	segre]ta	segreta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(599)
-1840-4	BOR018	1840	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1840-5	BOR018	1840	_	_	5	[nascosta]	nascosta	_	_	_	_	_	linguistic	_	_	_	End=3217.714	_	_	_	0-8(600)
+1840-4	BOR018	1840	_	_	4	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(600)
+1840-5	BOR018	1840	_	_	5	nascosta]	nascosta	_	_	_	_	_	linguistic	_	_	_	End=3217.714	_	_	_	0-8(600)
 1841-0	BOI074	1841	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=3216.95	_	_	_	0-1(600)
 1841-1	BOI074	1841	_	_	1	segreta	segreta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(600)
 1841-2	BOI074	1841	_	_	2	ov]vio	ovvio	_	_	_	_	_	linguistic	_	_	_	End=3217.9	_	_	_	0-2(600)
@@ -11568,8 +11568,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1843-5	BOI074	1843	_	_	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1843-6	BOI074	1843	_	_	6	e:h	eh	_	_	_	_	_	linguistic	_	_	_	End=3220.656	0x1	_	_	_
 1844-0	BOI074	1844	_	_	0	xx	xx	_	_	_	_	_	unknown	_	PauseAfter=Yes|Syllables=2	_	Begin=3220.94	_	_	_	_
-1844-1	BOI074	1844	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1844-2	BOI074	1844	_	_	2	[dentro	dentro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(602)
+1844-1	BOI074	1844	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(602)
+1844-2	BOI074	1844	_	_	2	dentro	dentro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(602)
 1844-3	BOI074	1844	_	_	3	alle]	alle	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(602)
 1844-4	BOI074	1844	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1844-5	BOI074	1844	_	_	5	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

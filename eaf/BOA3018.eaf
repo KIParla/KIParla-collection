@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3018.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3018.mp3" />
     </HEADER>
@@ -4343,7 +4343,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a876" ANNOTATION_REF="a875">
-                <ANNOTATION_VALUE>no &gt;non locioè&lt; per dire:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no &gt;non lo&lt; &gt;cioè&lt; per dire:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4373,7 +4373,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a890" ANNOTATION_REF="a889">
-                <ANNOTATION_VALUE>non so ogni tanto è f~ &gt;cioè&lt; frustrante vedere come dire questa perecentuale però</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non so ogni tanto è f~ &gt;cioè&lt; frustrante vedere come dire questa percentuale però</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4718,7 +4718,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1370" ANNOTATION_REF="a1369">
-                <ANNOTATION_VALUE>stream of conscoiusnes:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stream of consciousnes:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4748,12 +4748,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1390" ANNOTATION_REF="a1389">
-                <ANNOTATION_VALUE>mh=oh eh &gt;non lo so&lt; io: ho sempre dei pensieri misti su certi artisti &gt;cioè&lt; nel senso che:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m=oh eh &gt;non lo so&lt; io: ho sempre dei pensieri misti su certi artisti &gt;cioè&lt; nel senso che:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1392" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>ho anche due modi per vedere gli artisti. uno come dire: °e:h°di quello che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ho anche due modi per vedere gli artisti. uno come dire: °e:h° di quello che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4778,7 +4778,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1404" ANNOTATION_REF="a1403">
-                <ANNOTATION_VALUE>cosa v:ogio fare io cosa vorre fare io no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cosa v:oglio fare io cosa vorre fare io no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4933,7 +4933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1474" ANNOTATION_REF="a1473">
-                <ANNOTATION_VALUE>tipo: un secoldo dopo a:h cent'anni fa c'era questo artista gran[dissi(mo) xx ques]ta canzone così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo: un secolo dopo a:h cent'anni fa c'era questo artista gran[dissi(mo) xx ques]ta canzone così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7492,7 +7492,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a80" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>lo ripeto perché quando dico valore me se tipo mi s'(intreccia blblbl cos[ì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lo ripeto perché quando dico valore me se tipo mi s'intreccia blblbl cos[ì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7597,7 +7597,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a134" ANNOTATION_REF="a133">
-                <ANNOTATION_VALUE>&gt;cioè&lt; è anc:ora più velocizzato questo processo di:di cambiamento capito?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;cioè&lt; è anc:ora più velocizzato questo processo di: cambiamento capito?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7807,7 +7807,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>neanche nella maglietta di aitch and em</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>neanche nella maglietta di handm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8017,7 +8017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a394" ANNOTATION_REF="a393">
-                <ANNOTATION_VALUE>[secondo me è:in] concomitanza con=e:h il=e:h radical chic</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[secondo me è: in] concomitanza con=e:h il=e:h radical chic</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8067,7 +8067,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a428" ANNOTATION_REF="a427">
-                <ANNOTATION_VALUE>figura del radical chic secondo me s'(è anche affermato il vintage</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>figura del radical chic secondo me s'è anche affermato il vintage</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8142,12 +8142,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a498" ANNOTATION_REF="a497">
-                <ANNOTATION_VALUE>parlaimo molto: &gt;cioè&lt; sembriamo tipo (u)na lezione:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>parliamo molto: &gt;cioè&lt; sembriamo tipo (u)na lezione:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a502" ANNOTATION_REF="a501">
-                <ANNOTATION_VALUE>frontale no no va bene ma ci sta nel senso almeno se parla de qualcosa (de) diverso rispetto a io che t'(insulto te che m'(insul[ti o]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>frontale no no va bene ma ci sta nel senso almeno se parla de qualcosa (de) diverso rispetto a io che t'insulto te che m'insul[ti o]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8457,7 +8457,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a740" ANNOTATION_REF="a739">
-                <ANNOTATION_VALUE>[vabbè ma io] avevo già:pensato a tutto (non) ti preoccupa(re)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vabbè ma io] avevo già: pensato a tutto (non) ti preoccupa(re)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8662,7 +8662,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a916" ANNOTATION_REF="a915">
-                <ANNOTATION_VALUE>dell'ante~ e del dopoguerra [di entram]be le guerre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dell'ante: e del dopoguerra [di entram]be le guerre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8677,7 +8677,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a926" ANNOTATION_REF="a925">
-                <ANNOTATION_VALUE>modi di~ &gt;cioè&lt; con modi diversi tipo nei periodi de~ delle guerre oppure</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>modi di~ &gt;cioè&lt; con modi diversi tipo nei periodi de:~ delle guerre oppure</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8752,7 +8752,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a968" ANNOTATION_REF="a967">
-                <ANNOTATION_VALUE>tropp voce (&gt;in&lt;)somma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>troppa voce (&gt;in&lt;)somma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8967,7 +8967,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1076" ANNOTATION_REF="a1075">
-                <ANNOTATION_VALUE>[paul, ver]lain sì ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[paul, ver]laine sì ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8977,7 +8977,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1082" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>eh verlain e rimbaud erano molto criticati</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh verlaine e rimbaud erano molto criticati</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9572,7 +9572,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1556" ANNOTATION_REF="a1555">
-                <ANNOTATION_VALUE>è normalissimo pensarla in que[sto modo ma]gari poi soprattuo chi (.) è in mezzo &gt;cioè&lt; io l~ lo lo:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è normalissimo pensarla in que[sto modo ma]gari poi soprattutto chi (.) è in mezzo &gt;cioè&lt; io l~ lo lo:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

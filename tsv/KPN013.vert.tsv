@@ -800,7 +800,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 157-5	PKP057	157	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 157-6	PKP057	157	_	_	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 157-7	PKP057	157	_	_	7	senza:	senza	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	4x1	_	_	_
-157-8	PKP057	157	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+157-8	PKP057	157	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(340)
 157-9	PKP057	157	_	_	9	°roba	roba	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 157-10	PKP057	157	_	_	10	sopra°	sopra	_	_	_	_	_	linguistic	_	Volume=Low	_	End=282.085	_	_	_	_
 158-0	PKP059	158	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=280.943	_	_	_	0-2(340)

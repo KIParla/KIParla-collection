@@ -386,8 +386,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 69-10	PKP134	69	_	_	10	prendere	prendere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 69-11	PKP134	69	_	_	11	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 69-12	PKP134	69	_	_	12	macchi[na::]	macchina	_	_	_	_	_	linguistic	_	_	_	End=137.119	7x2	_	_	6-8(9)
-70-0	PKP135	70	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=136.488	_	_	_	0-2(9)
-70-1	PKP135	70	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+70-0	PKP135	70	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=136.488	_	_	_	0-2(9)
+70-1	PKP135	70	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(9)
 70-2	PKP135	70	_	_	2	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=137.23	_	_	_	_
 71-0	PKP134	71	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=137.408	_	_	_	_
 71-1	PKP134	71	_	_	1	noi,	noi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
@@ -4026,8 +4026,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 531-14	PKP134	531	_	_	14	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 531-15	PKP134	531	_	_	15	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 531-16	PKP134	531	_	_	16	dico	dico	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-531-17	PKP134	531	_	_	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-531-18	PKP134	531	_	_	18	[non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(112)
+531-17	PKP134	531	_	_	17	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(112)
+531-18	PKP134	531	_	_	18	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(112)
 531-19	PKP134	531	_	_	19	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(112)
 531-20	PKP134	531	_	_	20	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(112)
 531-21	PKP134	531	_	_	21	giovanotto]	giovanotto	_	_	_	_	_	linguistic	_	_	_	End=1375.356	_	_	_	0-10(112)

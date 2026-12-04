@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:32+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBB033.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBB033.mp3" />
     </HEADER>
@@ -4202,7 +4202,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a286" ANNOTATION_REF="a285">
-                <ANNOTATION_VALUE>al sud è molto più comune parlare in dialetto [inve]ce in nord italia si sta perdendo tanto (.) [xx]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>al sud è molto più comune parlare in dialetto [inve]ce in nord italia si sta perdendo tanto [(.) xx]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4877,7 +4877,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a878" ANNOTATION_REF="a877">
-                <ANNOTATION_VALUE>però so che: (in a n~) a natale fanno sempre: il grande albero (.) [di natale: vicino a sala borsa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però so che: (in a n~) a natale fanno sempre: il grande albero [(.) di natale: vicino a sala borsa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5752,7 +5752,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1734" ANNOTATION_REF="a1733">
-                <ANNOTATION_VALUE>sì &gt;sì sì sì&lt; infatti secondo me anche in via zamboni (.) [di sera sicuramente]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì &gt;sì sì sì&lt; infatti secondo me anche in via zamboni [(.) di sera sicuramente]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5837,7 +5837,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1820" ANNOTATION_REF="a1819">
-                <ANNOTATION_VALUE>mh (.) erano gli anni un po': (.) [dell~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh (.) erano gli anni un po': [(.) dell~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8526,7 +8526,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a29">
-                <ANNOTATION_VALUE>col passare degli an[ni] (.) la città si è espansa e borgo panigale è stato risucchiato per cui è un (p~) quartiere molto popoloso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>col passare degli an[ni (.)] la città si è espansa e borgo panigale è stato risucchiato per cui è un (p~) quartiere molto popoloso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8686,7 +8686,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a166" ANNOTATION_REF="a165">
-                <ANNOTATION_VALUE>[(ah) certo] bologna è una ci[ttà] (.) accogliente aperta particolare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(ah) certo] bologna è una ci[ttà (.)] accogliente aperta particolare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8811,7 +8811,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>è un e:h dialetto simpatico [e: e e alle]gro (.) [e alle]gro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è un e:h dialetto simpatico [e: e e alle]gro [(.) e alle]gro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9776,7 +9776,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a958" ANNOTATION_REF="a957">
-                <ANNOTATION_VALUE>ma quello di san giovanni in persiceto era oltremodo (.) [fa]moso a bol[ogna]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma quello di san giovanni in persiceto era oltremodo [(.) fa]moso a bol[ogna]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10276,7 +10276,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1296" ANNOTATION_REF="a1295">
-                <ANNOTATION_VALUE>eh qualcuno che suonava la chitarra per cui (che) (.) [ca]ntavamo sempre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh qualcuno che suonava la chitarra per cui (che) [(.) ca]ntavamo sempre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10541,7 +10541,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1478" ANNOTATION_REF="a1477">
-                <ANNOTATION_VALUE>a:h viale ceccarini riccione che [è:] (.) spettacolare insomma e poi ha fatto anche il concerto in piazza per</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:h viale ceccarini riccione che [è: (.)] spettacolare insomma e poi ha fatto anche il concerto in piazza per</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

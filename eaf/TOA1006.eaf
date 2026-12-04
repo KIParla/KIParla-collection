@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA1006.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA1006.mp3" />
     </HEADER>
@@ -5994,7 +5994,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a138" ANNOTATION_REF="a137">
-                <ANNOTATION_VALUE>quattordcesimo secolo. da allora ha modellto tutta la società, però</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quattordicesimo secolo. da allora ha modellato tutta la società, però</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6824,12 +6824,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a522" ANNOTATION_REF="a521">
-                <ANNOTATION_VALUE>quesitoni teologiche è ovvio che invece</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questioni teologiche è ovvio che invece</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a524" ANNOTATION_REF="a523">
-                <ANNOTATION_VALUE>le rappresentaizoni popolari</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le rappresentazioni popolari</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7049,7 +7049,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a642" ANNOTATION_REF="a641">
-                <ANNOTATION_VALUE>[e non so s]e è colelgato</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e non so s]e è collegato</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7179,7 +7179,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a740" ANNOTATION_REF="a739">
-                <ANNOTATION_VALUE>in teoria voi siete qua per imprarare a scrivere quindi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in teoria voi siete qua per imparare a scrivere quindi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7224,12 +7224,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a762" ANNOTATION_REF="a761">
-                <ANNOTATION_VALUE>non è vero che prima scrivo e poi taglio non è la sessa cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è vero che prima scrivo e poi taglio non è la stessa cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a764" ANNOTATION_REF="a763">
-                <ANNOTATION_VALUE>non è vero che poi è più faicle tagliare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non è vero che poi è più facile tagliare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7494,7 +7494,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a914" ANNOTATION_REF="a913">
-                <ANNOTATION_VALUE>[al]lora intanto lo mette [tutto insieme e poi io mi devo difare di:: di] questo qua:, ma chi è sto qua, il giornalista congolese</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[al]lora intanto lo mette [tutto insieme e poi io mi devo fidare di:: di] questo qua:, ma chi è sto qua, il giornalista congolese</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7864,7 +7864,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1136" ANNOTATION_REF="a1135">
-                <ANNOTATION_VALUE>[va bene]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[va bene]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8239,7 +8239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1440" ANNOTATION_REF="a1439">
-                <ANNOTATION_VALUE>[e]::h l'uomo che siste nel e con: eh e con il mondo è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e]::h l'uomo che esiste nel e con: eh e con il mondo è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8384,7 +8384,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1508" ANNOTATION_REF="a1507">
-                <ANNOTATION_VALUE>[una] sua cocnezione di ciò che è l'essere umano e di ciò che è persona</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[una] sua concezione di ciò che è l'essere umano e di ciò che è persona</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8489,7 +8489,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1560" ANNOTATION_REF="a1559">
-                <ANNOTATION_VALUE>[probailmente] una delle</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[probabilmente] una delle</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8834,7 +8834,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1778" ANNOTATION_REF="a1777">
-                <ANNOTATION_VALUE>che sia non semplice intervento ma abbia qualcosa dietro di sè rimanda</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che sia non semplice intervento ma abbia qualcosa dietro di sé rimanda</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9249,7 +9249,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2026" ANNOTATION_REF="a2025">
-                <ANNOTATION_VALUE>riflessioni, dei discorsi dei discorsi più ampi e: di aggangiarci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>riflessioni, dei discorsi dei discorsi più ampi e: di agganciarci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9469,7 +9469,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2184" ANNOTATION_REF="a2183">
-                <ANNOTATION_VALUE>è una racoclta di saggi quindi lei</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è una raccolta di saggi quindi lei</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11163,7 +11163,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1138" ANNOTATION_REF="a1137">
-                <ANNOTATION_VALUE>[va bene]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[va bene]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11238,7 +11238,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1206" ANNOTATION_REF="a1205">
-                <ANNOTATION_VALUE>arriver[ci]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>arriveder[ci]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -12372,7 +12372,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1324" ANNOTATION_REF="a1323">
-                <ANNOTATION_VALUE>chiaramente (.) freire è un pedagogista ha parlato di pedagoia, di educazione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chiaramente (.) freire è un pedagogista ha parlato di pedagogia, di educazione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

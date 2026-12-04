@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:22+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPN018.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPN018.mp3" />
     </HEADER>
@@ -2826,7 +2826,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a420" ANNOTATION_REF="a419">
-                <ANNOTATION_VALUE>°e come fai a farglielo fare?° (.) [dev]ono crearsi loro, devi aggrupparli e poi a: cop~ eh ma aspetta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°e come fai a farglielo fare?° [(.) dev]ono crearsi loro, devi aggrupparli e poi a: cop~ eh ma aspetta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3266,12 +3266,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a746" ANNOTATION_REF="a745">
-                <ANNOTATION_VALUE>°domani la vuoi la pa~° domani io al &lt;pomeriggio&gt; (.) finita la: le lezioni (.) &lt;fuggiamo&gt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°domani la vuoi la pa~° domani io al &lt;pomeriggio&gt; (.) finita la: le lezioni [(.)] &lt;fuggiamo&gt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>andiamo a pendere le palline (.) [di na]tale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>andiamo a pendere le palline [(.) di na]tale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5239,7 +5239,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a22" ANNOTATION_REF="a21">
-                <ANNOTATION_VALUE>[eh] (.) e te pareva</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh (.)] e te pareva</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5274,7 +5274,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a78" ANNOTATION_REF="a77">
-                <ANNOTATION_VALUE>[eh] (.) si ma lavora a casa o lavora?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh (.)] si ma lavora a casa o lavora?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5304,7 +5304,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a128" ANNOTATION_REF="a127">
-                <ANNOTATION_VALUE>sì con la scrivania (.) [&lt;ottanta&gt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì con la scrivania [(.) &lt;ottanta&gt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5314,7 +5314,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a146" ANNOTATION_REF="a145">
-                <ANNOTATION_VALUE>e se no ti (porto) un bel pezzo di (.) (dronalin) (.) [che assorbe]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e se no ti (porto) un bel pezzo di (.) (dronalin) [(.) che assorbe]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

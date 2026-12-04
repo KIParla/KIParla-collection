@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3021.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3021.mp3" />
     </HEADER>
@@ -6100,12 +6100,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a158" ANNOTATION_REF="a157">
-                <ANNOTATION_VALUE>eh tra l'altro (.) ti (.) tivolevo chiedere oggi sono uscito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh tra l'altro (.) ti (.) ti volevo chiedere oggi sono uscito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a160" ANNOTATION_REF="a159">
-                <ANNOTATION_VALUE>con una effettivamente che ho conosciuto al~ all'ama engli[sh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>con una effettivamente che ho conosciuto al~ all'alma engli[sh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6115,7 +6115,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a168" ANNOTATION_REF="a167">
-                <ANNOTATION_VALUE>eh m'(ha detto ah io vorrei imparare (.) il:: mh il linguaggio dei segni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh m'ha detto ah io vorrei imparare (.) il:: mh il linguaggio dei segni</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6175,7 +6175,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>e:h a un certo punto m'(ha detto però: (.) in realtà io</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h a un certo punto m'ha detto però: (.) in realtà io</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6940,7 +6940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1604" ANNOTATION_REF="a1603">
-                <ANNOTATION_VALUE>stava e:hm (.) colpendo la pallina bianca tipo ((ride)) (.) mi sa (.) con una pallina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stava e:hm (.) colpendo la pallina bianca tipo ((ride)) (.) mi sa [(.)] con una pallina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6975,7 +6975,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1644" ANNOTATION_REF="a1643">
-                <ANNOTATION_VALUE>ma va la:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma va' la:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7030,7 +7030,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1766" ANNOTATION_REF="a1765">
-                <ANNOTATION_VALUE>era molto il là con gli anni però c~ aveva [continuato a] giocare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era molto in là con gli anni però c~ aveva [continuato a] giocare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7235,7 +7235,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1958" ANNOTATION_REF="a1957">
-                <ANNOTATION_VALUE>c'è (.) ronaldinho quando a un certo punto c'era un arbitro che doveva ammonirlo&lt;si sbagl~ sbaglia cartellino prende il rosso</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c'è (.) ronaldinho quando a un certo punto c'era un arbitro che doveva ammonirlo si sbagl~ sbaglia cartellino prende il rosso</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7325,7 +7325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2016" ANNOTATION_REF="a2015">
-                <ANNOTATION_VALUE>e si infi~ ((ride)) e si infila lì in mezzo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>infi~ ((ride)) e si infila lì in mezzo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7735,7 +7735,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2938" ANNOTATION_REF="a2937">
-                <ANNOTATION_VALUE>eh il [kinde] così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh il [kindle] così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7865,7 +7865,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3142" ANNOTATION_REF="a3141">
-                <ANNOTATION_VALUE>ah no era: e: ((ride)) ero io (.) mentre: (.) ((ride)) mi mettevo su strisciando con le scarpre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ah no era: e: ((ride)) ero io (.) mentre: (.) ((ride)) mi mettevo su strisciando con le scarpe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8035,7 +8035,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3402" ANNOTATION_REF="a3401">
-                <ANNOTATION_VALUE>no eh a parte que~ poi (.) gliel~ le abbiamo trovate lì c'erano due baccchette così no,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no eh a parte que~ poi (.) gliel~ le abbiamo trovate lì c'erano due bacchette così no,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8140,7 +8140,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3510" ANNOTATION_REF="a3509">
-                <ANNOTATION_VALUE>[no (.) sare attenti a],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no (.) stare attenti a],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12589,7 +12589,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a42" ANNOTATION_REF="a41">
-                <ANNOTATION_VALUE>[e quindi avevo il te]lefono e a un certo mi son tirato fuori il telefono dal fondo dei panta~ ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e quindi avevo il te]lefono e a un certo punto mi son tirato fuori il telefono dal fondo dei panta~ ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13069,7 +13069,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a594" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>c(io)è dai la gente la gente che chiamava benson intrasmissione per dire:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è dai la gente la gente che chiamava benson in trasmissione per dire:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13294,7 +13294,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a904" ANNOTATION_REF="a903">
-                <ANNOTATION_VALUE>[COMUNQUE X (.) COMUNQUE l'aLTRA SERA] ((ridendo))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[COMUNQUE X (.) COMUNQUE L'aLTRA SERA] ((ridendo))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13309,7 +13309,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a912" ANNOTATION_REF="a911">
-                <ANNOTATION_VALUE>stavam parland[do]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>stavam parlan[do]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13329,7 +13329,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a928" ANNOTATION_REF="a927">
-                <ANNOTATION_VALUE>[sì ma (.) m'(ha detto:] mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì ma (.) m'ha detto:] mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13374,7 +13374,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a952" ANNOTATION_REF="a951">
-                <ANNOTATION_VALUE>ma lui quella mat[tina m'(aveva man~ (.) lui mi aveva] scritto alle sette (.) di mattina</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma lui quella mat[tina m'aveva man~ (.) lui mi aveva] scritto alle sette (.) di mattina</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13534,7 +13534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1086" ANNOTATION_REF="a1085">
-                <ANNOTATION_VALUE>[le righezze] esatto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[le righette] esatto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13554,7 +13554,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1100" ANNOTATION_REF="a1099">
-                <ANNOTATION_VALUE>[mi fa incazzare] a me fa incazzare lui eh s~ c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mi fa incazzare] a me fa incazzare lui eh s~ cè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13659,7 +13659,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1144" ANNOTATION_REF="a1143">
-                <ANNOTATION_VALUE>allora lui m'(ha man~ m'(ha mandato lo screen del cellulare del pidieffe</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora lui m'ha man~ m'ha mandato lo screen del cellulare del pidieffe</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13709,7 +13709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1174" ANNOTATION_REF="a1173">
-                <ANNOTATION_VALUE>si ma io non: non li io i miei appunti non li mando alla gente [se devo man~] (.) se devo mandare una cosa per farla capire (.) almeno ho l'accortezza di (.) [scriverla]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì ma io non: non li io i miei appunti non li mando alla gente [se devo man~] (.) se devo mandare una cosa per farla capire (.) almeno ho l'accortezza di (.) [scriverla]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14004,7 +14004,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1434" ANNOTATION_REF="a1433">
-                <ANNOTATION_VALUE>che è stato intervistato da uno de: di radio ventiquattro che fa: fa le imitaizoni di solito</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che è stato intervistato da uno de: di radio ventiquattro che fa: fa le imitazioni di solito</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14579,7 +14579,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2014" ANNOTATION_REF="a2013">
-                <ANNOTATION_VALUE>[diop]po'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[dio p]o'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15739,7 +15739,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3304" ANNOTATION_REF="a3303">
-                <ANNOTATION_VALUE>chi t'(è muort</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chi t'è muort</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16409,7 +16409,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4066" ANNOTATION_REF="a4065">
-                <ANNOTATION_VALUE>e::h [allora m'(ha]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h [allora m'ha]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16454,7 +16454,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4112" ANNOTATION_REF="a4111">
-                <ANNOTATION_VALUE>[però nonosta~ (.) nonos]tante questo tipo m'(ha: m(i) ha prenotato la visita dalla specialista della tiroide</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però nonosta~ (.) nonos]tante questo tipo m'ha: m(i) ha prenotato la visita dalla specialista della tiroide</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16494,12 +16494,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4128" ANNOTATION_REF="a4127">
-                <ANNOTATION_VALUE>poi tipo m'(ha puntato il cazzo di di di apparecchio per l'ecografia che è tipo ne~ c(io)è la tiroide (.) è nella gola</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi tipo m'ha puntato il cazzo di di di apparecchio per l'ecografia che è tipo ne~ c(io)è la tiroide (.) è nella gola</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4132" ANNOTATION_REF="a4131">
-                <ANNOTATION_VALUE>e quindi: c(io)è me l'ha pun~ m'(ha puntato sto coso tipo:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi: c(io)è me l'ha pun~ m'ha puntato sto coso tipo:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19343,7 +19343,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a994" ANNOTATION_REF="a993">
-                <ANNOTATION_VALUE>com'è andato bel</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>com'è andato ben</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19413,7 +19413,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1084" ANNOTATION_REF="a1083">
-                <ANNOTATION_VALUE>le righette [x]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le righette [spesse]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19583,7 +19583,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1452" ANNOTATION_REF="a1451">
-                <ANNOTATION_VALUE>probailmente [era ubriaco].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>probabilmente [era ubriaco].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19903,7 +19903,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2200" ANNOTATION_REF="a2199">
-                <ANNOTATION_VALUE>oh ma gli hai visti i nuovi candidati che sono usciti?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oh ma li hai visti i nuovi candidati che sono usciti?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20878,12 +20878,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3576" ANNOTATION_REF="a3575">
-                <ANNOTATION_VALUE>si che c'eri (.) eravamo io lui e egi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì che c'eri (.) eravamo io lui e egi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3578" ANNOTATION_REF="a3577">
-                <ANNOTATION_VALUE>[(a sonare)]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(a suonare)]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20993,7 +20993,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3720" ANNOTATION_REF="a3719">
-                <ANNOTATION_VALUE>è il bello è che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e il bello è che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23177,12 +23177,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a480" ANNOTATION_REF="a479">
-                <ANNOTATION_VALUE>quello eh che tu hai il video con la pentol[a:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello eh che tu hai fatto il video con la pentol[a:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a514" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>leva?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>levante?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -23642,7 +23642,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1856" ANNOTATION_REF="a1855">
-                <ANNOTATION_VALUE>[come malcalco]lare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[come mal calco]lare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24322,7 +24322,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3774" ANNOTATION_REF="a3773">
-                <ANNOTATION_VALUE>[si in modo ta~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì in modo ta~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -24342,7 +24342,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3832" ANNOTATION_REF="a3831">
-                <ANNOTATION_VALUE>[MA c'hA MESSO MA c'hA MESSO IL CARTONE]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[MA C'hA MESSO MA C'hA MESSO IL CARTONE]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

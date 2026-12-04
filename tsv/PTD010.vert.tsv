@@ -1026,8 +1026,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 222-4	TOI065	222	_	_	4	eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=338.159	_	_	_	0-2(49)
 223-0	TOI064	223	_	_	0	[tanti	tanti	_	_	_	_	_	linguistic	_	_	_	Begin=336.806	_	_	_	0-5(49)
 223-1	TOI064	223	_	_	1	studenti::	studenti	_	_	_	_	_	linguistic	_	_	_	_	7x2	_	_	0-8(49)
-223-2	TOI064	223	_	_	2	sì]	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(49)
-223-3	TOI064	223	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+223-2	TOI064	223	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-2(49)
+223-3	TOI064	223	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(49)
 223-4	TOI064	223	_	_	4	[complessivamente	complessivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-16(50)
 223-5	TOI064	223	_	_	5	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=339.415	_	_	_	0-2(50)
 224-0	TOI065	224	_	_	0	[negli	negli	_	_	_	_	_	linguistic	_	_	_	Begin=338.285	_	_	_	0-5(50)

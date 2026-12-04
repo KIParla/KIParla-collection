@@ -2303,8 +2303,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 334-0	PKP040	334	_	_	0	hai	hai	_	_	_	_	_	linguistic	_	_	_	Begin=1546.07	_	_	_	_
 334-1	PKP040	334	_	_	1	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-2	PKP040	334	_	_	2	[com'	com'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-4(21)
-334-3	PKP040	334	_	_	3	era]	era	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(21)
-334-4	PKP040	334	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+334-3	PKP040	334	_	_	3	era	era	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(21)
+334-4	PKP040	334	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(21)
 334-5	PKP040	334	_	_	5	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-6	PKP040	334	_	_	6	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-7	PKP040	334	_	_	7	com'	com'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

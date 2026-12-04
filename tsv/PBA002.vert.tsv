@@ -4217,8 +4217,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 806-7	BOR010	806	_	_	7	ma	ma	_	_	_	_	_	linguistic	_	_	_	End=1670.39	_	_	_	_
 807-0	BOR010	807	_	_	0	dai	dai	_	_	_	_	_	linguistic	_	_	_	Begin=1672.06	_	_	_	_
 807-1	BOR010	807	_	_	1	eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-807-2	BOR010	807	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-807-3	BOR010	807	_	_	3	[s~]	s~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1673.04	_	_	_	0-2(145)
+807-2	BOR010	807	_	_	2	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(145)
+807-3	BOR010	807	_	_	3	s~]	s~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1673.04	_	_	_	0-2(145)
 808-0	BOI053	808	_	_	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=1672.49	_	_	_	_
 808-1	BOI053	808	_	_	1	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 808-2	BOI053	808	_	_	2	[arr]ivederci	arrivederci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(145)

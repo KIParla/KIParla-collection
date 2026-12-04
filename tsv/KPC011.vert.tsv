@@ -2196,8 +2196,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 478-3	PKP149	478	_	_	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-4	PKP149	478	_	_	4	fiere	fiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-5	PKP149	478	_	_	5	sono	sono	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-478-6	PKP149	478	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-478-7	PKP149	478	_	_	7	[il]	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(113)
+478-6	PKP149	478	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(113)
+478-7	PKP149	478	_	_	7	il]	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(113)
 478-8	PKP149	478	_	_	8	quattordici	quattordici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-9	PKP149	478	_	_	9	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-10	PKP149	478	_	_	10	marzo	marzo	_	_	_	_	_	linguistic	_	_	_	End=923.149	_	_	_	_
@@ -4375,7 +4375,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 940-5	PKP147	940	_	_	5	rifà	rifà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 940-6	PKP147	940	_	_	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 940-7	PKP147	940	_	_	7	fognature	fognature	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-940-8	PKP147	940	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+940-8	PKP147	940	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(231)
 940-9	PKP147	940	_	_	9	[e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-1(232)
 940-10	PKP147	940	_	_	10	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
 940-11	PKP147	940	_	_	11	niente]	niente	_	_	_	_	_	linguistic	_	_	_	End=1746.136	_	_	_	0-6(232)
@@ -4519,8 +4519,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 975-0	PKP149	975	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1799.916	_	_	_	_
 975-1	PKP149	975	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 975-2	PKP149	975	_	_	2	che	che	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-975-3	PKP149	975	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-975-4	PKP149	975	_	_	4	[stra]	stra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(242)
+975-3	PKP149	975	_	_	3	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(242)
+975-4	PKP149	975	_	_	4	stra]	stra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(242)
 975-5	PKP149	975	_	_	5	vecchie	vecchie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 975-6	PKP149	975	_	_	6	quelle	quelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 975-7	PKP149	975	_	_	7	[xx]	xx	_	_	_	_	_	unknown	_	Syllables=2	_	End=1802.29	_	_	_	0-2(243)
@@ -5342,8 +5342,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1141-3	PKP148	1141	_	_	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1141-4	PKP148	1141	_	_	4	funghi	funghi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1141-5	PKP148	1141	_	_	5	freschi	freschi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1141-6	PKP148	1141	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1141-7	PKP148	1141	_	_	7	[(gli)]	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(286)
+1141-6	PKP148	1141	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(286)
+1141-7	PKP148	1141	_	_	7	(gli)]	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(286)
 1141-8	PKP148	1141	_	_	8	danno	danno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1141-9	PKP148	1141	_	_	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1141-10	PKP148	1141	_	_	10	buon	buon	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6606,8 +6606,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1382-3	PKP148	1382	_	_	3	mulin	mulin	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1382-4	PKP148	1382	_	_	4	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1382-5	PKP148	1382	_	_	5	popolo	popolo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1382-6	PKP148	1382	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1382-7	PKP148	1382	_	_	7	[qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(357)
+1382-6	PKP148	1382	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(357)
+1382-7	PKP148	1382	_	_	7	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(357)
 1382-8	PKP148	1382	_	_	8	n]el	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(357)
 1382-9	PKP148	1382	_	_	9	[bor]go	borgo	_	_	_	_	_	linguistic	_	_	_	End=2520.104	_	_	_	0-3(356)
 1383-0	PKP147	1383	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2519.072	_	_	_	0-2(357)

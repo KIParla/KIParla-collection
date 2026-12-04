@@ -1232,7 +1232,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 150-0	TO028	150	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=437.024	_	_	_	_
 150-1	TO028	150	_	_	1	progressiva	progressiva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-2	TO028	150	_	_	2	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-150-3	TO028	150	_	_	3	[xxx]]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=438.702	_	_	_	_
+150-3	TO028	150	_	_	3	[xxx]]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=438.702	_	_	_	0-3(53)
 151-0	TO028	151	_	_	0	[anti]cipano	anticipano	_	_	_	_	_	linguistic	_	_	_	Begin=439.154	_	_	_	0-4(54)
 151-1	TO028	151	_	_	1	i:::in	iin	_	_	_	_	_	linguistic	_	_	_	_	0x3	_	_	_
 151-2	TO028	151	_	_	2	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1548,7 +1548,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 189-0	TO026	189	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=532.086	_	_	_	_
 189-1	TO026	189	_	_	1	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 189-2	TO026	189	_	_	2	bene,	bene	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-189-3	TO026	189	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+189-3	TO026	189	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(74)
 189-4	TO026	189	_	_	4	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 189-5	TO026	189	_	_	5	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 189-6	TO026	189	_	_	6	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

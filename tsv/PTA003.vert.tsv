@@ -1316,8 +1316,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 232-3	TOI003	232	_	_	3	geyser)	geyser	_	_	_	_	_	linguistic	_	_	_	End=427.81	_	_	0-6(0)	_
 233-0	TOR001	233	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=427.881|End=429.141	_	_	_	_
 234-0	TOR001	234	_	_	0	[x]	x	_	_	_	_	_	unknown	_	Syllables=1	_	Begin=433.26|End=434.16	_	_	_	0-1(57)
-235-0	TOI003	235	_	_	0	[e]	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=433.263	_	_	_	0-1(57)
-235-1	TOI003	235	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+235-0	TOI003	235	_	_	0	[e	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=433.263	_	_	_	0-1(57)
+235-1	TOI003	235	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(57)
 235-2	TOI003	235	_	_	2	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 235-3	TOI003	235	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 235-4	TOI003	235	_	_	4	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

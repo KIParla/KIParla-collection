@@ -5790,8 +5790,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 642-2	PKP062	642	_	_	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-3	PKP062	642	_	_	3	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 642-4	PKP062	642	_	_	4	senti,	senti	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-642-5	PKP062	642	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-642-6	PKP062	642	_	_	6	[dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(?)
+642-5	PKP062	642	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(?)
+642-6	PKP062	642	_	_	6	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(?)
 642-7	PKP062	642	_	_	7	fai	fai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(?)
 642-8	PKP062	642	_	_	8	fatica]	fatica	_	_	_	_	_	linguistic	_	_	_	End=2144.229	_	_	_	0-6(?)
 643-0	PKP062	643	_	_	0	gli	gli	_	_	_	_	_	linguistic	_	_	_	Begin=2144.229	_	_	_	_

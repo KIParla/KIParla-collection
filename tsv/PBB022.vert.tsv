@@ -1692,7 +1692,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 163-8	BOI086	163	_	_	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-9	BOI086	163	_	_	9	bravissima	bravissima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-10	BOI086	163	_	_	10	sfoglina	sfoglina	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-163-11	BOI086	163	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+163-11	BOI086	163	_	_	11	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(79)
 163-12	BOI086	163	_	_	12	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-13	BOI086	163	_	_	13	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-14	BOI086	163	_	_	14	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -2354,8 +2354,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 369-5	BOR020	369	_	_	5	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 369-6	BOR020	369	_	_	6	conosci	conosci	_	_	_	_	_	linguistic	_	_	_	End=883.82	_	_	_	_
 370-0	BOI064	370	_	_	0	all[ora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=883.825	_	_	_	3-6(80)
-370-1	BOI064	370	_	_	1	m::h]	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x2	_	_	0-2(80)
-370-2	BOI064	370	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+370-1	BOI064	370	_	_	1	m::h	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x2	_	_	0-2(80)
+370-2	BOI064	370	_	_	2	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(80)
 370-3	BOI064	370	_	_	3	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 370-4	BOI064	370	_	_	4	dirò	dirò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 370-5	BOI064	370	_	_	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2777,8 +2777,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 436-1	BOI064	436	_	_	1	petroni	petroni	_	_	_	_	_	linguistic	_	_	_	End=1034.42	_	_	_	_
 437-0	BOI064	437	_	_	0	pe[troni	petroni	_	_	_	_	_	linguistic	_	_	_	Begin=1035.05	_	_	_	2-7(98)
 437-1	BOI064	437	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(98)
-437-2	BOI064	437	_	_	2	una]	una	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(98)
-437-3	BOI064	437	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+437-2	BOI064	437	_	_	2	una	una	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(98)
+437-3	BOI064	437	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(98)
 437-4	BOI064	437	_	_	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 437-5	BOI064	437	_	_	5	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 437-6	BOI064	437	_	_	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3138,8 +3138,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 485-8	BOI064	485	_	_	8	vitale	vitale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 485-9	BOI064	485	_	_	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 485-10	BOI064	485	_	_	10	que[sto	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-6(111)
-485-11	BOI064	485	_	_	11	posto]	posto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(111)
-485-12	BOI064	485	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+485-11	BOI064	485	_	_	11	posto	posto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-5(111)
+485-12	BOI064	485	_	_	12	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(111)
 485-13	BOI064	485	_	_	13	ah	ah	_	_	_	_	_	linguistic	_	_	_	End=1159.825	_	_	_	_
 486-0	BOR020	486	_	_	0	[certo]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1157.57|End=1158.23	_	_	_	0-5(110)
 487-0	BOR020	487	_	_	0	[certo]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1158.97|End=1159.54	_	_	_	0-5(111)
@@ -3300,7 +3300,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 508-10	BOI064	508	_	_	10	mio	mio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 508-11	BOI064	508	_	_	11	migliore	migliore	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
 508-12	BOI064	508	_	_	12	amico<	amico	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-5	_	_
-508-13	BOI064	508	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+508-13	BOI064	508	_	_	13	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(118)
 508-14	BOI064	508	_	_	14	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 508-15	BOI064	508	_	_	15	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 508-16	BOI064	508	_	_	16	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4959,8 +4959,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 737-0	BOR020	737	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1731.73	_	_	_	_
 737-1	BOR020	737	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 737-2	BOR020	737	_	_	2	vero	vero	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-737-3	BOR020	737	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-737-4	BOR020	737	_	_	4	[da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(52)
+737-3	BOR020	737	_	_	3	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(52)
+737-4	BOR020	737	_	_	4	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(52)
 737-5	BOR020	737	_	_	5	a]nche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(52)
 737-6	BOR020	737	_	_	6	spazio::	spazio	_	_	_	_	_	linguistic	_	_	_	End=1733.9	5x2	_	_	_
 738-0	BOI064	738	_	_	0	[>poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=1732.415	_	Fast=0-3	_	0-3(52)
@@ -4976,8 +4976,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 740-2	BOR020	740	_	_	2	oltre	oltre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 740-3	BOR020	740	_	_	3	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 740-4	BOR020	740	_	_	4	sette	sette	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-740-5	BOR020	740	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-740-6	BOR020	740	_	_	6	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(54)
+740-5	BOR020	740	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(54)
+740-6	BOR020	740	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(54)
 740-7	BOR020	740	_	_	7	co~	co~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-3(54)
 740-8	BOR020	740	_	_	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(54)
 740-9	BOR020	740	_	_	9	conosc]ono	conoscono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(54)

@@ -550,7 +550,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 57-4	TO006	57	_	_	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-5	TO006	57	_	_	5	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-6	TO006	57	_	_	6	complicate,	complicate	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-57-7	TO006	57	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+57-7	TO006	57	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(14)
 57-8	TO006	57	_	_	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-9	TO006	57	_	_	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-10	TO006	57	_	_	10	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2114,7 +2114,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 206-28	TO007	206	_	_	28	descri]zione	descrizione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(58)
 206-29	TO007	206	_	_	29	del	del	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
 206-30	TO007	206	_	_	30	eh	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-206-31	TO007	206	_	_	31	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+206-31	TO007	206	_	_	31	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(57)
 206-32	TO007	206	_	_	32	>dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-5	_	_
 206-33	TO007	206	_	_	33	assemblea<.	assemblea	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=830.283	_	Fast=0-9	_	_
 207-0	TO006	207	_	_	0	[oh.	oh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=823.757	_	_	_	0-2(58)
@@ -2425,7 +2425,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 235-8	TO007	235	_	_	8	danno	danno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 235-9	TO007	235	_	_	9	grave	grave	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 235-10	TO007	235	_	_	10	alla:	alla	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	_
-235-11	TO007	235	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+235-11	TO007	235	_	_	11	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(65)
 235-12	TO007	235	_	_	12	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 235-13	TO007	235	_	_	13	danno,	danno	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
 235-14	TO007	235	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -2807,7 +2807,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 259-27	TO006	259	_	_	27	eventualmente	eventualmente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-28	TO006	259	_	_	28	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-29	TO006	259	_	_	29	sanziona,	sanziona	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-259-30	TO006	259	_	_	30	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+259-30	TO006	259	_	_	30	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(74)
 259-31	TO006	259	_	_	31	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-32	TO006	259	_	_	32	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 259-33	TO006	259	_	_	33	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

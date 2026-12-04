@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2005.mp3" />
     </HEADER>
@@ -2875,7 +2875,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a242" ANNOTATION_REF="a241">
-                <ANNOTATION_VALUE>ma io sono il vero pittbull</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma io sono il vero pitbull</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2960,7 +2960,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a340" ANNOTATION_REF="a339">
-                <ANNOTATION_VALUE>nella vita eh infa~ c'è oltre alla casa cioè la case</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nella vita eh infa~ c(io)è oltre alla casa cioè la case</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3060,7 +3060,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a482" ANNOTATION_REF="a481">
-                <ANNOTATION_VALUE>ma si cioè puoi inserirlo cioè ((ride)) a un certo punto della relazione quando dovrai scrivere il curriculum puoi mettere an[che (.) esper]ta in traslochi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma sì cioè puoi inserirlo cioè ((ride)) a un certo punto della relazione quando dovrai scrivere il curriculum puoi mettere an[che (.) esper]ta in traslochi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3095,12 +3095,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a564" ANNOTATION_REF="a563">
-                <ANNOTATION_VALUE>e fann pur 'e strunz</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e fann pur' e strunz'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a576" ANNOTATION_REF="a575">
-                <ANNOTATION_VALUE>t'(fann 'o pacch'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>t'fann' o pacc'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3115,7 +3115,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a604" ANNOTATION_REF="a603">
-                <ANNOTATION_VALUE>tipo xxx [è]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tipo xxx [eh]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3185,17 +3185,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a748" ANNOTATION_REF="a747">
-                <ANNOTATION_VALUE>che loro prima di entra' nella guida michelin (.) facevano casino, facevano ammunina, erano proprio veraci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che loro prima di entra' nella guida michelin (.) facevano casino, facevano ammuina, erano popo veraci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a750" ANNOTATION_REF="a749">
-                <ANNOTATION_VALUE>però eano prorio veraci, (.) da come so entrati nella guida michelin,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però erano popo veraci, (.) da come so' entrati nella guida michelin,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a752" ANNOTATION_REF="a751">
-                <ANNOTATION_VALUE>hanno iniziato a fa ammunina il doppio per poter vendere ai turisti, la veracità napoletana.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>hanno iniziato a fa ammuina il doppio per poter vendere ai turisti, la veracità napoletana.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3230,7 +3230,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a798" ANNOTATION_REF="a797">
-                <ANNOTATION_VALUE>[no no] no è gusto che sia così deve dura' mezzora,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no no] no è giusto che sia così deve dura' mezz'ora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3380,7 +3380,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a944" ANNOTATION_REF="a943">
-                <ANNOTATION_VALUE>[ma dov~] c'è parlami di più di questa casa perché non [mi ricor~] cioè mi ricordo che ti sei fa~ messa a vivere con lui anzitut[to]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma dov~] c(io)è parlami di più di questa casa perché non [mi ricor~] cioè mi ricordo che ti sei fa~ messa a vivere con lui anzitut[to]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3435,7 +3435,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1022" ANNOTATION_REF="a1021">
-                <ANNOTATION_VALUE>appienn a giurisprudenz e piglj 'a zapp'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>appienn a giurisprudenz e piglj' a zapp'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3460,12 +3460,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1058" ANNOTATION_REF="a1057">
-                <ANNOTATION_VALUE>[si]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1066" ANNOTATION_REF="a1065">
-                <ANNOTATION_VALUE>[e] mi sa pur io, c'è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e] mi sa pur io, c(io)è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3485,7 +3485,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1082" ANNOTATION_REF="a1081">
-                <ANNOTATION_VALUE>c'è ti fai camminare in faccia le lumache poi fai [bssssss]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è ti fai camminare in faccia le lumache poi fai [bssssss]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3515,7 +3515,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1124" ANNOTATION_REF="a1123">
-                <ANNOTATION_VALUE>e mo da quanto temo è che stai vivendo con mauri: nella casa vigna?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e mo da quanto tempo è che stai vivendo con mauri: nella casa vigna?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3635,12 +3635,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1278" ANNOTATION_REF="a1277">
-                <ANNOTATION_VALUE>ma è piccoletto c'è ce l'hai [da poco],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma è piccoletto c(io)è ce l'hai [da poco],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1284" ANNOTATION_REF="a1283">
-                <ANNOTATION_VALUE>ma sai s'(è divertito abbastanza. no no grazie.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma sai s'è divertito abbastanza. no no grazie.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3670,7 +3670,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1322" ANNOTATION_REF="a1321">
-                <ANNOTATION_VALUE>si vabbè poi [appunto]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì vabbè poi [appunto]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3685,7 +3685,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1338" ANNOTATION_REF="a1337">
-                <ANNOTATION_VALUE>no vabbè ma cioè figurati non lo devi di a me che io dopo una settimana che sto a napoli già inizio,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no vabbè ma cioè figurati non lo devi di' a me che io dopo una settimana che sto a napoli già inizio,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3695,7 +3695,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1342" ANNOTATION_REF="a1341">
-                <ANNOTATION_VALUE>perché appunto sì ti voglio bene mamma tutte cose però mo so tre anni e mezzo che vivo da sola,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché appunto sì ti voglio bene mamma tutte cose però mo so' tre anni e mezzo che vivo da sola,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3710,7 +3710,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1370" ANNOTATION_REF="a1369">
-                <ANNOTATION_VALUE>[vabbè]quella lì si può fare anche con [calma],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vabbè] quella lì si può fare anche con [calma],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3725,12 +3725,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1392" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>[si eh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì eh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1394" ANNOTATION_REF="a1393">
-                <ANNOTATION_VALUE>ma la cucina ve la dovete pagà voi? si eh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma la cucina ve la dovete paga' voi? sì eh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3810,7 +3810,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1486" ANNOTATION_REF="a1485">
-                <ANNOTATION_VALUE>si:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3850,7 +3850,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1562" ANNOTATION_REF="a1561">
-                <ANNOTATION_VALUE>mh no ma io mi ricordo appunto quando decisi di non darlo più e di darlo direttamente a setembre,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh no ma io mi ricordo appunto quando decisi di non darlo più e di darlo direttamente a settembre,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3880,7 +3880,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1580" ANNOTATION_REF="a1579">
-                <ANNOTATION_VALUE>eh ho ripreso, non so come: (.) devo fa per di sto~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ho ripreso, non so come: (.) devo fa' per di' sto~</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -6474,7 +6474,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>[con] mattia:, giuliana, e deve venie un altro coinquilino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[con] mattia:, giuliana, e deve venire un altro coinquilino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6534,7 +6534,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a80" ANNOTATION_REF="a79">
-                <ANNOTATION_VALUE>so le solite restrizioni::, il solito::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>so~ le solite restrizioni::, il solito::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6649,17 +6649,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>funziona tutto n ci s~ scarafaggi c'è è importante sta cosa cioè metti ch[e::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>funziona tutto n~ ci s~ scarafaggi c(io)è è importante sta cosa cioè metti ch[e::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a140" ANNOTATION_REF="a139">
-                <ANNOTATION_VALUE>[eh capi~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh capi']</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a142" ANNOTATION_REF="a141">
-                <ANNOTATION_VALUE>eh capi comunque è una casa vecchia però:: cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh capi' comunque è una casa vecchia però:: cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6829,7 +6829,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a229">
-                <ANNOTATION_VALUE>il [pittbull mi chiama~ mi chiamava]no il pittbull che poi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il [pitbull mi chiama~ mi chiamava]no il pitbull che poi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6849,7 +6849,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a244" ANNOTATION_REF="a243">
-                <ANNOTATION_VALUE>sono il vero pittbull esatto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono il vero pitbull esatto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6864,7 +6864,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>e quidi ovviamente nessuno faceva goal perché c'ero io che tranciavo gli stinchi a tutti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quindi ovviamente nessuno faceva goal perché c'ero io che tranciavo gli stinchi a tutti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6929,7 +6929,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a288" ANNOTATION_REF="a287">
-                <ANNOTATION_VALUE>avevano rist~ c'è stavano ristrutturando tutto:: han[no::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>avevano rist~ c(io)è stavano ristrutturando tutto:: han[no::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7024,7 +7024,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a350" ANNOTATION_REF="a349">
-                <ANNOTATION_VALUE>dopo di che:: lui ha vissuto nella casa affianco alla mia perché l~ tipo::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dopo di che:: lui ha vissuto nella casa a fianco alla mia perché l~ tipo::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7059,7 +7059,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a366" ANNOTATION_REF="a365">
-                <ANNOTATION_VALUE>una e me una a mia sorella,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>una a me una a mia sorella,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7069,7 +7069,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a370" ANNOTATION_REF="a369">
-                <ANNOTATION_VALUE>per diciamo un distacco meno traumatico hanno deciso vabbè facciamo vive' a papà là</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per diciamo un distacco meno traumatico hanno deciso vabbe facciamo vive' a papà là</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7119,12 +7119,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a406" ANNOTATION_REF="a405">
-                <ANNOTATION_VALUE>fidanzato con la tipa con cui ha preso casa (.) a @nomeluogo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>fidanzato con la tipa con cui ha preso casa (.) a @nomeluogo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a408" ANNOTATION_REF="a407">
-                <ANNOTATION_VALUE>che io ho visto una sola volta nella ia vit~ no due volte nella mia [vita]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che io ho visto una sola volta nella mia vit~ no due volte nella mia [vita]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7159,7 +7159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>e l'ho vista una volta perché m'(ha portato lei,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e l'ho vista una volta perché m'ha portato lei,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7194,12 +7194,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a448" ANNOTATION_REF="a447">
-                <ANNOTATION_VALUE>e poi vabbè ho vissuto: no a potenza solo là in quei due posti,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi vabbe ho vissuto: no a potenza solo là in quei due posti,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a450" ANNOTATION_REF="a449">
-                <ANNOTATION_VALUE>però c'erano dei pariodi: lunghissimi in cui che so mi trasferivo da mia zia:, vabbè solite cose</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però c'erano dei periodi: lunghissimi in cui che so mi trasferivo da mia zia:, vabbè solite cose</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7264,7 +7264,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a492" ANNOTATION_REF="a491">
-                <ANNOTATION_VALUE>abbiamo vissuto prima in una casa che:: era in un quartiere bellissimo:: sto quartiere strazingro::,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>abbiamo vissuto prima in una casa che:: era in un quartiere bellissimo:: sto quartiere stra zingaro::,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7304,7 +7304,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a508" ANNOTATION_REF="a507">
-                <ANNOTATION_VALUE>ste persone adulte vestite malissimo che::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>'ste persone adulte vestite malissimo che::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7319,7 +7319,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a516" ANNOTATION_REF="a515">
-                <ANNOTATION_VALUE>un po' si</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7344,7 +7344,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a528" ANNOTATION_REF="a527">
-                <ANNOTATION_VALUE>[cioè non] mi (.) son molto chiusi c'è i palermitani io mo non vorrei cioè non voglio parlà a luoghi comuni però insomma per la mia esperienza se ti devo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè non] mi (.) son molto chiusi c(io)è i palermitani io mo non vorrei cioè non voglio parla' a luoghi comuni però insomma per la mia esperienza se ti devo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7354,7 +7354,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a532" ANNOTATION_REF="a531">
-                <ANNOTATION_VALUE>cioè m'(è sembrato veramente:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè m'è sembrato veramente:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7434,7 +7434,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a572" ANNOTATION_REF="a571">
-                <ANNOTATION_VALUE>capito:: così c'è: un atteggiamento proprio del cazzo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>capito:: così c(io)è un atteggiamento proprio del cazzo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7454,12 +7454,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a584" ANNOTATION_REF="a583">
-                <ANNOTATION_VALUE>tutto gli è dovuto poi capito cioè i na~ i napoletani in realtà c'è son molto::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutto gli è dovuto poi capito cioè i na~ i napoletani in realtà c(io)è son molto::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a586" ANNOTATION_REF="a585">
-                <ANNOTATION_VALUE>cioè so accoglienti comunque si ti fottono pure, soprattutto se sei americano già,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè so' accoglienti comunque sì ti fottono pure, soprattutto se sei americano già,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7474,12 +7474,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a592" ANNOTATION_REF="a591">
-                <ANNOTATION_VALUE>so accoglienti capito invece a loro,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>so' accoglienti capito invece a loro,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a594" ANNOTATION_REF="a593">
-                <ANNOTATION_VALUE>so schivi appunto non::,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>so' schivi appunto non::,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7494,12 +7494,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a602" ANNOTATION_REF="a601">
-                <ANNOTATION_VALUE>no veramente.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no veramente. ma</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a606" ANNOTATION_REF="a605">
-                <ANNOTATION_VALUE>[cioè] nonostante sei una città di mare::, frequentatissima</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè] nonostante sia una città di mare::, frequentatissima</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7509,7 +7509,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a610" ANNOTATION_REF="a609">
-                <ANNOTATION_VALUE>strafrequenato in ogni momento dell'anno::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>strafrequentato in ogni momento dell'anno::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7539,7 +7539,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a624" ANNOTATION_REF="a623">
-                <ANNOTATION_VALUE>e::: e basta cioè conta solamente quello dopo di che non hanno interessa in nessun tipo di legame con te perché loro vogliono il profitto punto e basta.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: e basta cioè conta solamente quello dopo di che non gli interessa in nessun tipo di legame con te perché loro vogliono il profitto punto e basta.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7554,7 +7554,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a630" ANNOTATION_REF="a629">
-                <ANNOTATION_VALUE>ogni gio:rno a partire dai commercianti e a finire ai coinqili[ni::]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ogni gio:rno a partire dai commercianti e a finire ai coinquili[ni::]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7584,7 +7584,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a646" ANNOTATION_REF="a645">
-                <ANNOTATION_VALUE>che si erano tranquilli però boh un po'::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che sì erano tranquilli però boh un po'::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7614,7 +7614,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a662" ANNOTATION_REF="a661">
-                <ANNOTATION_VALUE>quindi capito cioè no:i xxx da dove vieni da potenza ah beh ma sei di passa~ c'è loro non concepiscono proprio che uno possa andare lì a vivere,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi capito cioè no:i xxx da dove vieni da potenza ah beh ma sei di passa~ c(io)è loro non concepiscono proprio che uno possa andare lì a vivere,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7629,7 +7629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a668" ANNOTATION_REF="a667">
-                <ANNOTATION_VALUE>a farmi sentire a casa capito (.) cioè mi fi senti sempre un estraneo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a farmi sentire a casa capito (.) cioè mi fai sentì sempre un estraneo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7674,7 +7674,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a692" ANNOTATION_REF="a691">
-                <ANNOTATION_VALUE>si anche perché abito nel mercato cioè mi vedi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì anche perché abito nel mercato cioè mi vedi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7694,7 +7694,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>sì (.) mo non vorrei di~ (.) sì.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì (.) mo non vorrei di' (.) sì.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7749,7 +7749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a728" ANNOTATION_REF="a727">
-                <ANNOTATION_VALUE>cioè e ovvio che c'è meno affluenza quindi è normale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè è ovvio che c'è meno affluenza quindi è normale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7789,7 +7789,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a756" ANNOTATION_REF="a755">
-                <ANNOTATION_VALUE>[sì. sì capi~] diventano antipatici o anche perché cioè::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì. sì capi'] diventano antipatici o anche perché cioè::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7814,7 +7814,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a766" ANNOTATION_REF="a765">
-                <ANNOTATION_VALUE>vabbè c'è ci sta comunque sei nel profondo sud,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè c(io)è ci sta comunque sei nel profondo sud,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7919,7 +7919,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a886" ANNOTATION_REF="a885">
-                <ANNOTATION_VALUE>si</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7954,7 +7954,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a914" ANNOTATION_REF="a913">
-                <ANNOTATION_VALUE>[in rea]ltà è tutta [una copertura questo~ questo mio] astio la mia acidità è solo una copertura perché qua sotto ci stiamo facendo piedino</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[in rea]ltà è tutta [una copertura questo questo mio] astio la mia acidità è solo una copertura perché qua sotto ci stiamo facendo piedino</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8134,7 +8134,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1024" ANNOTATION_REF="a1023">
-                <ANNOTATION_VALUE>ma si ma poi capito sono so' sempre stata na contadina::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma sì ma poi capito sono so' sempre stata 'na contadina::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8159,7 +8159,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1038" ANNOTATION_REF="a1037">
-                <ANNOTATION_VALUE>le metti le poui sia vende' che poi giù se le mangiano,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>le metti le puoi sia vende' che poi giù se le mangiano,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8169,7 +8169,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1044" ANNOTATION_REF="a1043">
-                <ANNOTATION_VALUE>no non s'(abbuffano però comunque cioè::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no non s'abbuffano però comunque cioè::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8194,7 +8194,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1056" ANNOTATION_REF="a1055">
-                <ANNOTATION_VALUE>capi' cioè ci sta. e fess' (.) eh eh capit'?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>capi' cioè ci sta. e fess' [(.)] eh eh capit'?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8219,12 +8219,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1070" ANNOTATION_REF="a1069">
-                <ANNOTATION_VALUE>però cioè se cioè credo che per la bava di lumaca non ci siano dei trattamenti particolari c'è::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però cioè se cioè credo che per la bava di lumaca non ci siano dei trattamenti particolari cioè::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1072" ANNOTATION_REF="a1071">
-                <ANNOTATION_VALUE>c'è dovrai mettere [solamente dei conserva~] un po' di conservanti ma neanche</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>c(io)è dovrai mettere [solamente dei conserva~] un po' di conservanti ma neanche</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8289,7 +8289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1116" ANNOTATION_REF="a1115">
-                <ANNOTATION_VALUE>e poi ti~ c'è [xxx tipo tutti]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e poi ti~ c(io)è [xxx tipo tutti]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8299,17 +8299,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1122" ANNOTATION_REF="a1121">
-                <ANNOTATION_VALUE>cioè: sapevo che era così poi ovviamente nel momento in cui dovesse partire sto progetto ci inormeremo cioè ci</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè: sapevo che era così poi ovviamente nel momento in cui dovesse partire sto progetto ci informeremo cioè ci</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1126" ANNOTATION_REF="a1125">
-                <ANNOTATION_VALUE>no:: che:: e maga:ri là è un disastro quella casa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no:: che:: è maga:ri là è un disastro quella casa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1130" ANNOTATION_REF="a1129">
-                <ANNOTATION_VALUE>per quello t'(ho detto che quella è la casa del futuro perché</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per quello t'ho detto che quella è la casa del futuro perché</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8369,7 +8369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1170" ANNOTATION_REF="a1169">
-                <ANNOTATION_VALUE>[no è stra]bello abbiamo visto delle immagini su internet so belle, se lasci il soffitto bianco tutto intorno rosso è strabello,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no è stra]bello abbiamo visto delle immagini su internet so' belle, se lasci il soffitto bianco tutto intorno rosso è strabello,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8394,7 +8394,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1180" ANNOTATION_REF="a1179">
-                <ANNOTATION_VALUE>sono:: arancioni</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono:: arancioni,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8514,7 +8514,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1248" ANNOTATION_REF="a1247">
-                <ANNOTATION_VALUE>mado: no vabbè le porte non ci sono solamente al piano di sopra, al piano di sotto ci sono</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mado': no vabbè le porte non ci sono solamente al piano di sopra, al piano di sotto ci sono</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8529,7 +8529,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1256" ANNOTATION_REF="a1255">
-                <ANNOTATION_VALUE>xxx per di di jack russel che forse mi madre che forse mi madre se ne vuole liberare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxx per di di jack russel che forse mi' madre che forse mi' madre se ne vuole liberare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8564,7 +8564,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1280" ANNOTATION_REF="a1279">
-                <ANNOTATION_VALUE>[è piccolo] si però capito è già accoppiato due volte,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è piccolo] sì però capito si è già accoppiato due volte,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8649,7 +8649,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1330" ANNOTATION_REF="a1329">
-                <ANNOTATION_VALUE>[per quanto mia mamma veramente è una] persona più:: tranquilla di questo mondo c'è in senso che::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per quanto mia mamma veramente è una] persona più:: tranquilla di questo mondo c(io)è in senso che::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8709,7 +8709,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1366" ANNOTATION_REF="a1365">
-                <ANNOTATION_VALUE>tanto vabbè oddio in realtà (.) cioè da mettere il letto appunto,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tanto vabbè oddio in realtà (.) cioè c'è da mettere il letto appunto,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8819,7 +8819,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1430" ANNOTATION_REF="a1429">
-                <ANNOTATION_VALUE>e lui non sapeva pittare bene quindi li ho insegnato si fa così così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lui non sapeva pittare bene quindi gli ho insegnato si fa così così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8914,7 +8914,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1534" ANNOTATION_REF="a1533">
-                <ANNOTATION_VALUE>no a me non m'(è piaciuto per niente infatti ogni pomeriggio che uscivo per studia',</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no a me non m'è piaciuto per niente infatti ogni pomeriggio che uscivo per studia',</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9262,7 +9262,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a862" ANNOTATION_REF="a861">
-                <ANNOTATION_VALUE>ti posso chiedere un po' di tabacco del frattempo prima che inizi?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ti posso chiedere un po' di tabacco nel frattempo prima che inizi?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

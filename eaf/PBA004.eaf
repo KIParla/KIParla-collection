@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-18T15:27:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:25+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PBA004.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PBA004.mp3" />
     </HEADER>
@@ -6940,7 +6940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1638" ANNOTATION_REF="a1637">
-                <ANNOTATION_VALUE>la~ tornare la sera tardi un minimo ovunque (.) [mi] dà:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la~ tornare la sera tardi un minimo ovunque [(.) mi] dà:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7690,7 +7690,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2778" ANNOTATION_REF="a2777">
-                <ANNOTATION_VALUE>[aspe'] (.) troppi simili sti: sti termini</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[aspe' (.)] troppi simili sti: sti termini</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8260,7 +8260,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3530" ANNOTATION_REF="a3529">
-                <ANNOTATION_VALUE>[l'invi]dia (.) [quella g]i[usta]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[l'invi]dia [(.) quella g]i[usta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14014,7 +14014,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1336" ANNOTATION_REF="a1335">
-                <ANNOTATION_VALUE>ehm (.) [non è propr~ è un] (.) trenino su~ sulle ruote &gt;cioè&lt; non è: proprio un [treno: coi] binari e tutto no no no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm [(.) non è propr~ è un] (.) trenino su~ sulle ruote &gt;cioè&lt; non è: proprio un [treno: coi] binari e tutto no no no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14334,7 +14334,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1510" ANNOTATION_REF="a1509">
-                <ANNOTATION_VALUE>[vabbè] (.) quello è tutta una parte se~ se~ assestante però &gt;si diciamo&lt; ehm ri~ ritornando all'argomento principale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[vabbè (.)] quello è tutta una parte se~ se~ assestante però &gt;si diciamo&lt; ehm ri~ ritornando all'argomento principale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19163,7 +19163,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2818" ANNOTATION_REF="a2817">
-                <ANNOTATION_VALUE>[io invece] (.) a me lucio dalla non piace devo essere molto sincera</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[io invece (.)] a me lucio dalla non piace devo essere molto sincera</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

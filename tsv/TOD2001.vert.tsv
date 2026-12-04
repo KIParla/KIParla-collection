@@ -1952,8 +1952,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 200-7	TO999	200	_	_	7	t[ua	tua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	1-3(41)
 200-8	TO999	200	_	_	8	cas]a	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(41)
 200-9	TO999	200	_	_	9	[quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(42)
-200-10	TO999	200	_	_	10	dove]	dove	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(42)
-200-11	TO999	200	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+200-10	TO999	200	_	_	10	dove	dove	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(42)
+200-11	TO999	200	_	_	11	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(42)
 200-12	TO999	200	_	_	12	vorresti	vorresti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 200-13	TO999	200	_	_	13	vivere	vivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 200-14	TO999	200	_	_	14	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3329,8 +3329,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 343-12	TO999	343	_	_	12	ma,	ma	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1155.171	_	_	_	_
 344-0	TO999	344	_	_	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=1155.376	_	_	_	_
 344-1	TO999	344	_	_	1	volta	volta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-344-2	TO999	344	_	_	2	[poi]	poi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(75)
-344-3	TO999	344	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+344-2	TO999	344	_	_	2	[poi	poi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(75)
+344-3	TO999	344	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(75)
 344-4	TO999	344	_	_	4	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 344-5	TO999	344	_	_	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 344-6	TO999	344	_	_	6	resto:	resto	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_

@@ -4835,8 +4835,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 870-3	BOI105	870	_	_	3	allenatore	allenatore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 870-4	BOI105	870	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 870-5	BOI105	870	_	_	5	riusciva	riusciva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-870-6	BOI105	870	_	_	6	[più]	più	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(238)
-870-7	BOI105	870	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+870-6	BOI105	870	_	_	6	[più	più	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(238)
+870-7	BOI105	870	_	_	7	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(238)
 870-8	BOI105	870	_	_	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 870-9	BOI105	870	_	_	9	seguirmi	seguirmi	_	_	_	_	_	linguistic	_	_	_	End=2215.671	_	_	_	_
 871-0	BOR034	871	_	_	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=2214.5|End=2214.873	_	_	_	0-4(238)

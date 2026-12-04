@@ -1549,7 +1549,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 231-0	TO058	231	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=475.645	_	_	_	_
 231-1	TO058	231	_	_	1	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-2	TO058	231	_	_	2	amatrice	amatrice	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-231-3	TO058	231	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+231-3	TO058	231	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(81)
 231-4	TO058	231	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-5	TO058	231	_	_	5	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 231-6	TO058	231	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3991,7 +3991,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 501-0	TO071	501	_	_	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=1180.398	_	_	_	_
 501-1	TO071	501	_	_	1	sette	sette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 501-2	TO071	501	_	_	2	anni	anni	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-501-3	TO071	501	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+501-3	TO071	501	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(167)
 501-4	TO071	501	_	_	4	eh,	eh	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1181.924	_	_	_	_
 502-0	TO057	502	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1181.467|End=1181.702	_	_	_	0-2(167)
 503-0	TO071	503	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1182.774	_	_	_	_
@@ -5804,8 +5804,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 726-14	TO057	726	_	_	14	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 726-15	TO057	726	_	_	15	[(bon)].	bon	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1811.058	_	_	0-3(0)	0-3(224)
 727-0	TO071	727	_	_	0	[okay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1810.307|End=1811.05	_	_	_	0-4(224)
-728-0	TO057	728	_	_	0	[e:::h]	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1811.741	0x3	_	_	0-2(225)
-728-1	TO057	728	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+728-0	TO057	728	_	_	0	[e:::h	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1811.741	0x3	_	_	0-2(225)
+728-1	TO057	728	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(225)
 728-2	TO057	728	_	_	2	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 728-3	TO057	728	_	_	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 728-4	TO057	728	_	_	4	mese	mese	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7016,8 +7016,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 875-0	TO071	875	_	_	0	[s~	s~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2189.214	_	_	_	0-2(256)
 875-1	TO071	875	_	_	1	<se]paratament[e>	separatamente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-13	_	0-2(256),12-13(257)
 875-2	TO071	875	_	_	2	diciamo].	diciamo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2191.034	_	_	_	0-7(257)
-876-0	TO058	876	_	_	0	[sep~]	sep~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=2190.525	_	_	_	0-4(257)
-876-1	TO058	876	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+876-0	TO058	876	_	_	0	[sep~	sep~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=2190.525	_	_	_	0-4(257)
+876-1	TO058	876	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(257)
 876-2	TO058	876	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 876-3	TO058	876	_	_	3	separatamente	separatamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 876-4	TO058	876	_	_	4	però:	però	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -7841,7 +7841,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 970-4	TO058	970	_	_	4	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 970-5	TO058	970	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 970-6	TO058	970	_	_	6	più	più	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-970-7	TO058	970	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+970-7	TO058	970	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(286)
 970-8	TO058	970	_	_	8	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 970-9	TO058	970	_	_	9	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 970-10	TO058	970	_	_	10	nonna	nonna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8617,8 +8617,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1051-0	TO057	1051	_	_	0	[yes]	yes	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2642.911	_	_	_	0-3(316)
 1051-1	TO057	1051	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1051-2	TO057	1051	_	_	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2644.417	_	_	_	_
-1052-0	TO057	1052	_	_	0	[esa~]	esa~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=2645.544	_	_	_	0-4(317)
-1052-1	TO057	1052	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1052-0	TO057	1052	_	_	0	[esa~	esa~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=2645.544	_	_	_	0-4(317)
+1052-1	TO057	1052	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(317)
 1052-2	TO057	1052	_	_	2	esatto.	esatto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2647.566	_	_	_	_
 1053-0	TO071	1053	_	_	0	eh.	eh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2647.638|End=2647.872	_	_	_	_
 1054-0	TO057	1054	_	_	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2648.338	0x2	_	_	_
@@ -9065,7 +9065,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1113-3	TO057	1113	_	_	3	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(543)
 1113-4	TO057	1113	_	_	4	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(543)
 1113-5	TO057	1113	_	_	5	giù:	giù	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	0-3(543)
-1113-6	TO057	1113	_	_	6	{ride)]).	{ride.	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2812.365	_	_	_	X(543)
+1113-6	TO057	1113	_	_	6	{ride)]).	{ride.	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2812.365	_	_	_	0-6(543)
 1114-0	TO071	1114	_	_	0	[a:h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2809.602	0x1	_	_	0-2(543)
 1114-1	TO071	1114	_	_	1	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(543)
 1114-2	TO071	1114	_	_	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(543)
@@ -11909,8 +11909,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1503-10	TO071	1503	_	_	10	capirlo.	capirlo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3725.605	_	_	_	_
 1504-0	TO057	1504	_	_	0	te	te	_	_	_	_	_	linguistic	_	_	_	Begin=3725.609	_	_	_	_
 1504-1	TO057	1504	_	_	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1504-2	TO057	1504	_	_	2	[dico]	dico	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(436)
-1504-3	TO057	1504	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1504-2	TO057	1504	_	_	2	[dico	dico	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(436)
+1504-3	TO057	1504	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(436)
 1504-4	TO057	1504	_	_	4	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1504-5	TO057	1504	_	_	5	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1504-6	TO057	1504	_	_	6	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12040,8 +12040,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1520-0	TO057	1520	_	_	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=3771.385	_	_	_	_
 1520-1	TO057	1520	_	_	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1520-2	TO057	1520	_	_	2	schema	schema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1520-3	TO057	1520	_	_	3	caci:[k]	cacik	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	4-5(439)
-1520-4	TO057	1520	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1520-3	TO057	1520	_	_	3	caci:[k	cacik	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x1	_	_	4-5(439)
+1520-4	TO057	1520	_	_	4	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(439)
 1520-5	TO057	1520	_	_	5	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1520-6	TO057	1520	_	_	6	consonante	consonante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1520-7	TO057	1520	_	_	7	vocale,	vocale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3774.796	_	_	_	_
@@ -12070,7 +12070,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1527-2	TO057	1527	_	_	2	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1527-3	TO057	1527	_	_	3	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1527-4	TO057	1527	_	_	4	kavi::r	kavir	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	3x2	_	_	_
-1527-5	TO057	1527	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1527-5	TO057	1527	_	_	5	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(442)
 1527-6	TO057	1527	_	_	6	grami::l,	gramil	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3785.0	4x2	_	_	_
 1528-0	TO071	1528	_	_	0	[mhmh].	mhmh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=3783.801|End=3784.077	_	_	_	0-4(442)
 1529-0	TO057	1529	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=3786.017	_	_	_	_
@@ -12174,8 +12174,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1542-3	TO058	1542	_	_	3	real[tà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-6(449)
 1542-4	TO058	1542	_	_	4	vorre]:i	vorrei	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	0-5(449)
 1542-5	TO058	1542	_	_	5	farlo	farlo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1542-6	TO058	1542	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1542-7	TO058	1542	_	_	7	[ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(447)
+1542-6	TO058	1542	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(447)
+1542-7	TO058	1542	_	_	7	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(447)
 1542-8	TO058	1542	_	_	8	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(447)
 1542-9	TO058	1542	_	_	9	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(447)
 1542-10	TO058	1542	_	_	10	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12353,8 +12353,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1568-10	TO071	1568	_	_	10	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1568-11	TO071	1568	_	_	11	vuoi::	vuoi	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
 1568-12	TO071	1568	_	_	12	te::	te	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x2	_	_	_
-1568-13	TO071	1568	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1568-14	TO071	1568	_	_	14	[te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(458)
+1568-13	TO071	1568	_	_	13	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(458)
+1568-14	TO071	1568	_	_	14	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(458)
 1568-15	TO071	1568	_	_	15	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(458)
 1568-16	TO071	1568	_	_	16	do]	do	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(458)
 1568-17	TO071	1568	_	_	17	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12721,8 +12721,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1626-1	TO058	1626	_	_	1	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(478)
 1626-2	TO058	1626	_	_	2	rag]ione	ragione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(478)
 1626-3	TO058	1626	_	_	3	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1626-4	TO058	1626	_	_	4	[uno]	uno	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(479)
-1626-5	TO058	1626	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1626-4	TO058	1626	_	_	4	[uno	uno	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-3(479)
+1626-5	TO058	1626	_	_	5	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(479)
 1626-6	TO058	1626	_	_	6	[uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(480)
 1626-7	TO058	1626	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(480)
 1626-8	TO058	1626	_	_	8	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(480)

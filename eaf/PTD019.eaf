@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-18T15:27:37+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:34+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PTD019.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PTD019.mp3" />
     </HEADER>
@@ -6029,7 +6029,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a242" ANNOTATION_REF="a241">
-                <ANNOTATION_VALUE>coordinati da (.) un: cosiddetto call center (.) e:: che,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>coordinati da (.) un: cosiddetto call center [(.)] e:: che,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6064,7 +6064,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a268" ANNOTATION_REF="a267">
-                <ANNOTATION_VALUE>e comunica le notifiche non solo tramite mail ma anche: (.) con telegram.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e comunica le notifiche non solo tramite mail ma anche: [(.)] con telegram.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6199,7 +6199,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a420" ANNOTATION_REF="a419">
-                <ANNOTATION_VALUE>(cosa? (.) [no vabbè ade~])</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(cosa? [(.) no vabbè ade~])</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6224,12 +6224,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a436" ANNOTATION_REF="a435">
-                <ANNOTATION_VALUE>cioè acca ventiquattro di qualsiasi cosa tu avessi fatto [cioè] (.) neanche un dottore.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè acca ventiquattro di qualsiasi cosa tu avessi fatto [cioè (.)] neanche un dottore.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a442" ANNOTATION_REF="a441">
-                <ANNOTATION_VALUE>[cioè i] dottori sabato e domenica non lavorano io:: a volte lavoravo (.) [(cioè)].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cioè i] dottori sabato e domenica non lavorano io:: a volte lavoravo [(.) (cioè)].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6369,7 +6369,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a580" ANNOTATION_REF="a579">
-                <ANNOTATION_VALUE>m:::h cioè anche parlando con molte persone c'è (.) la creatività (.) [ci] sono le idee,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:::h cioè anche parlando con molte persone c'è (.) la creatività [(.) ci] sono le idee,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6914,7 +6914,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1170" ANNOTATION_REF="a1169">
-                <ANNOTATION_VALUE>[ma al]camo:: in sicilia ha più abitan[ti] (.) ((ride)) ma sì alcamo penso che f[accia],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma al]camo:: in sicilia ha più abitan[ti (.)] ((ride)) ma sì alcamo penso che f[accia],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6959,7 +6959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1212" ANNOTATION_REF="a1211">
-                <ANNOTATION_VALUE>in california non è che sia così tanto: comunque: cioè che ci sia questa grossa densità di popolazione cioè (.) [ne~ nella baia],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in california non è che sia così tanto: comunque: cioè che ci sia questa grossa densità di popolazione cioè [(.) ne~ nella baia],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6979,7 +6979,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1230" ANNOTATION_REF="a1229">
-                <ANNOTATION_VALUE>molto: molto di san francisco soprattutto all'inizio nella parte:: sud (.) e: m:h città dormitorio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>molto: molto di san francisco soprattutto all'inizio nella parte:: sud [(.)] e: m:h città dormitorio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7039,7 +7039,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1280" ANNOTATION_REF="a1279">
-                <ANNOTATION_VALUE>e: santa cruz (.) [dove] c'è l'università,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: santa cruz [(.) dove] c'è l'università,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7529,7 +7529,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1742" ANNOTATION_REF="a1741">
-                <ANNOTATION_VALUE>e magari:: cioè: ragionato (.) [cioè] qui si discute,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e magari:: cioè: ragionato [(.) cioè] qui si discute,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7609,7 +7609,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1782" ANNOTATION_REF="a1781">
-                <ANNOTATION_VALUE>reale no? (.) cioè comunque è un fenomeno che c'è,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>reale no? [(.)] cioè comunque è un fenomeno che c'è,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7744,7 +7744,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1974" ANNOTATION_REF="a1973">
-                <ANNOTATION_VALUE>[perché] mia moglie: lavora a milano e quindi (.) [era mol]to comodo per lei.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[perché] mia moglie: lavora a milano e quindi [(.) era mol]to comodo per lei.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7844,7 +7844,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2142" ANNOTATION_REF="a2141">
-                <ANNOTATION_VALUE>e::h l'a~ l'anno scor[so (no)]? eh si (.) [mhmh no no sì l'anno],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h l'a~ l'anno scor[so (no)]? eh si [(.) mhmh no no sì l'anno],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7989,7 +7989,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2394" ANNOTATION_REF="a2393">
-                <ANNOTATION_VALUE>[però comunque no] qui intorno:: no (.) [(°al]meno°),</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[però comunque no] qui intorno:: no [(.) (°al]meno°),</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8509,7 +8509,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3186" ANNOTATION_REF="a3185">
-                <ANNOTATION_VALUE>[quindi] (.) mi xx proprio il:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[quindi] [(.)] mi xx proprio il:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10618,7 +10618,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a378" ANNOTATION_REF="a377">
-                <ANNOTATION_VALUE>mh sì almeno tre anni nei weekend come:: barista (.) poi cameriere,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh sì almeno tre anni nei weekend come:: barista [(.)] poi cameriere,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10888,7 +10888,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a804" ANNOTATION_REF="a803">
-                <ANNOTATION_VALUE>e:: di tornare::: dalle mie parti (.) [mettiamo]la così.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:: di tornare::: dalle mie parti [(.) mettiamo]la così.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10958,7 +10958,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1128" ANNOTATION_REF="a1127">
-                <ANNOTATION_VALUE>[no:: no xxx] (.) parma ne ha di più.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no:: no xxx (.)] parma ne ha di più.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10998,12 +10998,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1408" ANNOTATION_REF="a1407">
-                <ANNOTATION_VALUE>prima vivevo a:ppunto in provincia di novara a pettenasco sul lago d'orta (.) dove ho vissuto fino a:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prima vivevo a:ppunto in provincia di novara a pettenasco sul lago d'orta [(.)] dove ho vissuto fino a:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1412" ANNOTATION_REF="a1411">
-                <ANNOTATION_VALUE>diciott'anni [diciannove a]nni finito il liceo: (.) [quindi:] sì semplice.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>diciott'anni [diciannove a]nni finito il liceo: [(.) quindi:] sì semplice.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11543,7 +11543,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2288" ANNOTATION_REF="a2287">
-                <ANNOTATION_VALUE>e::: (.) droga (.) per esempio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: [(.)] droga (.) per esempio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12178,12 +12178,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2988" ANNOTATION_REF="a2987">
-                <ANNOTATION_VALUE>(questa non va bene? (.) [in teoria]?)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(questa non va bene? [(.) in teoria]?)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2992" ANNOTATION_REF="a2991">
-                <ANNOTATION_VALUE>[così non] (.) poss~ es[a~ (.) poss:o:] (.) non (.) cioè posso scegliere cosa: [ascoltare e non non asc~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[così non (.)] poss~ es[a~ (.) poss:o:] (.) non (.) cioè posso scegliere cosa: [ascoltare e non non asc~]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16541,7 +16541,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a136" ANNOTATION_REF="a135">
-                <ANNOTATION_VALUE>[per ade]sso sì (.) [poi dopo],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[per ade]sso sì [(.) poi dopo],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

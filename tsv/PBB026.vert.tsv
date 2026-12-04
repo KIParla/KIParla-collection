@@ -1553,7 +1553,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 262-0	BOR031	262	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=514.553|End=514.938	_	_	_	_
 263-0	BOI094	263	_	_	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=515.01	_	_	_	_
 263-1	BOI094	263	_	_	1	giovani:	giovani	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	6x1	_	_	_
-263-2	BOI094	263	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+263-2	BOI094	263	_	_	2	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(109)
 263-3	BOI094	263	_	_	3	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 263-4	BOI094	263	_	_	4	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 263-5	BOI094	263	_	_	5	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3835,8 +3835,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 631-9	BOI094	631	_	_	9	pieni	pieni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 631-10	BOI094	631	_	_	10	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 631-11	BOI094	631	_	_	11	tre	tre	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-631-12	BOI094	631	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-631-13	BOI094	631	_	_	13	[ogni]	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(227)
+631-12	BOI094	631	_	_	12	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(227)
+631-13	BOI094	631	_	_	13	ogni]	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(227)
 631-14	BOI094	631	_	_	14	quarto	quarto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 631-15	BOI094	631	_	_	15	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 631-16	BOI094	631	_	_	16	ora	ora	_	_	_	_	_	linguistic	_	_	_	End=1310.53	_	_	_	_
@@ -3860,8 +3860,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 637-3	BOI094	637	_	_	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 637-4	BOI094	637	_	_	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 637-5	BOI094	637	_	_	5	muro	muro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-637-6	BOI094	637	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-637-7	BOI094	637	_	_	7	[n]ella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(228)
+637-6	BOI094	637	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(228)
+637-7	BOI094	637	_	_	7	n]ella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(228)
 637-8	BOI094	637	_	_	8	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 637-9	BOI094	637	_	_	9	d~	d~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 637-10	BOI094	637	_	_	10	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7696,8 +7696,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1294-3	BOR031	1294	_	_	3	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=2587.985	_	_	_	0-2(509)
 1295-0	BOI093	1295	_	_	0	[io	io	_	_	_	_	_	linguistic	_	_	_	Begin=2587.11	_	_	_	0-2(509)
 1295-1	BOI093	1295	_	_	1	sapevo	sapevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(509)
-1295-2	BOI093	1295	_	_	2	del:]	del	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x1	_	_	0-3(509)
-1295-3	BOI093	1295	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1295-2	BOI093	1295	_	_	2	del:	del	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x1	_	_	0-3(509)
+1295-3	BOI093	1295	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(509)
 1295-4	BOI093	1295	_	_	4	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1295-5	BOI093	1295	_	_	5	giocatori	giocatori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1295-6	BOI093	1295	_	_	6	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -2758,7 +2758,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 360-28	BO051	360	_	_	28	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 360-29	BO051	360	_	_	29	Budapest.	budapest	_	_	_	_	_	linguistic	_	Intonation=Falling|Volume=High	_	End=1107.87	_	_	_	_
 361-0	BO049	361	_	_	0	ecco.	ecco	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	Begin=1107.88	_	_	_	_
-361-1	BO049	361	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+361-1	BO049	361	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(87)
 361-2	BO049	361	_	_	2	bravi.	bravi	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 361-3	BO049	361	_	_	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 361-4	BO049	361	_	_	4	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

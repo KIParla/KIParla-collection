@@ -2054,7 +2054,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 304-9	TO038	304	_	_	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 304-10	TO038	304	_	_	10	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 304-11	TO038	304	_	_	11	poteva	poteva	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-304-12	TO038	304	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+304-12	TO038	304	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(77)
 304-13	TO038	304	_	_	13	utilizzare	utilizzare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 304-14	TO038	304	_	_	14	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 304-15	TO038	304	_	_	15	parola	parola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

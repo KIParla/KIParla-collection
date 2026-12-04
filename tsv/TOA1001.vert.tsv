@@ -310,7 +310,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 24-9	TO026	24	_	_	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 24-10	TO026	24	_	_	10	lavori	lavori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 24-11	TO026	24	_	_	11	recenti	recenti	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-24-12	TO026	24	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+24-12	TO026	24	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(8)
 24-13	TO026	24	_	_	13	e::h	eh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x2	_	_	_
 24-14	TO026	24	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 24-15	TO026	24	_	_	15	[scritti	scritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(9)
@@ -339,7 +339,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 27-11	TO027	27	_	_	11	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 27-12	TO027	27	_	_	12	recente	recente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 27-13	TO027	27	_	_	13	perché::	perché	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	5x2	_	_	_
-27-14	TO027	27	_	_	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+27-14	TO027	27	_	_	14	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(10)
 27-15	TO027	27	_	_	15	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 27-16	TO027	27	_	_	16	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 27-17	TO027	27	_	_	17	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -1654,7 +1654,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 146-7	TO026	146	_	_	7	miscellanea	miscellanea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-8	TO026	146	_	_	8	no?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	_	_	_	_	_
 146-9	TO026	146	_	_	9	quindi	quindi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-146-10	TO026	146	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+146-10	TO026	146	_	_	10	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(198)
 146-11	TO026	146	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-12	TO026	146	_	_	12	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-13	TO026	146	_	_	13	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1668,8 +1668,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 146-21	TO026	146	_	_	21	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 146-22	TO026	146	_	_	22	inter[no	interno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	5-7(55)
 146-23	TO026	146	_	_	23	no]?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=637.412	_	_	_	0-2(55)
-147-0	TO027	147	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=633.029|End=633.416	_	_	_	0-2(55)
-148-0	TO027	148	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=637.072|End=637.429	_	_	_	0-2(56)
+147-0	TO027	147	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=633.029|End=633.416	_	_	_	0-2(198)
+148-0	TO027	148	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=637.072|End=637.429	_	_	_	0-2(55)
 149-0	TO026	149	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=637.614	_	_	_	_
 149-1	TO026	149	_	_	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 149-2	TO026	149	_	_	2	sarà	sarà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2631,7 +2631,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 236-9	TO026	236	_	_	9	capisca	capisca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-10	TO026	236	_	_	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-11	TO026	236	_	_	11	po'	po'	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-236-12	TO026	236	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+236-12	TO026	236	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(89)
 236-13	TO026	236	_	_	13	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 236-14	TO026	236	_	_	14	prospettiva.	prospettiva	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 236-15	TO026	236	_	_	15	no?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1017.131	_	_	_	_
@@ -4861,14 +4861,14 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 491-19	TO026	491	_	_	19	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 491-20	TO026	491	_	_	20	lavo[ro],	lavoro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=2002.845	_	_	_	4-6(170)
 492-0	TO027	492	_	_	0	[e:::h],	eh	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=1995.241|End=1996.325	0x3	_	_	0-2(169)
-493-0	TO027	493	_	_	0	[solo]	solo	_	_	_	_	_	linguistic	_	_	_	Begin=2002.577	_	_	_	0-4(171)
+493-0	TO027	493	_	_	0	[solo]	solo	_	_	_	_	_	linguistic	_	_	_	Begin=2002.577	_	_	_	0-4(170)
 493-1	TO027	493	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-2	TO027	493	_	_	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-3	TO027	493	_	_	3	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-4	TO027	493	_	_	4	c~	c~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 493-5	TO027	493	_	_	5	tre	tre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-6	TO027	493	_	_	6	qua,	qua	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-493-7	TO027	493	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+493-7	TO027	493	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(171)
 493-8	TO027	493	_	_	8	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-9	TO027	493	_	_	9	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-10	TO027	493	_	_	10	usat~	usat~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
@@ -5226,7 +5226,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 532-4	TO027	532	_	_	4	guardare	guardare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 532-5	TO027	532	_	_	5	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 532-6	TO027	532	_	_	6	qua::	qua	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	2x2	_	_	_
-532-7	TO027	532	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+532-7	TO027	532	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(192)
 532-8	TO027	532	_	_	8	(e)	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 532-9	TO027	532	_	_	9	integrarlo.	integrarlo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2128.137	_	_	_	_
 533-0	TO026	533	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2126.817|End=2127.214	_	_	_	0-2(192)
@@ -5308,7 +5308,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 539-0	TO027	539	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=2151.322	_	_	_	_
 539-1	TO027	539	_	_	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 539-2	TO027	539	_	_	2	analisi::	analisi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	6x2	_	_	_
-539-3	TO027	539	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+539-3	TO027	539	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(196)
 539-4	TO027	539	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 539-5	TO027	539	_	_	5	vedere	vedere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 539-6	TO027	539	_	_	6	come::,	come	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=2154.231	3x2	_	_	_

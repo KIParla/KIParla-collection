@@ -289,7 +289,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 52-12	TO071	52	_	_	12	nei	nei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-13	TO071	52	_	_	13	diversi	diversi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-14	TO071	52	_	_	14	annunci	annunci	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-52-15	TO071	52	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+52-15	TO071	52	_	_	15	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(14)
 52-16	TO071	52	_	_	16	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-17	TO071	52	_	_	17	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-18	TO071	52	_	_	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2218,7 +2218,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 428-0	TO080	428	_	_	0	forse	forse	_	_	_	_	_	linguistic	_	_	_	Begin=802.397	_	_	_	_
 428-1	TO080	428	_	_	1	torino	torino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-2	TO080	428	_	_	2	ma	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-428-3	TO080	428	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+428-3	TO080	428	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(66)
 428-4	TO080	428	_	_	4	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-5	TO080	428	_	_	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-6	TO080	428	_	_	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2746,8 +2746,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 541-5	TO071	541	_	_	5	esami	esami	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 541-6	TO071	541	_	_	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 541-7	TO071	541	_	_	7	bianchi	bianchi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-541-8	TO071	541	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-541-9	TO071	541	_	_	9	[qua]ttro	quattro	_	_	_	_	_	linguistic	_	_	_	End=994.344	_	_	_	0-3(88)
+541-8	TO071	541	_	_	8	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(88)
+541-9	TO071	541	_	_	9	qua]ttro	quattro	_	_	_	_	_	linguistic	_	_	_	End=994.344	_	_	_	0-3(88)
 542-0	TO080	542	_	_	0	[fantastico]	fantastico	_	_	_	_	_	linguistic	_	_	_	Begin=991.22|End=992.039	_	_	_	0-10(87)
 543-0	TO080	543	_	_	0	[fantastico]	fantastico	_	_	_	_	_	linguistic	_	_	_	Begin=993.098|End=993.652	_	_	_	0-10(88)
 544-0	TO071	544	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=995.635	_	_	_	_
@@ -3523,8 +3523,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 692-8	TO080	692	_	_	8	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 692-9	TO080	692	_	_	9	sarebbero	sarebbero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 692-10	TO080	692	_	_	10	riversati	riversati	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-692-11	TO080	692	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-692-12	TO080	692	_	_	12	[su]l	sul	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(107)
+692-11	TO080	692	_	_	11	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(107)
+692-12	TO080	692	_	_	12	su]l	sul	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(107)
 692-13	TO080	692	_	_	13	corridoio	corridoio	_	_	_	_	_	linguistic	_	_	_	End=1295.526	_	_	_	_
 693-0	TO071	693	_	_	0	[ecco]	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=1294.134|End=1294.692	_	_	_	0-4(107)
 694-0	TO080	694	_	_	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=1295.832	_	_	_	_

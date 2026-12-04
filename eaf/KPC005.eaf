@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:27+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:21+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPC005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPC005.mp3" />
     </HEADER>
@@ -4084,7 +4084,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a688" ANNOTATION_REF="a687">
-                <ANNOTATION_VALUE>s'è tutte asciugate legge~ eh ieri (.) [mattina]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>s'è tutte asciugate legge~ eh ieri [(.) mattina]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4139,7 +4139,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a742" ANNOTATION_REF="a741">
-                <ANNOTATION_VALUE>no (.) [sì]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no [(.) sì]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4434,7 +4434,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a988" ANNOTATION_REF="a987">
-                <ANNOTATION_VALUE>che x aveva fatto la lista: de: (.) dei regali siamo (a)ndati lì c'ha fatto vedere un po' de ro:be</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che x aveva fatto la lista: de: [(.)] dei regali siamo (a)ndati lì c'ha fatto vedere un po' de ro:be</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9247,7 +9247,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a448" ANNOTATION_REF="a447">
-                <ANNOTATION_VALUE>[no la maggior parte] delle volte (.) semp[re]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no la maggior parte] delle volte [(.)] semp[re]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9567,7 +9567,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a892" ANNOTATION_REF="a891">
-                <ANNOTATION_VALUE>io il ponte (.) [dell'otto l'ho prenotato]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io il ponte [(.) dell'otto l'ho prenotato]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9667,7 +9667,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1134" ANNOTATION_REF="a1133">
-                <ANNOTATION_VALUE>noi (.) [avevamo beccato] il covid</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>noi [(.) avevamo beccato] il covid</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -3178,8 +3178,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 687-8	TOR002	687	_	_	8	segna	segna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 687-9	TOR002	687	_	_	9	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 687-10	TOR002	687	_	_	10	zero	zero	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-687-11	TOR002	687	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-687-12	TOR002	687	_	_	12	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=1637.703	_	_	_	0-2(104)
+687-11	TOR002	687	_	_	11	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(104)
+687-12	TOR002	687	_	_	12	eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=1637.703	_	_	_	0-2(104)
 688-0	TOI119	688	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1636.993	_	_	_	0-2(104)
 688-1	TOI119	688	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(104)
 688-2	TOI119	688	_	_	2	eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=1637.703	_	_	_	0-2(104)
@@ -4008,7 +4008,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 859-1	TOI119	859	_	_	1	é	é	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-2	TOI119	859	_	_	2	finito?	finito	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2034.317	_	_	_	_
 860-0	TOI118	860	_	_	0	no:::	no	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2034.71	1x3	_	_	_
-860-1	TOI118	860	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+860-1	TOI118	860	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(133)
 860-2	TOI118	860	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 860-3	TOI118	860	_	_	3	anduma	anduma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 860-4	TOI118	860	_	_	4	avanti	avanti	_	_	_	_	_	linguistic	_	_	_	End=2036.407	_	_	_	_
@@ -5860,8 +5860,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1234-7	TOR002	1234	_	_	7	macchina	macchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1234-8	TOR002	1234	_	_	8	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1234-9	TOR002	1234	_	_	9	venuto	venuto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1234-10	TOR002	1234	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1234-11	TOR002	1234	_	_	11	[co]i	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(210)
+1234-10	TOR002	1234	_	_	10	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(210)
+1234-11	TOR002	1234	_	_	11	co]i	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(210)
 1234-12	TOR002	1234	_	_	12	mezzi	mezzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1234-13	TOR002	1234	_	_	13	pubblici	pubblici	_	_	_	_	_	linguistic	_	_	_	End=2796.696	_	_	_	_
 1235-0	TOI119	1235	_	_	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2795.089	_	_	_	0-2(210)
@@ -7330,8 +7330,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1545-4	TOI119	1545	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1545-5	TOI119	1545	_	_	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1545-6	TOI119	1545	_	_	6	dico	dico	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-1545-7	TOI119	1545	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1545-8	TOI119	1545	_	_	8	[capito]?	capito	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=3455.11	_	_	_	0-6(273)
+1545-7	TOI119	1545	_	_	7	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(273)
+1545-8	TOI119	1545	_	_	8	capito]?	capito	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=3455.11	_	_	_	0-6(273)
 1546-0	TOR002	1546	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=3454.424	_	_	_	0-2(273)
 1546-1	TOR002	1546	_	_	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(273)
 1546-2	TOR002	1546	_	_	2	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(273)

@@ -2663,8 +2663,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 450-2	BOI071	450	_	_	2	sotto	sotto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-3	BOI071	450	_	_	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-4	BOI071	450	_	_	4	stelle	stelle	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-450-5	BOI071	450	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-450-6	BOI071	450	_	_	6	[°esa]tto°	esatto	_	_	_	_	_	linguistic	_	Volume=Low	_	End=858.033	_	_	_	0-3(100)
+450-5	BOI071	450	_	_	5	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(100)
+450-6	BOI071	450	_	_	6	°esa]tto°	esatto	_	_	_	_	_	linguistic	_	Volume=Low	_	End=858.033	_	_	_	0-3(100)
 451-0	BOI070	451	_	_	0	[esatto]	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=857.259|End=857.828	_	_	_	0-6(100)
 452-0	BOR021	452	_	_	0	tu	tu	_	_	_	_	_	linguistic	_	_	_	Begin=858.154	_	_	_	_
 452-1	BOR021	452	_	_	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -4561,8 +4561,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 764-6	BOI070	764	_	_	6	facendo	facendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(176)
 764-7	BOI070	764	_	_	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(176)
 764-8	BOI070	764	_	_	8	magis]trale:	magistrale	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	9x1	_	_	0-5(176)
-764-9	BOI070	764	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-764-10	BOI070	764	_	_	10	[e]	e	_	_	_	_	_	linguistic	_	_	_	End=1432.871	_	_	_	0-1(260)
+764-9	BOI070	764	_	_	9	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(260)
+764-10	BOI070	764	_	_	10	e]	e	_	_	_	_	_	linguistic	_	_	_	End=1432.871	_	_	_	0-1(260)
 765-0	BOR021	765	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1431.185	_	_	_	0-1(176)
 765-1	BOR021	765	_	_	1	come	come	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-4(176)
 765-2	BOR021	765	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(176)

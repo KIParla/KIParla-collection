@@ -6086,8 +6086,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 971-13	BOI083	971	_	_	13	nostra	nostra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 971-14	BOI083	971	_	_	14	giorna[ta	giornata	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	6-8(230)
 971-15	BOI083	971	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(230)
-971-16	BOI083	971	_	_	16	>cioè<]	cioè	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-4	_	0-4(230)
-971-17	BOI083	971	_	_	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+971-16	BOI083	971	_	_	16	>cioè<	cioè	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	Fast=0-4	_	0-4(230)
+971-17	BOI083	971	_	_	17	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(230)
 971-18	BOI083	971	_	_	18	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 971-19	BOI083	971	_	_	19	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 971-20	BOI083	971	_	_	20	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

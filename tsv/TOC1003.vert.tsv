@@ -707,7 +707,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 86-6	TO006	86	_	_	6	unica	unica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 86-7	TO006	86	_	_	7	sede.	sede	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 86-8	TO006	86	_	_	8	no,	no	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-86-9	TO006	86	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+86-9	TO006	86	_	_	9	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(34)
 86-10	TO006	86	_	_	10	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 86-11	TO006	86	_	_	11	avere	avere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 86-12	TO006	86	_	_	12	più?	più	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=244.119	_	_	_	_
@@ -871,7 +871,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 96-18	TO008	96	_	_	18	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-19	TO008	96	_	_	19	quest'	quest'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 96-20	TO008	96	_	_	20	ipotetica::,	ipotetica	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	8x2	_	_	_
-96-21	TO008	96	_	_	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+96-21	TO008	96	_	_	21	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(39)
 96-22	TO008	96	_	_	22	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-23	TO008	96	_	_	23	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-24	TO008	96	_	_	24	ipotetico	ipotetico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

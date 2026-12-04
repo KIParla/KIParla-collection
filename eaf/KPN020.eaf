@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:22+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPN020.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPN020.mp3" />
     </HEADER>
@@ -2620,7 +2620,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
-                <ANNOTATION_VALUE>[e:h il pranzo] (.) esatto cioè questi numeri che stanno salendo: (ancora)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h il pranzo (.)] esatto cioè questi numeri che stanno salendo: (ancora)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2750,7 +2750,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a318" ANNOTATION_REF="a317">
-                <ANNOTATION_VALUE>xxxxxxx ogni (.) [son tipo (.) cinque semafori]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xxxxxxx ogni [(.) son tipo (.) cinque semafori]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2765,7 +2765,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a342" ANNOTATION_REF="a341">
-                <ANNOTATION_VALUE>ze queo de: (.) [che vendeva] ricambi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ze queo de: [(.) che vendeva] ricambi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2825,7 +2825,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a434" ANNOTATION_REF="a433">
-                <ANNOTATION_VALUE>(sono) abituato in mensa io (.) [a mangiare] (.) in cinque minuti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(sono) abituato in mensa io [(.) a mangiare] (.) in cinque minuti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2890,7 +2890,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a500" ANNOTATION_REF="a499">
-                <ANNOTATION_VALUE>sì perché sto qua che urla:: (.) [un locale chiuso]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì perché sto qua che urla:: [(.) un locale chiuso]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3115,7 +3115,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a846" ANNOTATION_REF="a845">
-                <ANNOTATION_VALUE>[miseria nera] almanco una volta all~ all'anno che vado a magnar coi fioi che magno (.) [cioè]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[miseria nera] almanco una volta all~ all'anno che vado a magnar coi fioi che magno [(.) cioè]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5114,7 +5114,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PKP030" PARENT_REF="ref@PKP030">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a6" ANNOTATION_REF="a5">
-                <ANNOTATION_VALUE>ma alla fine per il pranzo:: (.) [no cosa facciamo]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma alla fine per il pranzo:: [(.) no cosa facciamo]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5179,7 +5179,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a84" ANNOTATION_REF="a83">
-                <ANNOTATION_VALUE>°adesso assa~° ieri eravamo a treviso noi ieri sera (.) [°sì°]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°adesso assa~° ieri eravamo a treviso noi ieri sera [(.) °sì°]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5314,7 +5314,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a202" ANNOTATION_REF="a201">
-                <ANNOTATION_VALUE>[c'era comunque tan~] dopo comunque abbiamo fatto un giro in centro ma c'era tanta gente: [lo (stesso)] (.) &gt;cioè non ho visto&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[c'era comunque tan~] dopo comunque abbiamo fatto un giro in centro ma c'era tanta gente: [lo (stesso) (.)] &gt;cioè non ho visto&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5349,7 +5349,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a232" ANNOTATION_REF="a231">
-                <ANNOTATION_VALUE>[beh °sì°] (.) eh sì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[beh °sì° (.)] eh sì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5614,7 +5614,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a550" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE>[all~ loro vengono:] (.) NO NO NO</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[all~ loro vengono: (.)] NO NO NO</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5954,7 +5954,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a956" ANNOTATION_REF="a955">
-                <ANNOTATION_VALUE>[sì] sì sì &gt;(per) quello&lt; magari: (.) [uno di quei posti là an]che no è::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì] sì sì &gt;(per) quello&lt; magari: [(.) uno di quei posti là an]che no è::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5969,7 +5969,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a976" ANNOTATION_REF="a975">
-                <ANNOTATION_VALUE>guarda (.) insomma: s~ (.) [no ho: p~ per quei giorni là dovrei] aver fatto l'esame e tutto in[somma anche per cambiare un at]timo aria xxx [se si può]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>guarda (.) insomma: s~ [(.) no ho: p~ per quei giorni là dovrei] aver fatto l'esame e tutto in[somma anche per cambiare un at]timo aria xxx [se si può]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6049,7 +6049,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1058" ANNOTATION_REF="a1057">
-                <ANNOTATION_VALUE>[sì sì] (.) non è ma[le ma] tante scuole lo fanno già eh [°quello che ha de~] che ha detto lui° di fare una [settimana sì] una settimana no</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sì sì (.)] non è ma[le ma] tante scuole lo fanno già eh [°quello che ha de~] che ha detto lui° di fare una [settimana sì] una settimana no</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6174,7 +6174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1180" ANNOTATION_REF="a1179">
-                <ANNOTATION_VALUE>[EH hai capito]? (.) &gt;soprattutto&lt; chi va a venezia che prende l'au[tobus il vaporet]to e: cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[EH hai capito? (.)] &gt;soprattutto&lt; chi va a venezia che prende l'au[tobus il vaporet]to e: cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6339,7 +6339,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1380" ANNOTATION_REF="a1379">
-                <ANNOTATION_VALUE>[sembrava]: le avevano detto guardi che: [potrebbe:] (.) eh, (.) buona</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sembrava]: le avevano detto guardi che: [potrebbe:] (.) eh, [(.)] buona</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6374,7 +6374,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1414" ANNOTATION_REF="a1413">
-                <ANNOTATION_VALUE>erano là:: andarla a trovare erano in vaporetto li chiamano guardi che la signora: (.) [è dece]duta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>erano là:: andarla a trovare erano in vaporetto li chiamano guardi che la signora: [(.) è dece]duta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8193,7 +8193,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>mini pipette con salmone: (.) [e &gt;°pomodori°&lt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mini pipette con salmone: [(.) e &gt;°pomodori°&lt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8203,7 +8203,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a86" ANNOTATION_REF="a85">
-                <ANNOTATION_VALUE>[ah sì:]? (.) dove?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah sì:? (.)] dove?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8353,17 +8353,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>[ma masche]rine? [sì] (.) e allora</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma masche]rine? [sì (.)] e allora</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a224" ANNOTATION_REF="a223">
-                <ANNOTATION_VALUE>l'importante è quello che non ci siano gli assembramenti (.) &lt;senza masche[rina&gt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'importante è quello che non ci siano gli assembramenti [(.)] &lt;senza masche[rina&gt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a230" ANNOTATION_REF="a229">
-                <ANNOTATION_VALUE>°perché° prima c'erano senza mascherina prima (.) [°e dopo°]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°perché° prima c'erano senza mascherina prima [(.) °e dopo°]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8638,7 +8638,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a496" ANNOTATION_REF="a495">
-                <ANNOTATION_VALUE>e tuo papà ha detto &lt;è ora di andare a casa&gt; (.) [viA] ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e tuo papà ha detto &lt;è ora di andare a casa&gt; [(.) viA] ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8933,7 +8933,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a804" ANNOTATION_REF="a803">
-                <ANNOTATION_VALUE>in ogni caso se vai da xxx facciamo a mezzogiorno (.) [domenica]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in ogni caso se vai da xxx facciamo a mezzogiorno [(.) domenica]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9008,7 +9008,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a900" ANNOTATION_REF="a899">
-                <ANNOTATION_VALUE>[e allora sì (.) ho capito:] (.) era vicino a casa a casa mia? (.) [&gt;sì sì sì&lt;] ho capito qual è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e allora sì (.) ho capito: (.)] era vicino a casa a casa mia? [(.) &gt;sì sì sì&lt;] ho capito qual è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9268,7 +9268,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1178" ANNOTATION_REF="a1177">
-                <ANNOTATION_VALUE>[&lt;certo&gt; sì sì no no ma son convin]ta il problema è che tu per andare a scuola ci devi arrivare in qualche modo: (.) [la è il problema].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&lt;certo&gt; sì sì no no ma son convin]ta il problema è che tu per andare a scuola ci devi arrivare in qualche modo: [(.) la è il problema].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9308,7 +9308,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1218" ANNOTATION_REF="a1217">
-                <ANNOTATION_VALUE>[aprono] (.) perché la re~ la:: il regolamento dice &gt;questo che&lt; la palestra è alta è altissima (.) [quindi &lt;aprono&gt;]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[aprono] (.) perché la re~ la:: il regolamento dice &gt;questo che&lt; la palestra è alta è altissima [(.) quindi &lt;aprono&gt;]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9593,7 +9593,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1518" ANNOTATION_REF="a1517">
-                <ANNOTATION_VALUE>eh ma siccome gli effetti [sono negativi adesso] (.) eh fanno stringono (.) &gt;ma [hanno ragione secon]do me a farlo&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ma siccome gli effetti [sono negativi adesso (.)] eh fanno stringono (.) &gt;ma [hanno ragione secon]do me a farlo&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

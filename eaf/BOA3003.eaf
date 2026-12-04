@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:27+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:18+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3003.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3003.mp3" />
     </HEADER>
@@ -6976,7 +6976,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1720" ANNOTATION_REF="a1719">
-                <ANNOTATION_VALUE>[&gt;praticamente&lt;], noi passiamo il nostro tempo a parlare di cibo. (.) sfotterci:: per come diciamo le cose,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[&gt;praticamente&lt;], noi passiamo il nostro tempo a parlare di cibo. [(.)] sfotterci:: per come diciamo le cose,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7396,7 +7396,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2194" ANNOTATION_REF="a2193">
-                <ANNOTATION_VALUE>no arancioni, no. (.) arancioni non [si studia].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no arancioni, no. [(.)] arancioni non [si studia].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14929,7 +14929,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2578" ANNOTATION_REF="a2577">
-                <ANNOTATION_VALUE>i libri? (.) sì.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>i libri? [(.)] sì.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20063,7 +20063,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2406" ANNOTATION_REF="a2405">
-                <ANNOTATION_VALUE>spiaggia di=mh::, (.) spiaggia di[pagine]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>spiaggia di=mh::, [(.)] spiaggia di[pagine]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

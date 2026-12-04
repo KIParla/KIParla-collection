@@ -11827,8 +11827,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1389-5	TOI055	1389	_	_	5	perché)<	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	0-6(0)	_
 1389-6	TOI055	1389	_	_	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1389-7	TOI055	1389	_	_	7	piaceva,	piaceva	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-1389-8	TOI055	1389	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1389-9	TOI055	1389	_	_	9	[>proprio<]	proprio	_	_	_	_	_	linguistic	_	_	_	End=3566.48	_	Fast=0-7	_	0-7(451)
+1389-8	TOI055	1389	_	_	8	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(451)
+1389-9	TOI055	1389	_	_	9	>proprio<]	proprio	_	_	_	_	_	linguistic	_	_	_	End=3566.48	_	Fast=0-7	_	0-7(451)
 1390-0	TOR004	1390	_	_	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=3565.998	_	_	_	0-2(451)
 1390-1	TOR004	1390	_	_	1	sai]	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(451)
 1390-2	TOR004	1390	_	_	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -551,8 +551,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 81-17	PKP038	81	_	_	17	messo	messo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 81-18	PKP038	81	_	_	18	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 81-19	PKP038	81	_	_	19	piegato	piegato	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-81-20	PKP038	81	_	_	20	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-81-21	PKP038	81	_	_	21	[e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
+81-20	PKP038	81	_	_	20	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(28)
+81-21	PKP038	81	_	_	21	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
 81-22	PKP038	81	_	_	22	stringi	stringi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(28)
 81-23	PKP038	81	_	_	23	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(28)
 81-24	PKP038	81	_	_	24	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
@@ -672,8 +672,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 99-3	PKP031	99	_	_	3	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 99-4	PKP031	99	_	_	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 99-5	PKP031	99	_	_	5	quattro	quattro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-99-6	PKP031	99	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-99-7	PKP031	99	_	_	7	[o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(32)
+99-6	PKP031	99	_	_	6	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(32)
+99-7	PKP031	99	_	_	7	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(32)
 99-8	PKP031	99	_	_	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(32)
 99-9	PKP031	99	_	_	9	ale]	ale	_	_	_	_	_	linguistic	_	_	_	End=204.395	_	_	_	0-3(32)
 100-0	PKP012	100	_	_	0	[NO	no	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=203.405	_	_	_	0-2(32)
@@ -690,8 +690,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 101-1	PKP031	101	_	_	1	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-2	PKP031	101	_	_	2	sederti	sederti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-3	PKP031	101	_	_	3	qua	qua	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-101-4	PKP031	101	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-101-5	PKP031	101	_	_	5	[però]	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(34)
+101-4	PKP031	101	_	_	4	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(34)
+101-5	PKP031	101	_	_	5	però]	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(34)
 101-6	PKP031	101	_	_	6	dovremo	dovremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-7	PKP031	101	_	_	7	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-8	PKP031	101	_	_	8	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -962,8 +962,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 137-15	PKP031	137	_	_	15	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 137-16	PKP031	137	_	_	16	parco	parco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 137-17	PKP031	137	_	_	17	e:	e	_	_	_	_	_	linguistic	_	_	_	End=403.695	0x1	_	_	_
-138-0	PKP012	138	_	_	0	[io:]	io	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=401.36	1x1	_	_	0-2(41)
-138-1	PKP012	138	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+138-0	PKP012	138	_	_	0	[io:	io	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=401.36	1x1	_	_	0-2(41)
+138-1	PKP012	138	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(41)
 138-2	PKP012	138	_	_	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 138-3	PKP012	138	_	_	3	pagherei	pagherei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 138-4	PKP012	138	_	_	4	oro	oro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

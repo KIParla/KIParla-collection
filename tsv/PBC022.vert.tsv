@@ -107,8 +107,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 18-8	BOI055	18	_	_	8	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 18-9	BOI055	18	_	_	9	sessa:nta	sessanta	_	_	_	_	_	linguistic	_	_	_	End=46.0	4x1	_	_	_
 19-0	BOR014	19	_	_	0	m:h	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=46.393	0x1	_	_	_
-19-1	BOR014	19	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-19-2	BOR014	19	_	_	2	[va]	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1)
+19-1	BOR014	19	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(1)
+19-2	BOR014	19	_	_	2	va]	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1)
 19-3	BOR014	19	_	_	3	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=47.917	_	_	_	_
 20-0	BOI055	20	_	_	0	[m:h]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=46.898|End=47.227	0x1	_	_	0-2(1)
 21-0	BOR014	21	_	_	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=48.61	0x1	_	_	_
@@ -4666,7 +4666,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 772-8	BOI055	772	_	_	8	aveva	aveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 772-9	BOI055	772	_	_	9	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 772-10	BOI055	772	_	_	10	ristorante	ristorante	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-772-11	BOI055	772	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+772-11	BOI055	772	_	_	11	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(58)
 772-12	BOI055	772	_	_	12	°sì°	sì	_	_	_	_	_	linguistic	_	Volume=Low	_	End=1869.87	_	_	_	_
 773-0	BOR014	773	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1869.43|End=1869.668	_	_	_	0-2(58)
 774-0	BOI055	774	_	_	0	lì	lì	_	_	_	_	_	linguistic	_	_	_	Begin=1870.18	_	_	_	_

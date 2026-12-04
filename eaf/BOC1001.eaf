@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOC1001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOC1001.mp3" />
     </HEADER>
@@ -912,7 +912,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a10" ANNOTATION_REF="a9">
-                <ANNOTATION_VALUE>[ah &gt;storia dele biblioteche&lt;], (.) dunque ha una biblioteca di cui mi [deve racco]ntare (.) quale biblioteca ha scelto? (.) ah l'abazia di xxx lei è bolognese?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah &gt;storia delle biblioteche&lt;], (.) dunque ha una biblioteca di cui mi [deve racco]ntare (.) quale biblioteca ha scelto? (.) ah l'abbazia di xxx lei è bolognese?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -937,7 +937,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a30" ANNOTATION_REF="a29">
-                <ANNOTATION_VALUE>allora, parliamo di questa biblioteca abaziale, °xxx religiosa xx,° [no]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora, parliamo di questa biblioteca abbaziale, °xxx religiosa xx,° [no]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1027,7 +1027,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>&lt;evangeliario&gt; (.) evangeliario.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&lt;evangeliario&gt; [(.)] evangeliario.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1142,12 +1142,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a298" ANNOTATION_REF="a297">
-                <ANNOTATION_VALUE>avviamento delle tirature e anche del numero dei titoli rispetto (.) all'età nonantolana no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>avviamento delle tirature e anche del numero dei titoli rispetto [(.)] all'età nonantolana no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a302" ANNOTATION_REF="a301">
-                <ANNOTATION_VALUE>e::hm e quindi xxxxxxx molto presto a, (.) a raggiungere dimensioni ragguardevoli no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm e quindi xxxxxxx molto presto a, [(.)] a raggiungere dimensioni ragguardevoli no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1157,7 +1157,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a342" ANNOTATION_REF="a341">
-                <ANNOTATION_VALUE>la maggior parte di questi cataloghi quando esisevano, non sempre esistevano però in molti casi sì anche perché c'era una norma prevista [dalle rego]le</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la maggior parte di questi cataloghi quando esistevano, non sempre esistevano però in molti casi sì anche perché c'era una norma prevista [dalle rego]le</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1172,7 +1172,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a354" ANNOTATION_REF="a353">
-                <ANNOTATION_VALUE>xx proprio c'è una norma che prevedeva appunto (.) la la (.) compilazione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>xx proprio c'è una norma che prevedeva appunto (.) la la [(.)] compilazione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1277,7 +1277,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a442" ANNOTATION_REF="a441">
-                <ANNOTATION_VALUE>[e non] si applico per volontà,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e non] si applicò per volontà,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2081,7 +2081,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a8" ANNOTATION_REF="a7">
-                <ANNOTATION_VALUE>no, storia delle [bibliotreche].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no, storia delle [biblioteche].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2136,7 +2136,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a42" ANNOTATION_REF="a41">
-                <ANNOTATION_VALUE>eh=m::h successivamente appunto: il l'abazia crebbe sempre di più, anche grazie agli ampi territori che aveva sotto la sua giurisdizione,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh=m::h successivamente appunto: il l'abbazia crebbe sempre di più, anche grazie agli ampi territori che aveva sotto la sua giurisdizione,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2161,7 +2161,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a52" ANNOTATION_REF="a51">
-                <ANNOTATION_VALUE>eh dall'abazia, (.) ehm da da re desiderio, al quale appunto anselmo era::: era (.) del quale era oppositore diciamo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh dall'abbazia, (.) ehm da da re desiderio, al quale appunto anselmo era::: era (.) del quale era oppositore diciamo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2206,7 +2206,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>e::hm::e così po~ poté riprendere la sua attività, prima e:::h di creazione della biblioteca,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm così po~ poté riprendere la sua attività, prima e:::h di creazione della biblioteca,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2286,12 +2286,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a112" ANNOTATION_REF="a111">
-                <ANNOTATION_VALUE>appunto documentato questa attività a partire da questo periodoe:hm,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>appunto documentato questa attività a partire da questo periodo, e:hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a114" ANNOTATION_REF="a113">
-                <ANNOTATION_VALUE>e prima che venisse introdotta la minuscola eh carolina, a xxxx abbiamo un particolare tipo di: di scrittura appunto pre carolina che</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e prima che venisse introdotta la minuscola eh carolina, a xxxx abbiamo un particolare tipo di: di scrittura appunto precarolina che</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2486,7 +2486,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>appunto e:hm: la compagnia di gesù è un ordine religioso molto im</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>appunto e:hm: la compagnia di gesù è un ordine religioso molto in</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

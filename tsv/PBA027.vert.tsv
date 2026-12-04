@@ -2170,8 +2170,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 430-6	BOR036	430	_	_	6	ospedale,	ospedale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 430-7	BOR036	430	_	_	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	End=774.467	_	_	_	_
 431-0	BOR036	431	_	_	0	sono	sono	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=775.197	_	_	_	_
-431-1	BOR036	431	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-431-2	BOR036	431	_	_	2	[di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(512)
+431-1	BOR036	431	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(512)
+431-2	BOR036	431	_	_	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(512)
 431-3	BOR036	431	_	_	3	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-3(512)
 431-4	BOR036	431	_	_	4	agenzia]	agenzia	_	_	_	_	_	linguistic	_	_	_	End=776.796	_	_	_	0-7(512)
 432-0	BOI107	432	_	_	0	[a:::h]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=775.494|End=777.192	0x3	_	_	0-2(512)
@@ -2500,8 +2500,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 493-1	BOR036	493	_	_	1	en~	en~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-3(129)
 493-2	BOR036	493	_	_	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(129)
 493-3	BOR036	493	_	_	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(129)
-493-4	BOR036	493	_	_	4	en~]	en~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-3(129)
-493-5	BOR036	493	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+493-4	BOR036	493	_	_	4	en~	en~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-3(129)
+493-5	BOR036	493	_	_	5	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(129)
 493-6	BOR036	493	_	_	6	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-7	BOR036	493	_	_	7	entrambi	entrambi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 493-8	BOR036	493	_	_	8	okay	okay	_	_	_	_	_	linguistic	_	_	_	End=882.907	_	_	_	_
@@ -3407,8 +3407,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 659-14	BOR036	659	_	_	14	il)	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 659-15	BOR036	659	_	_	15	natale,	natale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1173.493	_	_	_	_
 660-0	BOR036	660	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1173.553	_	_	_	_
-660-1	BOR036	660	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-660-2	BOR036	660	_	_	2	[il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(517)
+660-1	BOR036	660	_	_	1	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(517)
+660-2	BOR036	660	_	_	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(517)
 660-3	BOR036	660	_	_	3	resto	resto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(517)
 660-4	BOR036	660	_	_	4	n~	n~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(517)
 660-5	BOR036	660	_	_	5	non:]	non	_	_	_	_	_	linguistic	_	_	_	End=1175.954	2x1	_	_	0-3(517)
@@ -4450,7 +4450,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 868-5	BOR036	868	_	_	5	per:	per	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 868-6	BOR036	868	_	_	6	turismo	turismo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 868-7	BOR036	868	_	_	7	insomma:	insomma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	6x1	_	_	_
-868-8	BOR036	868	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+868-8	BOR036	868	_	_	8	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(525)
 868-9	BOR036	868	_	_	9	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 868-10	BOR036	868	_	_	10	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	End=1585.389	_	_	_	_
 869-0	BOI106	869	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1584.57|End=1584.736	_	_	_	0-2(230)
@@ -5107,8 +5107,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1003-0	BOI106	1003	_	_	0	[>cos'	cos'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1829.328	_	Fast=0-4	_	0-4(260)
 1003-1	BOI106	1003	_	_	1	avevi<	avevi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	0-5(260)
 1003-2	BOI106	1003	_	_	2	fatt(o)]	fatto	_	_	_	_	_	linguistic	_	_	_	End=1830.006	_	_	3-5(0)	0-5(260)
-1004-0	BOI107	1004	_	_	0	[e:]	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1829.328	0x1	_	_	0-1(260)
-1004-1	BOI107	1004	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+1004-0	BOI107	1004	_	_	0	[e:	e	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1829.328	0x1	_	_	0-1(260)
+1004-1	BOI107	1004	_	_	1	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(260)
 1004-2	BOI107	1004	_	_	2	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1004-3	BOI107	1004	_	_	3	>avevo<	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 1004-4	BOI107	1004	_	_	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

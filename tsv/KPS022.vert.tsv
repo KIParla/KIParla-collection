@@ -1823,8 +1823,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 318-13	PKP129	318	_	_	13	chiudo	chiudo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(83)
 318-14	PKP129	318	_	_	14	gl]i	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(83)
 318-15	PKP129	318	_	_	15	occhi	occhi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-318-16	PKP129	318	_	_	16	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-318-17	PKP129	318	_	_	17	[me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(82)
+318-16	PKP129	318	_	_	16	[(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(82)
+318-17	PKP129	318	_	_	17	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(82)
 318-18	PKP129	318	_	_	18	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(82)
 318-19	PKP129	318	_	_	19	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(82)
 318-20	PKP129	318	_	_	20	ancora]	ancora	_	_	_	_	_	linguistic	_	_	_	End=691.93	_	_	_	0-6(82)

@@ -933,8 +933,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 270-4	TOR009	270	_	_	4	xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=336.494	_	_	_	0-3(70)
 271-0	TOI066	271	_	_	0	[c(io)è	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	Begin=335.402	_	_	_	0-4(70)
 271-1	TOI066	271	_	_	1	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(70)
-271-2	TOI066	271	_	_	2	n~]	n~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-2(70)
-271-3	TOI066	271	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+271-2	TOI066	271	_	_	2	n~	n~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-2(70)
+271-3	TOI066	271	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(70)
 271-4	TOI066	271	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 271-5	TOI066	271	_	_	5	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 271-6	TOI066	271	_	_	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

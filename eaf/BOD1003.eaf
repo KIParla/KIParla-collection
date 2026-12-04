@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:29+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD1003.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD1003.mp3" />
     </HEADER>
@@ -6480,12 +6480,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a70" ANNOTATION_REF="a69">
-                <ANNOTATION_VALUE>dopo un po' (dico) scusa m'(hai preso in giro?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dopo un po' (dico) scusa m'hai preso in giro?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a72" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>no no no è serissimo nel senso che la maggiorparte degli astronomi (.) lo utilizzano come database quindi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no no no è serissimo nel senso che la maggior parte degli astronomi (.) lo utilizzano come database quindi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6525,7 +6525,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a88" ANNOTATION_REF="a87">
-                <ANNOTATION_VALUE>un: simulatore di volo di un: boing settecentosettantasette</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un: simulatore di volo di un: boeing settecentosettantasette</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6560,7 +6560,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a102" ANNOTATION_REF="a101">
-                <ANNOTATION_VALUE>e questo bambino (.) senza aver~ fare una piega</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e questo bambino (.) senza avere fare una piega</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6570,7 +6570,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a106" ANNOTATION_REF="a105">
-                <ANNOTATION_VALUE>ha messo tutte le cose in sicurezza ha fatto partire l'aereo ha messo in rotta e a quel ha ha pas~ ha passato al pilota dicendo adesso se vuoi guida tu che è facile.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha messo tutte le cose in sicurezza ha fatto partire l'aereo ha messo in rotta e a quel ha ha passato ha passato al pilota dicendo adesso se vuoi guida tu che è facile.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6715,7 +6715,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a164" ANNOTATION_REF="a163">
-                <ANNOTATION_VALUE>dove sta il problema, che s~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dove sta il problema, che se</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6725,7 +6725,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a168" ANNOTATION_REF="a167">
-                <ANNOTATION_VALUE>n~ non non è definita la randomizzazione sempre anzi in molti casi non è definita affatto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non non non è definita la randomizzazione sempre anzi in molti casi non è definita affatto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6770,7 +6770,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a186" ANNOTATION_REF="a185">
-                <ANNOTATION_VALUE>la vediamo al rovescio e cioè vediamo il risltato di quello che avevamo visto ieri (.) e lo utilizziamo ribaltato.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la vediamo al rovescio e cioè vediamo il risultato di quello che avevamo visto ieri (.) e lo utilizziamo ribaltato.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6920,7 +6920,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a246" ANNOTATION_REF="a245">
-                <ANNOTATION_VALUE>vabbè è un risultanto che è importante.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vabbè è un risultato che è importante.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6935,7 +6935,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a252" ANNOTATION_REF="a251">
-                <ANNOTATION_VALUE>no l'abbiam neanche fatto l'esempio era ovvio che n~ ne venivano di più al centro era ovvio no, per forza.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no l'abbiam neanche fatto l'esempio era ovvio che ne ne venivano di più al centro era ovvio no, per forza.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6945,7 +6945,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a256" ANNOTATION_REF="a255">
-                <ANNOTATION_VALUE>quindi questa non va neanche considerata avrei considerato questa e poi avrei considerato il contrario di una x curva centrata cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi questa non va neanche considerata avrei considerato questa e poi avrei considerato il contrario di una ics curva centrata cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6955,7 +6955,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a260" ANNOTATION_REF="a259">
-                <ANNOTATION_VALUE>cioè che aveva una x in mezzo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè che aveva una ics in mezzo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6970,7 +6970,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a266" ANNOTATION_REF="a265">
-                <ANNOTATION_VALUE>anche da questi (.) avevamo visto che pur essendo il contrario (.) di una distribuzione centrata (.) quello che veniva prendendendo le medie di::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche da questi (.) avevamo visto che pur essendo il contrario (.) di una distribuzione centrata (.) quello che veniva prendendo le medie di::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7000,7 +7000,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a278" ANNOTATION_REF="a277">
-                <ANNOTATION_VALUE>in realtà l'aveva già fatta gauss eh: duecendo e passa anni fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in realtà l'aveva già fatta gauss eh: duecento e passa anni fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7015,7 +7015,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a284" ANNOTATION_REF="a283">
-                <ANNOTATION_VALUE>era in realtà l:: l~ la forma (.) di tutte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>era in realtà l~ l~ la forma (.) di tutte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7175,7 +7175,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a348" ANNOTATION_REF="a347">
-                <ANNOTATION_VALUE>ma sostanzialmente io li faccio x poi aggiungere delle altre e quella che ottengo alla fine è una sfera quante sfe~ quante facce ha una sfera?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma sostanzialmente io li faccio x poi aggiungere delle altre e quella che ottengo alla fine è una sfera quante sfera quante facce ha una sfera?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7255,7 +7255,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a380" ANNOTATION_REF="a379">
-                <ANNOTATION_VALUE>de:i dei pun~ ciascuno dei punti dello spazio dei campioni compare (.) enne volte sul totale di enne</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>de:i dei punti ciascuno dei punti dello spazio dei campioni compare (.) enne volte sul totale di enne</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7270,7 +7270,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a386" ANNOTATION_REF="a385">
-                <ANNOTATION_VALUE>ma n~ non è questo che ci da fastidio perché l'importante</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma non non è questo che ci dà fastidio perché l'importante</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7340,7 +7340,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a414" ANNOTATION_REF="a413">
-                <ANNOTATION_VALUE>&gt;gauss era estremamente pratico cioè la maggiorparte dei matematici fanno delle cose incasinate&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;gauss era estremamente pratico cioè la maggior parte dei matematici fanno delle cose incasinate&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7455,7 +7455,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a460" ANNOTATION_REF="a459">
-                <ANNOTATION_VALUE>e dopo sono apposto</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e dopo sono a posto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7555,7 +7555,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a500" ANNOTATION_REF="a499">
-                <ANNOTATION_VALUE>e lo mettiamo sotto perchèlo mettiamo sotto, lo mettiamo sotto semplicemente perché quello che ci definisce tutta la scala.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e lo mettiamo sotto perché lo mettiamo sotto, lo mettiamo sotto semplicemente perché quello che ci definisce tutta la scala.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7570,7 +7570,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a506" ANNOTATION_REF="a505">
-                <ANNOTATION_VALUE>e l'altro è il parametro di scala cioè definisce quanto è larga la la: l~ la campana.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e l'altro è il parametro di scala cioè definisce quanto è larga la la: la la campana.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7610,7 +7610,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a522" ANNOTATION_REF="a521">
-                <ANNOTATION_VALUE>quindi ho due og~ ho un oggetto qui sopra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi ho due oggetti ho un oggetto qui sopra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7625,12 +7625,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a528" ANNOTATION_REF="a527">
-                <ANNOTATION_VALUE>se io ci metto il quadrato automaticamente che sia x negativo o che sia positivo è sempre uguale.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se io ci metto il quadrato automaticamente che sia ics negativo o che sia positivo è sempre uguale.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>quindi la sc~ lo scampanamento è garantito a destra e a sinistra è uguale</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi la scampanamento lo scampanamento è garantito a destra e a sinistra è uguale</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7705,7 +7705,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a560" ANNOTATION_REF="a559">
-                <ANNOTATION_VALUE>se noi dividiamo per quello siamo apposto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se noi dividiamo per quello siamo a posto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7765,12 +7765,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a584" ANNOTATION_REF="a583">
-                <ANNOTATION_VALUE>e guardo quanto:: quanta polvere s'(è mh: accumulata</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e guardo quanto:: quanta polvere s'è mh: accumulata</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a586" ANNOTATION_REF="a585">
-                <ANNOTATION_VALUE>e::: guardo le ferie del bidello guardo mh:: che ne so l~ la dimensione dei tavoli</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::: guardo le ferie del bidello guardo mh:: che ne so la la dimensione dei tavoli</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7875,7 +7875,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a628" ANNOTATION_REF="a627">
-                <ANNOTATION_VALUE>per il peso della seggiola (.) se io riesco a fare questo sono apposto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per il peso della seggiola (.) se io riesco a fare questo sono a posto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7925,7 +7925,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a648" ANNOTATION_REF="a647">
-                <ANNOTATION_VALUE>io devo trovare un modo di togliere la scampanatura (.) e la media (.) se tolgo questo sono apposto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io devo trovare un modo di togliere la scampanatura (.) e la media (.) se tolgo questo sono a posto</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7940,7 +7940,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a654" ANNOTATION_REF="a653">
-                <ANNOTATION_VALUE>se io ho (.) questo gesto e questo gesso fisicamente sono separati (.) io li voglio confrontare per vedere qual è più lungo dei due cosa faccio?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se io ho (.) questo gesso e questo gesso fisicamente sono separati (.) io li voglio confrontare per vedere qual è più lungo dei due cosa faccio?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8075,7 +8075,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a708" ANNOTATION_REF="a707">
-                <ANNOTATION_VALUE>quello che abbiamo semplicemente facendo questa tr~ piccola trasformazione</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quello che abbiamo semplicemente facendo questa trasformazione piccola trasformazione</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8090,7 +8090,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a714" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>otteniamo delle campane che sono delle campane (.) che sichiamano normalizzate.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>otteniamo delle campane che sono delle campane (.) che si chiamano normalizzate.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8115,7 +8115,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a724" ANNOTATION_REF="a723">
-                <ANNOTATION_VALUE>uno su due pi greco radice davanti perchèil sigma è diventato uno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uno su due pi greco radice davanti perché il sigma è diventato uno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8255,7 +8255,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a798" ANNOTATION_REF="a797">
-                <ANNOTATION_VALUE>perchèce l'avremmo che tende all'infinito eccetera eccetera.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché ce l'avremmo che tende all'infinito eccetera eccetera.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8325,7 +8325,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a826" ANNOTATION_REF="a825">
-                <ANNOTATION_VALUE>ma noi non lo facciamo andare all'infinito perchèall'infinito ci vorrebbe un tempo infinito (.) quindi no~ no~ non ci riusciremo mai (.) ma lo stimiamo così.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma noi non lo facciamo andare all'infinito perché infinito ci vorrebbe un tempo infinito (.) quindi non non non ci riusciremo mai (.) ma lo stimiamo così.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8345,7 +8345,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a834" ANNOTATION_REF="a833">
-                <ANNOTATION_VALUE>da ogni dato ci calcoliamo cioè dall'insieme dei dati ci calcoliamo la media (.) e quello lo sabbiam fare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>da ogni dato ci calcoliamo cioè dall'insieme dei dati ci calcoliamo la media (.) e quello lo sappiam fare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8585,12 +8585,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a936" ANNOTATION_REF="a935">
-                <ANNOTATION_VALUE>si ferma semplicemente perchèsiamo arrivati a zero quattro nove nove cioè manca (.) un millessimo (.) a arrivare a zero cinque.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>si ferma semplicemente perché siamo arrivati a zero quattro nove nove cioè manca (.) un millesimo (.) a arrivare a zero cinque.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a938" ANNOTATION_REF="a937">
-                <ANNOTATION_VALUE>in totale zero cinque (.) perchèdi qua (.) siccome è una probabilità (.) ci deve stare a destra di quello che vedete eh: (.) colorato in azzurro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in totale zero cinque (.) perché di qua (.) siccome è una probabilità (.) ci deve stare a destra di quello che vedete eh: (.) colorato in azzurro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9205,7 +9205,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1212" ANNOTATION_REF="a1211">
-                <ANNOTATION_VALUE>di sotto e di sopra (.) io mi devo aspettare una misura su venti quando vado a fare le misura no:n &gt;c'è mica niente di male&lt;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di sotto e di sopra (.) io mi devo aspettare una misura su venti quando vado a fare le misure no:n &gt;c'è mica niente di male&lt;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9265,7 +9265,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1238" ANNOTATION_REF="a1237">
-                <ANNOTATION_VALUE>non: cioè an~ andassi a fare un campionamento della misura terrestre</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non: cioè andassi andassi a fare un campionamento della misura terrestre</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9275,7 +9275,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1242" ANNOTATION_REF="a1241">
-                <ANNOTATION_VALUE>e (.) vado a fare un numero di campionamenti grande tipo duemila o tremila misure io mi devo aspettare uno scostamento (.) di trenta mentri non di: di trenta chilomentri non: di: di tre chilometri (.) seguendo la gaussiana.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e (.) vado a fare un numero di campionamenti grande tipo duemila o tremila misure io mi devo aspettare uno scostamento (.) di trenta metri non di: di trenta chilometri non: di: di tre chilometri (.) seguendo la gaussiana.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9335,7 +9335,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1272" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>come hai fatto a fare il conto ottantun~ a memoria (.) come hai fatto a fare?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>come hai fatto a fare il conto ottantuno a memoria (.) come hai fatto a fare?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9350,7 +9350,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1280" ANNOTATION_REF="a1279">
-                <ANNOTATION_VALUE>a memoria mi viene diverso ma vabbè (.) si è giusto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a memoria mi viene diverso ma vabbè (.) sì è giusto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9385,7 +9385,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1294" ANNOTATION_REF="a1293">
-                <ANNOTATION_VALUE>uno e due (.) quindi devo andare aprendere tutta l'area (.) sino a due (.) e toglierli questa.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>uno e due (.) quindi devo andare a prendere tutta l'area (.) sino a due (.) e toglierli questa.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9410,7 +9410,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1304" ANNOTATION_REF="a1303">
-                <ANNOTATION_VALUE>mentre prima invece gliel'assumavamo perché (eri qua).</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre prima invece gliel'assumevamo perché (eri qua).</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9490,7 +9490,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1340" ANNOTATION_REF="a1339">
-                <ANNOTATION_VALUE>la vostra tabella (.) sostanzialmente vi da la parte destra non vi da la parte sinistra ma (.) potete ragionare come se foste allo specchio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la vostra tabella (.) sostanzialmente vi dà la parte destra non vi dà la parte sinistra ma (.) potete ragionare come se foste allo specchio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9785,7 +9785,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1468" ANNOTATION_REF="a1467">
-                <ANNOTATION_VALUE>proviamo a fare il ragionamente con una i due passi assieme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>proviamo a fare il ragionamento con una i due passi assieme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9825,7 +9825,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1484" ANNOTATION_REF="a1483">
-                <ANNOTATION_VALUE>eh il parametro d~ di di scalo scusate sedici metri esse</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh il parametro di di di scalo scusate sedici metri esse</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9960,12 +9960,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1538" ANNOTATION_REF="a1537">
-                <ANNOTATION_VALUE>eh non è nient'altro che come: (.) la domanda di prima solo che questa è scritt~ (.) eh è detta in italiano mentre quella (.) l'altra era già scritta in termini:: matematici cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh non è nient'altro che come: (.) la domanda di prima solo che questa è scritta (.) eh è detta in italiano mentre quella (.) l'altra era già scritta in termini:: matematici cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1540" ANNOTATION_REF="a1539">
-                <ANNOTATION_VALUE>noi (.) l~ la domanda (.) è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>noi (.) la la domanda (.) è</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10070,7 +10070,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1588" ANNOTATION_REF="a1587">
-                <ANNOTATION_VALUE>di e duemiladiciassette ma era stato più caldo il duemilatredici e il duemilaquindici io inestamente non ho il duemilaquindici manco mi è sembrato caldo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di e duemiladiciassette ma era stato più caldo il duemilatredici e il duemilaquindici io onestamente non ho il duemilaquindici manco mi è sembrato caldo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10290,7 +10290,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1688" ANNOTATION_REF="a1687">
-                <ANNOTATION_VALUE>secondo i termometri che avevano una volta noi non sappiamo quali sono le: l: gli errori: d~ di: di base cioè</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo i termometri che avevano una volta noi non sappiamo quali sono le: l: gli errori: di di: di base cioè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10390,7 +10390,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1728" ANNOTATION_REF="a1727">
-                <ANNOTATION_VALUE>nessuno mi vieta di andare a confrontare due insiemi (.) e per esempio che ne so (.) di andare avedere se un insieme è uguale a un altro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nessuno mi vieta di andare a confrontare due insiemi (.) e per esempio che ne so (.) di andare a vedere se un insieme è uguale a un altro.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10510,7 +10510,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1776" ANNOTATION_REF="a1775">
-                <ANNOTATION_VALUE>la logica è semplicemente questa (.) non non è molto dive~ c(io)è</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>la logica è semplicemente questa (.) non non è molto dive~ cè</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10600,7 +10600,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1812" ANNOTATION_REF="a1811">
-                <ANNOTATION_VALUE>supponete di esser voi l'alpinista o il responsabile d~ della della cordata (.) lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>supponete di esser voi l'alpinista o il responsabile della della della cordata (.) lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10665,7 +10665,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1838" ANNOTATION_REF="a1837">
-                <ANNOTATION_VALUE>secondo me dev'essere più bassa di così perché ci fosse ogni giorno un aereo che cade (.) in aereo non ci andremmo di sicuro c(io)è proprio (.) io per primo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>secondo me dev'essere più bassa di così perché ci fosse ogni giorno un aereo che cade (.) in aereo non ci andremmo di sicuro cè proprio (.) io per primo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10680,7 +10680,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1844" ANNOTATION_REF="a1843">
-                <ANNOTATION_VALUE>lì bisogna usare una tabella di~ (.) diciamo le tabelle non comuni cioè le ca~ le tablle (.) in cui si va avanti a cinque a sei sigma cioè si va (.) son più lunghe le tabelle che usano lì</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lì bisogna usare una tabella diciamo (.) diciamo le tabelle non comuni cioè le ca~ le tabelle (.) in cui si va avanti a cinque a sei sigma cioè si va (.) son più lunghe le tabelle che usano lì</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10695,7 +10695,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1850" ANNOTATION_REF="a1849">
-                <ANNOTATION_VALUE>cioè (.) si può sbagliare s~</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè (.) si può sbagliare se</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11024,7 +11024,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@??" PARENT_REF="ref@??">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a746" ANNOTATION_REF="a745">
-                <ANNOTATION_VALUE>nella funzione finale e z~ eh meno [zeta]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>nella funzione finale e zeta eh meno [zeta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11174,7 +11174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1274" ANNOTATION_REF="a1273">
-                <ANNOTATION_VALUE>(no sui valori di zero trenta[quattro] più tredici più zero quarantasette settan[taré])</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(no sui valori di zero trenta[quattro] più tredici più zero quarantasette settan[tatré])</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

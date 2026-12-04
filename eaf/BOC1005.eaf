@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:28+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOC1005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOC1005.mp3" />
     </HEADER>
@@ -1749,7 +1749,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a20" ANNOTATION_REF="a19">
-                <ANNOTATION_VALUE>intanto che cosa s'(intende con valutazione testing,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>intanto che cosa s'intende con valutazione testing,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1774,7 +1774,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a74" ANNOTATION_REF="a73">
-                <ANNOTATION_VALUE>[che] cosa s'(intende per test (.) fattoriale?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che] cosa s'intende per test (.) fattoriale?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1809,7 +1809,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a120" ANNOTATION_REF="a119">
-                <ANNOTATION_VALUE>che tipo di: (.) e:h beneficio, che tipo di vantaggio ha, (.) anche in termini di procedura, e che tipo invece di (.) svantaggio di criticità, porta con sè.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che tipo di: (.) e:h beneficio, che tipo di vantaggio ha, (.) anche in termini di procedura, e che tipo invece di (.) svantaggio di criticità, porta con sé.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1849,12 +1849,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a174" ANNOTATION_REF="a173">
-                <ANNOTATION_VALUE>in qualche modo: (.) insomma</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in qualche modo: (.) insomma (.)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a176" ANNOTATION_REF="a175">
-                <ANNOTATION_VALUE>in che senso non è effettivamente oggetivo, &gt;cioè&lt; (.) in letteratura si tende a fare questa distinzione un po' rigida tra,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in che senso non è effettivamente oggettivo, &gt;cioè&lt; (.) in letteratura si tende a fare questa distinzione un po' rigida tra,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1869,7 +1869,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a184" ANNOTATION_REF="a183">
-                <ANNOTATION_VALUE>e::h (.) l'item a risposta chiusa con un'unica risposta correta:, gli item discreti eccetera però, in che senso questa oggettività, è comunque parziale?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::h (.) l'item a risposta chiusa con un'unica risposta corretta:, gli item discreti eccetera però, in che senso questa oggettività, è comunque parziale?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1889,7 +1889,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a218" ANNOTATION_REF="a217">
-                <ANNOTATION_VALUE>l:: le prove in sè, &gt;cioè&lt; la costruzione della [prova],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l:: le prove in sé, &gt;cioè&lt; la costruzione della [prova],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1909,7 +1909,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>m:: comunque, la tipologia di prova, s'(in~ si scontra:, con le: caratteistiche e con gli stili cognitivi (.) di chi svolge l'esercizio.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:: comunque, la tipologia di prova, s'in~ si scontra:, con le: caratteristiche e con gli stili cognitivi (.) di chi svolge l'esercizio.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1919,7 +1919,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a248" ANNOTATION_REF="a247">
-                <ANNOTATION_VALUE>dove [stai::] svolgendo il tirocionio?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dove [stai::] svolgendo il tirocinio?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1944,7 +1944,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a270" ANNOTATION_REF="a269">
-                <ANNOTATION_VALUE>questa oggettività da che cosa può essere invcece (.) rinforzata?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>questa oggettività da che cosa può essere invece (.) rinforzata?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1989,7 +1989,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a312" ANNOTATION_REF="a311">
-                <ANNOTATION_VALUE>senti e invece, allora sempre per rimanere:: eh diciamo più legati all'esposizioe di barney:: e::h.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>senti e invece, allora sempre per rimanere:: eh diciamo più legati all'esposizione di barney:: e::h.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2044,7 +2044,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a384" ANNOTATION_REF="a383">
-                <ANNOTATION_VALUE>cioè, m:::h cambia il valor~ la prova rimane:: diciamo la: sì la prova rimane la la stessa. i valotatori sono diversi,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè, m:::h cambia il valor~ la prova rimane:: diciamo la: sì la prova rimane la la stessa. i valutatori sono diversi,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2099,7 +2099,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a422" ANNOTATION_REF="a421">
-                <ANNOTATION_VALUE>allora il programma del duemlia e s~ ah, hai ragione. l'avevo tolto nel e: dicias~ sì, sedici diciazzette. okay.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora il programma del duemila e s~ ah, hai ragione. l'avevo tolto nel e: dicias~ sì, sedici diciassette. okay.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2144,7 +2144,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a450" ANNOTATION_REF="a449">
-                <ANNOTATION_VALUE>in che modo diciamo l'insegnate, può tenere in considerazione di alcune caratteristiche dell'apprendente per (.) adattare la didattica affinché sia più efficace,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in che modo diciamo l'insegnante, può tenere in considerazione di alcune caratteristiche dell'apprendente per (.) adattare la didattica affinché sia più efficace,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2214,7 +2214,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a592" ANNOTATION_REF="a591">
-                <ANNOTATION_VALUE>se se hai un:: diciamo un blocco un qualcosa che ti fa paura, certamente il fatto di scontrarsi o di (.) afforntare più volte</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>se se hai un:: diciamo un blocco un qualcosa che ti fa paura, certamente il fatto di scontrarsi o di (.) affrontare più volte</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2374,7 +2374,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a780" ANNOTATION_REF="a779">
-                <ANNOTATION_VALUE>[avvi]ene poi anche oggi [eh, nel senso che] i laboratori lin[guistici sono] tutt'ora:: (.) [quindi passi da una di]mensione magari di lavoro più di (.) di gruppo o anche ad una dimensione di (.) possibilità di lavoro più individuale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[avvi]ene poi anche oggi [eh, nel senso che] i laboratori lin[guistici sono] tuttora:: (.) [quindi passi da una di]mensione magari di lavoro più di (.) di gruppo o anche ad una dimensione di (.) possibilità di lavoro più individuale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2394,7 +2394,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a806" ANNOTATION_REF="a805">
-                <ANNOTATION_VALUE>[no il] mole è legato si al mobile assistance language learning, ma forse non c'è nel tuo articolo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no il] mole è legato sì al mobile assistance language learning, ma forse non c'è nel tuo articolo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2414,7 +2414,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a820" ANNOTATION_REF="a819">
-                <ANNOTATION_VALUE>eh distanza geografica che viene assolutamente ri[dotta=e]:: e e della s~ (.) collaborazione: della: scrittura collaborativa, della progettazione colaborativa, eccetera. quindi molto piú:: (.) olistica.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh distanza geografica che viene assolutamente ri[dotta=e]:: e e della s~ (.) collaborazione: della: scrittura collaborativa, della progettazione collaborativa, eccetera. quindi molto piú:: (.) olistica.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2469,17 +2469,17 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a860" ANNOTATION_REF="a859">
-                <ANNOTATION_VALUE>quindi io ti dare, per questa parte venticin[que].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi io ti darei, per questa parte venticin[que].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a864" ANNOTATION_REF="a863">
-                <ANNOTATION_VALUE>poi vai nello studio centoventiquattro al primo [piano], dalla professorezza rossi, fai la parte::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi vai nello studio centoventiquattro al primo [piano], dalla professoressa rossi, fai la parte::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a868" ANNOTATION_REF="a867">
-                <ANNOTATION_VALUE>[e:]: relativa al suo esame poi lei verbalizzerà::[verba]lizzerà l'esame.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:]: relativa al suo esame poi lei [verba]lizzerà:: l'esame.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3978,7 +3978,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a32" ANNOTATION_REF="a31">
-                <ANNOTATION_VALUE>che servono quindi al'insegnante per distribuire gli studenti in base al loro livello,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che servono quindi all'insegnante per distribuire gli studenti in base al loro livello,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3998,7 +3998,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a40" ANNOTATION_REF="a39">
-                <ANNOTATION_VALUE>e::hm diciamo che (.) valutano solitamente la competenza in un determinato argomento, in una dterminata, e::hm</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm diciamo che (.) valutano solitamente la competenza in un determinato argomento, in una determinata, e::hm</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4108,7 +4108,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a98" ANNOTATION_REF="a97">
-                <ANNOTATION_VALUE>allora diciamo che all'interno di un test sarebbe la cosa: migliore sarebbe dise~ diversfiare questo tipo di attività.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora diciamo che all'interno di un test sarebbe la cosa: migliore sarebbe dise~ diversificare questo tipo di attività.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4208,7 +4208,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a152" ANNOTATION_REF="a151">
-                <ANNOTATION_VALUE>e:h ci possa essere un confronto rra gli insegnanti,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h ci possa essere un confronto fra gli insegnanti,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4228,7 +4228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a160" ANNOTATION_REF="a159">
-                <ANNOTATION_VALUE>°sto pesando,°</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>°sto pensando,°</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4288,7 +4288,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a208" ANNOTATION_REF="a207">
-                <ANNOTATION_VALUE>inoltre, perché: dipende anche, dal dal valuatore. dal soggetto che valuta,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>inoltre, perché: dipende anche, dal dal valutatore. dal soggetto che valuta,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4368,12 +4368,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a258" ANNOTATION_REF="a257">
-                <ANNOTATION_VALUE>e: ho corretto:: i cat,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e: ho corretto:: i ket,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a260" ANNOTATION_REF="a259">
-                <ANNOTATION_VALUE>delle superio~ il [test] di entrata al cat, delle superiori.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>delle superio~ il [test] di entrata al ket, delle superiori.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4398,7 +4398,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a286" ANNOTATION_REF="a285">
-                <ANNOTATION_VALUE>perchpe e:h valutano in statistica anche un numero esiguo di prove.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perchè e:h (.) valutano in statistica anche un numero esiguo di prove.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4408,7 +4408,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a290" ANNOTATION_REF="a289">
-                <ANNOTATION_VALUE>m:: se anche solamente cinque studenti, svolgono:: in modo errato il test,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:: se (.) anche solamente cinque studenti, svolgono:: in modo errato il test,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4453,7 +4453,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>validià significa che la prova valuta realmente, (.) cioè che si intende valutare.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>validità, significa che la prova valuta realmente, (.) cioè che si intende valutare.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4473,7 +4473,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a334" ANNOTATION_REF="a333">
-                <ANNOTATION_VALUE>che: e:hm vuole ad esepio, e:hm valutare,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che: e:hm vuole ad esempio, e:hm valutare,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4573,7 +4573,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a392" ANNOTATION_REF="a391">
-                <ANNOTATION_VALUE>oppre anche nel tempo se (.) eh somministrati, e::h danno c~ all'incirca, lo stesso:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>oppure, anche nel tempo se (.) eh somministrati, e::h danno c~ all'incirca, lo stesso:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4678,7 +4678,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a476" ANNOTATION_REF="a475">
-                <ANNOTATION_VALUE>allora e::hm l'insegnnamento, (.) mh varia in base (.) all'età,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allora e::hm l'insegnamento, (.) mh varia in base (.) all'età,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4753,12 +4753,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a512" ANNOTATION_REF="a511">
-                <ANNOTATION_VALUE>e::hm in quanto l'emisfero sinistro, è quello (.) collegato all'atitvità del linguaggio, e l'emisfero destro, alle funzioni cognitive più in generale.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm in quanto l'emisfero sinistro, è quello (.) collegato all'attività del linguaggio, e l'emisfero destro, alle funzioni cognitive più in generale.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a514" ANNOTATION_REF="a513">
-                <ANNOTATION_VALUE>m:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:::h</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4768,7 +4768,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a518" ANNOTATION_REF="a517">
-                <ANNOTATION_VALUE>e che è una caratteristica molti importante, nel::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e che è una caratteristica molto importante, nel::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4848,7 +4848,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a556" ANNOTATION_REF="a555">
-                <ANNOTATION_VALUE>in uno di questi manuali sicuramente però non:n[mi rico]rdo esattamente in quale che diceva,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>in uno di questi manuali sicuramente però non: [mi rico]rdo esattamente in quale che diceva,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4978,7 +4978,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a622" ANNOTATION_REF="a621">
-                <ANNOTATION_VALUE>ad andare incontro al metodo di studio ti tutti.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ad andare incontro al metodo di studio di tutti.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5033,7 +5033,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a664" ANNOTATION_REF="a663">
-                <ANNOTATION_VALUE>[ah]okay.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ah] okay.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5048,7 +5048,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a676" ANNOTATION_REF="a675">
-                <ANNOTATION_VALUE>il (.) la fase di svuluppo più grand~ mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>il (.) la fase di sviluppo più grand~ m</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5073,7 +5073,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a686" ANNOTATION_REF="a685">
-                <ANNOTATION_VALUE>e:h fino ad arrivare, a e:h sistemi, come il cole, o il mole, che sono computer assitent language learning,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h fino ad arrivare, a e:h sistemi, come il cole, o il mole, che sono computer assistant language learning,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5113,12 +5113,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a712" ANNOTATION_REF="a711">
-                <ANNOTATION_VALUE>sono utilizzate sia in classe nel sia (.) nell'ambiente classe nei laboraori linguistici quindi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sono utilizzate sia in classe nel sia (.) nell'ambiente classe nei laboratori linguistici quindi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a714" ANNOTATION_REF="a713">
-                <ANNOTATION_VALUE>e:h diciamo che l'insegnante, o il tuter, o il tutor, in: in presenza (.) aiuta sgli studenti. o li: uguida, nel processo di autoapprendimento,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e:h diciamo che l'insegnante, o il tutor, o il tutor, in: in presenza (.) aiuta gli studenti. o li: guida, nel processo di autoapprendimento,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5153,7 +5153,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a736" ANNOTATION_REF="a735">
-                <ANNOTATION_VALUE>okau.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>okay.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5163,12 +5163,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a744" ANNOTATION_REF="a743">
-                <ANNOTATION_VALUE>mentre, (.) magari negli anni novanta:, tecnologie come: m: chat,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mentre, (.) magari negli anni novanta:, tecnologie come: (.) m: chat,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a746" ANNOTATION_REF="a745">
-                <ANNOTATION_VALUE>e::hm o anche (.) applicazioni telefoniche dove e::hm una persona singolarmente riesce a mettersi in contatto con persone di un'altra lingua,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm o anche (.) applicazioni telefoniche dove (.) e::hm una persona singolarmente riesce a mettersi in contatto con persone di un'altra lingua,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5183,12 +5183,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a752" ANNOTATION_REF="a751">
-                <ANNOTATION_VALUE>e::hm gli studenti andavano, appunto per::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e::hm (.) gli studenti andavano, appunto per::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a754" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>m:: aument~ ma soprattutto studenti di lingua, andavano per aumentare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:: aument~ ma soprattutto studenti di lingua, andavano per aumentare ()</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5203,7 +5203,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a768" ANNOTATION_REF="a767">
-                <ANNOTATION_VALUE>sì. e li era più (.) i~ eh individuale,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì. e lì era più (.) i~ eh individuale,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5238,7 +5238,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a786" ANNOTATION_REF="a785">
-                <ANNOTATION_VALUE>anche se sei da solo nella tua stanza con qualcun altro, parlante di una lingua diversa. applicazione mi viene in mente babel, o::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>anche se sei da solo nella tua stanza con qualcun altro, parlante di una lingua diversa. applicazione mi viene in mente babbel, o::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5263,7 +5263,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a802" ANNOTATION_REF="a801">
-                <ANNOTATION_VALUE>[i] mole?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[il] mole?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

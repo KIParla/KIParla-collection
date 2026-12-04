@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:32+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PTD021.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PTD021.mp3" />
     </HEADER>
@@ -11738,7 +11738,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2546" ANNOTATION_REF="a2545">
-                <ANNOTATION_VALUE>wow (.) [e] come mai avete scelto: cina e giappone? ci(o)è nel senso volevate fare un viaggio grosso e avete deciso così: o era una cosa che:: a[ndava avanti da diec'anni],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>wow [(.) e] come mai avete scelto: cina e giappone? ci(o)è nel senso volevate fare un viaggio grosso e avete deciso così: o era una cosa che:: a[ndava avanti da diec'anni],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13438,7 +13438,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4910" ANNOTATION_REF="a4909">
-                <ANNOTATION_VALUE>[tifi la ju]ve immagino così: a naso, (.) eh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[tifi la ju]ve immagino così: a naso, [(.)] eh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21552,7 +21552,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1644" ANNOTATION_REF="a1643">
-                <ANNOTATION_VALUE>più da turista ch[e::] (.) ci(o)è ero lì per cazzeggiare.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>più da turista ch[e:: (.)] ci(o)è ero lì per cazzeggiare.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -33395,7 +33395,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4364" ANNOTATION_REF="a4363">
-                <ANNOTATION_VALUE>[cerco di cer]co di spiegarmi meglio l'ultima volta (.) io: avendo vissut~ e:h in centro: vivo in centro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[cerco di cer]co di spiegarmi meglio l'ultima volta [(.)] io: avendo vissut~ e:h in centro: vivo in centro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

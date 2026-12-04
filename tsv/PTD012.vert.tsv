@@ -7182,8 +7182,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 815-8	TOI068	815	_	_	8	A:::LÈ]	alè	_	_	_	_	_	linguistic	_	Volume=High	_	End=2637.208	0x3	_	_	0-3(81)
 816-0	TOR001	816	_	_	0	[certo	certo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2635.301	_	_	_	0-5(81)
 816-1	TOR001	816	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(81)
-816-2	TOR001	816	_	_	2	chiaro]	chiaro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(81)
-816-3	TOR001	816	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+816-2	TOR001	816	_	_	2	chiaro	chiaro	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(81)
+816-3	TOR001	816	_	_	3	(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(81)
 816-4	TOR001	816	_	_	4	chiaro	chiaro	_	_	_	_	_	linguistic	_	_	_	End=2637.504	_	_	_	_
 817-0	TOI068	817	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=2637.668	_	_	_	_
 817-1	TOI068	817	_	_	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	End=2638.078	_	_	_	_
