@@ -6894,9 +6894,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 862-5	BO103	862	_	_	5	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 862-6	BO103	862	_	_	6	registra	registra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 862-7	BO103	862	_	_	7	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-862-8	BO103	862	_	_	8	cinqaun~	cinqaun~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+862-8	BO103	862	_	_	8	cinquan~	cinquantotto	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 862-9	BO103	862	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-862-10	BO103	862	_	_	10	~totto	~totto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+862-10	BO103	862	_	_	10	~totto	_	_	_	_	_	_	linguistic	_	Continues=862-8	_	_	_	_	_	_
 862-11	BO103	862	_	_	11	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 862-12	BO103	862	_	_	12	pare.	pare	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 862-13	BO103	862	_	_	13	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

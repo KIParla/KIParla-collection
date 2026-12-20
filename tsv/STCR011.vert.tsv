@@ -24,7 +24,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 5-4	PST211	5	_	_	4	f]orse	forse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(1)
 5-5	PST211	5	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 5-6	PST211	5	_	_	6	[peggio]	peggio	_	_	_	_	_	linguistic	_	_	_	End=13.591	_	_	_	0-6(2)
-6-0	PST087	6	_	_	0	[~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=11.26	_	_	_	0-7(1)
+6-0	PST087	6	_	_	0	[(a)spetta	aspetta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=11.26	_	_	0-1(0)	0-7(1)
 6-1	PST087	6	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(1)
 6-2	PST087	6	_	_	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1)
 6-3	PST087	6	_	_	3	riesco]	riesco	_	_	_	_	_	linguistic	_	_	_	End=12.64	_	_	_	0-6(1)
@@ -160,7 +160,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 32-6	PST092	32	_	_	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-7	PST092	32	_	_	7	bambola	bambola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-8	PST092	32	_	_	8	così	così	_	_	_	_	_	linguistic	_	_	_	End=52.204	_	_	_	_
-33-0	PST087	33	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=53.11	_	_	_	_
+33-0	PST087	33	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=53.11	_	_	0-1(0)	_
 33-1	PST087	33	_	_	1	fer::ma	ferma	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 33-2	PST087	33	_	_	2	qui	qui	_	_	_	_	_	linguistic	_	_	_	End=55.05	_	_	_	_
 34-0	PST092	34	_	_	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=55.05	_	_	_	_
@@ -308,7 +308,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 74-5	PST092	74	_	_	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 74-6	PST092	74	_	_	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 74-7	PST092	74	_	_	7	riprese	riprese	_	_	_	_	_	linguistic	_	_	_	End=110.57	_	_	_	_
-75-0	PST092	75	_	_	0	~s[petta]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=111.23|End=111.91	_	_	_	2-7(18)
+75-0	PST092	75	_	_	0	(a)s[petta]	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=111.23|End=111.91	_	_	0-1(0)	2-7(18)
 76-0	PST087	76	_	_	0	[stiamo]	stiamo	_	_	_	_	_	linguistic	_	_	_	Begin=111.56	_	_	_	0-6(18)
 76-1	PST087	76	_	_	1	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 76-2	PST087	76	_	_	2	perdendo	perdendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -395,7 +395,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 92-16	PST203	92	_	_	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-17	PST203	92	_	_	17	fuoco	fuoco	_	_	_	_	_	linguistic	_	_	_	End=143.177	_	_	_	_
 93-0	PST092	93	_	_	0	[°se:ria:°]	seria	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=143.49|End=144.39	1x1,4x1	_	_	0-5(498)
-94-0	PST087	94	_	_	0	[~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=143.49	_	_	_	0-7(498)
+94-0	PST087	94	_	_	0	[(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=143.49	_	_	0-1(0)	0-7(498)
 94-1	PST087	94	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(498)
 94-2	PST087	94	_	_	2	(devo)°]	devo	_	_	_	_	_	linguistic	_	_	_	End=144.39	_	_	0-4(0)	0-4(498)
 95-0	PST203	95	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=144.385	_	_	_	_
@@ -459,7 +459,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 103-0	PST092	103	_	_	0	mado:nna	madonna	_	_	_	_	_	linguistic	_	_	_	Begin=166.97	3x1	_	_	_
 103-1	PST092	103	_	_	1	mia	mia	_	_	_	_	_	linguistic	_	_	_	End=167.98	_	_	_	_
 104-0	PST087	104	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=167.99|End=169.21	_	_	_	_
-105-0	PST092	105	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=169.21	_	_	_	_
+105-0	PST092	105	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=169.21	_	_	0-1(0)	_
 105-1	PST092	105	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-2	PST092	105	_	_	2	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 105-3	PST092	105	_	_	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=170.45	_	_	_	_
@@ -545,7 +545,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 121-3	PST203	121	_	_	3	scomodo]	scomodo	_	_	_	_	_	linguistic	_	_	_	End=197.3	_	_	_	0-7(26)
 122-0	PST092	122	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=197.3|End=197.964	_	_	_	_
 123-0	PST092	123	_	_	0	r:ec	rec	_	_	_	_	_	linguistic	_	_	_	Begin=197.999|End=199.06	0x1	_	_	_
-124-0	PST092	124	_	_	0	~petta	~petta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=199.39	_	_	_	_
+124-0	PST092	124	_	_	0	(as)petta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=199.39	_	_	0-2(0)	_
 124-1	PST092	124	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	End=200.44	_	_	_	_
 125-0	PST203	125	_	_	0	fai	fai	_	_	_	_	_	linguistic	_	_	_	Begin=200.94	_	_	_	_
 125-1	PST203	125	_	_	1	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1717,7 +1717,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 310-4	PST087	310	_	_	4	@ilaria]	@ilaria	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=594.43	_	_	_	0-7(85)
 311-0	PST203	311	_	_	0	e::sat[to]	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=595.56|End=596.62	0x2	_	_	4-6(86)
 312-0	PST092	312	_	_	0	[TO]:P	top	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=596.45|End=597.23	1x1	_	_	0-2(86)
-313-0	PST087	313	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=597.595	_	_	_	_
+313-0	PST087	313	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=597.595	_	_	0-1(0)	_
 313-1	PST087	313	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 313-2	PST087	313	_	_	2	cerchiamo	cerchiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 313-3	PST087	313	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2056,7 +2056,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 384-0	PST092	384	_	_	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=783.918	_	_	_	_
 384-1	PST092	384	_	_	1	grazie	grazie	_	_	_	_	_	linguistic	_	_	_	End=784.663	_	_	_	_
 385-0	PST092	385	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=784.76|End=785.85	_	_	_	_
-386-0	PST087	386	_	_	0	~petta	~petta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=788.01	_	_	_	_
+386-0	PST087	386	_	_	0	(as)petta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=788.01	_	_	0-2(0)	_
 386-1	PST087	386	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 386-2	PST087	386	_	_	2	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 386-3	PST087	386	_	_	3	mettere	mettere	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
@@ -2474,7 +2474,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 499-2	PST203	499	_	_	2	così	così	_	_	_	_	_	linguistic	_	_	_	End=924.61	_	_	_	_
 500-0	PST092	500	_	_	0	a::h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=924.79|End=925.62	0x2	_	_	_
 501-0	PST087	501	_	_	0	m::h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=925.64|End=926.39	0x2	_	_	_
-502-0	PST092	502	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=926.39	_	_	_	_
+502-0	PST092	502	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=926.39	_	_	0-1(0)	_
 502-1	PST092	502	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-2	PST092	502	_	_	2	dobbiamo	dobbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-3	PST092	502	_	_	3	guardarlo	guardarlo	_	_	_	_	_	linguistic	_	_	_	End=927.49	_	_	_	_
@@ -3690,7 +3690,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 773-5	PST092	773	_	_	5	metto	metto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 773-6	PST092	773	_	_	6	io	io	_	_	_	_	_	linguistic	_	_	_	End=1337.411	_	_	_	_
 774-0	PST203	774	_	_	0	vai	vai	_	_	_	_	_	linguistic	_	_	_	Begin=1337.41|End=1337.922	_	_	_	_
-775-0	PST087	775	_	_	0	~petta	~petta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1338.362	_	_	_	_
+775-0	PST087	775	_	_	0	(as)petta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1338.362	_	_	0-2(0)	_
 775-1	PST087	775	_	_	1	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 775-2	PST087	775	_	_	2	[fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(213)
 775-3	PST087	775	_	_	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(213)
@@ -3702,7 +3702,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 778-2	PST203	778	_	_	2	specia:le	speciale	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	0-8(517)
 778-3	PST203	778	_	_	3	faccia:mo:	facciamo	_	_	_	_	_	linguistic	_	_	_	_	5x1,7x1	_	_	0-8(517)
 778-4	PST203	778	_	_	4	((ride))]	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1343.978	_	_	_	X(517)
-779-0	PST087	779	_	_	0	[~pe:tta:	~petta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1341.422	1x1,4x1	_	_	0-6(517)
+779-0	PST087	779	_	_	0	[(as)pe:tta:	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1341.422	3x1,6x1	_	0-2(0)	0-7(517)
 779-1	PST087	779	_	_	1	@ilaria]	@ilaria	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1343.178	_	_	_	0-7(517)
 780-0	PST092	780	_	_	0	[esa:tto	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=1342.928	2x1	_	_	0-6(517)
 780-1	PST092	780	_	_	1	((ride))]	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1344.194	_	_	_	X(517)
@@ -3742,7 +3742,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 788-3	PST087	788	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-4	PST087	788	_	_	4	prima	prima	_	_	_	_	_	linguistic	_	_	_	End=1354.311	_	_	_	_
 789-0	PST087	789	_	_	0	IH	ih	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=1355.044|End=1355.767	_	_	_	_
-790-0	PST087	790	_	_	0	~petta	~petta	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=1357.178	_	_	_	_
+790-0	PST087	790	_	_	0	(as)petta	aspetta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1357.178	_	_	0-2(0)	_
 790-1	PST087	790	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 790-2	PST087	790	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 790-3	PST087	790	_	_	3	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4441,7 +4441,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 932-14	PST092	932	_	_	14	metto	metto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 932-15	PST092	932	_	_	15	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 932-16	PST092	932	_	_	16	come	come	_	_	_	_	_	linguistic	_	_	_	End=1582.089	_	_	_	_
-933-0	PST087	933	_	_	0	[~spetta:]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1578.944|End=1579.766	5x1	_	_	0-7(252)
+933-0	PST087	933	_	_	0	[(a)spetta:]	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1578.944|End=1579.766	6x1	_	0-1(0)	0-7(252)
 934-0	PST092	934	_	_	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1582.4	0x1	_	_	_
 934-1	PST092	934	_	_	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 934-2	PST092	934	_	_	2	[si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(253)
@@ -4829,7 +4829,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 996-0	PST092	996	_	_	0	[questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=1680.702	_	_	_	0-6(277)
 996-1	PST092	996	_	_	1	((ride))]	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1682.735	_	_	_	X(277)
 997-0	PST087	997	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1680.702|End=1682.735	_	_	_	_
-998-0	PST087	998	_	_	0	~spe:tta:	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1683.424	2x1,5x1	_	_	_
+998-0	PST087	998	_	_	0	(a)spe:tta:	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1683.424	3x1,6x1	_	0-1(0)	_
 998-1	PST087	998	_	_	1	((ridendo))	((ridendo))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1684.591	_	_	_	_
 999-0	PST092	999	_	_	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=1684.591	_	_	_	_
 999-1	PST092	999	_	_	1	colore	colore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5736,7 +5736,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1164-15	PST092	1164	_	_	15	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1164-16	PST092	1164	_	_	16	qua	qua	_	_	_	_	_	linguistic	_	_	_	End=1982.086	_	_	_	_
 1165-0	PST092	1165	_	_	0	e::hm::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=1982.321|End=1983.61	0x2,2x2	_	_	_
-1166-0	PST092	1166	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1984.055	_	_	_	_
+1166-0	PST092	1166	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1984.055	_	_	0-1(0)	_
 1166-1	PST092	1166	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1166-2	PST092	1166	_	_	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1166-3	PST092	1166	_	_	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7208,7 +7208,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1476-10	PST087	1476	_	_	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1476-11	PST087	1476	_	_	11	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1476-12	PST087	1476	_	_	12	sopran[nome]	soprannome	_	_	_	_	_	linguistic	_	_	_	End=2455.489	_	_	_	6-10(409)
-1477-0	PST092	1477	_	_	0	[~spetta]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2454.977|End=2455.489	_	_	_	0-7(409)
+1477-0	PST092	1477	_	_	0	[(a)spetta]	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=2454.977|End=2455.489	_	_	0-1(0)	0-7(409)
 1478-0	PST211	1478	_	_	0	no:	no	_	_	_	_	_	linguistic	_	_	_	Begin=2455.489	1x1	_	_	_
 1478-1	PST211	1478	_	_	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1478-2	PST211	1478	_	_	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -8183,8 +8183,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1732-0	PST092	1732	_	_	0	[°sì:°]	sì	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=2813.784|End=2814.349	1x1	_	_	0-2(?)
 1733-0	PST087	1733	_	_	0	no::	no	_	_	_	_	_	linguistic	_	_	_	Begin=2814.411	1x2	_	_	_
 1733-1	PST087	1733	_	_	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2815.4	_	_	_	_
-1734-0	PST092	1734	_	_	0	[~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2814.867	_	_	_	0-7(483)
-1734-1	PST092	1734	_	_	1	~spetta]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-7(483)
+1734-0	PST092	1734	_	_	0	[(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=2814.867	_	_	0-1(0)	0-7(557)
+1734-1	PST092	1734	_	_	1	(a)spetta]	aspetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	0-7(557)
 1734-2	PST092	1734	_	_	2	fammi	fammi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1734-3	PST092	1734	_	_	3	capire	capire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1734-4	PST092	1734	_	_	4	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

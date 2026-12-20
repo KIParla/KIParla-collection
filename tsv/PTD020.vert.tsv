@@ -1,6 +1,6 @@
 token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	type	code_variation	transcription_feats	space_after	align	prolongations	pace	guesses	overlaps
-0-0	TOR001	0	_	_	0	[~rato]	~rato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=0.01|End=0.586	_	_	_	0-5(0)
-1-0	TOI008	1	_	_	0	[~rato]	~rato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=0.01|End=0.586	_	_	_	0-5(0)
+0-0	TOR001	0	_	_	0	[~rato]	~rato	_	_	_	_	_	error	_	Interrupted=Yes	_	Begin=0.01|End=0.586	_	_	_	0-5(0)
+1-0	TOI008	1	_	_	0	[~rato]	~rato	_	_	_	_	_	error	_	Interrupted=Yes	_	Begin=0.01|End=0.586	_	_	_	0-5(0)
 2-0	TOR001	2	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2.206|End=2.48	_	_	_	_
 3-0	TOR001	3	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3.0	_	_	_	_
 3-1	TOR001	3	_	_	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

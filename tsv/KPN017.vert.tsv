@@ -1586,7 +1586,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 255-11	PKP057	255	_	_	11	mattino]	mattino	_	_	_	_	_	linguistic	_	_	_	End=838.146	_	_	_	0-7(63)
 256-0	PKP061	256	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=834.965|End=835.905	_	_	_	0-2(62)
 257-0	PKP061	257	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=836.296	_	_	_	0-2(63)
-257-1	PKP061	257	_	_	1	~muta	~muta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-5(63)
+257-1	PKP061	257	_	_	1	~muta	spremuta	_	_	_	_	_	linguistic	_	CoCompletes=255-9	_	_	_	_	_	0-5(63)
 257-2	PKP061	257	_	_	2	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=837.545	_	_	_	0-2(63)
 258-0	PKP057	258	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=838.762	_	_	_	_
 258-1	PKP057	258	_	_	1	son	son	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_

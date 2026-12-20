@@ -3637,7 +3637,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 502-9	PKP030	502	_	_	9	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-10	PKP030	502	_	_	10	st~	st~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 502-11	PKP030	502	_	_	11	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-502-12	PKP030	502	_	_	12	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+502-12	PKP030	502	_	_	12	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-13	PKP030	502	_	_	13	crescita	crescita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-14	PKP030	502	_	_	14	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 502-15	PKP030	502	_	_	15	andremo	andremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5468,7 +5468,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 727-2	PKP032	727	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(331)
 727-3	PKP032	727	_	_	3	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(331)
 727-4	PKP032	727	_	_	4	zea	zea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(331)
-727-5	PKP032	727	_	_	5	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(331)
+727-5	PKP032	727	_	_	5	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(331)
 727-6	PKP032	727	_	_	6	qua]?	qua	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1622.67	_	_	_	0-3(331)
 728-0	PKP008	728	_	_	0	[a::]	a	_	_	_	_	_	linguistic	_	_	_	Begin=1621.055	0x2	_	_	0-1(331)
 728-1	PKP008	728	_	_	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1622.025	_	_	_	_

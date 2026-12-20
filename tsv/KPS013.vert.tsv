@@ -72,7 +72,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 16-6	PKP052	16	_	_	6	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 16-7	PKP052	16	_	_	7	fornetto	fornetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 16-8	PKP052	16	_	_	8	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	End=36.796	_	_	_	_
-17-0	PKP043	17	_	_	0	~ornetto	~ornetto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=36.796|End=38.077	_	_	_	_
+17-0	PKP043	17	_	_	0	~ornetto	fornetto	_	_	_	_	_	linguistic	_	CoCompletes=16-7	_	Begin=36.796|End=38.077	_	_	_	_
 18-0	PKP052	18	_	_	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=39.21	0x1	_	_	_
 18-1	PKP052	18	_	_	1	leggi	leggi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 18-2	PKP052	18	_	_	2	cinque	cinque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -196,7 +196,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 34-1	PKP043	34	_	_	1	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-2	PKP043	34	_	_	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-3	PKP043	34	_	_	3	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-34-4	PKP043	34	_	_	4	~alligrafia	~alligrafia	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+34-4	PKP043	34	_	_	4	serigrafia	serigrafia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-5	PKP043	34	_	_	5	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-6	PKP043	34	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-7	PKP043	34	_	_	7	sta:	sta	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
@@ -770,7 +770,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 100-8	PKP043	100	_	_	8	politiche)	politiche	_	_	_	_	_	linguistic	_	_	_	End=336.044	_	_	0-9(0)	_
 101-0	PKP053	101	_	_	0	quella	quella	_	_	_	_	_	linguistic	_	_	_	Begin=338.01	_	_	_	_
 101-1	PKP053	101	_	_	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-101-2	PKP053	101	_	_	2	~omani	~omani	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+101-2	PKP053	101	_	_	2	domani	domani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 101-3	PKP053	101	_	_	3	pomeriggio	pomeriggio	_	_	_	_	_	linguistic	_	_	_	End=339.904	_	_	_	_
 102-0	PKP043	102	_	_	0	ovvero	ovvero	_	_	_	_	_	linguistic	_	_	_	Begin=341.54|End=342.27	_	_	_	_
 103-0	PKP053	103	_	_	0	dovevamo	dovevamo	_	_	_	_	_	linguistic	_	_	_	Begin=342.595	_	_	_	_
@@ -1055,7 +1055,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 150-4	PKP043	150	_	_	4	xxxx	xxxx	_	_	_	_	_	unknown	_	Syllables=4	_	_	_	_	_	_
 150-5	PKP043	150	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-6	PKP043	150	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-150-7	PKP043	150	_	_	7	~ono	~ono	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+150-7	PKP043	150	_	_	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-8	PKP043	150	_	_	8	sotto	sotto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 150-9	PKP043	150	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 150-10	PKP043	150	_	_	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

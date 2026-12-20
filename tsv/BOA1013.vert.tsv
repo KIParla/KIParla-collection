@@ -1454,7 +1454,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 245-9	BO026	245	_	_	9	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 245-10	BO026	245	_	_	10	[inizio].	inizio	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	0-6(87)
 245-11	BO026	245	_	_	11	no?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=616.09	_	_	_	_
-246-0	BO043	246	_	_	0	[~kay].	~kay	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=612.9|End=613.346	_	_	_	0-4(86)
+246-0	BO043	246	_	_	0	[(o)kay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=612.9|End=613.346	_	_	0-1(0)	0-4(86)
 247-0	BO043	247	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	Begin=615.16	_	_	_	0-2(87)
 247-1	BO043	247	_	_	1	mh],	mh	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=615.706	_	_	_	0-2(87)
 248-0	BO026	248	_	_	0	direi	direi	_	_	_	_	_	linguistic	_	_	_	Begin=616.76	_	_	_	_

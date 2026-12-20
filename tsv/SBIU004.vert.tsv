@@ -6348,12 +6348,12 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1013-5	PSB018	1013	_	_	5	[secco]	secco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(319)
 1013-6	PSB018	1013	_	_	6	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 1013-7	PSB018	1013	_	_	7	fru:cco	frucco	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-1013-8	PSB018	1013	_	_	8	frutt[a]?	frutta	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=3459.307	_	_	_	5-6(320)
+1013-8	PSB018	1013	_	_	8	frutt[a~]?	frutta~	_	_	_	_	_	linguistic	_	Intonation=Rising|Interrupted=Yes	_	End=3459.307	_	_	_	5-7(320)
 1014-0	PSB005	1014	_	_	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=3454.855|End=3455.403	_	_	_	0-4(319)
-1015-0	PSB005	1015	_	_	0	[~at]o	~ato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3459.065|End=3459.484	_	_	_	0-3(320)
+1015-0	PSB005	1015	_	_	0	[~at]o	fruttato	_	_	_	_	_	linguistic	_	CoCompletes=1013-8	_	Begin=3459.065|End=3459.484	_	_	_	0-3(320)
 1016-0	PSB018	1016	_	_	0	frutta[to]	fruttato	_	_	_	_	_	linguistic	_	_	_	Begin=3459.645	_	_	_	6-8(321)
 1016-1	PSB018	1016	_	_	1	o:	o	_	_	_	_	_	linguistic	_	_	_	End=3461.358	0x1	_	_	_
-1017-0	PSB005	1017	_	_	0	[~ato]	~ato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3459.984|End=3460.449	_	_	_	0-4(321)
+1017-0	PSB005	1017	_	_	0	[~ato]	fruttato	_	_	_	_	_	linguistic	_	CoCompletes=1013-8	_	Begin=3459.984|End=3460.449	_	_	_	0-4(321)
 1018-0	PSB018	1018	_	_	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3461.79	_	_	_	_
 1018-1	PSB018	1018	_	_	1	altro	altro	_	_	_	_	_	linguistic	_	_	_	End=3462.484	_	_	_	_
 1019-0	PSB005	1019	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3462.484	_	_	_	_

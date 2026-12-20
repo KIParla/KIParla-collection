@@ -187,7 +187,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 32-0	BO082	32	_	_	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=94.617	_	_	_	_
 32-1	BO082	32	_	_	1	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-2	BO082	32	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-32-3	BO082	32	_	_	3	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+32-3	BO082	32	_	_	3	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-4	BO082	32	_	_	4	francesca	francesca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-5	BO082	32	_	_	5	palermo	palermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 32-6	BO082	32	_	_	6	mario	mario	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1116,7 +1116,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 154-3	BO082	154	_	_	3	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-4	BO082	154	_	_	4	sono,	sono	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 154-5	BO082	154	_	_	5	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-154-6	BO082	154	_	_	6	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+154-6	BO082	154	_	_	6	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-7	BO082	154	_	_	7	libro	libro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-8	BO082	154	_	_	8	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 154-9	BO082	154	_	_	9	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

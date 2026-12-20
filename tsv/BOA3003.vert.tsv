@@ -7633,7 +7633,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1354-13	BO017	1354	_	_	13	[semplicemente	semplicemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-13(440)
 1354-14	BO017	1354	_	_	14	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(440)
 1354-15	BO017	1354	_	_	15	leg]gere.	leggere	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2350.025	_	_	_	0-3(440)
-1355-0	BO016	1355	_	_	0	[~ta	~ta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2348.851	_	_	_	0-3(440)
+1355-0	BO016	1355	_	_	0	[~ta	tratta	_	_	_	_	_	linguistic	_	CoCompletes=1354-12	_	Begin=2348.851	_	_	_	0-3(440)
 1355-1	BO016	1355	_	_	1	soltanto	soltanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(440)
 1355-2	BO016	1355	_	_	2	di]	di	_	_	_	_	_	linguistic	_	_	_	End=2349.727	_	_	_	0-2(440)
 1356-0	BO016	1356	_	_	0	esatto.	esatto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2350.025|End=2350.535	_	_	_	_

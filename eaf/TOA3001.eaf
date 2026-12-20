@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:19+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA3001.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA3001.mp3" />
     </HEADER>
@@ -2762,7 +2762,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1026" ANNOTATION_REF="a1025">
-                <ANNOTATION_VALUE>[è una barzelletta 'sto master],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è una barzelletta sto master],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4641,12 +4641,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a70" ANNOTATION_REF="a69">
-                <ANNOTATION_VALUE>per 'sta roba poi ovviamente lucilla è stata male oh no non c'era nessuno oddio io sono andata da lei</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>per sta roba poi ovviamente lucilla è stata male oh no non c'era nessuno oddio io sono andata da lei</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a72" ANNOTATION_REF="a71">
-                <ANNOTATION_VALUE>cioè io sinceramente l'altro ieri ero incazzata nera per per 'sta riunione perché::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè io sinceramente l'altro ieri ero incazzata nera per per sta riunione perché::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4946,7 +4946,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a344" ANNOTATION_REF="a343">
-                <ANNOTATION_VALUE>a:: avere 'sto rapporto perché a me verrebbe cioè da ucciderla</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a:: avere sto rapporto perché a me verrebbe cioè da ucciderla</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4991,7 +4991,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a366" ANNOTATION_REF="a365">
-                <ANNOTATION_VALUE>che era occupata c'era coda e allora (.) dopo::: era dopo aver dato 'sto esame è andata dalla prof di storia</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che era occupata c'era coda e allora (.) dopo::: era dopo aver dato sto esame è andata dalla prof di storia</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5131,7 +5131,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a530" ANNOTATION_REF="a529">
-                <ANNOTATION_VALUE>io 'sto gesto non l'ho visto ma anche fare un gesto del genere che passi xx</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io sto gesto non l'ho visto ma anche fare un gesto del genere che passi xx</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5241,7 +5241,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a622" ANNOTATION_REF="a621">
-                <ANNOTATION_VALUE>sì se impegnarsi con 'sta roba che comprende determinate cose cioè, (.) fare una tesi così, parlare con questo parlare con quest'altro mh fare cioè come orientare, cioè tutta una serie di co:se,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sì se impegnarsi con sta roba che comprende determinate cose cioè, (.) fare una tesi così, parlare con questo parlare con quest'altro mh fare cioè come orientare, cioè tutta una serie di co:se,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

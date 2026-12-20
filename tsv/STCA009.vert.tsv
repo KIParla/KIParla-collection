@@ -4297,7 +4297,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 732-0	PST222	732	_	_	0	a:h	ah	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=1549.053	0x1	_	_	_
 732-1	PST222	732	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 732-2	PST222	732	_	_	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-732-3	PST222	732	_	_	3	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+732-3	PST222	732	_	_	3	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	0-1(0)	_
 732-4	PST222	732	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 732-5	PST222	732	_	_	5	[perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(136)
 732-6	PST222	732	_	_	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(136)
@@ -6311,7 +6311,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1168-1	PST146	1168	_	_	1	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	End=2355.965	_	_	_	_
 1169-0	PST145	1169	_	_	0	e::hm::	ehm	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2356.214	0x2,2x2	_	_	_
 1169-1	PST145	1169	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1169-2	PST145	1169	_	_	2	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=2358.592	_	_	_	_
+1169-2	PST145	1169	_	_	2	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	End=2358.592	_	_	0-1(0)	_
 1170-0	PST145	1170	_	_	0	flūs	flūs	_	_	_	_	_	linguistic	_	_	_	Begin=2359.776	_	_	_	_
 1170-1	PST145	1170	_	_	1	flūs	flūs	_	_	_	_	_	linguistic	_	_	_	End=2361.253	_	_	_	_
 1172-0	PST145	1172	_	_	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=2361.892	_	_	_	_
@@ -7403,7 +7403,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1493-4	PST222	1493	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1493-5	PST222	1493	_	_	5	xx	xx	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1493-6	PST222	1493	_	_	6	xx xx	xx xx	_	_	_	_	_	warning	_	_	_	End=2801.72	_	_	_	_
-1494-0	PST145	1494	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2801.72	_	_	_	_
+1494-0	PST145	1494	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=2801.72	_	_	0-1(0)	_
 1494-1	PST145	1494	_	_	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1494-2	PST145	1494	_	_	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1494-3	PST145	1494	_	_	3	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13410,7 +13410,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2642-11	PST146	2642	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(506)
 2642-12	PST146	2642	_	_	12	me:glio	meglio	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-6(506)
 2642-13	PST146	2642	_	_	13	((ride))]	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=5043.276	_	_	_	X(506)
-2643-0	PST145	2643	_	_	0	[~so:mma]	~somma	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=5042.342|End=5043.276	1x1	_	_	0-6(506)
+2643-0	PST145	2643	_	_	0	[(in)so:mma]	insomma	_	_	_	_	_	linguistic	_	_	_	Begin=5042.342|End=5043.276	3x1	_	0-2(0)	0-7(506)
 2644-0	PST146	2644	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=5043.554	_	_	_	_
 2644-1	PST146	2644	_	_	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2644-2	PST146	2644	_	_	2	pure	pure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -10,7 +10,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1-7	PKP065	1	_	_	7	l~	l~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 1-8	PKP065	1	_	_	8	farmacia	farmacia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-9	PKP065	1	_	_	9	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1-10	PKP065	1	_	_	10	in	in	_	_	_	_	_	linguistic	_	_	_	End=11.056	_	_	_	_
+1-10	PKP065	1	_	_	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1-11	PKP065	1	_	_	11	@nomeluogo	@nomeluogo	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=11.056	_	_	_	_
 2-0	PKP065	2	_	_	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=11.06	_	_	_	_
 2-1	PKP065	2	_	_	1	bisognerebbe	bisognerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-2	PKP065	2	_	_	2	passarci	passarci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -213,9 +214,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 37-0	PKP063	37	_	_	0	vado	vado	_	_	_	_	_	linguistic	_	_	_	Begin=109.89	_	_	_	_
 37-1	PKP063	37	_	_	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-2	PKP063	37	_	_	2	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-37-3	PKP063	37	_	_	3	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+37-3	PKP063	37	_	_	3	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 37-4	PKP063	37	_	_	4	oretta	oretta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-37-5	PKP063	37	_	_	5	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+37-5	PKP063	37	_	_	5	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	_
 37-6	PKP063	37	_	_	6	oretta	oretta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-7	PKP063	37	_	_	7	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 37-8	PKP063	37	_	_	8	mezza	mezza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -986,7 +987,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 167-12	PKP064	167	_	_	12	tantissime	tantissime	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 167-13	PKP064	167	_	_	13	bugie	bugie	_	_	_	_	_	linguistic	_	_	_	End=409.731	_	_	_	_
 168-0	PKP063	168	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=409.77	_	_	_	_
-168-1	PKP063	168	_	_	1	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+168-1	PKP063	168	_	_	1	l(o)	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	1-2(0)	_
 168-2	PKP063	168	_	_	2	saprò	saprò	_	_	_	_	_	linguistic	_	_	_	End=410.775	_	_	_	_
 169-0	PKP064	169	_	_	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=410.8	_	_	_	_
 169-1	PKP064	169	_	_	1	(meno	meno	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
@@ -1168,8 +1169,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 193-5	PKP065	193	_	_	5	sarei	sarei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 193-6	PKP065	193	_	_	6	andata	andata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 193-7	PKP065	193	_	_	7	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-193-8	PKP065	193	_	_	8	~sta	~sta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-193-9	PKP065	193	_	_	9	~sso	~sso	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+193-8	PKP065	193	_	_	8	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+193-9	PKP065	193	_	_	9	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 193-10	PKP065	193	_	_	10	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 193-11	PKP065	193	_	_	11	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	End=476.0	_	_	_	_
 194-0	PKP063	194	_	_	0	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=476.05	_	_	_	_
@@ -1351,7 +1352,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 214-23	PKP065	214	_	_	23	(u)na	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 214-24	PKP065	214	_	_	24	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 214-25	PKP065	214	_	_	25	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-214-26	PKP065	214	_	_	26	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+214-26	PKP065	214	_	_	26	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	_
 214-27	PKP065	214	_	_	27	altra	altra	_	_	_	_	_	linguistic	_	_	_	End=540.86	_	_	_	_
 215-0	PKP065	215	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=541.55	_	_	_	_
 215-1	PKP065	215	_	_	1	arrivamo	arrivamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1544,7 +1545,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 239-9	PKP063	239	_	_	9	magiche	magiche	_	_	_	_	_	linguistic	_	_	_	End=600.565	_	_	_	_
 240-0	PKP063	240	_	_	0	lotta	lotta	_	_	_	_	_	linguistic	_	_	_	Begin=601.208	_	_	_	_
 240-1	PKP063	240	_	_	1	si[ndacale]	sindacale	_	_	_	_	_	linguistic	_	_	_	End=602.947	_	_	_	2-9(53)
-241-0	PKP064	241	_	_	0	[~ndacale]	~ndacale	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=602.063|End=602.963	_	_	_	0-8(53)
+241-0	PKP064	241	_	_	0	[~ndacale]	sindacale	_	_	_	_	_	linguistic	_	CoCompletes=240-1	_	Begin=602.063|End=602.963	_	_	_	0-8(53)
 242-0	PKP064	242	_	_	0	cgil:	cgil	_	_	_	_	_	linguistic	_	_	_	Begin=603.172|End=604.293	3x1	_	_	_
 243-0	PKP063	243	_	_	0	esa:tto	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=604.927|End=605.928	2x1	_	_	_
 244-0	PKP063	244	_	_	0	stop	stop	_	_	_	_	_	linguistic	_	_	_	Begin=607.435	_	_	_	_
@@ -1578,7 +1579,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 251-4	PKP065	251	_	_	4	sia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-5	PKP065	251	_	_	5	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-6	PKP065	251	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-251-7	PKP065	251	_	_	7	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+251-7	PKP065	251	_	_	7	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 251-8	PKP065	251	_	_	8	antro	antro	_	_	_	_	_	linguistic	_	_	_	End=635.038	_	_	_	_
 252-0	PKP063	252	_	_	0	formaggi?	formaggi	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=635.371|End=636.138	_	_	_	_
 253-0	PKP065	253	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=637.377	_	_	_	_
@@ -1779,7 +1780,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 290-5	PKP065	290	_	_	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 290-6	PKP065	290	_	_	6	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 290-7	PKP065	290	_	_	7	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-290-8	PKP065	290	_	_	8	~n:	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	0x1	_	_	_
+290-8	PKP065	290	_	_	8	(no)n:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	0-2(0)	_
 290-9	PKP065	290	_	_	9	credo	credo	_	_	_	_	_	linguistic	_	_	_	End=713.779	_	_	_	_
 291-0	PKP063	291	_	_	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=713.935	_	_	_	_
 291-1	PKP063	291	_	_	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -2458,7 +2459,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 406-2	PKP064	406	_	_	2	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	_
 406-3	PKP064	406	_	_	3	pieni	pieni	_	_	_	_	_	linguistic	_	_	_	End=966.597	_	_	_	_
 407-0	PKP065	407	_	_	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=967.123	_	_	_	_
-407-1	PKP065	407	_	_	1	~ndo	~ndo	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+407-1	PKP065	407	_	_	1	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-2	PKP065	407	_	_	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 407-3	PKP065	407	_	_	3	prende?	prende	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=967.92	_	_	_	_
 408-0	PKP064	408	_	_	0	ha	ha	_	_	_	_	_	linguistic	_	_	_	Begin=968.253	_	_	_	_
@@ -2492,7 +2493,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 410-2	PKP064	410	_	_	2	xxxxxx]	xxxxxx	_	_	_	_	_	unknown	_	Syllables=6	_	_	_	_	_	0-6(81)
 410-3	PKP064	410	_	_	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 410-4	PKP064	410	_	_	4	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-410-5	PKP064	410	_	_	5	~n'	~n'	_	_	_	_	_	linguistic	_	Interrupted=Yes	SpaceAfter=No	_	_	_	_	_
+410-5	PKP064	410	_	_	5	(no)n	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 410-6	PKP064	410	_	_	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 410-7	PKP064	410	_	_	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 410-8	PKP064	410	_	_	8	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2617,7 +2618,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 428-3	PKP063	428	_	_	3	alto	alto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-4	PKP063	428	_	_	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 428-5	PKP063	428	_	_	5	albero?	albero	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1027.327	_	_	_	_
-429-0	PKP065	429	_	_	0	[~ssa]	~ssa	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1025.925|End=1026.343	_	_	_	0-4(85)
+429-0	PKP065	429	_	_	0	[sta]	sta	_	_	_	_	_	linguistic	_	_	_	Begin=1025.925|End=1026.343	_	_	_	0-3(85)
 430-0	PKP065	430	_	_	0	eh::	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1027.96	1x2	_	_	_
 430-1	PKP065	430	_	_	1	°non	non	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 430-2	PKP065	430	_	_	2	lo	lo	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
@@ -2715,7 +2716,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 440-5	PKP065	440	_	_	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 440-6	PKP065	440	_	_	6	[dentro	dentro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(87)
 440-7	PKP065	440	_	_	7	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(87)
-440-8	PKP065	440	_	_	8	~l]	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(87)
+440-8	PKP065	440	_	_	8	(i)l]	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	0-2(87)
 440-9	PKP065	440	_	_	9	coso	coso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 440-10	PKP065	440	_	_	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 440-11	PKP065	440	_	_	11	[è:	è	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-1(88)
@@ -3461,7 +3462,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 535-18	PKP065	535	_	_	18	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(193)
 535-19	PKP065	535	_	_	19	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(193)
 535-20	PKP065	535	_	_	20	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(193)
-535-21	PKP065	535	_	_	21	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(193)
+535-21	PKP065	535	_	_	21	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	0-2(193)
 535-22	PKP065	535	_	_	22	antra	antra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(193)
 535-23	PKP065	535	_	_	23	parte	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(193)
 535-24	PKP065	535	_	_	24	eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=1296.508	_	_	_	0-2(193)
@@ -3854,8 +3855,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 587-7	PKP064	587	_	_	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-8	PKP064	587	_	_	8	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-9	PKP064	587	_	_	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-587-10	PKP064	587	_	_	10	fa~	fa~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-587-11	PKP064	587	_	_	11	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+587-10	PKP064	587	_	_	10	fa'	fa'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+587-11	PKP064	587	_	_	11	(i)l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 587-12	PKP064	587	_	_	12	pieno	pieno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-13	PKP064	587	_	_	13	pe~	pe~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 587-14	PKP064	587	_	_	14	[nata]le	natale	_	_	_	_	_	linguistic	_	_	_	End=1416.352	_	_	_	0-4(123)
@@ -4352,7 +4353,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 667-4	PKP065	667	_	_	4	no:	no	_	_	_	_	_	linguistic	_	_	_	End=1603.534	1x1	_	_	_
 668-0	PKP063	668	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1603.615	_	_	_	_
 668-1	PKP063	668	_	_	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-668-2	PKP063	668	_	_	2	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+668-2	PKP063	668	_	_	2	(i)l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 668-3	PKP063	668	_	_	3	sushi	sushi	_	_	_	_	_	linguistic	_	_	_	End=1604.687	_	_	_	_
 669-0	PKP065	669	_	_	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1604.979	_	_	_	_
 669-1	PKP065	669	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4462,7 +4463,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 689-0	PKP063	689	_	_	0	[patate	patate	_	_	_	_	_	linguistic	_	_	_	Begin=1636.043	_	_	_	0-6(149)
 689-1	PKP063	689	_	_	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(149)
 689-2	PKP063	689	_	_	2	tonno]	tonno	_	_	_	_	_	linguistic	_	_	_	End=1637.161	_	_	_	0-5(149)
-690-0	PKP063	690	_	_	0	~m[be~]	~mbe~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1638.767|End=1639.264	_	_	_	2-5(150)
+690-0	PKP063	690	_	_	0	m[bè]	mbè	_	_	_	_	_	linguistic	_	_	_	Begin=1638.767|End=1639.264	_	_	_	1-3(150)
 691-0	PKP065	691	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1638.974	_	_	_	0-1(150)
 691-1	PKP065	691	_	_	1	o]live	olive	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(150)
 691-2	PKP065	691	_	_	2	taggias[che]	taggiasche	_	_	_	_	_	linguistic	_	_	_	End=1640.399	_	_	_	7-10(151)
@@ -4766,13 +4767,13 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 744-1	PKP065	744	_	_	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-2	PKP065	744	_	_	2	guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-3	PKP065	744	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-744-4	PKP065	744	_	_	4	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+744-4	PKP065	744	_	_	4	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 744-5	PKP065	744	_	_	5	ceppo	ceppo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-6	PKP065	744	_	_	6	pulito	pulito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-7	PKP065	744	_	_	7	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-8	PKP065	744	_	_	8	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-9	PKP065	744	_	_	9	prendi	prendi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-744-10	PKP065	744	_	_	10	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+744-10	PKP065	744	_	_	10	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	_
 744-11	PKP065	744	_	_	11	chilo	chilo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 744-12	PKP065	744	_	_	12	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 744-13	PKP065	744	_	_	13	insalata	insalata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5047,7 +5048,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 801-6	PKP064	801	_	_	6	giu~	giu~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 801-7	PKP064	801	_	_	7	guarda	guarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 801-8	PKP064	801	_	_	8	[prendine	prendine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(180)
-801-9	PKP064	801	_	_	9	~n'	~n'	_	_	_	_	_	linguistic	_	Interrupted=Yes	SpaceAfter=No	_	_	_	_	0-3(180)
+801-9	PKP064	801	_	_	9	(u)n'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	0-1(0)	0-3(180)
 801-10	PKP064	801	_	_	10	antra]	antra	_	_	_	_	_	linguistic	_	_	_	End=1856.494	_	_	_	0-5(180)
 802-0	PKP065	802	_	_	0	[io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1855.269	_	_	_	0-2(180)
 802-1	PKP065	802	_	_	1	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(180)
@@ -5246,7 +5247,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 835-5	PKP063	835	_	_	5	zucchero	zucchero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 835-6	PKP063	835	_	_	6	sì?	sì	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1926.402	_	_	_	_
 836-0	PKP065	836	_	_	0	mh:	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1926.834	1x1	_	_	_
-836-1	PKP065	836	_	_	1	~n	~n	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+836-1	PKP065	836	_	_	1	(u)n	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 836-2	PKP065	836	_	_	2	po'	po'	_	_	_	_	_	linguistic	_	_	_	End=1927.875	_	_	_	_
 837-0	PKP063	837	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1929.164|End=1929.673	_	_	_	_
 838-0	PKP063	838	_	_	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1931.283|End=1931.948	_	_	_	_

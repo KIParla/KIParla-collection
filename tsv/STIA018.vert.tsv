@@ -3518,8 +3518,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 329-0	PST095	329	_	_	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	Begin=1416.87	_	_	_	_
 329-1	PST095	329	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 329-2	PST095	329	_	_	2	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	End=1417.73	_	_	_	_
-330-0	PST095	330	_	_	0	quan~	quan~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1418.47|End=1418.89	_	_	_	_
-331-0	PST095	331	_	_	0	~to:::	~to	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1419.27|End=1420.06	1x3	_	_	_
+330-0	PST095	330	_	_	0	quan~	quanto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1418.47|End=1418.89	_	_	_	_
+331-0	PST095	331	_	_	0	~to:::	_	_	_	_	_	_	linguistic	_	Continues=330-0	_	Begin=1419.27|End=1420.06	1x3	_	_	_
 332-0	PST095	332	_	_	0	socialmete	socialmete	_	_	_	_	_	linguistic	_	_	_	Begin=1420.48	_	_	_	_
 332-1	PST095	332	_	_	1	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 332-2	PST095	332	_	_	2	ra~	ra~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_

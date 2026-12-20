@@ -1021,7 +1021,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 124-11	TO050	124	_	_	11	stanno	stanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-12	TO050	124	_	_	12	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	_
 124-13	TO050	124	_	_	13	[x	x	_	_	_	_	_	unknown	_	Syllables=1	_	_	_	_	_	0-1(28)
-124-14	TO050	124	_	_	14	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(28)
+124-14	TO050	124	_	_	14	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(28)
 124-15	TO050	124	_	_	15	cosa].	cosa	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=368.155	_	_	_	0-4(28)
 125-0	TO048	125	_	_	0	[tipo	tipo	_	_	_	_	_	linguistic	_	_	_	Begin=366.943	_	_	_	0-4(28)
 125-1	TO048	125	_	_	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)

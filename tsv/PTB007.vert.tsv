@@ -598,7 +598,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 136-1	TOI021	136	_	_	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-2	TOI021	136	_	_	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-3	TOI021	136	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-136-4	TOI021	136	_	_	4	~posata	~posata	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+136-4	TOI021	136	_	_	4	(s)posata	sposata	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 136-5	TOI021	136	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-6	TOI021	136	_	_	6	quindici	quindici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-7	TOI021	136	_	_	7	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3343,8 +3343,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 602-8	TOI021	602	_	_	8	pericolo	pericolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 602-9	TOI021	602	_	_	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 602-10	TOI021	602	_	_	10	esisteva	esisteva	_	_	_	_	_	linguistic	_	_	_	End=1376.136	_	_	_	_
-603-0	TOI021	603	_	_	0	attravers~	attravers~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1376.333	_	_	_	_
-603-1	TOI021	603	_	_	1	~versavamo	~versavamo	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+603-0	TOI021	603	_	_	0	attravers~	attraversavamo	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1376.333	_	_	_	_
+603-1	TOI021	603	_	_	1	~versavamo	_	_	_	_	_	_	linguistic	_	Continues=603-0	_	_	_	_	_	_
 603-2	TOI021	603	_	_	2	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 603-3	TOI021	603	_	_	3	strada	strada	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 603-4	TOI021	603	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6908,7 +6908,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1209-4	TOI021	1209	_	_	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1209-5	TOI021	1209	_	_	5	venerdì	venerdì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1209-6	TOI021	1209	_	_	6	o	o	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
-1209-7	TOI021	1209	_	_	7	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+1209-7	TOI021	1209	_	_	7	(i)l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 1209-8	TOI021	1209	_	_	8	sabato	sabato	_	_	_	_	_	linguistic	_	_	_	End=2724.829	_	_	_	_
 1210-0	TOI021	1210	_	_	0	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2725.011|End=2726.28	0x4	_	_	_
 1211-0	TOI021	1211	_	_	0	qu~	qu~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2726.371	_	_	_	_
@@ -6959,7 +6959,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1219-3	TOI021	1219	_	_	3	sia	sia	_	_	_	_	_	linguistic	_	_	_	End=2745.616	_	_	_	_
 1220-0	TOI021	1220	_	_	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2745.896	0x2	_	_	_
 1220-1	TOI021	1220	_	_	1	l~	l~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-1220-2	TOI021	1220	_	_	2	~l::	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	0x2	_	_	_
+1220-2	TOI021	1220	_	_	2	(i)l::	il	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	0-1(0)	_
 1220-3	TOI021	1220	_	_	3	caffè	caffè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1220-4	TOI021	1220	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1220-5	TOI021	1220	_	_	5	sia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12549,7 +12549,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2219-11	TOI021	2219	_	_	11	stra:no	strano	_	_	_	_	_	linguistic	_	_	_	End=4918.412	3x1	_	_	_
 2220-0	TOI021	2220	_	_	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=4919.01	_	_	_	_
 2220-1	TOI021	2220	_	_	1	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-2220-2	TOI021	2220	_	_	2	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+2220-2	TOI021	2220	_	_	2	(i)l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 2220-3	TOI021	2220	_	_	3	militare	militare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2220-4	TOI021	2220	_	_	4	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2220-5	TOI021	2220	_	_	5	avanzava	avanzava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13128,7 +13128,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2307-0	TOI021	2307	_	_	0	e:::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=5118.918|End=5120.309	0x3	_	_	_
 2308-0	TOI021	2308	_	_	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=5120.897	0x3	_	_	_
 2308-1	TOI021	2308	_	_	1	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x3	_	_	_
-2308-2	TOI021	2308	_	_	2	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+2308-2	TOI021	2308	_	_	2	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 2308-3	TOI021	2308	_	_	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	End=5123.944	_	_	_	_
 2309-0	TOI021	2309	_	_	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=5124.216	_	_	_	_
 2309-1	TOI021	2309	_	_	1	volte	volte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13283,7 +13283,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2336-3	TOI021	2336	_	_	3	aveva	aveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2336-4	TOI021	2336	_	_	4	fatto::	fatto	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
 2336-5	TOI021	2336	_	_	5	perdere	perdere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-2336-6	TOI021	2336	_	_	6	~l:::	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	0x3	_	_	_
+2336-6	TOI021	2336	_	_	6	(i)l:::	il	_	_	_	_	_	linguistic	_	_	_	_	1x3	_	0-1(0)	_
 2336-7	TOI021	2336	_	_	7	e::h	eh	_	_	_	_	_	linguistic	_	_	_	End=5186.963	0x2	_	_	_
 2337-0	TOI021	2337	_	_	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=5187.215	_	_	_	_
 2337-1	TOI021	2337	_	_	1	lume::	lume	_	_	_	_	_	linguistic	_	_	_	End=5188.171	3x2	_	_	_

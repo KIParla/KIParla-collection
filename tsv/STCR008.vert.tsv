@@ -2789,9 +2789,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 395-8	PST083	395	_	_	8	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-9	PST083	395	_	_	9	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-10	PST083	395	_	_	10	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-395-11	PST083	395	_	_	11	giove~	giove~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+395-11	PST083	395	_	_	11	giove~	giovedì	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 395-12	PST083	395	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-395-13	PST083	395	_	_	13	~dì	~dì	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+395-13	PST083	395	_	_	13	~dì	_	_	_	_	_	_	linguistic	_	Continues=395-11	_	_	_	_	_	_
 395-14	PST083	395	_	_	14	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-15	PST083	395	_	_	15	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-16	PST083	395	_	_	16	si~	si~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_

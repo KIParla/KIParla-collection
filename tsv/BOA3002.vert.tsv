@@ -2131,7 +2131,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 336-1	BO008	336	_	_	1	sol~°	sol~	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=Low	_	End=572.293	_	_	_	_
 337-0	BO010	337	_	_	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=572.293	_	_	_	_
 337-1	BO010	337	_	_	1	sol~	sol~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=572.944	_	_	_	_
-338-0	BO009	338	_	_	0	['sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=573.19	_	_	_	0-4(92)
+338-0	BO009	338	_	_	0	[sta	sta	_	_	_	_	_	linguistic	_	_	_	Begin=573.19	_	_	_	0-3(92)
 338-1	BO009	338	_	_	1	marianna	marianna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(92)
 338-2	BO009	338	_	_	2	qua:],	qua	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=574.22	2x1	_	_	0-3(92)
 339-0	BO010	339	_	_	0	[(faccio	faccio	_	_	_	_	_	linguistic	_	_	_	Begin=573.19	_	_	0-6(0)	0-6(92)
@@ -2146,7 +2146,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 339-9	BO010	339	_	_	9	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 339-10	BO010	339	_	_	10	punto:	punto	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 339-11	BO010	339	_	_	11	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=576.184	_	_	_	_
-340-0	BO009	340	_	_	0	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=577.171	_	_	_	_
+340-0	BO009	340	_	_	0	sta	sta	_	_	_	_	_	linguistic	_	_	_	Begin=577.171	_	_	_	_
 340-1	BO009	340	_	_	1	marianna	marianna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 340-2	BO009	340	_	_	2	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 340-3	BO009	340	_	_	3	praticamente,	praticamente	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=578.57	_	_	_	_
@@ -2362,8 +2362,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 385-14	BO009	385	_	_	14	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-15	BO009	385	_	_	15	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-16	BO009	385	_	_	16	evitiamo	evitiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-385-17	BO009	385	_	_	17	'sti:	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	2x1	_	_	_
-385-18	BO009	385	_	_	18	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+385-17	BO009	385	_	_	17	sti:	sti	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
+385-18	BO009	385	_	_	18	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-19	BO009	385	_	_	19	tue	tue	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-20	BO009	385	_	_	20	ansie	ansie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-21	BO009	385	_	_	21	(gl~)	gl~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	0-3(0)	_
@@ -3467,7 +3467,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 580-3	BO010	580	_	_	3	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(217)
 580-4	BO010	580	_	_	4	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(217)
 580-5	BO010	580	_	_	5	presi]	presi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(217)
-580-6	BO010	580	_	_	6	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+580-6	BO010	580	_	_	6	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 580-7	BO010	580	_	_	7	mio	mio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 580-8	BO010	580	_	_	8	amico	amico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 580-9	BO010	580	_	_	9	perché:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_

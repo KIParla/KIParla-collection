@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:22+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:38+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPC009.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPC009.mp3" />
     </HEADER>
@@ -7899,7 +7899,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a484" ANNOTATION_REF="a483">
-                <ANNOTATION_VALUE>andrea (.) e marco comunque non erano in classe (i)nsieme perché el~ (.) 'ndo era marco era (u)n antra: (.) cosa diversa &gt;dalla nostra&lt; indirizzo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>andrea (.) e marco comunque non erano in classe (i)nsieme perché el~ (.) ndo era marco era (u)n antra: (.) cosa diversa &gt;dalla nostra&lt; indirizzo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9764,7 +9764,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2538" ANNOTATION_REF="a2537">
-                <ANNOTATION_VALUE>[e:h] se ve sulla zona 'ndo c'è [gli alberi:].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e:h] se ve sulla zona ndo c'è [gli alberi:].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10029,7 +10029,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2866" ANNOTATION_REF="a2865">
-                <ANNOTATION_VALUE>[neri 'ndo l'è] lascia:ta?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[neri ndo l'è] lascia:ta?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16048,7 +16048,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1678" ANNOTATION_REF="a1677">
-                <ANNOTATION_VALUE>a: arezzo:. (.) è visto 'ndo c'è za:ra?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a: arezzo:. (.) è visto ndo c'è za:ra?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20832,7 +20832,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a322" ANNOTATION_REF="a321">
-                <ANNOTATION_VALUE>[MA] 'NDO [VA]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[MA] NDO [VA]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -21857,7 +21857,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1876" ANNOTATION_REF="a1875">
-                <ANNOTATION_VALUE>ma è [sempre quello 'ndo andava: le:i]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma è [sempre quello ndo andava: le:i]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

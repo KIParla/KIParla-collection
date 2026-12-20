@@ -960,7 +960,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 175-1	BO098	175	_	_	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-2	BO098	175	_	_	2	data	data	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-3	BO098	175	_	_	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-175-4	BO098	175	_	_	4	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+175-4	BO098	175	_	_	4	l~	l~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 175-5	BO098	175	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 175-6	BO098	175	_	_	6	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 175-7	BO098	175	_	_	7	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

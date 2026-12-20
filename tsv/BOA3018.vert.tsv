@@ -235,7 +235,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 43-7	BO145	43	_	_	7	persone	persone	persona	NOUN	_	_	_	linguistic	_	_	_	End=75.64	_	_	_	_
 44-0	BO145	44	_	_	0	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=75.955|End=76.265	_	Fast=0-4	_	_
 45-0	BO145	45	_	_	0	oddio	oddio	oddio	INTJ	_	_	_	linguistic	_	_	_	Begin=77.885	_	_	_	_
-45-1	BO145	45	_	_	1	'ste	'ste	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+45-1	BO145	45	_	_	1	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 45-2	BO145	45	_	_	2	scale	scale	scala	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 45-3	BO145	45	_	_	3	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 45-4	BO145	45	_	_	4	sempre	sempre	sempre	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4396,7 +4396,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 755-6	BO139	755	_	_	6	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 755-7	BO139	755	_	_	7	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 755-8	BO139	755	_	_	8	funziona	funziona	funzionare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-755-9	BO139	755	_	_	9	'sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+755-9	BO139	755	_	_	9	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 755-10	BO139	755	_	_	10	cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 755-11	BO139	755	_	_	11	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 755-12	BO139	755	_	_	12	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_

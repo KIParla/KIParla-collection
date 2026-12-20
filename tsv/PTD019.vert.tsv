@@ -7069,7 +7069,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1080-12	TOI010	1080	_	_	12	s]ul	sul	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(344)
 1080-13	TOI010	1080	_	_	13	bollo	bollo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1080-14	TOI010	1080	_	_	14	ormai	ormai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1080-15	TOI010	1080	_	_	15	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1080-15	TOI010	1080	_	_	15	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1080-16	TOI010	1080	_	_	16	roba.	roba	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2249.755	_	_	_	_
 1081-0	TOR001	1081	_	_	0	[okay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2248.025|End=2248.442	_	_	_	0-4(344)
 1082-0	TOI010	1082	_	_	0	(cioè:),	cioè	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=2250.105|End=2250.436	3x1	_	0-4(0)	_
@@ -7082,7 +7082,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1083-6	TOR001	1083	_	_	6	parcheggio	parcheggio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1083-7	TOR001	1083	_	_	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1083-8	TOR001	1083	_	_	8	residenti	residenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1083-9	TOR001	1083	_	_	9	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1083-9	TOR001	1083	_	_	9	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1083-10	TOR001	1083	_	_	10	ro[be	robe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-4(345)
 1083-11	TOR001	1083	_	_	11	qua:]?	qua	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2252.993	2x1	_	_	0-3(345)
 1084-0	TOI010	1084	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2252.55	_	_	_	0-2(345)
@@ -7415,7 +7415,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1129-3	TOI011	1129	_	_	3	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(594)
 1129-4	TOI011	1129	_	_	4	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(594)
 1129-5	TOI011	1129	_	_	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(594)
-1129-6	TOI011	1129	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(594)
+1129-6	TOI011	1129	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(594)
 1129-7	TOI011	1129	_	_	7	cosa].	cosa	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2339.554	_	_	_	0-4(594)
 1130-0	TOI011	1130	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2340.816	_	_	_	_
 1130-1	TOI011	1130	_	_	1	e::hm::	ehm	_	_	_	_	_	linguistic	_	_	_	_	0x2,2x2	_	_	_
@@ -8212,7 +8212,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1234-19	TOI011	1234	_	_	19	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(393)
 1234-20	TOI011	1234	_	_	20	trovi]	trovi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(393)
 1234-21	TOI011	1234	_	_	21	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1234-22	TOI011	1234	_	_	22	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1234-22	TOI011	1234	_	_	22	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1234-23	TOI011	1234	_	_	23	[posti	posti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(394)
 1234-24	TOI011	1234	_	_	24	qua],	qua	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=2581.789	_	_	_	0-3(394)
 1235-0	TOR001	1235	_	_	0	[mhmh:].	mhmh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=2580.219|End=2580.808	3x1	_	_	0-4(393)

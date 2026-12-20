@@ -504,7 +504,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 99-3	PST085	99	_	_	3	genere	genere	_	_	_	_	_	linguistic	_	_	_	End=156.62	_	_	_	_
 100-0	PST092	100	_	_	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=157.82	_	_	_	_
 100-1	PST092	100	_	_	1	ve:do	vedo	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-100-2	PST092	100	_	_	2	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+100-2	PST092	100	_	_	2	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 100-3	PST092	100	_	_	3	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=159.42	_	_	_	_
 101-0	PST085	101	_	_	0	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	Begin=161.31|End=161.84	_	_	_	_
 102-0	PST092	102	_	_	0	sì:	sì	_	_	_	_	_	linguistic	_	_	_	Begin=162.13|End=162.5	1x1	_	_	_
@@ -1727,7 +1727,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 350-2	PST092	350	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(116)
 350-3	PST092	350	_	_	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(116)
 350-4	PST092	350	_	_	4	togli]ere	togliere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(116)
-350-5	PST092	350	_	_	5	~spettate	~spettate	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=490.639	_	_	_	_
+350-5	PST092	350	_	_	5	(a)spettate	aspettate	_	_	_	_	_	linguistic	_	_	_	End=490.639	_	_	0-1(0)	_
 351-0	PST087	351	_	_	0	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	Begin=491.975	_	_	_	_
 351-1	PST087	351	_	_	1	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-2	PST087	351	_	_	2	dietro	dietro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1743,7 +1743,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 355-2	PST087	355	_	_	2	[libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(117)
 355-3	PST087	355	_	_	3	lì:]?	lì	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=499.36	1x1	_	_	0-2(117)
 356-0	PST092	356	_	_	0	[valele:u],	valeleu	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=498.6|End=499.37	5x1	_	_	0-8(117)
-358-0	PST092	358	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=502.78	_	_	_	_
+358-0	PST092	358	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=502.78	_	_	0-1(0)	_
 358-1	PST092	358	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-2	PST092	358	_	_	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 358-3	PST092	358	_	_	3	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3302,7 +3302,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 713-0	PST203	713	_	_	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=1011.04	_	_	_	_
 713-1	PST203	713	_	_	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 713-2	PST203	713	_	_	2	[posso]?	posso	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1012.0	_	_	_	0-5(214)
-714-0	PST092	714	_	_	0	[~spetta]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1011.5|End=1012.01	_	_	_	0-7(214)
+714-0	PST092	714	_	_	0	[(a)spetta]	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1011.5|End=1012.01	_	_	0-1(0)	0-7(214)
 715-0	PST087	715	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1012.0|End=1012.32	_	_	_	_
 716-0	PST092	716	_	_	0	[magari	magari	_	_	_	_	_	linguistic	_	_	_	Begin=1012.639	_	_	_	0-6(216)
 716-1	PST092	716	_	_	1	pulisco	pulisco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(216)

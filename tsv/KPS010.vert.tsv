@@ -2723,7 +2723,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 394-1	PKP040	394	_	_	1	servo	servo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-2	PKP040	394	_	_	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-3	PKP040	394	_	_	3	regina	regina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-394-4	PKP040	394	_	_	4	~ferma	~ferma	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1069.35	_	_	_	_
+394-4	PKP040	394	_	_	4	ferma	ferma	_	_	_	_	_	linguistic	_	_	_	End=1069.35	_	_	_	_
 395-0	PKP039	395	_	_	0	abdul	abdul	_	_	_	_	_	linguistic	_	_	_	Begin=1069.59|End=1070.31	_	_	_	_
 396-0	PKP040	396	_	_	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=1070.35	_	_	_	0-4(125)
 396-1	PKP040	396	_	_	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(125)

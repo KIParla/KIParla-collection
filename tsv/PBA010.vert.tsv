@@ -1282,8 +1282,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 158-8	BOI069	158	_	_	8	tranquilla	tranquilla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-9	BOI069	158	_	_	9	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-10	BOI069	158	_	_	10	senso	senso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-158-11	BOI069	158	_	_	11	viv~	viv~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-158-12	BOI069	158	_	_	12	~ssuta	~ssuta	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+158-11	BOI069	158	_	_	11	viv~	vissuta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+158-12	BOI069	158	_	_	12	~ssuta	_	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Continues=158-11	_	_	_	_	_	_
 158-13	BOI069	158	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 158-14	BOI069	158	_	_	14	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 158-15	BOI069	158	_	_	15	posizione	posizione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1571,9 +1571,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 186-5	BOI069	186	_	_	5	perché	perché	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 186-6	BOI069	186	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 186-7	BOI069	186	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-186-8	BOI069	186	_	_	8	sem~	sem~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+186-8	BOI069	186	_	_	8	sem~	sempre	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 186-9	BOI069	186	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-186-10	BOI069	186	_	_	10	~pre	~pre	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+186-10	BOI069	186	_	_	10	~pre	_	_	_	_	_	_	linguistic	_	Continues=186-8	_	_	_	_	_	_
 186-11	BOI069	186	_	_	11	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 186-12	BOI069	186	_	_	12	>nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 186-13	BOI069	186	_	_	13	senso<	senso	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_

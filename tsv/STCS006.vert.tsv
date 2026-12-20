@@ -1267,7 +1267,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 240-0	PST114	240	_	_	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=393.42	_	_	_	_
 240-1	PST114	240	_	_	1	@bian[chi::	@bianchi	_	_	_	_	_	linguistic	_	ProsodicLink=Yes|Anonymized=Yes	_	_	7x2	_	_	5-8(63)
 240-2	PST114	240	_	_	2	e::h]	eh	_	_	_	_	_	linguistic	_	_	_	End=394.784	0x2	_	_	0-2(63)
-241-0	PST115	241	_	_	0	[~ca	~ca	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=393.943	_	_	_	0-3(63)
+241-0	PST115	241	_	_	0	[(por)ca	porca	_	_	_	_	_	linguistic	_	_	_	Begin=393.943	_	_	0-3(0)	0-5(63)
 241-1	PST115	241	_	_	1	puttana]	puttana	_	_	_	_	_	linguistic	_	_	_	End=394.773	_	_	_	0-7(63)
 242-0	PST114	242	_	_	0	xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	Begin=395.101	_	_	_	_
 242-1	PST114	242	_	_	1	(bene)	bene	_	_	_	_	_	linguistic	_	_	_	End=395.743	_	_	0-4(0)	_
@@ -2870,7 +2870,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 554-0	PST115	554	_	_	0	tu	tu	_	_	_	_	_	linguistic	_	_	_	Begin=879.418	_	_	_	_
 554-1	PST115	554	_	_	1	balli	balli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 554-2	PST115	554	_	_	2	reggeaton?	reggeaton	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=880.382	_	_	_	_
-555-0	PST113	555	_	_	0	~ndiamo	~ndiamo	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=881.536	_	_	_	_
+555-0	PST113	555	_	_	0	(a)ndiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	Begin=881.536	_	_	0-1(0)	_
 555-1	PST113	555	_	_	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 555-2	PST113	555	_	_	2	balla(re	ballare	_	_	_	_	_	linguistic	_	_	_	_	_	_	5-7(0)	_
 555-3	PST113	555	_	_	3	reggaeton).	reggaeton	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=882.257	_	_	0-9(0)	_
@@ -3798,7 +3798,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 718-1	PST113	718	_	_	1	meglio	meglio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 718-2	PST113	718	_	_	2	scarpe	scarpe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 718-3	PST113	718	_	_	3	aperte	aperte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-718-4	PST113	718	_	_	4	(~fanculo)	~fanculo	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1127.647	_	_	0-8(0)	_
+718-4	PST113	718	_	_	4	(fanculo)	fanculo	_	_	_	_	_	linguistic	_	_	_	End=1127.647	_	_	0-7(0)	_
 719-0	PST112	719	_	_	0	son	son	_	_	_	_	_	linguistic	_	_	_	Begin=1127.647	_	_	_	_
 719-1	PST112	719	_	_	1	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 719-2	PST112	719	_	_	2	comode	comode	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4875,7 +4875,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 913-3	PST114	913	_	_	3	ascolta	ascolta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 913-4	PST114	913	_	_	4	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	End=1515.544	_	_	_	_
 914-0	PST115	914	_	_	0	mh,	mh	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=1516.209|End=1516.578	_	_	_	_
-915-0	PST113	915	_	_	0	~ndiam~	~ndiam~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1517.113	_	_	_	_
+915-0	PST113	915	_	_	0	(a)ndiam~	andiam~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1517.113	_	_	0-1(0)	_
 915-1	PST113	915	_	_	1	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 915-2	PST113	915	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 915-3	PST113	915	_	_	3	gratis	gratis	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

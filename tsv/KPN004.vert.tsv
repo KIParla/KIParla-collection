@@ -2774,7 +2774,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 478-0	PKP016	478	_	_	0	webina~	webina~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1131.703|End=1132.634	_	_	_	_
 479-0	PKP017	479	_	_	0	we[binar]	webinar	_	_	_	_	_	linguistic	_	_	_	Begin=1132.506|End=1133.45	_	_	_	2-7(?)
 480-0	PKP013	480	_	_	0	[webinar]	webinar	_	_	_	_	_	linguistic	_	_	_	Begin=1132.661|End=1133.591	_	_	_	0-7(226)
-481-0	PKP016	481	_	_	0	[~binar]	~binar	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1133.316|End=1134.034	_	_	_	0-6(226)
+481-0	PKP016	481	_	_	0	[~binar]	webinar	_	_	_	_	_	linguistic	_	CoCompletes=480-0	_	Begin=1133.316|End=1134.034	_	_	_	0-6(226)
 482-0	PKP013	482	_	_	0	[non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1134.098	_	_	_	0-3(114)
 482-1	PKP013	482	_	_	1	bimars]	bimars	_	_	_	_	_	linguistic	_	_	_	End=1135.337	_	_	_	0-6(114)
 483-0	PKP016	483	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1134.126|End=1134.506	_	_	_	0-2(114)

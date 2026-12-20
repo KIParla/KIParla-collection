@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:34+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2019.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2019.mp3" />
     </HEADER>
@@ -3526,7 +3526,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a494" ANNOTATION_REF="a493">
-                <ANNOTATION_VALUE>adesso che dici che vuoi trova' 'sta casa no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>adesso che dici che vuoi trova' sta casa no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7270,7 +7270,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a174" ANNOTATION_REF="a173">
-                <ANNOTATION_VALUE>quindi adesso dopo che ho affrontato 'ste::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi adesso dopo che ho affrontato ste::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7285,7 +7285,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a186" ANNOTATION_REF="a185">
-                <ANNOTATION_VALUE>so che sono una persona malleabile diciamo da 'sto punto de vista</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>so che sono una persona malleabile diciamo da sto punto de vista</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7615,7 +7615,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a394" ANNOTATION_REF="a393">
-                <ANNOTATION_VALUE>tutta 'sta roba</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tutta sta roba</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8245,7 +8245,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a798" ANNOTATION_REF="a797">
-                <ANNOTATION_VALUE>[è~ è il modo di vi]ve~ de vive 'sto lavoro che è diverso [non so come sp]iegamme</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è~ è il modo di vi]ve~ de vive sto lavoro che è diverso [non so come sp]iegamme</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8370,7 +8370,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a884" ANNOTATION_REF="a883">
-                <ANNOTATION_VALUE>so (.) i primi due anni l'ho impiegati un po' a fa' 'sta cosa e solo l'ultimo anno che so sceso più di frequente forse è più corretto così</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>so (.) i primi due anni l'ho impiegati un po' a fa' sta cosa e solo l'ultimo anno che so sceso più di frequente forse è più corretto così</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9040,7 +9040,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1272" ANNOTATION_REF="a1271">
-                <ANNOTATION_VALUE>[esatto] (.) dalla città più che dalla camera ~dal[la camera]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[esatto] (.) dalla città più che dalla camera dal[la camera]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

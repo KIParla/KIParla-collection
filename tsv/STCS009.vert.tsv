@@ -2564,7 +2564,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 409-0	PST166	409	_	_	0	storia	storia	_	_	_	_	_	linguistic	_	_	_	Begin=791.795	_	_	_	_
 409-1	PST166	409	_	_	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 409-2	PST166	409	_	_	2	geografi:a:	geografia	_	_	_	_	_	linguistic	_	_	_	End=793.532	7x1,8x1	_	_	_
-410-0	PST161	410	_	_	0	[~fi:a:]	~fia	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=792.82|End=793.53	1x1,2x1	_	_	0-4(158)
+410-0	PST161	410	_	_	0	[~fi:a:]	geografia	_	_	_	_	_	linguistic	_	CoCompletes=409-2	_	Begin=792.82|End=793.53	1x1,2x1	_	_	0-4(158)
 411-0	PST166	411	_	_	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=793.88	_	_	_	_
 411-1	PST166	411	_	_	1	fanno	fanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 411-2	PST166	411	_	_	2	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5240,7 +5240,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 918-5	PST160	918	_	_	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 918-6	PST160	918	_	_	6	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 918-7	PST160	918	_	_	7	chiama	chiama	_	_	_	_	_	linguistic	_	_	_	End=1768.413	_	_	_	_
-919-0	PST166	919	_	_	0	~ci	~ci	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1768.435|End=1768.875	_	_	_	_
+919-0	PST166	919	_	_	0	~ci	~ci	_	_	_	_	_	error	_	Interrupted=Yes	_	Begin=1768.435|End=1768.875	_	_	_	_
 920-0	PST166	920	_	_	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1769.06	_	_	_	_
 920-1	PST166	920	_	_	1	fiume	fiume	_	_	_	_	_	linguistic	_	_	_	End=1769.9	_	_	_	_
 921-0	PST166	921	_	_	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1770.18	0x1	_	_	_

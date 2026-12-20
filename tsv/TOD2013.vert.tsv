@@ -759,7 +759,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 124-3	TO071	124	_	_	3	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-4	TO071	124	_	_	4	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-5	TO071	124	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-124-6	TO071	124	_	_	6	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+124-6	TO071	124	_	_	6	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-7	TO071	124	_	_	7	parco	parco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-8	TO071	124	_	_	8	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 124-9	TO071	124	_	_	9	d~	d~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
@@ -4840,7 +4840,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 612-10	TO057	612	_	_	10	buttarmelo	buttarmelo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 612-11	TO057	612	_	_	11	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 612-12	TO057	612	_	_	12	finestra.	finestra	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1494.011	_	_	_	_
-613-0	TO057	613	_	_	0	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=1494.249	_	_	_	_
+613-0	TO057	613	_	_	0	sto	sto	_	_	_	_	_	linguistic	_	_	_	Begin=1494.249	_	_	_	_
 613-1	TO057	613	_	_	1	astuccio	astuccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 613-2	TO057	613	_	_	2	rimane	rimane	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 613-3	TO057	613	_	_	3	bloccato,	bloccato	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1495.988	_	_	_	_
@@ -6168,7 +6168,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 781-9	TO071	781	_	_	9	immagino.	immagino	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1929.864	_	_	_	_
 782-0	TO071	782	_	_	0	parliamo	parliamo	_	_	_	_	_	linguistic	_	_	_	Begin=1930.627	_	_	_	_
 782-1	TO071	782	_	_	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-782-2	TO071	782	_	_	2	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+782-2	TO071	782	_	_	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 782-3	TO071	782	_	_	3	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 782-4	TO071	782	_	_	4	parliamo	parliamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 782-5	TO071	782	_	_	5	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6196,7 +6196,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 785-7	TO058	785	_	_	7	[come],	come	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1941.051	_	_	_	0-4(237)
 786-0	TO071	786	_	_	0	[parlami]	parlami	_	_	_	_	_	linguistic	_	_	_	Begin=1940.74	_	_	_	0-7(237)
 786-1	TO071	786	_	_	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-786-2	TO071	786	_	_	2	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+786-2	TO071	786	_	_	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 786-3	TO071	786	_	_	3	casa.	casa	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1941.765	_	_	_	_
 787-0	TO058	787	_	_	0	okay.	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1941.907|End=1942.305	_	_	_	_
 788-0	TO071	788	_	_	0	dimmi	dimmi	_	_	_	_	_	linguistic	_	_	_	Begin=1942.33	_	_	_	_
@@ -6205,7 +6205,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 788-3	TO071	788	_	_	3	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-4	TO071	788	_	_	4	pare	pare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-5	TO071	788	_	_	5	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-788-6	TO071	788	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+788-6	TO071	788	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-7	TO071	788	_	_	7	casa.	casa	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1943.762	_	_	_	_
 789-0	TO058	789	_	_	0	distinzione	distinzione	_	_	_	_	_	linguistic	_	_	_	Begin=1943.855	_	_	_	_
 789-1	TO058	789	_	_	1	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8843,7 +8843,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1084-5	TO057	1084	_	_	5	<bifami[gliare]>	bifamigliare	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-12	_	6-12(323)
 1084-6	TO057	1084	_	_	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 1084-7	TO057	1084	_	_	7	carinissima.	carinissima	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=2732.08	_	_	_	_
-1085-0	TO071	1085	_	_	0	[~gliare].	~gliare	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=2729.8|End=2730.382	_	_	_	0-7(323)
+1085-0	TO071	1085	_	_	0	[~gliare].	bifamigliare	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=1084-5	_	Begin=2729.8|End=2730.382	_	_	_	0-7(323)
 1086-0	TO057	1086	_	_	0	e::hm	ehm	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2733.131	0x2	_	_	_
 1086-1	TO057	1086	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1086-2	TO057	1086	_	_	2	po:i	poi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -9570,7 +9570,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1186-5	TO071	1186	_	_	5	chiedo	chiedo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1186-6	TO071	1186	_	_	6	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1186-7	TO071	1186	_	_	7	riempiamo	riempiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1186-8	TO071	1186	_	_	8	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1186-8	TO071	1186	_	_	8	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1186-9	TO071	1186	_	_	9	dieci	dieci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1186-10	TO071	1186	_	_	10	minuti,	minuti	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=2982.58	_	_	_	_
 1187-0	TO071	1187	_	_	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=2982.703	_	_	_	_
@@ -9582,7 +9582,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1187-6	TO071	1187	_	_	6	testa	testa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1187-7	TO071	1187	_	_	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1187-8	TO071	1187	_	_	8	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1187-9	TO071	1187	_	_	9	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1187-9	TO071	1187	_	_	9	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1187-10	TO071	1187	_	_	10	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1187-11	TO071	1187	_	_	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1187-12	TO071	1187	_	_	12	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10498,7 +10498,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1309-2	TO058	1309	_	_	2	[quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(388)
 1309-3	TO058	1309	_	_	3	abbiam]o	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(388)
 1309-4	TO058	1309	_	_	4	trovato	trovato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1309-5	TO058	1309	_	_	5	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1309-5	TO058	1309	_	_	5	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1309-6	TO058	1309	_	_	6	quaderno	quaderno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1309-7	TO058	1309	_	_	7	x	x	_	_	_	_	_	unknown	_	Syllables=1	_	_	_	_	_	_
 1309-8	TO058	1309	_	_	8	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10525,7 +10525,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1313-3	TO058	1313	_	_	3	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1313-4	TO058	1313	_	_	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1313-5	TO058	1313	_	_	5	piaceva	piaceva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1313-6	TO058	1313	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1313-6	TO058	1313	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1313-7	TO058	1313	_	_	7	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1313-8	TO058	1313	_	_	8	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1313-9	TO058	1313	_	_	9	perché:,	perché	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3272.597	5x1	_	_	_
@@ -11450,7 +11450,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1433-8	TO057	1433	_	_	8	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1433-9	TO057	1433	_	_	9	far[e	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-4(554)
 1433-10	TO057	1433	_	_	10	(per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(554)
-1433-11	TO057	1433	_	_	11	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	0-4(0)	0-4(554)
+1433-11	TO057	1433	_	_	11	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(554)
 1433-12	TO057	1433	_	_	12	esame)].	esame	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3582.724	_	_	0-5(0)	0-5(554)
 1434-0	TO071	1434	_	_	0	[esatto	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=3582.022	_	_	_	0-6(554)
 1434-1	TO071	1434	_	_	1	sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3582.944	_	_	_	0-2(554)
@@ -12257,7 +12257,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1557-4	TO071	1557	_	_	4	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1557-5	TO071	1557	_	_	5	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1557-6	TO071	1557	_	_	6	comin[ciato	cominciato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	5-10(453)
-1557-7	TO071	1557	_	_	7	's]ta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-2(453)
+1557-7	TO071	1557	_	_	7	s]ta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(453)
 1557-8	TO071	1557	_	_	8	lezione	lezione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1557-9	TO071	1557	_	_	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1557-10	TO071	1557	_	_	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12270,7 +12270,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1559-0	TO071	1559	_	_	0	dove::	dove	_	_	_	_	_	linguistic	_	_	_	Begin=3839.149	3x2	_	_	_
 1559-1	TO071	1559	_	_	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1559-2	TO071	1559	_	_	2	moveva	moveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1559-3	TO071	1559	_	_	3	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1559-3	TO071	1559	_	_	3	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1559-4	TO071	1559	_	_	4	geurriero.	geurriero	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3841.03	_	_	_	_
 1560-0	TO057	1560	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=3841.094	_	_	_	_
 1560-1	TO057	1560	_	_	1	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13136,7 +13136,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1693-1	TO057	1693	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1693-2	TO057	1693	_	_	2	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1693-3	TO057	1693	_	_	3	dimenticato	dimenticato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1693-4	TO057	1693	_	_	4	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1693-4	TO057	1693	_	_	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1693-5	TO057	1693	_	_	5	pezzo.	pezzo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=4084.033	_	_	_	_
 1694-0	TO071	1694	_	_	0	secondo	secondo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=4084.042	_	_	_	_
 1694-1	TO071	1694	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

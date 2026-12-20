@@ -4524,7 +4524,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 780-11	TO062	780	_	_	11	chiara	chiara	Chiara	PROPN	_	_	_	linguistic	_	_	_	End=1866.692	_	_	_	_
 781-0	TO062	781	_	_	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=1866.995	_	_	_	_
 781-1	TO062	781	_	_	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-781-2	TO062	781	_	_	2	'sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+781-2	TO062	781	_	_	2	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 781-3	TO062	781	_	_	3	storia?	storia	storia	NOUN	_	_	_	linguistic	_	Intonation=Rising	_	End=1868.158	_	_	_	_
 782-0	TO062	782	_	_	0	guarda	guarda	guardare	VERB	_	_	_	linguistic	_	_	_	Begin=1868.507	_	_	_	_
 782-1	TO062	782	_	_	1	tu:tto	tutto	tutto	PRON	_	_	_	linguistic	_	_	_	_	1x1	_	_	_

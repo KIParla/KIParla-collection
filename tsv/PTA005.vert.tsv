@@ -9323,7 +9323,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1575-3	TOI005	1575	_	_	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1575-4	TOI005	1575	_	_	4	barriera	barriera	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 1575-5	TOI005	1575	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1575-6	TOI005	1575	_	_	6	~indi	~indi	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+1575-6	TOI005	1575	_	_	6	indi	indi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1575-7	TOI005	1575	_	_	7	stiam	stiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1575-8	TOI005	1575	_	_	8	parlan~	parlan~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=3285.038	_	_	_	_
 1576-0	TOI005	1576	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3285.089	_	_	_	_
@@ -17413,7 +17413,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2990-0	??	2990	_	_	0	[no:	no	_	_	_	_	_	linguistic	_	_	_	Begin=5854.466	1x1	_	_	0-2(693)
 2990-1	??	2990	_	_	1	dovevi	dovevi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(693)
 2990-2	??	2990	_	_	2	a]ndare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(693)
-2990-3	??	2990	_	_	3	~st'	~st'	_	_	_	_	_	linguistic	_	Interrupted=Yes	SpaceAfter=No	_	_	_	_	_
+2990-3	??	2990	_	_	3	st'	st'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 2990-4	??	2990	_	_	4	estate	estate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2990-5	??	2990	_	_	5	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2990-6	??	2990	_	_	6	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -4681,7 +4681,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 869-1	TO074	869	_	_	1	inizia	inizia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 869-2	TO074	869	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 869-3	TO074	869	_	_	3	leggerti	leggerti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-869-4	TO074	869	_	_	4	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+869-4	TO074	869	_	_	4	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 869-5	TO074	869	_	_	5	cosa,	cosa	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 869-6	TO074	869	_	_	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 869-7	TO074	869	_	_	7	cercare	cercare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

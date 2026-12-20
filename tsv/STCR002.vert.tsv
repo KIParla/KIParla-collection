@@ -1247,7 +1247,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 225-0	PST083	225	_	_	0	((scrive))	((scrive))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=527.211	_	_	_	_
 225-1	PST083	225	_	_	1	°balli°	balli	_	_	_	_	_	linguistic	_	Volume=Low	_	End=528.167	_	_	_	_
 226-0	PST083	226	_	_	0	((scrive))	((scrive))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=532.233	_	_	_	_
-226-1	PST083	226	_	_	1	°~cati°	~cati	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=Low	_	End=533.333	_	_	_	_
+226-1	PST083	226	_	_	1	°(prati)cati°	praticati	_	_	_	_	_	linguistic	_	Volume=Low	_	End=533.333	_	_	0-5(0)	_
 227-0	PST083	227	_	_	0	>°balli	balli	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=534.922	_	Fast=0-5	_	_
 227-1	PST083	227	_	_	1	praticati°<	praticati	_	_	_	_	_	linguistic	_	Volume=Low	_	End=535.944	_	Fast=0-9	_	_
 228-0	PST083	228	_	_	0	((scrive))	((scrive))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=537.767	_	_	_	_

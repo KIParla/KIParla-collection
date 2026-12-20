@@ -1095,7 +1095,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 222-0	TO093	222	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=367.518	_	_	_	_
 222-1	TO093	222	_	_	1	poi:::	poi	_	_	_	_	_	linguistic	_	_	_	End=369.0	2x3	_	_	_
 223-0	TO093	223	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=370.466	_	_	_	_
-223-1	TO093	223	_	_	1	~na	~na	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+223-1	TO093	223	_	_	1	(u)na	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 223-2	TO093	223	_	_	2	passeggiata	passeggiata	_	_	_	_	_	linguistic	_	_	_	End=371.893	_	_	_	_
 224-0	TO085	224	_	_	0	passeggia:ta,	passeggiata	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=372.229	8x1	_	_	_
 224-1	TO085	224	_	_	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

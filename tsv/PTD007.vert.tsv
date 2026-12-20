@@ -3195,7 +3195,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 579-2	TOI041	579	_	_	2	limite	limite	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(190)
 579-3	TOI041	579	_	_	3	rivalutiamo]	rivalutiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(190)
 579-4	TOI041	579	_	_	4	finale,	finale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
-579-5	TOI041	579	_	_	5	~che	~che	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+579-5	TOI041	579	_	_	5	(an)che	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 579-6	TOI041	579	_	_	6	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 579-7	TOI041	579	_	_	7	forse	forse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 579-8	TOI041	579	_	_	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

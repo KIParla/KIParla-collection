@@ -1398,8 +1398,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 261-8	TOI032	261	_	_	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=621.31	_	Fast=0-4	_	_
 262-0	TOR006	262	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=617.036	_	_	_	0-1(38)
 262-1	TOR006	262	_	_	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(38)
-262-2	TOR006	262	_	_	2	a~]	a~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=617.42	_	_	_	0-2(38)
-263-0	TOR006	263	_	_	0	>°[~bisso]°<	~bisso	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=Low	_	Begin=617.67|End=618.03	_	Fast=0-6	_	0-6(39)
+262-2	TOR006	262	_	_	2	a~]	abisso	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=617.42	_	_	_	0-2(38)
+263-0	TOR006	263	_	_	0	>°[~bisso]°<	_	_	_	_	_	_	linguistic	_	Volume=Low|Continues=262-2	_	Begin=617.67|End=618.03	_	Fast=0-6	_	0-6(39)
 264-0	TOI032	264	_	_	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=621.666	0x2	_	_	_
 264-1	TOI032	264	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 264-2	TOI032	264	_	_	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

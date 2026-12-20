@@ -4665,7 +4665,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 722-8	TOR004	722	_	_	8	cioè],	cioè	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1683.493	_	_	_	0-4(104)
 723-0	TOI019	723	_	_	0	[(e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1680.943	_	_	0-1(0)	0-1(103)
 723-1	TOI019	723	_	_	1	perché)],	perché	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1681.363	_	_	0-6(0)	0-6(103)
-724-0	TOI019	724	_	_	0	[~zion(e)	~zione	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1682.892	_	_	5-6(0)	0-6(104)
+724-0	TOI019	724	_	_	0	[~zion(e)	rappresentazione	_	_	_	_	_	linguistic	_	CoCompletes=722-7	_	Begin=1682.892	_	_	5-6(0)	0-6(104)
 724-1	TOI019	724	_	_	1	più]	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(104)
 724-2	TOI019	724	_	_	2	importante	importante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 724-3	TOI019	724	_	_	3	mentre	mentre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

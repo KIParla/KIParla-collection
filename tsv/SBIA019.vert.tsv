@@ -9992,9 +9992,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1987-3	PSB158	1987	_	_	3	andare]	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(593)
 1987-4	PSB158	1987	_	_	4	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3482.197	_	_	_	_
 1988-0	PSB159	1988	_	_	0	[a:::h]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3480.825|End=3481.955	0x3	_	_	0-2(593)
-1989-0	PSB160	1989	_	_	0	~ca	~ca	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=3482.415	_	_	_	_
+1989-0	PSB160	1989	_	_	0	(por)ca	porca	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=3482.415	_	_	0-3(0)	_
 1989-1	PSB160	1989	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1989-2	PSB160	1989	_	_	2	~ca	~ca	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+1989-2	PSB160	1989	_	_	2	(por)ca	porca	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(1)	_
 1989-3	PSB160	1989	_	_	3	mi[seria],	miseria	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3483.681	_	_	_	2-7(594)
 1990-0	PSB158	1990	_	_	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=3483.452	_	_	_	0-2(594)
 1990-1	PSB158	1990	_	_	1	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(594)

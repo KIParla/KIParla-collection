@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:34+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:45+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="PTD019.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="PTD019.mp3" />
     </HEADER>
@@ -7874,7 +7874,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2162" ANNOTATION_REF="a2161">
-                <ANNOTATION_VALUE>diciamo che è una tassa occulta semplicemente: è una sovrattassa sul: [sul s]ul bollo ormai 'sta roba.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>diciamo che è una tassa occulta semplicemente: è una sovrattassa sul: [sul s]ul bollo ormai sta roba.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11498,7 +11498,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2260" ANNOTATION_REF="a2259">
-                <ANNOTATION_VALUE>[(che) non rimanga più niente di 'sta cosa].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[(che) non rimanga più niente di sta cosa].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11703,7 +11703,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2470" ANNOTATION_REF="a2469">
-                <ANNOTATION_VALUE>ci tro:vi (.) di tutto ci trovi la bottega ci trovi gli alimentari ci trovi un: sacco di ferramen[te ci trovi] tutti 'sti [posti qua],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci tro:vi (.) di tutto ci trovi la bottega ci trovi gli alimentari ci trovi un: sacco di ferramen[te ci trovi] tutti sti [posti qua],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18361,7 +18361,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2168" ANNOTATION_REF="a2167">
-                <ANNOTATION_VALUE>ma non c'è tipo il parcheggio per residenti 'ste ro[be qua:]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma non c'è tipo il parcheggio per residenti ste ro[be qua:]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

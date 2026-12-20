@@ -1446,7 +1446,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 146-11	TO069	146	_	_	11	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-12	TO069	146	_	_	12	monaci	monaci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-13	TO069	146	_	_	13	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-146-14	TO069	146	_	_	14	~la	~la	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+146-14	TO069	146	_	_	14	d(al)la	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	1-3(0)	_
 146-15	TO069	146	_	_	15	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-16	TO069	146	_	_	16	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 146-17	TO069	146	_	_	17	calabria,	calabria	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=670.48	_	_	_	_
@@ -7404,7 +7404,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 767-13	TO069	767	_	_	13	europea	europea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-14	TO069	767	_	_	14	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-15	TO069	767	_	_	15	analfabeta.	analfabeta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3383.675	_	_	_	_
-768-0	TO069	768	_	_	0	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=3383.956	_	_	_	_
+768-0	TO069	768	_	_	0	sti	sti	_	_	_	_	_	linguistic	_	_	_	Begin=3383.956	_	_	_	_
 768-1	TO069	768	_	_	1	libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 768-2	TO069	768	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 768-3	TO069	768	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10817,7 +10817,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1170-6	TO069	1170	_	_	6	astuta,	astuta	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1170-7	TO069	1170	_	_	7	doppia,	doppia	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 1170-8	TO069	1170	_	_	8	spregiudicata	spregiudicata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1170-9	TO069	1170	_	_	9	~nsomma	~nsomma	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=4949.361	_	_	_	_
+1170-9	TO069	1170	_	_	9	(i)nsomma	insomma	_	_	_	_	_	linguistic	_	_	_	End=4949.361	_	_	0-1(0)	_
 1171-0	TO069	1171	_	_	0	ventuno	ventuno	_	_	_	_	_	linguistic	_	_	_	Begin=4949.589	_	_	_	_
 1171-1	TO069	1171	_	_	1	parole,	parole	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=4951.147	_	_	_	_
 1172-0	TO069	1172	_	_	0	derivano	derivano	_	_	_	_	_	linguistic	_	_	_	Begin=4951.653	_	_	_	_

@@ -6105,7 +6105,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 791-3	TOI017	791	_	_	3	do~	do~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 791-4	TOI017	791	_	_	4	stavo	stavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 791-5	TOI017	791	_	_	5	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-791-6	TOI017	791	_	_	6	~d	~d	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+791-6	TOI017	791	_	_	6	d~	d~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 791-7	TOI017	791	_	_	7	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 791-8	TOI017	791	_	_	8	paese	paese	_	_	_	_	_	linguistic	_	_	_	End=2407.797	_	_	_	_
 792-0	TOI017	792	_	_	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=2408.424	_	_	_	_

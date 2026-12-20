@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:21+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T13:19:58+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPC005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPC005.mp3" />
     </HEADER>
@@ -3429,7 +3429,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a4" ANNOTATION_REF="a3">
-                <ANNOTATION_VALUE>dicevo che lunedì è di f~ turno l~ farmacia qua in</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dicevo che lunedì è di f~ turno l~ farmacia qua in @nomeluogo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3799,7 +3799,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a388" ANNOTATION_REF="a387">
-                <ANNOTATION_VALUE>[ti ri~] ti ripeto io sarei andata su ~sta ~sso fine settimana</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ti ri~] ti ripeto io sarei andata su sta sto fine settimana</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3844,7 +3844,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a430" ANNOTATION_REF="a429">
-                <ANNOTATION_VALUE>e il traffico, e tutto, la tangenziale, entrare dentro bologna, arrivare da te, riuscire, tangenziale, e ri~ ripartire, capito perdiamo &lt;due ore&gt; tra (u)na roba e ~n altra</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e il traffico, e tutto, la tangenziale, entrare dentro bologna, arrivare da te, riuscire, tangenziale, e ri~ ripartire, capito perdiamo &lt;due ore&gt; tra (u)na roba e (u)n altra</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3914,7 +3914,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a504" ANNOTATION_REF="a503">
-                <ANNOTATION_VALUE>[eh] con che sugo sia uno che ~n antro</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[eh] con che sugo sia uno che (u)n antro</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3974,7 +3974,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a582" ANNOTATION_REF="a581">
-                <ANNOTATION_VALUE>ha detto vanno tutti lì da mh ma ~n: credo</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ha detto vanno tutti lì da mh ma (no)n: credo</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4209,7 +4209,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a816" ANNOTATION_REF="a815">
-                <ANNOTATION_VALUE>ma ~ndo le prende?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma ndo le prende?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4264,7 +4264,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a860" ANNOTATION_REF="a859">
-                <ANNOTATION_VALUE>[~ssa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sta]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4289,7 +4289,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a882" ANNOTATION_REF="a881">
-                <ANNOTATION_VALUE>a torre eh ci c'è [dentro lì ~l] coso c'[è: la pitta nchiusa]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>a torre eh ci c'è [dentro lì (i)l] coso c'[è: la pitta nchiusa]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4559,7 +4559,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1072" ANNOTATION_REF="a1071">
-                <ANNOTATION_VALUE>[a parte mh avrei speso di meno ma no avrei preso (u)na roba che me piaceva a me eh o da ~n antra parte eh]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[a parte mh avrei speso di meno ma no avrei preso (u)na roba che me piaceva a me eh o da (u)n antra parte eh]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4959,7 +4959,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1490" ANNOTATION_REF="a1489">
-                <ANNOTATION_VALUE>[e] ma guarda che ~n ceppo pulito cioè se prendi ~n chilo d'insalata ti riempi dodici botti~ eh buste d'insalata eh ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e] ma guarda che (u)n ceppo pulito cioè se prendi (u)n chilo d'insalata ti riempi dodici botti~ eh buste d'insalata eh ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5174,7 +5174,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1674" ANNOTATION_REF="a1673">
-                <ANNOTATION_VALUE>mh: ~n po'</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>mh: (u)n po'</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
@@ -6583,7 +6583,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a76" ANNOTATION_REF="a75">
-                <ANNOTATION_VALUE>vado sto lì ~n oretta ~n oretta e mezza poi torno a casa, e studio</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>vado sto lì (u)n oretta (u)n oretta e mezza poi torno a casa, e studio</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6788,7 +6788,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a338" ANNOTATION_REF="a337">
-                <ANNOTATION_VALUE>eh ~l saprò</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh l(o) saprò</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7588,7 +7588,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1338" ANNOTATION_REF="a1337">
-                <ANNOTATION_VALUE>eh ma ~l sushi</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh ma (i)l sushi</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7628,7 +7628,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1382" ANNOTATION_REF="a1381">
-                <ANNOTATION_VALUE>~m[be~]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m[bè]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9532,7 +9532,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a822" ANNOTATION_REF="a821">
-                <ANNOTATION_VALUE>[ha detto xxxxxx] a me ~n'è che me ne frega tanto xx ha detto ade~ te lo porto (tranquillo)</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ha detto xxxxxx] a me (no)n è che me ne frega tanto xx ha detto ade~ te lo porto (tranquillo)</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -9717,7 +9717,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1176" ANNOTATION_REF="a1175">
-                <ANNOTATION_VALUE>che vini c'è e:~ elenca elenca che vado a fa~ ~l pieno pe~ [nata]le</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che vini c'è e:~ elenca elenca che vado a fa' (i)l pieno pe~ [nata]le</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -10012,7 +10012,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1604" ANNOTATION_REF="a1603">
-                <ANNOTATION_VALUE>[c'è il] taglio lì (.) giu~ guarda [prendine ~n'antra]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[c'è il] taglio lì (.) giu~ guarda [prendine (u)n'antra]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -4668,7 +4668,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 788-2	TO087	788	_	_	2	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(290)
 788-3	TO087	788	_	_	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	0-4(290)
 788-4	TO087	788	_	_	4	abbiam]	abbiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(290)
-788-5	TO087	788	_	_	5	~piegato	~piegato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+788-5	TO087	788	_	_	5	piegato	piegato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-6	TO087	788	_	_	6	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-7	TO087	788	_	_	7	venti	venti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 788-8	TO087	788	_	_	8	minuti	minuti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4986,7 +4986,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 834-2	TO087	834	_	_	2	deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-3	TO087	834	_	_	3	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 834-4	TO087	834	_	_	4	rotta[mata]	rottamata	_	_	_	_	_	linguistic	_	_	_	End=1324.87	_	_	_	5-9(302)
-835-0	TO088	835	_	_	0	[~mata]	~mata	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1324.42	_	_	_	0-5(302)
+835-0	TO088	835	_	_	0	[~mata]	rottamata	_	_	_	_	_	linguistic	_	CoCompletes=834-4	_	Begin=1324.42	_	_	_	0-5(302)
 835-1	TO088	835	_	_	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 835-2	TO088	835	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 835-3	TO088	835	_	_	3	usiamo	usiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

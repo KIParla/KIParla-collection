@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-18T15:50:00+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:46+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2012.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2012.mp3" />
     </HEADER>
@@ -4544,7 +4544,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a694" ANNOTATION_REF="a693">
-                <ANNOTATION_VALUE>[~no casino],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[creano casino],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5774,7 +5774,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2486" ANNOTATION_REF="a2485">
-                <ANNOTATION_VALUE>['sto vibrato]re</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sto vibrato]re</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11918,7 +11918,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a690" ANNOTATION_REF="a689">
-                <ANNOTATION_VALUE>'ndo vanno vanno ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ndo vanno vanno ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12738,7 +12738,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1140" ANNOTATION_REF="a1139">
-                <ANNOTATION_VALUE>però:: &gt;insomma&lt; con 'sta storia dei tornelli x x</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però:: &gt;insomma&lt; con sta storia dei tornelli x x</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12823,7 +12823,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1202" ANNOTATION_REF="a1201">
-                <ANNOTATION_VALUE>[esatto dove c']è anche un ~n ~n m::h un bellissimo:=mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[esatto dove c']è anche un (u)n (u)n m::h un bellissimo:=mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12878,7 +12878,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1238" ANNOTATION_REF="a1237">
-                <ANNOTATION_VALUE>[ce l'aveva c]e l'aveva xxx con 'sto mito delle origini ((ride))</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ce l'aveva c]e l'aveva xxx con sto mito delle origini ((ride))</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13378,7 +13378,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1520" ANNOTATION_REF="a1519">
-                <ANNOTATION_VALUE>(~cc)=no aveva la fionda professionale coi pallini [e]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(~cc~)=no aveva la fionda professionale coi pallini [e]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15103,7 +15103,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2448" ANNOTATION_REF="a2447">
-                <ANNOTATION_VALUE>quindi dopo otto ore sveglia a lavorare [mi ritrovo tutto 'sto casino in] casa e quindi ero abbastanza stordita</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi dopo otto ore sveglia a lavorare [mi ritrovo tutto sto casino in] casa e quindi ero abbastanza stordita</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15158,7 +15158,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2478" ANNOTATION_REF="a2477">
-                <ANNOTATION_VALUE>perché tutto 'sto casino è succeso ad aprile</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché tutto sto casino è succeso ad aprile</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -15198,7 +15198,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2498" ANNOTATION_REF="a2497">
-                <ANNOTATION_VALUE>ma speriamo che l'hanno usato loro 'sto vibratore che secondo me un po' più di:</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ma speriamo che l'hanno usato loro sto vibratore che secondo me un po' più di:</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:32+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3015.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3015.mp3" />
     </HEADER>
@@ -4758,7 +4758,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a480" ANNOTATION_REF="a479">
-                <ANNOTATION_VALUE>matteo:: è: (.) con ['sta tipa] matta:: (.) [la] maria</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>matteo:: è: (.) con [sta tipa] matta:: (.) [la] maria</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4813,7 +4813,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a544" ANNOTATION_REF="a543">
-                <ANNOTATION_VALUE>[e tra l'altro] 'sta tipa, è amic[a:] (.) è amica d'infanzia di igor.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e tra l'altro] sta tipa, è amic[a:] (.) è amica d'infanzia di igor.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4908,7 +4908,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a636" ANNOTATION_REF="a635">
-                <ANNOTATION_VALUE>[è qua] in 'sti giorni normalmente sta a rimini.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[è qua] in sti giorni normalmente sta a rimini.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

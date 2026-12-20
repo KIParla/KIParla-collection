@@ -1961,7 +1961,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 267-4	PKP144	267	_	_	4	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 267-5	PKP144	267	_	_	5	sta'	sta'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
 267-6	PKP144	267	_	_	6	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-267-7	PKP144	267	_	_	7	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+267-7	PKP144	267	_	_	7	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 267-8	PKP144	267	_	_	8	festa	festa	_	_	_	_	_	linguistic	_	_	_	End=729.63	_	_	_	_
 268-0	PKP030	268	_	_	0	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	Begin=729.72|End=730.57	_	_	_	_
 269-0	PKP030	269	_	_	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=732.46	_	_	_	_
@@ -2508,7 +2508,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 343-0	PKP144	343	_	_	0	ghe	ghe	_	_	_	_	_	linguistic	_	_	_	Begin=974.06	_	_	_	_
 343-1	PKP144	343	_	_	1	gera	gera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-2	PKP144	343	_	_	2	dentro	dentro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-343-3	PKP144	343	_	_	3	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+343-3	PKP144	343	_	_	3	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-4	PKP144	343	_	_	4	cappuccetto	cappuccetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-5	PKP144	343	_	_	5	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 343-6	PKP144	343	_	_	6	°questo°	questo	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
@@ -2556,7 +2556,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 348-0	PKP144	348	_	_	0	par	par	_	_	_	_	_	linguistic	_	_	_	Begin=1000.08	_	_	_	_
 348-1	PKP144	348	_	_	1	far	far	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-2	PKP144	348	_	_	2	>appunto<	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
-348-3	PKP144	348	_	_	3	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+348-3	PKP144	348	_	_	3	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-4	PKP144	348	_	_	4	effetto	effetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-5	PKP144	348	_	_	5	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-6	PKP144	348	_	_	6	deflagrazione	deflagrazione	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
@@ -2838,7 +2838,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 389-14	PKP144	389	_	_	14	che	che	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	Fast=0-3	_	_
 389-15	PKP144	389	_	_	15	ze°<	ze	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	Fast=0-2	_	_
 389-16	PKP144	389	_	_	16	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-389-17	PKP144	389	_	_	17	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+389-17	PKP144	389	_	_	17	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-18	PKP144	389	_	_	18	ragazza	ragazza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-19	PKP144	389	_	_	19	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-20	PKP144	389	_	_	20	arriva	arriva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2883,7 +2883,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 395-1	PKP144	395	_	_	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-2	PKP144	395	_	_	2	ga	ga	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 395-3	PKP144	395	_	_	3	tolto	tolto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-395-4	PKP144	395	_	_	4	(°'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes|Volume=Low	_	_	_	_	0-4(0)	_
+395-4	PKP144	395	_	_	4	(°sta	sta	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	0-3(0)	_
 395-5	PKP144	395	_	_	5	roba°)	roba	_	_	_	_	_	linguistic	_	Volume=Low	_	End=1154.005	_	_	0-4(0)	_
 396-0	PKP009	396	_	_	0	((tossisce))	((tossisce))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1152.775|End=1153.335	_	_	_	_
 397-0	PKP030	397	_	_	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1153.48	_	_	_	0-2(139)
@@ -3071,7 +3071,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 423-2	PKP009	423	_	_	2	drio	drio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 423-3	PKP009	423	_	_	3	pensar	pensar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 423-4	PKP009	423	_	_	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-423-5	PKP009	423	_	_	5	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+423-5	PKP009	423	_	_	5	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 423-6	PKP009	423	_	_	6	dario	dario	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 423-7	PKP009	423	_	_	7	argento	argento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 423-8	PKP009	423	_	_	8	suspiria	suspiria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3960,9 +3960,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 562-7	PKP144	562	_	_	7	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-8	PKP144	562	_	_	8	emozioni	emozioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-9	PKP144	562	_	_	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-562-10	PKP144	562	_	_	10	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+562-10	PKP144	562	_	_	10	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-11	PKP144	562	_	_	11	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-562-12	PKP144	562	_	_	12	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+562-12	PKP144	562	_	_	12	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-13	PKP144	562	_	_	13	pìcoea	pìcoea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-14	PKP144	562	_	_	14	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-15	PKP144	562	_	_	15	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4075,7 +4075,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 587-2	PKP144	587	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 587-3	PKP144	587	_	_	3	arriva	arriva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-4	PKP144	587	_	_	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-587-5	PKP144	587	_	_	5	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+587-5	PKP144	587	_	_	5	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 587-6	PKP144	587	_	_	6	cortile	cortile	_	_	_	_	_	linguistic	_	_	_	End=1776.84	_	_	_	_
 588-0	PKP143	588	_	_	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1777.88	_	_	_	_
 588-1	PKP143	588	_	_	1	[cosa]?	cosa	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1778.7	_	_	_	0-4(190)

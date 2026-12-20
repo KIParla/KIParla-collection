@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA3005.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA3005.mp3" />
     </HEADER>
@@ -5707,7 +5707,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>'sta mignotta</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sta mignotta</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5752,7 +5752,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a278" ANNOTATION_REF="a277">
-                <ANNOTATION_VALUE>madò ma lei pensa che sia bella 'sta foto eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>madò ma lei pensa che sia bella sta foto eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5762,7 +5762,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a284" ANNOTATION_REF="a283">
-                <ANNOTATION_VALUE>no lei è orrenda poi cioè (.) poi porco dio c'ha 'sti~ 'ste gengive che sono una roba:::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no lei è orrenda poi cioè (.) poi porco dio c'ha sti~ ste gengive che sono una roba:::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5772,7 +5772,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a292" ANNOTATION_REF="a291">
-                <ANNOTATION_VALUE>['sta] foto è (.) cioè lei il suo profilo in questa foto è una cosa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[sta] foto è (.) cioè lei il suo profilo in questa foto è una cosa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5792,7 +5792,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a314" ANNOTATION_REF="a313">
-                <ANNOTATION_VALUE>chi è 'sta maledetta?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>chi è sta maledetta?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6402,7 +6402,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a748" ANNOTATION_REF="a747">
-                <ANNOTATION_VALUE>non [esiste sono] dei terroristi 'sti qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>non [esiste sono] dei terroristi sti qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6412,7 +6412,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a754" ANNOTATION_REF="a753">
-                <ANNOTATION_VALUE>l'unica volta che non ho rispettato zanetti è quando ha fatto 'sto numero da circo qua</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>l'unica volta che non ho rispettato zanetti è quando ha fatto sto numero da circo qua</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6497,7 +6497,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a826" ANNOTATION_REF="a825">
-                <ANNOTATION_VALUE>e sai che ha ragione mia madre sai cosa dice mia madre dice che 'sti qua allo stadio probabilmente vanno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e sai che ha ragione mia madre sai cosa dice mia madre dice che sti qua allo stadio probabilmente vanno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6517,7 +6517,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a836" ANNOTATION_REF="a835">
-                <ANNOTATION_VALUE>è vero secondo me 'sti qua creano vespaio per novanta minuti</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è vero secondo me sti qua creano vespaio per novanta minuti</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

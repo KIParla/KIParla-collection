@@ -149,7 +149,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 29-5	BO115	29	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-6	BO115	29	_	_	6	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-7	BO115	29	_	_	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-29-8	BO115	29	_	_	8	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+29-8	BO115	29	_	_	8	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-9	BO115	29	_	_	9	giorni?	giorni	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=81.756	_	_	_	_
 30-0	BO113	30	_	_	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=81.775	_	_	_	_
 30-1	BO113	30	_	_	1	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=82.711	_	_	_	_
@@ -1098,7 +1098,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 144-4	BO115	144	_	_	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 144-5	BO115	144	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 144-6	BO115	144	_	_	6	capodanno.	capodanno	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=433.303	_	_	_	_
-145-0	BO115	145	_	_	0	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=433.64	_	_	_	_
+145-0	BO115	145	_	_	0	sti	sti	_	_	_	_	_	linguistic	_	_	_	Begin=433.64	_	_	_	_
 145-1	BO115	145	_	_	1	[messaggi,	messaggi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	0-8(34)
 145-2	BO115	145	_	_	2	enigmatici:]	enigmatici	_	_	_	_	_	linguistic	_	_	_	End=435.7	9x1	_	_	0-10(34)
 146-0	BO113	146	_	_	0	[ha	ha	_	_	_	_	_	linguistic	_	_	_	Begin=433.786	_	_	_	0-2(34)
@@ -1692,7 +1692,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 212-1	BO115	212	_	_	1	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-2	BO115	212	_	_	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-3	BO115	212	_	_	3	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-212-4	BO115	212	_	_	4	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+212-4	BO115	212	_	_	4	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 212-5	BO115	212	_	_	5	storia.	storia	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=649.3	_	_	_	_
 213-0	BO113	213	_	_	0	e:::	e	_	_	_	_	_	linguistic	_	_	_	Begin=649.385	0x3	_	_	_
 213-1	BO113	213	_	_	1	vabbè.	vabbè	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=650.825	_	_	_	_
@@ -1925,7 +1925,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 256-7	BO113	256	_	_	7	litigato	litigato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-8	BO113	256	_	_	8	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-9	BO113	256	_	_	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-256-10	BO113	256	_	_	10	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+256-10	BO113	256	_	_	10	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-11	BO113	256	_	_	11	giorni.	giorni	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 256-12	BO113	256	_	_	12	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 256-13	BO113	256	_	_	13	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2380,7 +2380,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 333-1	BO113	333	_	_	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 333-2	BO113	333	_	_	2	giù::	giù	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 333-3	BO113	333	_	_	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-333-4	BO113	333	_	_	4	'sto::	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	2x2	_	_	_
+333-4	BO113	333	_	_	4	sto::	sto	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 333-5	BO113	333	_	_	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 333-6	BO113	333	_	_	6	andati	andati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 333-7	BO113	333	_	_	7	giù:	giù	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
@@ -2417,7 +2417,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 336-0	BO113	336	_	_	0	>infatti<	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=947.685	_	Fast=0-7	_	_
 336-1	BO113	336	_	_	1	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 336-2	BO113	336	_	_	2	conosciuto	conosciuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-336-3	BO113	336	_	_	3	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+336-3	BO113	336	_	_	3	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 336-4	BO113	336	_	_	4	tipa,	tipa	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 336-5	BO113	336	_	_	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 336-6	BO113	336	_	_	6	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2628,7 +2628,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 374-3	BO113	374	_	_	3	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-4	BO113	374	_	_	4	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-5	BO113	374	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-374-6	BO113	374	_	_	6	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+374-6	BO113	374	_	_	6	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 374-7	BO113	374	_	_	7	periodo.	periodo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1056.95	_	_	_	_
 375-0	BO113	375	_	_	0	ho	ho	_	_	_	_	_	linguistic	_	_	_	Begin=1057.345	_	_	_	_
 375-1	BO113	375	_	_	1	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2677,7 +2677,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 385-5	BO113	385	_	_	5	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-6	BO113	385	_	_	6	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-7	BO113	385	_	_	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-385-8	BO113	385	_	_	8	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+385-8	BO113	385	_	_	8	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 385-9	BO113	385	_	_	9	francese,	francese	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1081.795	_	_	_	_
 386-0	BO113	386	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1083.02	_	_	_	_
 386-1	BO113	386	_	_	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2695,10 +2695,10 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 387-1	BO113	387	_	_	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 387-2	BO113	387	_	_	2	mattina,	mattina	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1088.426	_	_	_	_
 388-0	BO113	388	_	_	0	arriva	arriva	_	_	_	_	_	linguistic	_	_	_	Begin=1089.956	_	_	_	_
-388-1	BO113	388	_	_	1	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+388-1	BO113	388	_	_	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 388-2	BO113	388	_	_	2	francese,	francese	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1091.163	_	_	_	_
 389-0	BO113	389	_	_	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=1092.083	_	_	_	_
-389-1	BO113	389	_	_	1	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+389-1	BO113	389	_	_	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-2	BO113	389	_	_	2	moto.	moto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 389-3	BO113	389	_	_	3	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 389-4	BO113	389	_	_	4	quelle	quelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2864,7 +2864,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 409-0	BO113	409	_	_	0	solo	solo	_	_	_	_	_	linguistic	_	_	_	Begin=1152.803	_	_	_	_
 409-1	BO113	409	_	_	1	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 409-2	BO113	409	_	_	2	stranieri	stranieri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-409-3	BO113	409	_	_	3	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+409-3	BO113	409	_	_	3	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 409-4	BO113	409	_	_	4	cazzo	cazzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 409-5	BO113	409	_	_	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 409-6	BO113	409	_	_	6	mance	mance	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2892,7 +2892,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 411-15	BO113	411	_	_	15	vetro,	vetro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 411-16	BO113	411	_	_	16	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 411-17	BO113	411	_	_	17	euro.	euro	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1160.921	_	_	_	_
-412-0	BO113	412	_	_	0	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=1161.68	_	_	_	_
+412-0	BO113	412	_	_	0	sti	sti	_	_	_	_	_	linguistic	_	_	_	Begin=1161.68	_	_	_	_
 412-1	BO113	412	_	_	1	cazzi	cazzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 412-2	BO113	412	_	_	2	infatti.	infatti	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1163.005	_	_	_	_
 413-0	BO115	413	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1162.481|End=1166.38	_	_	_	_
@@ -3141,7 +3141,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 456-0	BO115	456	_	_	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1271.785	0x1	_	_	_
 456-1	BO115	456	_	_	1	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1272.4	_	_	_	_
 457-0	BO113	457	_	_	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=1272.39	_	_	_	_
-457-1	BO113	457	_	_	1	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+457-1	BO113	457	_	_	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 457-2	BO113	457	_	_	2	[storia].	storia	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1273.33	_	_	_	0-6(52)
 458-0	BO115	458	_	_	0	[vabbè]	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=1272.966	_	_	_	0-5(52)
 458-1	BO115	458	_	_	1	nico	nico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3170,7 +3170,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 463-4	BO113	463	_	_	4	volevo	volevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-5	BO113	463	_	_	5	vedere	vedere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-6	BO113	463	_	_	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-463-7	BO113	463	_	_	7	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+463-7	BO113	463	_	_	7	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 463-8	BO113	463	_	_	8	giorni.	giorni	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1286.331	_	_	_	_
 464-0	BO113	464	_	_	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1286.446	_	_	_	_
 464-1	BO113	464	_	_	1	sarebbe	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3254,7 +3254,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 478-3	BO113	478	_	_	3	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-4	BO113	478	_	_	4	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-5	BO113	478	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-478-6	BO113	478	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+478-6	BO113	478	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-7	BO113	478	_	_	7	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 478-8	BO113	478	_	_	8	che::	che	_	_	_	_	_	linguistic	_	_	_	End=1323.258	2x2	_	_	_
 479-0	BO113	479	_	_	0	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=1323.355	_	_	_	_
@@ -3447,7 +3447,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 503-5	BO113	503	_	_	5	venuto	venuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-6	BO113	503	_	_	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-7	BO113	503	_	_	7	mente	mente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-503-8	BO113	503	_	_	8	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+503-8	BO113	503	_	_	8	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-9	BO113	503	_	_	9	esempio,	esempio	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 503-10	BO113	503	_	_	10	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 503-11	BO113	503	_	_	11	flash.	flash	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1400.81	_	_	_	_

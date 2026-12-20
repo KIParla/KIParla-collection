@@ -10549,7 +10549,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1364-6	TO018	1364	_	_	6	cont[o.	conto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	Fast=0-5	_	4-5(293)
 1364-7	TO018	1364	_	_	7	venti	venti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	0-5(293)
 1364-8	TO018	1364	_	_	8	settimane<],	settimane	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3778.245	_	Fast=0-9	_	0-9(293)
-1365-0	TO019	1365	_	_	0	[~spetti	~spetti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3777.211	_	_	_	0-7(293)
+1365-0	TO019	1365	_	_	0	[(a)spetti	aspetti	_	_	_	_	_	linguistic	_	_	_	Begin=3777.211	_	_	0-1(0)	0-7(293)
 1365-1	TO019	1365	_	_	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(293)
 1365-2	TO019	1365	_	_	2	andando	andando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(293)
 1365-3	TO019	1365	_	_	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(293)

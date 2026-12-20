@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-18T15:27:21+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T13:19:54+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="KPC002.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="KPC002.mp3" />
     </HEADER>
@@ -4924,7 +4924,7 @@
     <TIER LINGUISTIC_TYPE_REF="tx-sa" TIER_ID="tx@PKP094" PARENT_REF="ref@PKP094">
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2" ANNOTATION_REF="a1">
-                <ANNOTATION_VALUE>~gari</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>magari</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5319,7 +5319,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a314" ANNOTATION_REF="a313">
-                <ANNOTATION_VALUE>m:h dico ehm no no era così: te vola~, babbo diceva lascia stare ~ascia stare</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m:h dico ehm no no era così: te vola~, babbo diceva lascia stare (l)ascia stare</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -5639,7 +5639,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a662" ANNOTATION_REF="a661">
-                <ANNOTATION_VALUE>[no] l'unico potrebbe essere ja[kob ~st]e cose si fa difficili ho pensato subito guarda chiamo ja[kob e sai cosa gli dico</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[no] l'unico potrebbe essere ja[kob st]e cose si fa difficili ho pensato subito guarda chiamo ja[kob e sai cosa gli dico</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6629,7 +6629,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2320" ANNOTATION_REF="a2319">
-                <ANNOTATION_VALUE>(da) ~ta tranquil[lo (.) che non c]a~ no n[o eh xx sì se]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(da) (s)ta tranquil[lo (.) che non c]a~ no n[o eh xx sì se]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6714,7 +6714,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2406" ANNOTATION_REF="a2405">
-                <ANNOTATION_VALUE>[li vedi (iper) pe fa ~l bricolage]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[li vedi (iper) pe fa (i)l bricolage]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6949,7 +6949,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2834" ANNOTATION_REF="a2833">
-                <ANNOTATION_VALUE>[ma ~sta settimana è anda]ta bene: giovanni ho detto eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma sta settimana è anda]ta bene: giovanni ho detto eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -11288,7 +11288,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1392" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>[~ma mia:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[m(amm)a mia:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12173,7 +12173,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2048" ANNOTATION_REF="a2047">
-                <ANNOTATION_VALUE>è proprio uva da tavola questa buonissima ~a vuoi senti[re]?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>è proprio uva da tavola questa buonissima vuoi senti[re]?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -12438,7 +12438,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2358" ANNOTATION_REF="a2357">
-                <ANNOTATION_VALUE>~mma mia ragazzi anche quelli ora (.) eh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>m(amm)a mia ragazzi anche quelli ora (.) eh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -16177,7 +16177,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1310" ANNOTATION_REF="a1309">
-                <ANNOTATION_VALUE>[bono però ~sto speck]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[bono però sto speck]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

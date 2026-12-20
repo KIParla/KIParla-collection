@@ -2028,7 +2028,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 392-0	PST085	392	_	_	0	xxxx	xxxx	_	_	_	_	_	unknown	_	Syllables=4	_	Begin=595.33	_	_	_	_
 392-1	PST085	392	_	_	1	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 392-2	PST085	392	_	_	2	tropica:le:	tropicale	_	_	_	_	_	linguistic	_	_	_	End=597.6	6x1,8x1	_	_	_
-393-0	PST092	393	_	_	0	~spe:tta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=597.66	2x1	_	_	_
+393-0	PST092	393	_	_	0	(a)spe:tta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=597.66	3x1	_	0-1(0)	_
 393-1	PST092	393	_	_	1	fammele	fammele	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 393-2	PST092	393	_	_	2	scrivere	scrivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 393-3	PST092	393	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6099,7 +6099,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1201-13	PST092	1201	_	_	13	temptation	temptation	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1201-14	PST092	1201	_	_	14	island	island	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1201-15	PST092	1201	_	_	15	spagnolo	spagnolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1201-16	PST092	1201	_	_	16	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1891.0	_	_	_	_
+1201-16	PST092	1201	_	_	16	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	End=1891.0	_	_	0-1(0)	_
 1202-0	PST086	1202	_	_	0	camilo	camilo	_	_	_	_	_	linguistic	_	_	_	Begin=1891.001|End=1891.779	_	_	_	_
 1203-0	PST092	1203	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1891.779	_	_	_	_
 1203-1	PST092	1203	_	_	1	cami:lo:?	camilo	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1892.983	3x1,5x1	_	_	_
@@ -7536,7 +7536,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1519-5	PST087	1519	_	_	5	[do:po:]?	dopo	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2400.787	1x1,3x1	_	_	0-4(460)
 1520-0	PST092	1520	_	_	0	[sparge-ți	sparge-ți	_	_	_	_	_	linguistic	_	_	_	Begin=2399.854	_	_	_	0-9(460)
 1520-1	PST092	1520	_	_	1	ca]pul	capul	_	_	_	_	_	linguistic	_	_	_	End=2401.75	_	_	_	0-2(460)
-1522-0	PST085	1522	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2403.335	_	_	_	_
+1522-0	PST085	1522	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=2403.335	_	_	0-1(0)	_
 1522-1	PST085	1522	_	_	1	voglio:°	voglio	_	_	_	_	_	linguistic	_	_	_	End=2404.334	5x1	_	_	_
 1523-0	PST086	1523	_	_	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=2404.013	_	_	_	_
 1523-1	PST086	1523	_	_	1	vedi	vedi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

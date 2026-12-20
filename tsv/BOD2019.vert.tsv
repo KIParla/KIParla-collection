@@ -470,7 +470,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 86-3	BO122	86	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 86-4	BO122	86	_	_	4	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 86-5	BO122	86	_	_	5	affrontato	affrontato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-86-6	BO122	86	_	_	6	'ste::	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	End=183.899	2x2	_	_	_
+86-6	BO122	86	_	_	6	ste::	ste	_	_	_	_	_	linguistic	_	_	_	End=183.899	2x2	_	_	_
 87-0	BO122	87	_	_	0	questa:::	questa	_	_	_	_	_	linguistic	_	_	_	Begin=184.817	5x3	_	_	_
 87-1	BO122	87	_	_	1	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 87-2	BO122	87	_	_	2	[condizio::ne]	condizione	_	_	_	_	_	linguistic	_	_	_	_	7x2	_	_	0-10(23)
@@ -497,7 +497,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 92-5	BO122	92	_	_	5	malleabile	malleabile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-6	BO122	92	_	_	6	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-7	BO122	92	_	_	7	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-92-8	BO122	92	_	_	8	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+92-8	BO122	92	_	_	8	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-9	BO122	92	_	_	9	punto	punto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-10	BO122	92	_	_	10	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 92-11	BO122	92	_	_	11	vista	vista	_	_	_	_	_	linguistic	_	_	_	End=193.647	_	_	_	_
@@ -1280,7 +1280,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 195-14	BO122	195	_	_	14	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 195-15	BO122	195	_	_	15	passo:::	passo	_	_	_	_	_	linguistic	_	_	_	End=449.946	4x3	_	_	_
 196-0	BO122	196	_	_	0	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	Begin=450.499	_	_	_	_
-196-1	BO122	196	_	_	1	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+196-1	BO122	196	_	_	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-2	BO122	196	_	_	2	roba	roba	_	_	_	_	_	linguistic	_	_	_	End=451.274	_	_	_	_
 197-0	BO119	197	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=451.274	_	_	_	_
 197-1	BO119	197	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1696,7 +1696,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 246-3	BO119	246	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-4	BO119	246	_	_	4	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-5	BO119	246	_	_	5	trova'	trova'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
-246-6	BO119	246	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+246-6	BO119	246	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-7	BO119	246	_	_	7	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 246-8	BO119	246	_	_	8	no?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=576.572	_	_	_	_
 247-0	BO122	247	_	_	0	sì?	sì	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=576.674|End=577.054	_	_	_	_
@@ -2904,7 +2904,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 398-5	BO122	398	_	_	5	vi]ve~	vive~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(93)
 398-6	BO122	398	_	_	6	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 398-7	BO122	398	_	_	7	vive	vive	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-398-8	BO122	398	_	_	8	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+398-8	BO122	398	_	_	8	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 398-9	BO122	398	_	_	9	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 398-10	BO122	398	_	_	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 398-11	BO122	398	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3241,7 +3241,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 441-10	BO122	441	_	_	10	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 441-11	BO122	441	_	_	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 441-12	BO122	441	_	_	12	fa'	fa'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
-441-13	BO122	441	_	_	13	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+441-13	BO122	441	_	_	13	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 441-14	BO122	441	_	_	14	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 441-15	BO122	441	_	_	15	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 441-16	BO122	441	_	_	16	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4646,7 +4646,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 635-5	BO122	635	_	_	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 635-6	BO122	635	_	_	6	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 635-7	BO122	635	_	_	7	camera	camera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-635-8	BO122	635	_	_	8	~dal[la	~dalla	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	4-6(143)
+635-8	BO122	635	_	_	8	dal[la	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-5(143)
 635-9	BO122	635	_	_	9	camera]	camera	_	_	_	_	_	linguistic	_	_	_	End=1549.693	_	_	_	0-6(143)
 636-0	BO119	636	_	_	0	[anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=1548.888	_	_	_	0-5(143)
 636-1	BO119	636	_	_	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(143)

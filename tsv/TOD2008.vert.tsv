@@ -875,7 +875,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 117-6	TO044	117	_	_	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 117-7	TO044	117	_	_	7	sola:	sola	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 117-8	TO044	117	_	_	8	i:n	in	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
-117-9	TO044	117	_	_	9	~sta	~sta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+117-9	TO044	117	_	_	9	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 117-10	TO044	117	_	_	10	camera	camera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 117-11	TO044	117	_	_	11	doppia	doppia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 117-12	TO044	117	_	_	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1206,7 +1206,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 163-0	TO044	163	_	_	0	tra	tra	_	_	_	_	_	linguistic	_	_	_	Begin=441.683	_	_	_	_
 163-1	TO044	163	_	_	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-2	TO044	163	_	_	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-163-3	TO044	163	_	_	3	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+163-3	TO044	163	_	_	3	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-4	TO044	163	_	_	4	soldi	soldi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-5	TO044	163	_	_	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 163-6	TO044	163	_	_	6	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2405,7 +2405,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 304-11	TO044	304	_	_	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 304-12	TO044	304	_	_	12	fuori,	fuori	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=841.723	_	_	_	_
 305-0	TO055	305	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=839.623	_	_	_	0-2(76)
-305-1	TO055	305	_	_	1	~kay].	~kay	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	End=840.093	_	_	_	0-4(76)
+305-1	TO055	305	_	_	1	(o)kay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=840.093	_	_	0-1(0)	0-4(76)
 306-0	TO055	306	_	_	0	okay.	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=841.723|End=842.155	_	_	_	_
 307-0	TO044	307	_	_	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=842.211	0x2	_	_	_
 307-1	TO044	307	_	_	1	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2711,7 +2711,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 334-16	TO044	334	_	_	16	portato	portato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-17	TO044	334	_	_	17	fino	fino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-18	TO044	334	_	_	18	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-334-19	TO044	334	_	_	19	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+334-19	TO044	334	_	_	19	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-20	TO044	334	_	_	20	lago,	lago	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=932.244	_	_	_	_
 335-0	TO044	335	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=932.581	_	_	_	_
 335-1	TO044	335	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2743,7 +2743,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 338-1	TO044	338	_	_	1	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 338-2	TO044	338	_	_	2	arrivati	arrivati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 338-3	TO044	338	_	_	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-338-4	TO044	338	_	_	4	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+338-4	TO044	338	_	_	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 338-5	TO044	338	_	_	5	la:go,	lago	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=942.204	1x1	_	_	_
 339-0	TO044	339	_	_	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=942.401	_	_	_	_
 339-1	TO044	339	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2859,7 +2859,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 349-14	TO044	349	_	_	14	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(90)
 349-15	TO044	349	_	_	15	porta]to	portato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(90)
 349-16	TO044	349	_	_	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-349-17	TO044	349	_	_	17	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+349-17	TO044	349	_	_	17	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 349-18	TO044	349	_	_	18	lago	lago	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 349-19	TO044	349	_	_	19	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 349-20	TO044	349	_	_	20	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5380,7 +5380,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 652-1	TO044	652	_	_	1	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-2	TO044	652	_	_	2	mattina	mattina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-3	TO044	652	_	_	3	avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-652-4	TO044	652	_	_	4	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+652-4	TO044	652	_	_	4	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-5	TO044	652	_	_	5	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-6	TO044	652	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 652-7	TO044	652	_	_	7	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

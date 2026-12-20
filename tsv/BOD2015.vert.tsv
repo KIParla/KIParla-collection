@@ -1396,7 +1396,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 164-4	BO114	164	_	_	4	mattina:,	mattina	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	6x1	_	_	_
 164-5	BO114	164	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 164-6	BO114	164	_	_	6	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-164-7	BO114	164	_	_	7	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+164-7	BO114	164	_	_	7	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-8	BO114	164	_	_	8	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 164-9	BO114	164	_	_	9	qui.	qui	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=556.336	_	_	_	_
 165-0	BO114	165	_	_	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=556.87	_	_	_	_
@@ -1651,7 +1651,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 199-3	BO115	199	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-4	BO115	199	_	_	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-5	BO115	199	_	_	5	sapevo	sapevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-199-6	BO115	199	_	_	6	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+199-6	BO115	199	_	_	6	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-7	BO115	199	_	_	7	roba.	roba	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=666.63	_	_	_	_
 200-0	BO115	200	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=667.821	_	_	_	_
 200-1	BO115	200	_	_	1	ero	ero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

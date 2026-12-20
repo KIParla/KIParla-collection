@@ -1459,7 +1459,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 240-8	BO045	240	_	_	8	due	due	due	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-9	BO045	240	_	_	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 240-10	BO045	240	_	_	10	forma,	forma	forma	NOUN	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=445.834	_	_	_	_
-241-0	BO026	241	_	_	0	[~stesa].	~stesa	esteso	ADJ	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=444.56|End=445.018	_	_	_	0-6(120)
+241-0	BO026	241	_	_	0	[~stesa].	estesa	esteso	ADJ	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=240-6	_	Begin=444.56|End=445.018	_	_	_	0-6(120)
 242-0	BO026	242	_	_	0	breve.	breve	breve	ADJ	_	_	_	linguistic	_	Intonation=Falling	_	Begin=445.97|End=446.443	_	_	_	_
 243-0	BO045	243	_	_	0	esatto.	esatto	esatto	ADJ	_	_	_	linguistic	_	Intonation=Falling	_	Begin=446.551	_	_	_	_
 243-1	BO045	243	_	_	1	ma,	ma	ma	CCONJ	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=447.448	_	_	_	_

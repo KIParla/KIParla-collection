@@ -814,9 +814,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 199-0	TOI044	199	_	_	0	[men]tre	mentre	_	_	_	_	_	linguistic	_	_	_	Begin=340.617	_	_	_	0-3(46)
 199-1	TOI044	199	_	_	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 199-2	TOI044	199	_	_	2	immi[gra]zione	immigrazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-7(47)
-199-3	TOI044	199	_	_	3	rume~	rume~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+199-3	TOI044	199	_	_	3	rume~	rumena	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 199-4	TOI044	199	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-199-5	TOI044	199	_	_	5	[~na]	~na	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=343.237	_	_	_	0-3(48)
+199-5	TOI044	199	_	_	5	[~na]	_	_	_	_	_	_	linguistic	_	Continues=199-3	_	End=343.237	_	_	_	0-3(48)
 200-0	TOI043	200	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=341.539|End=341.834	_	_	_	0-2(47)
 201-0	TOI043	201	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=342.973|End=343.24	_	_	_	0-2(48)
 202-0	TOI044	202	_	_	0	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=343.607|End=344.592	0x1	_	_	_
@@ -12117,7 +12117,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2522-1	TOI042	2522	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1305)
 2522-2	TOI042	2522	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1305)
 2522-3	TOI042	2522	_	_	3	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=3935.41	_	_	_	0-2(1305)
-2523-0	TOI044	2523	_	_	0	[~armi	~armi	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3934.5	_	_	_	0-5(1248)
+2523-0	TOI044	2523	_	_	0	[~armi	integrarmi	_	_	_	_	_	linguistic	_	CoCompletes=2521-10	_	Begin=3934.5	_	_	_	0-5(1248)
 2523-1	TOI044	2523	_	_	1	eccetera	eccetera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(1248)
 2523-2	TOI044	2523	_	_	2	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(1248)
 2523-3	TOI044	2523	_	_	3	questi:]	questi	_	_	_	_	_	linguistic	_	_	_	End=3936.91	5x1	_	_	0-6(1248)

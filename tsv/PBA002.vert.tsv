@@ -3915,9 +3915,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 748-0	BOR010	748	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1545.79|End=1546.839	_	_	_	_
 749-0	BOI053	749	_	_	0	°cinquantaquattro°	cinquantaquattro	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1546.839|End=1547.577	_	_	_	_
 750-0	BOR010	750	_	_	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1548.08	_	_	_	_
-750-1	BOR010	750	_	_	1	o~	o~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+750-1	BOR010	750	_	_	1	o~	okay	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 750-2	BOR010	750	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-750-3	BOR010	750	_	_	3	~kay	~kay	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+750-3	BOR010	750	_	_	3	~kay	_	_	_	_	_	_	linguistic	_	Continues=750-1	_	_	_	_	_	_
 750-4	BOR010	750	_	_	4	dai	dai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 750-5	BOR010	750	_	_	5	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 750-6	BOR010	750	_	_	6	stiamo	stiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -2824,7 +2824,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 528-0	TOI035	528	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1042.906	_	_	_	_
 528-1	TOI035	528	_	_	1	sarà	sarà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 528-2	TOI035	528	_	_	2	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-528-3	TOI035	528	_	_	3	~l:	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1044.742	0x1	_	_	_
+528-3	TOI035	528	_	_	3	(i)l:	il	_	_	_	_	_	linguistic	_	_	_	End=1044.742	1x1	_	0-1(0)	_
 529-0	TOI035	529	_	_	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1044.789	_	_	_	_
 529-1	TOI035	529	_	_	1	cinquantatre	cinquantatre	_	_	_	_	_	linguistic	_	_	_	End=1046.303	_	_	_	_
 530-0	TOI035	530	_	_	0	cinquantacinque	cinquantacinque	_	_	_	_	_	linguistic	_	_	_	Begin=1046.348	_	_	_	_

@@ -4069,7 +4069,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 767-1	PST077	767	_	_	1	capisci::	capisci	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
 767-2	PST077	767	_	_	2	e::h	eh	_	_	_	_	_	linguistic	_	_	_	End=1707.4	0x2	_	_	_
 768-0	PST082	768	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1707.4|End=1707.7	_	_	_	_
-769-0	PST077	769	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1708.4|End=1708.95	_	_	_	_
+769-0	PST077	769	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1708.4|End=1708.95	_	_	0-1(0)	_
 770-0	PST077	770	_	_	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1709.44	_	_	_	_
 770-1	PST077	770	_	_	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 770-2	PST077	770	_	_	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

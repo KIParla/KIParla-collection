@@ -2249,7 +2249,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 198-5	BO140	198	_	_	5	[sì]	sì	sì	ADV	_	_	_	linguistic	_	_	_	End=801.72	_	_	_	0-2(33)
 199-0	BO118	199	_	_	0	[che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=801.544	_	_	_	0-3(33)
 199-1	BO118	199	_	_	1	poi]	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(33)
-199-2	BO118	199	_	_	2	'sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+199-2	BO118	199	_	_	2	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-3	BO118	199	_	_	3	cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-4	BO118	199	_	_	4	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-5	BO118	199	_	_	5	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3555,7 +3555,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 312-8	BO118	312	_	_	8	fa'	fa'	fare	VERB	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
 312-9	BO118	312	_	_	9	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 312-10	BO118	312	_	_	10	po'	po'	poco	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-312-11	BO118	312	_	_	11	'sto	'sto	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+312-11	BO118	312	_	_	11	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 312-12	BO118	312	_	_	12	lavoro.	lavoro	lavoro	NOUN	_	_	_	linguistic	_	Intonation=Falling	_	End=1249.39	_	_	_	_
 313-0	BO140	313	_	_	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=1249.615	_	_	_	_
 313-1	BO140	313	_	_	1	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4737,7 +4737,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 432-8	BO118	432	_	_	8	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-9	BO118	432	_	_	9	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 432-10	BO118	432	_	_	10	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-432-11	BO118	432	_	_	11	'sto::	'sto	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	2x2	_	_	_
+432-11	BO118	432	_	_	11	sto::	sto	questo	DET	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 432-12	BO118	432	_	_	12	prato	prato	prato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-13	BO118	432	_	_	13	enorme	enorme	enorme	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 432-14	BO118	432	_	_	14	dava:nti	davanti	davanti	ADV	_	_	_	linguistic	_	_	_	_	3x1	_	_	_

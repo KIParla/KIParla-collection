@@ -721,9 +721,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 114-2	PKP024	114	_	_	2	ce	ce	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 114-3	PKP024	114	_	_	3	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 114-4	PKP024	114	_	_	4	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-114-5	PKP024	114	_	_	5	spaccia~	spaccia~	x	X	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+114-5	PKP024	114	_	_	5	spaccia~	spacciata	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 114-6	PKP024	114	_	_	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
-114-7	PKP024	114	_	_	7	~ata	~ata	x	X	_	_	_	linguistic	_	Interrupted=Yes	_	End=360.895	_	_	_	_
+114-7	PKP024	114	_	_	7	~ata	_	_	_	_	_	_	linguistic	_	Continues=114-5	_	End=360.895	_	_	_	_
 115-0	PKP024	115	_	_	0	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	Begin=361.885	_	_	_	_
 115-1	PKP024	115	_	_	1	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 115-2	PKP024	115	_	_	2	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_

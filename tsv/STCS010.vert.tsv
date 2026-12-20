@@ -531,7 +531,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 155-3	PST164	155	_	_	3	piatto	piatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(51)
 155-4	PST164	155	_	_	4	vuoto]	vuoto	_	_	_	_	_	linguistic	_	_	_	End=261.265	_	_	_	0-5(51)
 156-0	PST165	156	_	_	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=261.46|End=262.07	_	_	_	2-4(52)
-157-0	PST211	157	_	_	0	[~spetta]	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=261.64	_	_	_	0-7(52)
+157-0	PST211	157	_	_	0	[(a)spetta]	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=261.64	_	_	0-1(0)	0-7(52)
 157-1	PST211	157	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 157-2	PST211	157	_	_	2	quello,	quello	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=262.89	_	_	_	_
 158-0	PST165	158	_	_	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=263.26	_	_	_	_

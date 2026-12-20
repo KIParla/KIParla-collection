@@ -839,9 +839,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 151-3	TOR001	151	_	_	3	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=289.0	_	_	_	0-2(41)
 152-0	TOI072	152	_	_	0	i~	i~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=290.369	_	_	_	_
 152-1	TOI072	152	_	_	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-152-2	TOI072	152	_	_	2	paradosal~	paradosal~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+152-2	TOI072	152	_	_	2	paradosal~	paradosalmente	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 152-3	TOI072	152	_	_	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-152-4	TOI072	152	_	_	4	~mente	~mente	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+152-4	TOI072	152	_	_	4	~mente	_	_	_	_	_	_	linguistic	_	Continues=152-2	_	_	_	_	_	_
 152-5	TOI072	152	_	_	5	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 152-6	TOI072	152	_	_	6	imparato:	imparato	_	_	_	_	_	linguistic	_	_	_	_	7x1	_	_	_
 152-7	TOI072	152	_	_	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

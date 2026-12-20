@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:51+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:34+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2018.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2018.mp3" />
     </HEADER>
@@ -2228,7 +2228,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a400" ANNOTATION_REF="a399">
-                <ANNOTATION_VALUE>[che poi] 'sta cosa è anche difficile a bologna in genera:le se stai in centro perché ovunque vai c'è qualcuno</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[che poi] sta cosa è anche difficile a bologna in genera:le se stai in centro perché ovunque vai c'è qualcuno</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2468,7 +2468,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a626" ANNOTATION_REF="a625">
-                <ANNOTATION_VALUE>[ma] in realtà anche a bologna stanno a fa' un po' 'sto lavoro.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[ma] in realtà anche a bologna stanno a fa' un po' sto lavoro.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -2743,7 +2743,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a866" ANNOTATION_REF="a865">
-                <ANNOTATION_VALUE>forse le facoltà: tipo la facoltà d'economi:a che c'ha 'sto:: prato enorme dava:nti che è fatta tipo a ferro de cavallo,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>forse le facoltà: tipo la facoltà d'economi:a che c'ha sto:: prato enorme dava:nti che è fatta tipo a ferro de cavallo,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

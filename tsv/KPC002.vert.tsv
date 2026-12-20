@@ -1,5 +1,5 @@
 token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	type	code_variation	transcription_feats	space_after	align	prolongations	pace	guesses	overlaps
-0-0	PKP094	0	_	_	0	~gari	~gari	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=0.01|End=0.53	_	_	_	_
+0-0	PKP094	0	_	_	0	magari	magari	_	_	_	_	_	linguistic	_	_	_	Begin=0.01|End=0.53	_	_	_	_
 1-0	PKP094	1	_	_	0	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	Begin=0.633	_	_	_	_
 1-1	PKP094	1	_	_	1	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-2	PKP094	1	_	_	2	su:	su	_	_	_	_	_	linguistic	_	_	_	End=1.943	1x1	_	_	_
@@ -1320,7 +1320,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 156-10	PKP094	156	_	_	10	diceva	diceva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 156-11	PKP094	156	_	_	11	lascia	lascia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 156-12	PKP094	156	_	_	12	stare	stare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-156-13	PKP094	156	_	_	13	~ascia	~ascia	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+156-13	PKP094	156	_	_	13	(l)ascia	lascia	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
 156-14	PKP094	156	_	_	14	stare	stare	_	_	_	_	_	linguistic	_	_	_	End=386.792	_	_	_	_
 157-0	PKP056	157	_	_	0	no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=386.863|End=387.34	_	_	_	_
 158-0	PKP094	158	_	_	0	ora	ora	_	_	_	_	_	linguistic	_	_	_	Begin=387.357	_	_	_	_
@@ -2579,7 +2579,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 330-3	PKP094	330	_	_	3	potrebbe	potrebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-4	PKP094	330	_	_	4	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-5	PKP094	330	_	_	5	ja[kob	jakob	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-330-6	PKP094	330	_	_	6	~st]e	~ste	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+330-6	PKP094	330	_	_	6	st]e	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-7	PKP094	330	_	_	7	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-8	PKP094	330	_	_	8	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-9	PKP094	330	_	_	9	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5338,7 +5338,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 653-2	PKP056	653	_	_	2	francese]	francese	_	_	_	_	_	linguistic	_	_	_	End=1484.74	_	_	_	0-8(612)
 654-0	PKP093	654	_	_	0	[bono	bono	_	_	_	_	_	linguistic	_	_	_	Begin=1482.742	_	_	_	0-4(612)
 654-1	PKP093	654	_	_	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(612)
-654-2	PKP093	654	_	_	2	~sto	~sto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-4(612)
+654-2	PKP093	654	_	_	2	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(612)
 654-3	PKP093	654	_	_	3	speck]	speck	_	_	_	_	_	linguistic	_	_	_	End=1484.028	_	_	_	0-5(612)
 655-0	PKP094	655	_	_	0	[bono	bono	_	_	_	_	_	linguistic	_	_	_	Begin=1483.998	_	_	_	0-4(612)
 655-1	PKP094	655	_	_	1	eh]	eh	_	_	_	_	_	linguistic	_	_	_	End=1484.733	_	_	_	0-2(612)
@@ -5550,7 +5550,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 692-11	PKP094	692	_	_	11	bianco	bianco	_	_	_	_	_	linguistic	_	_	_	End=1558.132	_	_	_	_
 693-0	PKP093	693	_	_	0	veramente?	veramente	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=1558.132|End=1558.651	_	_	_	_
 694-0	PKP094	694	_	_	0	s[ì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1558.638|End=1559.111	_	_	_	1-2(319)
-695-0	PKP056	695	_	_	0	[~ma	~ma	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1558.694	_	_	_	0-3(?)
+695-0	PKP056	695	_	_	0	[m(amm)a	mamma	_	_	_	_	_	linguistic	_	_	_	Begin=1558.694	_	_	1-4(0)	0-5(?)
 695-1	PKP056	695	_	_	1	mia:]	mia	_	_	_	_	_	linguistic	_	_	_	End=1559.374	2x1	_	_	0-3(?)
 696-0	PKP093	696	_	_	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1559.141	_	_	_	0-3(?)
 696-1	PKP093	696	_	_	1	sc]hifo	schifo	_	_	_	_	_	linguistic	_	_	_	End=1559.815	_	_	_	0-2(?)
@@ -7188,7 +7188,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 931-16	PKP093	931	_	_	16	caso]	caso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(397)
 931-17	PKP093	931	_	_	17	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 931-18	PKP093	931	_	_	18	sie[na]	siena	_	_	_	_	_	linguistic	_	_	_	End=2078.995	_	_	_	3-5(398)
-932-0	PKP056	932	_	_	0	[~tura	~tura	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2077.047	_	_	_	0-5(397)
+932-0	PKP056	932	_	_	0	[~tura	struttura	_	_	_	_	_	linguistic	_	CoCompletes=931-10	_	Begin=2077.047	_	_	_	0-5(397)
 932-1	PKP056	932	_	_	1	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(397)
 932-2	PKP056	932	_	_	2	vicina	vicina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(397)
 932-3	PKP056	932	_	_	3	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(397)
@@ -7754,9 +7754,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1023-4	PKP056	1023	_	_	4	tavola	tavola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1023-5	PKP056	1023	_	_	5	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1023-6	PKP056	1023	_	_	6	buonissima	buonissima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1023-7	PKP056	1023	_	_	7	~a	~a	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-1023-8	PKP056	1023	_	_	8	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1023-9	PKP056	1023	_	_	9	senti[re]?	sentire	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2271.651	_	_	_	5-7(427)
+1023-8	PKP056	1023	_	_	7	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+1023-9	PKP056	1023	_	_	8	senti[re]?	sentire	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2271.651	_	_	_	5-7(427)
 1024-0	PKP093	1024	_	_	0	[buo]na?	buona	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=2271.564|End=2272.238	_	_	_	0-3(427)
 1025-0	PKP093	1025	_	_	0	[xx]	xx	_	_	_	_	_	unknown	_	Syllables=2	_	Begin=2272.934|End=2273.308	_	_	_	0-2(428)
 1026-0	PKP056	1026	_	_	0	[senti]la	sentila	_	_	_	_	_	linguistic	_	_	_	Begin=2272.94|End=2273.618	_	_	_	0-5(428)
@@ -8351,7 +8350,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1157-6	PKP094	1157	_	_	6	lesso	lesso	_	_	_	_	_	linguistic	_	_	_	End=2483.954	_	_	_	_
 1158-0	PKP056	1158	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2482.818|End=2483.69	_	_	_	_
 1159-0	PKP094	1159	_	_	0	(da)	da	_	_	_	_	_	linguistic	_	_	_	Begin=2484.082	_	_	0-2(0)	_
-1159-1	PKP094	1159	_	_	1	~ta	~ta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+1159-1	PKP094	1159	_	_	1	(s)ta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	_
 1159-2	PKP094	1159	_	_	2	tranquil[lo	tranquillo	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	8-10(479)
 1159-3	PKP094	1159	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(479)
 1159-4	PKP094	1159	_	_	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(479)
@@ -8459,7 +8458,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1176-3	PKP093	1176	_	_	3	bei	bei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1176-4	PKP093	1176	_	_	4	operai	operai	_	_	_	_	_	linguistic	_	_	_	End=2511.479	_	_	_	_
 1177-0	PKP093	1177	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2511.511|End=2515.881	_	_	_	_
-1178-0	PKP056	1178	_	_	0	~mma	~mma	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2511.807	_	_	_	_
+1178-0	PKP056	1178	_	_	0	m(amm)a	mamma	_	_	_	_	_	linguistic	_	_	_	Begin=2511.807	_	_	1-4(0)	_
 1178-1	PKP056	1178	_	_	1	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1178-2	PKP056	1178	_	_	2	ragazzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1178-3	PKP056	1178	_	_	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8674,7 +8673,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1202-2	PKP094	1202	_	_	2	(iper)	iper	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	0-4(503)
 1202-3	PKP094	1202	_	_	3	pe	pe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(503)
 1202-4	PKP094	1202	_	_	4	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(503)
-1202-5	PKP094	1202	_	_	5	~l	~l	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(503)
+1202-5	PKP094	1202	_	_	5	(i)l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	0-2(503)
 1202-6	PKP094	1202	_	_	6	bricolage]	bricolage	_	_	_	_	_	linguistic	_	_	_	End=2563.704	_	_	_	0-9(503)
 1203-0	PKP094	1203	_	_	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2564.152|End=2564.358	_	_	_	0-2(504)
 1204-0	PKP056	1204	_	_	0	lì	lì	_	_	_	_	_	linguistic	_	_	_	Begin=2564.559	_	_	_	_
@@ -9751,7 +9750,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1415-3	PKP056	1415	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1415-4	PKP056	1415	_	_	4	[xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=2909.008	_	_	_	0-3(567)
 1416-0	PKP094	1416	_	_	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=2908.021	_	_	_	0-2(567)
-1416-1	PKP094	1416	_	_	1	~sta	~sta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-4(567)
+1416-1	PKP094	1416	_	_	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(567)
 1416-2	PKP094	1416	_	_	2	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(567)
 1416-3	PKP094	1416	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(567)
 1416-4	PKP094	1416	_	_	4	anda]ta	andata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(567)

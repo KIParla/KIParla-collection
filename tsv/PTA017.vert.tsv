@@ -4652,7 +4652,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 776-8	TOI034	776	_	_	8	più:	più	_	_	_	_	_	linguistic	_	_	_	End=1721.71	2x1	_	_	_
 777-0	TOR006	777	_	_	0	[o~]	o~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1720.203|End=1720.41	_	_	_	0-2(194)
 778-0	TOI034	778	_	_	0	ricercato	ricercato	_	_	_	_	_	linguistic	_	_	_	Begin=1723.11|End=1723.706	_	_	_	_
-779-0	TOR006	779	_	_	0	°~donna	~donna	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=Low	_	Begin=1724.51	_	_	_	_
+779-0	TOR006	779	_	_	0	°(ma)donna	madonna	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1724.51	_	_	0-2(0)	_
 779-1	TOR006	779	_	_	1	ricercato	ricercato	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 779-2	TOR006	779	_	_	2	va	va	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 779-3	TOR006	779	_	_	3	bene°	bene	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_

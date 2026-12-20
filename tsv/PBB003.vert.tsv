@@ -4023,9 +4023,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 446-4	BOI005	446	_	_	4	vari	vari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-5	BOI005	446	_	_	5	canali	canali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-6	BOI005	446	_	_	6	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-446-7	BOI005	446	_	_	7	sin~	sin~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+446-7	BOI005	446	_	_	7	sin~	sintonizzavi	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 446-8	BOI005	446	_	_	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-446-9	BOI005	446	_	_	9	~tonizzavi	~tonizzavi	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+446-9	BOI005	446	_	_	9	~tonizzavi	_	_	_	_	_	_	linguistic	_	Continues=446-7	_	_	_	_	_	_
 446-10	BOI005	446	_	_	10	sul	sul	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-11	BOI005	446	_	_	11	canale	canale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-12	BOI005	446	_	_	12	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

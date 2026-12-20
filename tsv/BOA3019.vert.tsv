@@ -1,6 +1,5 @@
 token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	type	code_variation	transcription_feats	space_after	align	prolongations	pace	guesses	overlaps
-0-0	BO151	0	_	_	0	~so	~so	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=0.0	_	_	_	_
-0-1	BO151	0	_	_	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=0.776	_	_	_	_
+0-1	BO151	0	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=0.0|End=0.776	_	_	_	_
 1-0	BO149	1	_	_	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=0.9	_	_	_	_
 1-1	BO149	1	_	_	1	nessuno	nessuno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1-2	BO149	1	_	_	2	[sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(0)

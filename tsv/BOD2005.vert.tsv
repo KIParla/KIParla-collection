@@ -1948,8 +1948,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 252-4	BO073	252	_	_	4	qualsiasi	qualsiasi	qualsiasi	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 252-5	BO073	252	_	_	5	età	età	età	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 252-6	BO073	252	_	_	6	(vedevi	vedevi	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
-252-7	BO073	252	_	_	7	'sti:)	'sti	_	DET	_	_	_	linguistic	_	Truncated=Yes	_	End=638.382	2x1	_	0-4(0)	_
-253-0	BO073	253	_	_	0	'ste	'ste	_	DET	_	_	_	linguistic	_	Truncated=Yes	_	Begin=638.79	_	_	_	_
+252-7	BO073	252	_	_	7	sti:)	sti	_	DET	_	_	_	linguistic	_	_	_	End=638.382	2x1	_	0-3(0)	_
+253-0	BO073	253	_	_	0	ste	ste	_	DET	_	_	_	linguistic	_	_	_	Begin=638.79	_	_	_	_
 253-1	BO073	253	_	_	1	persone	persone	persona	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 253-2	BO073	253	_	_	2	adulte	adulte	adulto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 253-3	BO073	253	_	_	3	vestite	vestite	vestire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_

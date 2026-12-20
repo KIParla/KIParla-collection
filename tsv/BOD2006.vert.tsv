@@ -1811,7 +1811,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 266-9	BO051	266	_	_	9	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-10	BO051	266	_	_	10	accompagnasse:	accompagnasse	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	12x1	_	_	_
 266-11	BO051	266	_	_	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-266-12	BO051	266	_	_	12	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+266-12	BO051	266	_	_	12	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-13	BO051	266	_	_	13	cantante,	cantante	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 266-14	BO051	266	_	_	14	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 266-15	BO051	266	_	_	15	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

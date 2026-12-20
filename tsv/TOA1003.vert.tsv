@@ -1310,7 +1310,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 196-7	TO065	196	_	_	7	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 196-8	TO065	196	_	_	8	altra	altra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 196-9	TO065	196	_	_	9	poss[ibilità].	possibilità	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=413.694	_	_	_	4-11(89)
-197-0	TO061	197	_	_	0	[~tecario].	~tecario	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=411.749|End=412.389	_	_	_	0-8(88)
+197-0	TO061	197	_	_	0	[~tecario].	interbibliotecario	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=196-4	_	Begin=411.749|End=412.389	_	_	_	0-8(88)
 198-0	TO061	198	_	_	0	[ho	ho	_	_	_	_	_	linguistic	_	_	_	Begin=412.898	_	_	_	0-2(89)
 198-1	TO061	198	_	_	1	capito].	capito	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=413.588	_	_	_	0-6(89)
 199-0	TO061	199	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=414.093	_	_	_	_
@@ -3883,7 +3883,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 654-3	TO065	654	_	_	3	erre	erre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-4	TO065	654	_	_	4	bragantini	bragantini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 654-5	TO065	654	_	_	5	[millenovecentonovantacinque].	millenovecentonovantacinque	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1370.402	_	_	_	0-27(?)
-655-0	TO061	655	_	_	0	[~tini	~tini	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1368.0	_	_	_	0-5(248)
+655-0	TO061	655	_	_	0	[~tini	bragantini	_	_	_	_	_	linguistic	_	CoCompletes=654-4	_	Begin=1368.0	_	_	_	0-5(248)
 655-1	TO061	655	_	_	1	(xxx)~	xxx~	_	_	_	_	_	linguistic	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	0-3(0)	0-4(248)
 655-2	TO061	655	_	_	2	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(248)
 655-3	TO061	655	_	_	3	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(248)
@@ -4842,7 +4842,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 835-4	TO065	835	_	_	4	sistema	sistema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 835-5	TO065	835	_	_	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 835-6	TO065	835	_	_	6	rconoscerà.	rconoscerà	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1665.412	_	_	_	_
-836-0	TO061	836	_	_	0	~rà.	~rà	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=1665.421	_	_	_	_
+836-0	TO061	836	_	_	0	~rà.	riconoscerà	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=835-6	_	Begin=1665.421	_	_	_	_
 836-1	TO061	836	_	_	1	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1666.009	_	_	_	_
 837-0	TO065	837	_	_	0	avrà	avrà	_	_	_	_	_	linguistic	_	_	_	Begin=1666.542	_	_	_	_
 837-1	TO065	837	_	_	1	corsivi,	corsivi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
@@ -4997,7 +4997,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 859-2	TO065	859	_	_	2	avuto	avuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-3	TO065	859	_	_	3	bruttissime	bruttissime	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 859-4	TO065	859	_	_	4	esperi[enze].	esperienze	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1709.427	_	_	_	6-10(341)
-860-0	TO061	860	_	_	0	[~perienze].	~perienze	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=1708.824|End=1709.434	_	_	_	0-9(341)
+860-0	TO061	860	_	_	0	[~perienze].	esperienze	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=859-4	_	Begin=1708.824|End=1709.434	_	_	_	0-9(341)
 861-0	TO065	861	_	_	0	cio[è.	cioè	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1709.427	_	_	_	3-4(343)
 861-1	TO065	861	_	_	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(343)
 861-2	TO065	861	_	_	2	pr]oblemi	problemi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(343)
@@ -5092,7 +5092,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 874-3	TO065	874	_	_	3	avuto	avuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 874-4	TO065	874	_	_	4	brutte	brutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 874-5	TO065	874	_	_	5	esperienze.	esperienze	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1736.407	_	_	_	_
-875-0	TO061	875	_	_	0	[~perien]ze.	~perienze	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=1736.047|End=1736.608	_	_	_	0-7(352)
+875-0	TO061	875	_	_	0	[~perien]ze.	esperienze	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=874-5	_	Begin=1736.047|End=1736.608	_	_	_	0-7(352)
 876-0	TO061	876	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1736.822	_	_	_	_
 876-1	TO061	876	_	_	1	no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 876-2	TO061	876	_	_	2	preferisco	preferisco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5551,7 +5551,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 973-4	TO061	973	_	_	4	s]crivere	scrivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(382)
 973-5	TO061	973	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 973-6	TO061	973	_	_	6	modo:	modo	_	_	_	_	_	linguistic	_	_	_	End=1903.486	3x1	_	_	_
-974-0	TO061	974	_	_	0	~punto	~punto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1903.513	_	_	_	_
+974-0	TO061	974	_	_	0	(ap)punto	appunto	_	_	_	_	_	linguistic	_	_	_	Begin=1903.513	_	_	0-2(0)	_
 974-1	TO061	974	_	_	1	elevato,	elevato	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 974-2	TO061	974	_	_	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 974-3	TO061	974	_	_	3	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6647,7 +6647,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1156-5	TO065	1156	_	_	5	sicuramente	sicuramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1156-6	TO065	1156	_	_	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1156-7	TO065	1156	_	_	7	stori[a],	storia	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=2266.907	_	_	_	5-6(449)
-1157-0	TO061	1157	_	_	0	[~tor]ia.	~toria	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	Begin=2266.691|End=2267.115	_	_	_	0-4(449)
+1157-0	TO061	1157	_	_	0	[~tor]ia.	storia	_	_	_	_	_	linguistic	_	Intonation=Falling|CoCompletes=1156-7	_	Begin=2266.691|End=2267.115	_	_	_	0-4(449)
 1158-0	TO065	1158	_	_	0	e:hm	ehm	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	Begin=2268.186	0x1	_	_	_
 1158-1	TO065	1158	_	_	1	mentre	mentre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1158-2	TO065	1158	_	_	2	invece	invece	_	_	_	_	_	linguistic	_	_	_	End=2270.005	_	_	_	_
@@ -7837,8 +7837,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1359-6	TO061	1359	_	_	6	un:]	un	_	_	_	_	_	linguistic	_	_	_	End=2853.234	1x1	_	_	0-2(506)
 1360-0	TO065	1360	_	_	0	[qui	qui	_	_	_	_	_	linguistic	_	_	_	Begin=2851.33	_	_	_	0-3(506)
 1360-1	TO065	1360	_	_	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(506)
-1360-2	TO065	1360	_	_	2	d	d	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	0-1(506)
-1360-3	TO065	1360	_	_	3	~qui	~qui	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-4(506)
+1360-2	TO065	1360	_	_	2	d~	d~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-2(506)
+1360-3	TO065	1360	_	_	3	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(506)
 1360-4	TO065	1360	_	_	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(506)
 1360-5	TO065	1360	_	_	5	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(506)
 1360-6	TO065	1360	_	_	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(506)
@@ -9609,7 +9609,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1714-1	TO065	1714	_	_	1	aspetta)].	aspetta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3736.42	_	_	0-7(0)	0-7(?)
 1715-0	TO065	1715	_	_	0	xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	Begin=3736.423|End=3737.313	_	_	_	_
 1716-0	TO065	1716	_	_	0	(ag)giustiamo	aggiustiamo	_	_	_	_	_	linguistic	_	_	_	Begin=3737.406	_	_	0-2(0)	_
-1716-1	TO065	1716	_	_	1	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1716-1	TO065	1716	_	_	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1716-2	TO065	1716	_	_	2	coso	coso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1716-3	TO065	1716	_	_	3	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1716-4	TO065	1716	_	_	4	perché,	perché	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=3739.121	_	_	_	_

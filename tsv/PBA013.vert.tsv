@@ -3165,9 +3165,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 446-15	BOI074	446	_	_	15	ipoteti~	ipoteti~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=887.464	_	_	_	_
 447-0	BOI074	447	_	_	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=887.695	_	_	_	_
 447-1	BOI074	447	_	_	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-447-2	BOI074	447	_	_	2	ipotetic~	ipotetic~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+447-2	BOI074	447	_	_	2	ipotetic~	ipotetico	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 447-3	BOI074	447	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-447-4	BOI074	447	_	_	4	~o	~o	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+447-4	BOI074	447	_	_	4	~o	_	_	_	_	_	_	linguistic	_	Continues=447-2	_	_	_	_	_	_
 447-5	BOI074	447	_	_	5	stress	stress	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 447-6	BOI074	447	_	_	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 447-7	BOI074	447	_	_	7	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11994,7 +11994,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1913-8	BOI074	1913	_	_	8	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-9	BOI074	1913	_	_	9	impazzando	impazzando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-10	BOI074	1913	_	_	10	impazzendo	impazzendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1913-11	BOI074	1913	_	_	11	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1913-11	BOI074	1913	_	_	11	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1913-12	BOI074	1913	_	_	12	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=3336.011	_	_	_	_
 1914-0	BOR018	1914	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3336.958	_	_	_	_
 1914-1	BOR018	1914	_	_	1	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

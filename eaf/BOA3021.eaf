@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-04T13:13:50+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOA3021.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOA3021.mp3" />
     </HEADER>
@@ -13564,7 +13564,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1106" ANNOTATION_REF="a1105">
-                <ANNOTATION_VALUE>praticamente sì lui era andato quella mattina per fare 'sto esame</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>praticamente sì lui era andato quella mattina per fare sto esame</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13599,7 +13599,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1120" ANNOTATION_REF="a1119">
-                <ANNOTATION_VALUE>&gt;e facevo guarda che noi 'sta roba non l'abbiam fatta e lui&lt; si vabbè ma come si fa</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>&gt;e facevo guarda che noi sta roba non l'abbiam fatta e lui&lt; si vabbè ma come si fa</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

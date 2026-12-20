@@ -3972,9 +3972,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 848-1	PKP148	848	_	_	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 848-2	PKP148	848	_	_	2	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 848-3	PKP148	848	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-848-4	PKP148	848	_	_	4	abi~	abi~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+848-4	PKP148	848	_	_	4	abi~	abituato	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 848-5	PKP148	848	_	_	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-848-6	PKP148	848	_	_	6	~tuato	~tuato	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1600.927	_	_	_	_
+848-6	PKP148	848	_	_	6	~tuato	_	_	_	_	_	_	linguistic	_	Continues=848-4	_	End=1600.927	_	_	_	_
 849-0	PKP149	849	_	_	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1602.136	_	_	_	_
 849-1	PKP149	849	_	_	1	abituato	abituato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 849-2	PKP149	849	_	_	2	con	con	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_

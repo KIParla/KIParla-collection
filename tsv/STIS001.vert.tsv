@@ -111,7 +111,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 40-2	PST001	40	_	_	2	di[ciannove],	diciannove	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=69.745	_	_	_	2-10(?)
 41-0	PST002	41	_	_	0	[diciannove]	diciannove	_	_	_	_	_	linguistic	_	_	_	Begin=68.12	_	_	_	0-10(?)
 41-1	PST002	41	_	_	1	[diciannove]	diciannove	_	_	_	_	_	linguistic	_	_	_	End=69.75	_	_	_	0-10(?)
-42-0	PST200	42	_	_	0	~kay,	~kay	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes	_	Begin=69.842|End=70.088	_	_	_	_
+42-0	PST200	42	_	_	0	(o)kay,	okay	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=69.842|End=70.088	_	_	0-1(0)	_
 43-0	PST001	43	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=70.231	_	_	_	_
 43-1	PST001	43	_	_	1	mh?	mh	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=70.56	_	_	_	_
 44-0	PST001	44	_	_	0	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=71.369|End=72.277	0x4	_	_	_
@@ -1454,7 +1454,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 433-1	PST001	433	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 433-2	PST001	433	_	_	2	°sì°.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling|Volume=Low	_	End=662.23	_	_	_	_
 434-0	PST002	434	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=661.27|End=661.71	_	_	_	0-2(91)
-435-0	PST200	435	_	_	0	~na	~na	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=661.93	_	_	_	_
+435-0	PST200	435	_	_	0	(u)na	una	_	_	_	_	_	linguistic	_	_	_	Begin=661.93	_	_	0-1(0)	_
 435-1	PST200	435	_	_	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 435-2	PST200	435	_	_	2	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 435-3	PST200	435	_	_	3	coraggiosa	coraggiosa	_	_	_	_	_	linguistic	_	_	_	End=663.4	_	_	_	_

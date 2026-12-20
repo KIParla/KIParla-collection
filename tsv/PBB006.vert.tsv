@@ -4440,7 +4440,6 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 547-1	BOR002	547	_	_	1	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 547-2	BOR002	547	_	_	2	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 547-3	BOR002	547	_	_	3	xxxxxx	xxxxxx	_	_	_	_	_	unknown	_	Syllables=6	_	End=2086.219	_	_	_	_
-548-0	BOI020	548	_	_	0	(~teca)	~teca	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2084.592|End=2084.918	_	_	0-5(0)	_
 549-0	BOI020	549	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2086.407	_	_	_	_
 549-1	BOI020	549	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 549-2	BOI020	549	_	_	2	tante	tante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4622,9 +4621,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 568-5	BOI020	568	_	_	5	chiuso	chiuso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 568-6	BOI020	568	_	_	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2189.872	_	_	_	_
 569-0	BOI020	569	_	_	0	CHE	che	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=2190.127	_	_	_	_
-569-1	BOI020	569	_	_	1	PEC~	pec~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes|Volume=High	_	_	_	_	_	_
+569-1	BOI020	569	_	_	1	PEC~	peccato	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes|Volume=High	_	_	_	_	_	_
 569-2	BOI020	569	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-569-3	BOI020	569	_	_	3	~CATO	~cato	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=High	_	End=2191.895	_	_	_	_
+569-3	BOI020	569	_	_	3	~CATO	_	_	_	_	_	_	linguistic	_	Volume=High|Continues=569-1	_	End=2191.895	_	_	_	_
 570-0	BOI020	570	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2192.034	_	_	_	_
 570-1	BOI020	570	_	_	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 570-2	BOI020	570	_	_	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_

@@ -636,7 +636,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 133-3	TOI052	133	_	_	3	anno	anno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 133-4	TOI052	133	_	_	4	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 133-5	TOI052	133	_	_	5	sono:	sono	_	_	_	_	_	linguistic	_	_	_	End=186.887	3x1	_	_	_
-134-0	TOI051	134	_	_	0	[~pita]	~pita	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=185.414|End=185.888	_	_	_	0-5(38)
+134-0	TOI051	134	_	_	0	[~pita]	~pita	_	_	_	_	_	error	_	Interrupted=Yes	_	Begin=185.414|End=185.888	_	_	_	0-5(38)
 135-0	TOI052	135	_	_	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=186.903	_	_	_	_
 135-1	TOI052	135	_	_	1	trombe	trombe	_	_	_	_	_	linguistic	_	_	_	End=187.555	_	_	_	_
 136-0	TOI051	136	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=187.689|End=187.931	_	_	_	_
@@ -9249,7 +9249,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1922-2	TOI051	1922	_	_	2	trentasette	trentasette	_	_	_	_	_	linguistic	_	_	_	End=2687.237	_	_	_	_
 1923-0	TOI052	1923	_	_	0	e:]:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2687.941	0x2	_	_	_
 1923-1	TOI052	1923	_	_	1	ottantase]:i	ottantasei	_	_	_	_	_	linguistic	_	_	_	End=2689.529	8x1	_	_	_
-1924-0	TOR007	1924	_	_	0	[~ndi	~ndi	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2688.184	_	_	_	0-4(674)
+1924-0	TOR007	1924	_	_	0	[(qui)ndi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=2688.184	_	_	0-3(0)	0-6(674)
 1924-1	TOR007	1924	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(674)
 1924-2	TOR007	1924	_	_	2	ottantaqua~]	ottantaqua~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=2689.361	_	_	_	0-11(674)
 1925-0	TOI052	1925	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2689.845	_	_	_	_
@@ -9257,10 +9257,10 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1925-2	TOI052	1925	_	_	2	[xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=2690.492	_	_	_	0-3(837)
 1926-0	TOI051	1926	_	_	0	[tre	tre	_	_	_	_	_	linguistic	_	_	_	Begin=2690.172	_	_	_	0-3(837)
 1926-1	TOI051	1926	_	_	1	sette]	sette	_	_	_	_	_	linguistic	_	_	_	End=2690.955	_	_	_	0-5(837)
-1927-0	TOR007	1927	_	_	0	[~tantaquattro]	~tantaquattro	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2690.176|End=2690.955	_	_	_	0-13(837)
-1928-0	TOI052	1928	_	_	0	~ta:set~	~taset~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2691.21|End=2691.728	1x1	_	_	_
+1927-0	TOR007	1927	_	_	0	[~tantaquattro]	ottantaquattro	_	_	_	_	_	linguistic	_	CoCompletes=1924-2	_	Begin=2690.176|End=2690.955	_	_	_	0-13(837)
+1928-0	TOI052	1928	_	_	0	~ta:set~	ottantaset~	_	_	_	_	_	linguistic	_	Interrupted=Yes|CoCompletes=1927-0	_	Begin=2691.21|End=2691.728	1x1	_	_	_
 1929-0	TOI051	1929	_	_	0	ott[antase]tte	ottantasette	_	_	_	_	_	linguistic	_	_	_	Begin=2691.772|End=2692.644	_	_	_	3-9(675)
-1930-0	TOR007	1930	_	_	0	[~tantadue]	~tantadue	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2691.779|End=2692.417	_	_	_	0-9(675)
+1930-0	TOR007	1930	_	_	0	[~tantadue]	ottantadue	_	_	_	_	_	linguistic	_	CoCompletes=1924-2	_	Begin=2691.779|End=2692.417	_	_	_	0-9(675)
 1931-0	TOR007	1931	_	_	0	ottantadue	ottantadue	_	_	_	_	_	linguistic	_	_	_	Begin=2692.807|End=2693.446	_	_	_	_
 1932-0	TOI052	1932	_	_	0	(ottanta[due)]	ottantadue	_	_	_	_	_	linguistic	_	_	_	Begin=2693.463|End=2694.051	_	_	0-10(0)	7-10(676)
 1933-0	TOI051	1933	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2693.842|End=2694.048	_	_	_	0-2(676)
@@ -9925,7 +9925,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2157-2	TOI052	2157	_	_	2	infatti°]	infatti	_	_	_	_	_	linguistic	_	Volume=Low	_	End=2980.109	_	_	_	0-7(739)
 2158-0	TOI051	2158	_	_	0	[ma:mma	mamma	_	_	_	_	_	linguistic	_	_	_	Begin=2979.561	1x1	_	_	0-5(739)
 2158-1	TOI051	2158	_	_	1	mi]:a	mia	_	_	_	_	_	linguistic	_	_	_	End=2980.37	1x1	_	_	0-2(739)
-2159-0	TOI052	2159	_	_	0	~fatti	~fatti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2980.571	_	_	_	_
+2159-0	TOI052	2159	_	_	0	(in)fatti	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=2980.571	_	_	0-2(0)	_
 2159-1	TOI052	2159	_	_	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2159-2	TOI052	2159	_	_	2	raccolto:::	raccolto	_	_	_	_	_	linguistic	_	_	_	End=2981.978	7x3	_	_	_
 2160-0	TOI051	2160	_	_	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2981.992	0x2	_	_	_

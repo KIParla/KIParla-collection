@@ -6085,7 +6085,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 654-16	BOR001	654	_	_	16	abbona[ti]	abbonati	_	_	_	_	_	linguistic	_	_	_	End=2222.399	_	_	_	6-8(43)
 655-0	BOI001	655	_	_	0	[al]lora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=2222.346	_	_	_	0-2(43)
 655-1	BOI001	655	_	_	1	ecco	ecco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-655-2	BOI001	655	_	_	2	[~co	~co	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-3(41)
+655-2	BOI001	655	_	_	2	[~co	_	_	_	_	_	_	linguistic	_	Continues=655-1	_	_	_	_	_	0-3(41)
 655-3	BOI001	655	_	_	3	ques]to	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(41)
 655-4	BOI001	655	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-5	BOI001	655	_	_	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

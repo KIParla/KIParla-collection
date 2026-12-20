@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:31+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOA1003.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOA1003.mp3" />
     </HEADER>
@@ -12646,7 +12646,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2722" ANNOTATION_REF="a2721">
-                <ANNOTATION_VALUE>[qui la d=~qui la devo un po' riprendere].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[qui la d~ qui la devo un po' riprendere].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -13776,7 +13776,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3434" ANNOTATION_REF="a3433">
-                <ANNOTATION_VALUE>(ag)giustiamo 'sto coso però perché,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(ag)giustiamo sto coso però perché,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18970,7 +18970,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1950" ANNOTATION_REF="a1949">
-                <ANNOTATION_VALUE>~punto elevato, comunque con [delle:]</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>(ap)punto elevato, comunque con [delle:]</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

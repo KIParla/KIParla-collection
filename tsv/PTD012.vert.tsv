@@ -9360,8 +9360,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1064-0	TOR001	1064	_	_	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=3212.922|End=3213.247	_	_	_	0-4(16)
 1065-0	TOI068	1065	_	_	0	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=3215.045	_	_	_	_
 1065-1	TOI068	1065	_	_	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1065-2	TOI068	1065	_	_	2	ot~	ot~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=3216.116	_	_	_	_
-1066-0	TOI068	1066	_	_	0	~tobre	~tobre	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3216.581	_	_	_	_
+1065-2	TOI068	1065	_	_	2	ot~	ottobre	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=3216.116	_	_	_	_
+1066-0	TOI068	1066	_	_	0	~tobre	_	_	_	_	_	_	linguistic	_	Continues=1065-2	_	Begin=3216.581	_	_	_	_
 1066-1	TOI068	1066	_	_	1	duemiladiciassette	duemiladiciassette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1066-2	TOI068	1066	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1066-3	TOI068	1066	_	_	3	maggio	maggio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

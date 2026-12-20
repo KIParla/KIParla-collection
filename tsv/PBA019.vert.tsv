@@ -9319,7 +9319,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1404-5	BOI084	1404	_	_	5	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1404-6	BOI084	1404	_	_	6	°cazzo°	cazzo	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
 1404-7	BOI084	1404	_	_	7	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3253.674	_	_	_	_
-1405-0	BOR022	1405	_	_	0	[(~zate)]	~zate	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3253.384|End=3254.144	_	_	0-5(0)	0-5(410)
+1405-0	BOR022	1405	_	_	0	[(cazzate)]	cazzate	_	_	_	_	_	linguistic	_	_	_	Begin=3253.384|End=3254.144	_	_	0-7(0)	0-7(410)
 1406-0	BOI083	1406	_	_	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=3253.39	_	_	_	0-2(410)
 1406-1	BOI083	1406	_	_	1	però]	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(410)
 1406-2	BOI083	1406	_	_	2	magari	magari	_	_	_	_	_	linguistic	_	_	_	End=3254.668	_	_	_	_

@@ -618,7 +618,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 150-1	PSB093	150	_	_	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-2	PSB093	150	_	_	2	so[no]	sono	_	_	_	_	_	linguistic	_	_	_	End=308.98	_	_	_	2-4(33)
 151-0	PSB005	151	_	_	0	[vo]lon[tari]	volontari	_	_	_	_	_	linguistic	_	_	_	Begin=308.798|End=309.808	_	_	_	0-2(33),5-9(34)
-152-0	PSB093	152	_	_	0	[~tari]:	~tari	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=309.384|End=309.958	3x1	_	_	0-5(34)
+152-0	PSB093	152	_	_	0	[~tari]:	volontari	_	_	_	_	_	linguistic	_	CoCompletes=151-0	_	Begin=309.384|End=309.958	3x1	_	_	0-5(34)
 153-0	PSB005	153	_	_	0	animano	animano	_	_	_	_	_	linguistic	_	_	_	Begin=310.202	_	_	_	_
 153-1	PSB005	153	_	_	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 153-2	PSB005	153	_	_	2	dibatitto	dibatitto	_	_	_	_	_	linguistic	_	_	_	End=311.787	_	_	_	_
@@ -638,7 +638,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 161-1	PSB005	161	_	_	1	rela[zione	relazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-9(36)
 161-2	PSB005	161	_	_	2	sull'	sull'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(36)
 161-3	PSB005	161	_	_	3	argomento]	argomento	_	_	_	_	_	linguistic	_	_	_	End=329.394	_	_	_	0-9(36)
-162-0	PSB093	162	_	_	0	[~zione	~zione	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=327.788	_	_	_	0-6(36)
+162-0	PSB093	162	_	_	0	[~zione	relazione	_	_	_	_	_	linguistic	_	CoCompletes=161-1	_	Begin=327.788	_	_	_	0-6(36)
 162-1	PSB093	162	_	_	1	documenta]zione	documentazione	_	_	_	_	_	linguistic	_	_	_	End=329.98	_	_	_	0-9(36)
 163-0	PSB005	163	_	_	0	sull'	sull'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=332.02	_	_	_	_
 163-1	PSB005	163	_	_	1	argomento	argomento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

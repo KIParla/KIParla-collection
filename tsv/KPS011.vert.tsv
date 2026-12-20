@@ -897,7 +897,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 187-3	PKP048	187	_	_	3	va]	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(51)
 187-4	PKP048	187	_	_	4	qua[ndo	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-6(52)
 187-5	PKP048	187	_	_	5	xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=408.78	_	_	_	0-3(52)
-188-0	PKP040	188	_	_	0	['STA	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes|Volume=High	_	Begin=408.04	_	_	_	0-4(52)
+188-0	PKP040	188	_	_	0	[STA	sta	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=408.04	_	_	_	0-3(52)
 188-1	PKP040	188	_	_	1	STO:RIA]	storia	_	_	_	_	_	linguistic	_	Volume=High	_	_	2x1	_	_	0-6(52)
 188-2	PKP040	188	_	_	2	CHE	che	_	_	_	_	_	linguistic	_	Volume=High	_	End=409.039	_	_	_	_
 189-0	PKP040	189	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=409.064	_	_	_	_
@@ -3889,7 +3889,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 761-0	PKP040	761	_	_	0	[ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=1632.088	_	_	_	0-2(182)
 761-1	PKP040	761	_	_	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(182)
 761-2	PKP040	761	_	_	2	veder	veder	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(182)
-761-3	PKP040	761	_	_	3	's]ta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-2(182)
+761-3	PKP040	761	_	_	3	s]ta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(182)
 761-4	PKP040	761	_	_	4	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=1633.328	_	_	_	_
 762-0	PKP041	762	_	_	0	su	su	_	_	_	_	_	linguistic	_	_	_	Begin=1633.573	_	_	_	_
 762-1	PKP041	762	_	_	1	instagram?	instagram	_	_	_	_	_	linguistic	_	Intonation=Rising	_	_	_	_	_	_

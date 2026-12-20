@@ -7535,9 +7535,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1753-0	PST096	1753	_	_	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2700.51	_	_	_	0-2(490)
 1753-1	PST096	1753	_	_	1	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(490)
 1753-2	PST096	1753	_	_	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(490)
-1753-3	PST096	1753	_	_	3	labora]~	labora~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-6(490)
+1753-3	PST096	1753	_	_	3	labora]~	laboratori	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	0-6(490)
 1753-4	PST096	1753	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1753-5	PST096	1753	_	_	5	~tori	~tori	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+1753-5	PST096	1753	_	_	5	~tori	_	_	_	_	_	_	linguistic	_	Continues=1753-3	_	_	_	_	_	_
 1753-6	PST096	1753	_	_	6	sono::	sono	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
 1753-7	PST096	1753	_	_	7	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 1753-8	PST096	1753	_	_	8	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_

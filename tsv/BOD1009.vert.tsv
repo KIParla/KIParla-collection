@@ -4640,7 +4640,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 450-2	BO102	450	_	_	2	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-3	BO102	450	_	_	3	assad	assad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-4	BO102	450	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-450-5	BO102	450	_	_	5	~n~	~n~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+450-5	BO102	450	_	_	5	an~	an~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 450-6	BO102	450	_	_	6	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-7	BO102	450	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-8	BO102	450	_	_	8	andato	andato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

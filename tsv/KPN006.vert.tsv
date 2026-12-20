@@ -2840,7 +2840,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 655-1	PKP014	655	_	_	1	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-2	PKP014	655	_	_	2	mezzo	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-3	PKP014	655	_	_	3	bicchie:re	bicchiere	_	_	_	_	_	linguistic	_	_	_	End=1048.52	6x1	_	_	_
-656-0	PKP020	656	_	_	0	~occia,	~occia	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes	_	Begin=1048.575	_	_	_	_
+656-0	PKP020	656	_	_	0	(s)occia,	soccia	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=1048.575	_	_	0-1(0)	_
 656-1	PKP020	656	_	_	1	[mezzo	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(191)
 656-2	PKP020	656	_	_	2	bicchiere	bicchiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(191)
 656-3	PKP020	656	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(191)

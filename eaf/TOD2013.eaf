@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:46+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2013.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2013.mp3" />
     </HEADER>
@@ -6449,7 +6449,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a250" ANNOTATION_REF="a249">
-                <ANNOTATION_VALUE>e quando ci sei stata a 'sto parco cioè d~ [tu].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e quando ci sei stata a sto parco cioè d~ [tu].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7484,7 +7484,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1566" ANNOTATION_REF="a1565">
-                <ANNOTATION_VALUE>parliamo di 'sta casa parliamo della casa dell'infanzia.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>parliamo di sta casa parliamo della casa dell'infanzia.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7494,12 +7494,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1574" ANNOTATION_REF="a1573">
-                <ANNOTATION_VALUE>[parlami] di 'sta casa.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[parlami] di sta casa.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1578" ANNOTATION_REF="a1577">
-                <ANNOTATION_VALUE>dimmi quello che ti pare su 'sta casa.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dimmi quello che ti pare su sta casa.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8099,12 +8099,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2374" ANNOTATION_REF="a2373">
-                <ANNOTATION_VALUE>allo:ra m::h due cose vi chiedo così riempiamo 'sti dieci minuti,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>allo:ra m::h due cose vi chiedo così riempiamo sti dieci minuti,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2376" ANNOTATION_REF="a2375">
-                <ANNOTATION_VALUE>di raccontarmi un aneddoto (.) a testa di tutte 'ste case che mi avete: raccontato okay?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di raccontarmi un aneddoto (.) a testa di tutte ste case che mi avete: raccontato okay?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8659,12 +8659,12 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3116" ANNOTATION_REF="a3115">
-                <ANNOTATION_VALUE>eh quando stava spiegando: cioè ha comin[ciato 's]ta lezione a un certo punto parlava delle città,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>eh quando stava spiegando: cioè ha comin[ciato s]ta lezione a un certo punto parlava delle città,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3120" ANNOTATION_REF="a3119">
-                <ANNOTATION_VALUE>dove:: se moveva 'sto geurriero.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>dove:: se moveva sto geurriero.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14497,7 +14497,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2620" ANNOTATION_REF="a2619">
-                <ANNOTATION_VALUE>cioè (.) [quindi abbiam]o trovato 'sto quaderno x ah ma tu vedi oh ma guarda e ci siamo fatti due risate</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè (.) [quindi abbiam]o trovato sto quaderno x ah ma tu vedi oh ma guarda e ci siamo fatti due risate</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -14507,7 +14507,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2628" ANNOTATION_REF="a2627">
-                <ANNOTATION_VALUE>un po' divertente no mi piaceva 'sta cosa qua perché:,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>un po' divertente no mi piaceva sta cosa qua perché:,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -18521,7 +18521,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1228" ANNOTATION_REF="a1227">
-                <ANNOTATION_VALUE>'sto astuccio rimane bloccato,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>sto astuccio rimane bloccato,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -19851,7 +19851,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a2868" ANNOTATION_REF="a2867">
-                <ANNOTATION_VALUE>perché (.) ti senti un po:' tipo: cosa devo far[e (per 'sto esame)].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché (.) ti senti un po:' tipo: cosa devo far[e (per sto esame)].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -20451,7 +20451,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a3388" ANNOTATION_REF="a3387">
-                <ANNOTATION_VALUE>ehm (.) avevo dimenticato 'sto pezzo.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ehm (.) avevo dimenticato sto pezzo.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>

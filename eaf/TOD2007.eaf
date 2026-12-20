@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:33+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:46+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2007.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2007.mp3" />
     </HEADER>
@@ -3139,7 +3139,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a704" ANNOTATION_REF="a703">
-                <ANNOTATION_VALUE>((ride)) [~kay].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>((ride)) [(o)kay].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8508,7 +8508,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1392" ANNOTATION_REF="a1391">
-                <ANNOTATION_VALUE>io noto 'sta cosa non so se s[uccede anche a te],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>io noto sta cosa non so se s[uccede anche a te],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -8538,7 +8538,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1410" ANNOTATION_REF="a1409">
-                <ANNOTATION_VALUE>[e::h=o anche adesso c]he ci sono 'sti so:cial=e::h (è) impres[sionante se un]a mette una foto un po' così già sta antipatica a tutte.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[e::h=o anche adesso c]he ci sono sti so:cial=e::h (è) impres[sionante se un]a mette una foto un po' così già sta antipatica a tutte.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

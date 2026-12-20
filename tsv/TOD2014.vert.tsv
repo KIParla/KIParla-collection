@@ -2567,7 +2567,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 366-6	TO060	366	_	_	6	paese.	paese	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=829.513	_	_	_	_
 367-0	TO071	367	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=829.527	_	_	_	_
 367-1	TO071	367	_	_	1	chiaramente	chiaramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-367-2	TO071	367	_	_	2	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+367-2	TO071	367	_	_	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 367-3	TO071	367	_	_	3	frazione	frazione	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 367-4	TO071	367	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 367-5	TO071	367	_	_	5	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -3172,7 +3172,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 450-8	TO071	450	_	_	8	pare)	pare	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
 450-9	TO071	450	_	_	9	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 450-10	TO071	450	_	_	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-450-11	TO071	450	_	_	11	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+450-11	TO071	450	_	_	11	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 450-12	TO071	450	_	_	12	punto.	punto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1037.964	_	_	_	_
 451-0	??	451	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1037.085|End=1038.21	_	_	_	_
 452-0	TO071	452	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1038.31	_	_	_	_
@@ -3918,7 +3918,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 567-13	TO059	567	_	_	13	sud	sud	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 567-14	TO059	567	_	_	14	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 567-15	TO059	567	_	_	15	abbiano	abbiano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-567-16	TO059	567	_	_	16	'sto:	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	2x1	_	_	_
+567-16	TO059	567	_	_	16	sto:	sto	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 567-17	TO059	567	_	_	17	grottino	grottino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 567-18	TO059	567	_	_	18	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 567-19	TO059	567	_	_	19	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4108,7 +4108,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 594-8	TO071	594	_	_	8	lascio.	lascio	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1356.11	_	_	_	_
 595-0	TO071	595	_	_	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=1356.535	_	_	_	_
 595-1	TO071	595	_	_	1	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-595-2	TO071	595	_	_	2	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+595-2	TO071	595	_	_	2	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 595-3	TO071	595	_	_	3	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 595-4	TO071	595	_	_	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 595-5	TO071	595	_	_	5	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -4223,7 +4223,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 606-5	TO059	606	_	_	5	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 606-6	TO059	606	_	_	6	cami:no	camino	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 606-7	TO059	606	_	_	7	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-606-8	TO059	606	_	_	8	'ste	'ste	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+606-8	TO059	606	_	_	8	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 606-9	TO059	606	_	_	9	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 606-10	TO059	606	_	_	10	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 606-11	TO059	606	_	_	11	mio	mio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4336,7 +4336,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 618-4	TO059	618	_	_	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-5	TO059	618	_	_	5	schockata	schockata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-6	TO059	618	_	_	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-618-7	TO059	618	_	_	7	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+618-7	TO059	618	_	_	7	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-8	TO059	618	_	_	8	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-9	TO059	618	_	_	9	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 618-10	TO059	618	_	_	10	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

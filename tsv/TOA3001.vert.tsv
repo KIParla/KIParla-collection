@@ -232,7 +232,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 33-13	TO033	33	_	_	13	ieri	ieri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 33-14	TO033	33	_	_	14	e::h	eh	_	_	_	_	_	linguistic	_	_	_	End=101.922	0x2	_	_	_
 34-0	TO033	34	_	_	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=102.755	_	_	_	_
-34-1	TO033	34	_	_	1	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+34-1	TO033	34	_	_	1	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-2	TO033	34	_	_	2	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-3	TO033	34	_	_	3	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 34-4	TO033	34	_	_	4	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -263,7 +263,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 35-8	TO033	35	_	_	8	nera	nera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 35-9	TO033	35	_	_	9	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 35-10	TO033	35	_	_	10	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-35-11	TO033	35	_	_	11	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+35-11	TO033	35	_	_	11	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 35-12	TO033	35	_	_	12	riunione	riunione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 35-13	TO033	35	_	_	13	perché::	perché	_	_	_	_	_	linguistic	_	_	_	End=115.711	5x2	_	_	_
 36-0	TO034	36	_	_	0	tu	tu	_	_	_	_	_	linguistic	_	_	_	Begin=115.711	_	_	_	_
@@ -1477,7 +1477,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 170-23	TO033	170	_	_	23	loro	loro	_	_	_	_	_	linguistic	_	_	_	End=532.499	_	_	_	_
 171-0	TO033	171	_	_	0	a::	a	_	_	_	_	_	linguistic	_	_	_	Begin=533.425	0x2	_	_	_
 171-1	TO033	171	_	_	1	avere	avere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-171-2	TO033	171	_	_	2	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+171-2	TO033	171	_	_	2	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 171-3	TO033	171	_	_	3	rapporto	rapporto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 171-4	TO033	171	_	_	4	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 171-5	TO033	171	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1603,7 +1603,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 182-11	TO033	182	_	_	11	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-12	TO033	182	_	_	12	aver	aver	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-13	TO033	182	_	_	13	dato	dato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-182-14	TO033	182	_	_	14	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+182-14	TO033	182	_	_	14	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-15	TO033	182	_	_	15	esame	esame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-16	TO033	182	_	_	16	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 182-17	TO033	182	_	_	17	andata	andata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2219,7 +2219,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 263-4	TO033	263	_	_	4	al]tro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(57)
 263-5	TO033	263	_	_	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	End=807.415	_	_	_	_
 264-0	TO033	264	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=807.946	_	_	_	_
-264-1	TO033	264	_	_	1	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+264-1	TO033	264	_	_	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 264-2	TO033	264	_	_	2	gesto	gesto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 264-3	TO033	264	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 264-4	TO033	264	_	_	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -2770,7 +2770,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 310-1	TO033	310	_	_	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-2	TO033	310	_	_	2	impegnarsi	impegnarsi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-3	TO033	310	_	_	3	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-310-4	TO033	310	_	_	4	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+310-4	TO033	310	_	_	4	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-5	TO033	310	_	_	5	roba	roba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-6	TO033	310	_	_	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 310-7	TO033	310	_	_	7	comprende	comprende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4332,7 +4332,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 512-0	TO034	512	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1454.949	_	_	_	0-1(156)
 512-1	TO034	512	_	_	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(156)
 512-2	TO034	512	_	_	2	barzelletta	barzelletta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(156)
-512-3	TO034	512	_	_	3	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(156)
+512-3	TO034	512	_	_	3	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(156)
 512-4	TO034	512	_	_	4	master],	master	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1456.976	_	_	_	0-6(156)
 513-0	TO029	513	_	_	0	[no::::].	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1460.419|End=1461.248	1x4	_	_	0-2(157)
 514-0	TO033	514	_	_	0	[si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1460.619	_	_	_	0-2(157)

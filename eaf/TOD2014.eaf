@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:47+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2014.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2014.mp3" />
     </HEADER>
@@ -3644,7 +3644,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a736" ANNOTATION_REF="a735">
-                <ANNOTATION_VALUE>e chiaramente 'sta frazione (.) c'avra pure un nome suppon[go].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e chiaramente sta frazione (.) c'avra pure un nome suppon[go].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -3799,7 +3799,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a902" ANNOTATION_REF="a901">
-                <ANNOTATION_VALUE>prima di chiudere che poi arriverà xxx (me pare) ((ride)) a 'sto punto.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>prima di chiudere che poi arriverà xxx (me pare) ((ride)) a sto punto.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -4059,7 +4059,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1192" ANNOTATION_REF="a1191">
-                <ANNOTATION_VALUE>di tutte 'ste case che m'(avete:: di cui m'(avete parlato no?</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>di tutte ste case che m'(avete:: di cui m'(avete parlato no?</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6213,7 +6213,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1136" ANNOTATION_REF="a1135">
-                <ANNOTATION_VALUE>che poi io credo un po' almeno i nonni: tutti i nonni del sud che abbiano 'sto: grottino come lo chiami te,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>che poi io credo un po' almeno i nonni: tutti i nonni del sud che abbiano sto: grottino come lo chiami te,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6328,7 +6328,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1214" ANNOTATION_REF="a1213">
-                <ANNOTATION_VALUE>no sai la befana scende dal cami:no tutte 'ste cose e mio padre si era (.) inventato una roba assurda aveva registrato,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no sai la befana scende dal cami:no tutte ste cose e mio padre si era (.) inventato una roba assurda aveva registrato,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6383,7 +6383,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1238" ANNOTATION_REF="a1237">
-                <ANNOTATION_VALUE>lei è rimasta s~ eh schockata da 'sta cosa da sto (camino xx) da cui usciva la voce tipo ciao martina,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>lei è rimasta s~ eh schockata da sta cosa da sto (camino xx) da cui usciva la voce tipo ciao martina,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

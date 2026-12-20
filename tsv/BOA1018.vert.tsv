@@ -50,9 +50,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 12-3	BO082	12	_	_	3	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 12-4	BO082	12	_	_	4	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 12-5	BO082	12	_	_	5	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-12-6	BO082	12	_	_	6	~spetti	~spetti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-12-7	BO082	12	_	_	7	~spetti	~spetti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-12-8	BO082	12	_	_	8	~spetti	~spetti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+12-6	BO082	12	_	_	6	(a)spetti	aspetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
+12-7	BO082	12	_	_	7	(a)spetti	aspetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(1)	_
+12-8	BO082	12	_	_	8	(a)spetti	aspetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(2)	_
 12-9	BO082	12	_	_	9	qua.	qua	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=37.182	_	_	_	_
 13-0	BO082	13	_	_	0	eccola	eccola	_	_	_	_	_	linguistic	_	_	_	Begin=37.845	_	_	_	_
 13-1	BO082	13	_	_	1	qua.	qua	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=38.631	_	_	_	_

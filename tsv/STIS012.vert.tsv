@@ -1780,9 +1780,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 295-0	PST064	295	_	_	0	[anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=709.441	_	_	_	0-5(74)
 295-1	PST064	295	_	_	1	dipe]nde	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(74)
 295-2	PST064	295	_	_	2	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-295-3	PST064	295	_	_	3	de~	de~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+295-3	PST064	295	_	_	3	de~	depende	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 295-4	PST064	295	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-295-5	PST064	295	_	_	5	~pende	~pende	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+295-5	PST064	295	_	_	5	~pende	_	_	_	_	_	_	linguistic	_	Continues=295-3	_	_	_	_	_	_
 295-6	PST064	295	_	_	6	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 295-7	PST064	295	_	_	7	ogni::	ogni	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
 295-8	PST064	295	_	_	8	città	città	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
@@ -2061,9 +2061,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 330-10	PST064	330	_	_	10	sopa	sopa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 330-11	PST064	330	_	_	11	seca	seca	_	_	_	_	_	linguistic	_	_	_	End=802.704	_	_	_	_
 331-0	PST064	331	_	_	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=803.163	_	_	_	_
-331-1	PST064	331	_	_	1	cara~	cara~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+331-1	PST064	331	_	_	1	cara~	carapulchra	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 331-2	PST064	331	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-331-3	PST064	331	_	_	3	~pulchra	~pulchra	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+331-3	PST064	331	_	_	3	~pulchra	_	_	_	_	_	_	linguistic	_	Continues=331-1	_	_	_	_	_	_
 331-4	PST064	331	_	_	4	sarebbe	sarebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 331-5	PST064	331	_	_	5	un	un	_	_	_	_	_	linguistic	_	_	_	End=805.039	_	_	_	_
 332-0	PST064	332	_	_	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=805.83	_	_	_	_

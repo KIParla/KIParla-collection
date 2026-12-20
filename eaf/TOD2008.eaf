@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:35+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-12-18T22:08:46+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="TOD2008.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="TOD2008.mp3" />
     </HEADER>
@@ -3028,7 +3028,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a612" ANNOTATION_REF="a611">
-                <ANNOTATION_VALUE>[mh ~kay].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>[mh (o)kay].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6207,7 +6207,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a236" ANNOTATION_REF="a235">
-                <ANNOTATION_VALUE>e son stata poi tre settimane da sola: i:n ~sta camera doppia che è stato fighissimo perché,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>e son stata poi tre settimane da sola: i:n sta camera doppia che è stato fighissimo perché,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6362,7 +6362,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a328" ANNOTATION_REF="a327">
-                <ANNOTATION_VALUE>tra cui anche 'sti soldi che dico boh io le ho dato un euro perché pensavo fosse l'equivalente in euro io che cazzo ne s[o quanto] valgono,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>tra cui anche sti soldi che dico boh io le ho dato un euro perché pensavo fosse l'equivalente in euro io che cazzo ne s[o quanto] valgono,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6922,7 +6922,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a670" ANNOTATION_REF="a669">
-                <ANNOTATION_VALUE>perché: si è fermata tutto così è entrata in casa ha preso le chiavi ci ha portato fino a 'sto lago,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>perché: si è fermata tutto così è entrata in casa ha preso le chiavi ci ha portato fino a sto lago,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6942,7 +6942,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a678" ANNOTATION_REF="a677">
-                <ANNOTATION_VALUE>poi siamo arrivati a 'sto la:go,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi siamo arrivati a sto la:go,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6977,7 +6977,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a700" ANNOTATION_REF="a699">
-                <ANNOTATION_VALUE>però:: è figo perché::: boh pensi: cioè io mi ricordo di lei che m[i ha porta]to a 'sto lago qua e mh,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però:: è figo perché::: boh pensi: cioè io mi ricordo di lei che m[i ha porta]to a sto lago qua e mh,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7892,7 +7892,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1306" ANNOTATION_REF="a1305">
-                <ANNOTATION_VALUE>quindi ogni mattina avevo 'sta cosa che lui prendeva la mia s[tessa li]nea e quindi pensavo bo:h magari lo rincontro che cavo[lo ne so].</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>quindi ogni mattina avevo sta cosa che lui prendeva la mia s[tessa li]nea e quindi pensavo bo:h magari lo rincontro che cavo[lo ne so].</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

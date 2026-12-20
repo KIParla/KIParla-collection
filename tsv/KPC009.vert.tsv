@@ -1368,7 +1368,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 159-2	PKP090	159	_	_	2	buongiorno°.	buongiorno	_	_	_	_	_	linguistic	_	Intonation=Falling|Volume=Low	_	_	_	_	_	_
 159-3	PKP090	159	_	_	3	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=411.82	_	_	_	_
 160-0	PKP088	160	_	_	0	[MA]	ma	_	_	_	_	_	linguistic	_	Volume=High	_	Begin=411.63	_	_	_	0-2(55)
-160-1	PKP088	160	_	_	1	'NDO	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes|Volume=High	_	_	_	_	_	_
+160-1	PKP088	160	_	_	1	NDO	ndo	_	_	_	_	_	linguistic	_	Volume=High	_	_	_	_	_	_
 160-2	PKP088	160	_	_	2	[VA]?	va	_	_	_	_	_	linguistic	_	Intonation=Rising|Volume=High	_	End=412.53	_	_	_	0-2(56)
 161-0	PKP089	161	_	_	0	[semo	semo	_	_	_	_	_	linguistic	_	_	_	Begin=412.368	_	_	_	0-4(56)
 161-1	PKP089	161	_	_	1	vec]chie.	vecchie	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=412.94	_	_	_	0-3(56)
@@ -2037,7 +2037,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 241-10	PKP089	241	_	_	10	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-11	PKP089	241	_	_	11	el~	el~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 241-12	PKP089	241	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-241-13	PKP089	241	_	_	13	'ndo	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+241-13	PKP089	241	_	_	13	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-14	PKP089	241	_	_	14	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-15	PKP089	241	_	_	15	marco	marco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 241-16	PKP089	241	_	_	16	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6730,7 +6730,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 838-2	PKP090	838	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 838-3	PKP090	838	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-4	PKP090	838	_	_	4	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-838-5	PKP090	838	_	_	5	'ndo	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+838-5	PKP090	838	_	_	5	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-6	PKP090	838	_	_	6	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 838-7	PKP090	838	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 838-8	PKP090	838	_	_	8	za:ra?	zara	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1725.979	1x1	_	_	_
@@ -7679,7 +7679,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 937-1	PKP088	937	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 937-2	PKP088	937	_	_	2	[sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(373)
 937-3	PKP088	937	_	_	3	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(373)
-937-4	PKP088	937	_	_	4	'ndo	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(373)
+937-4	PKP088	937	_	_	4	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(373)
 937-5	PKP088	937	_	_	5	andava:	andava	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	0-6(373)
 937-6	PKP088	937	_	_	6	le:i]?	lei	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1976.49	1x1	_	_	0-3(373)
 938-0	PKP090	938	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1974.81	_	_	_	0-1(373)
@@ -10461,7 +10461,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1268-2	PKP089	1268	_	_	2	ve	ve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1268-3	PKP089	1268	_	_	3	sulla	sulla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1268-4	PKP089	1268	_	_	4	zona	zona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1268-5	PKP089	1268	_	_	5	'ndo	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1268-5	PKP089	1268	_	_	5	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1268-6	PKP089	1268	_	_	6	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 1268-7	PKP089	1268	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1268-8	PKP089	1268	_	_	8	[gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(501)
@@ -11556,7 +11556,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1431-0	PKP089	1431	_	_	0	[va:i:	vai	_	_	_	_	_	linguistic	_	_	_	Begin=2967.06	1x1,2x1	_	_	0-3(828)
 1431-1	PKP089	1431	_	_	1	po:i]?	poi	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2968.032	1x1	_	_	0-3(828)
 1432-0	PKP089	1432	_	_	0	[neri	neri	_	_	_	_	_	linguistic	_	_	_	Begin=2968.206	_	_	_	0-4(555)
-1432-1	PKP089	1432	_	_	1	'ndo	'ndo	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(555)
+1432-1	PKP089	1432	_	_	1	ndo	ndo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(555)
 1432-2	PKP089	1432	_	_	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(555)
 1432-3	PKP089	1432	_	_	3	è]	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(555)
 1432-4	PKP089	1432	_	_	4	lascia:ta?	lasciata	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=2969.656	5x1	_	_	_
@@ -13798,7 +13798,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1826-1	PKP088	1826	_	_	1	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1826-2	PKP088	1826	_	_	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1826-3	PKP088	1826	_	_	3	provocazione	provocazione	_	_	_	_	_	linguistic	_	_	_	End=3631.767	_	_	_	_
-1827-0	PKP089	1827	_	_	0	~azione	~azione	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=3631.51	_	_	_	_
+1827-0	PKP089	1827	_	_	0	~azione	provocazione	_	_	_	_	_	linguistic	_	CoCompletes=1826-3	_	Begin=3631.51	_	_	_	_
 1827-1	PKP089	1827	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=3632.503	_	_	_	_
 1828-0	PKP090	1828	_	_	0	°>io	io	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=3632.791	_	Fast=0-2	_	_
 1828-1	PKP090	1828	_	_	1	non	non	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	Fast=0-3	_	_

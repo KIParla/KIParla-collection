@@ -2713,7 +2713,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 350-18	TO043	350	_	_	18	testa	testa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 350-19	TO043	350	_	_	19	e:	e	_	_	_	_	_	linguistic	_	_	_	End=915.522	0x1	_	_	_
 351-0	TO055	351	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=912.532	_	_	_	_
-351-1	TO055	351	_	_	1	[~kay].	~kay	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	End=913.842	_	_	_	0-4(96)
+351-1	TO055	351	_	_	1	[(o)kay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=913.842	_	_	0-1(0)	0-4(96)
 352-0	TO043	352	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=915.853	_	_	_	_
 352-1	TO043	352	_	_	1	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 352-2	TO043	352	_	_	2	stava	stava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5391,7 +5391,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 694-7	TO043	694	_	_	7	ciao.	ciao	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1772.915	_	_	_	_
 695-0	TO043	695	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1773.089	_	_	_	_
 695-1	TO043	695	_	_	1	noto	noto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-695-2	TO043	695	_	_	2	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+695-2	TO043	695	_	_	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 695-3	TO043	695	_	_	3	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 695-4	TO043	695	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 695-5	TO043	695	_	_	5	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5438,7 +5438,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 704-4	TO043	704	_	_	4	c]he	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(183)
 704-5	TO043	704	_	_	5	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 704-6	TO043	704	_	_	6	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-704-7	TO043	704	_	_	7	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+704-7	TO043	704	_	_	7	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 704-8	TO043	704	_	_	8	so:cial	social	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	1x1	_	_	_
 704-9	TO043	704	_	_	9	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 704-10	TO043	704	_	_	10	(è)	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_

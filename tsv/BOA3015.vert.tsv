@@ -2862,7 +2862,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 239-1	BO115	239	_	_	1	è:	è	essere	AUX	_	_	_	linguistic	_	PauseAfter=Yes	_	_	0x1	_	_	_
 239-2	BO115	239	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 239-3	BO115	239	_	_	3	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-239-4	BO115	239	_	_	4	['sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	0-4(32)
+239-4	BO115	239	_	_	4	[sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(32)
 239-5	BO115	239	_	_	5	tipa]	tipa	tipo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(32)
 239-6	BO115	239	_	_	6	matta::	matta	matto	ADJ	_	_	_	linguistic	_	PauseAfter=Yes	_	_	4x2	_	_	_
 239-7	BO115	239	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -3210,7 +3210,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 271-1	BO115	271	_	_	1	tra	tra	tra	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(45)
 271-2	BO115	271	_	_	2	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(45)
 271-3	BO115	271	_	_	3	altro]	altro	altro	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(45)
-271-4	BO115	271	_	_	4	'sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+271-4	BO115	271	_	_	4	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 271-5	BO115	271	_	_	5	tipa,	tipa	tipo	ADJ	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 271-6	BO115	271	_	_	6	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 271-7	BO115	271	_	_	7	amic[a:]	amica	amico	NOUN	_	_	_	linguistic	_	PauseAfter=Yes	_	_	4x1	_	_	4-5(46)
@@ -3538,7 +3538,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 317-0	BO115	317	_	_	0	[è	è	essere	VERB	_	_	_	linguistic	_	_	_	Begin=1162.148	_	_	_	0-1(63)
 317-1	BO115	317	_	_	1	qua]	qua	qua	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(63)
 317-2	BO115	317	_	_	2	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-317-3	BO115	317	_	_	3	'sti	'sti	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+317-3	BO115	317	_	_	3	sti	sti	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 317-4	BO115	317	_	_	4	giorni	giorni	giorno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 317-5	BO115	317	_	_	5	normalmente	normalmente	normalmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 317-6	BO115	317	_	_	6	sta	sta	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_

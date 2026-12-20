@@ -430,7 +430,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 38-10b	BO117	38	_	_	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 38-11	BO117	38	_	_	11	atto:::	atto	atto	NOUN	_	_	_	linguistic	_	_	_	_	3x3	_	_	0-4(?)
 38-12	BO117	38	_	_	12	diretto]	diretto	diretto	ADJ	_	_	_	linguistic	_	_	_	End=153.2	_	_	_	0-7(?)
-39-0	BO141	39	_	_	0	[~festata	~festata	manifestato	ADJ	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=150.08	_	_	_	0-8(7)
+39-0	BO141	39	_	_	0	[~festata	manifestata	manifestato	ADJ	_	_	_	linguistic	_	CoCompletes=38-9	_	Begin=150.08	_	_	_	0-8(7)
 39-1	BO141	39	_	_	1	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(7)
 39-1a	BO141	39	_	_	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 39-1b	BO141	39	_	_	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_

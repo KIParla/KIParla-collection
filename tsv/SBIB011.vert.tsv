@@ -3071,9 +3071,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 334-14	PSB062	334	_	_	14	livello	livello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 334-15	PSB062	334	_	_	15	inter~	inter~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 334-16	PSB062	334	_	_	16	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-334-17	PSB062	334	_	_	17	intellez~	intellez~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+334-17	PSB062	334	_	_	17	intellez~	intelleztuale	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
 334-18	PSB062	334	_	_	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-334-19	PSB062	334	_	_	19	~tuale	~tuale	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+334-19	PSB062	334	_	_	19	~tuale	_	_	_	_	_	_	linguistic	_	Continues=334-17	_	_	_	_	_	_
 334-20	PSB062	334	_	_	20	c(io)è	cioè	_	_	_	_	_	linguistic	_	Reduced=Yes	_	End=1244.712	_	_	_	_
 335-0	PSB062	335	_	_	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=1245.093	_	_	_	_
 335-1	PSB062	335	_	_	1	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

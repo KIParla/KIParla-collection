@@ -6819,7 +6819,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1539-4	PST220	1539	_	_	4	verrò	verrò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1539-5	PST220	1539	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1539-6	PST220	1539	_	_	6	mangiare	mangiare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1539-7	PST220	1539	_	_	7	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+1539-7	PST220	1539	_	_	7	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1539-8	PST220	1539	_	_	8	piz[za]	pizza	_	_	_	_	_	linguistic	_	_	_	End=3179.909	_	_	_	3-5(136)
 1540-0	PST219	1540	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=3179.703	_	_	_	0-2(136)
 1540-1	PST219	1540	_	_	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

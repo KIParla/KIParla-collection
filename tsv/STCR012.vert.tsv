@@ -632,7 +632,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 106-15	PST092	106	_	_	15	(gradualità)	gradualità	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-10(0)	_
 106-16	PST092	106	_	_	16	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 106-17	PST092	106	_	_	17	occhiali	occhiali	_	_	_	_	_	linguistic	_	_	_	End=190.882	_	_	_	_
-107-0	PST092	107	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=192.97|End=193.58	_	_	_	_
+107-0	PST092	107	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=192.97|End=193.58	_	_	0-1(0)	_
 108-0	PST092	108	_	_	0	o:h	oh	_	_	_	_	_	linguistic	_	_	_	Begin=203.77	0x1	_	_	_
 108-1	PST092	108	_	_	1	ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 108-2	PST092	108	_	_	2	drăgu::ț:	drăguț	_	_	_	_	_	linguistic	_	_	_	End=206.07	4x2,5x1	_	_	_

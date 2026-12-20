@@ -1704,8 +1704,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 339-10	PST039	339	_	_	10	alco:l,	alcol	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=610.722	3x1	_	_	_
 340-0	PST039	340	_	_	0	lo	lo	_	_	_	_	_	linguistic	_	_	_	Begin=611.061	_	_	_	_
 340-1	PST039	340	_	_	1	dici	dici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-340-2	PST039	340	_	_	2	alco~	alco~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
-340-3	PST039	340	_	_	3	~ol	~ol	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_	_
+340-2	PST039	340	_	_	2	alco~	alcool	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+340-3	PST039	340	_	_	3	~ol	_	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Continues=340-2	_	_	_	_	_	_
 340-4	PST039	340	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 340-5	PST039	340	_	_	5	[perciò]	perciò	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	0-6(103)
 340-6	PST039	340	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

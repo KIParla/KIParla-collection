@@ -2811,9 +2811,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 600-2	BOR029	600	_	_	2	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 600-3	BOR029	600	_	_	3	°(non	non	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	0-3(0)	_
 600-4	BOR029	600	_	_	4	è)°	è	_	_	_	_	_	linguistic	_	Volume=Low	_	End=1107.891	_	_	0-1(0)	_
-601-0	BOI089	601	_	_	0	sinceramen~	sinceramen~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=1108.696	_	_	_	_
+601-0	BOI089	601	_	_	0	sinceramen~	sinceramente	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes	_	Begin=1108.696	_	_	_	_
 601-1	BOI089	601	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-601-2	BOI089	601	_	_	2	~te,	~te	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes	_	End=1110.394	_	_	_	_
+601-2	BOI089	601	_	_	2	~te,	_	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Continues=601-0	_	End=1110.394	_	_	_	_
 602-0	BOI089	602	_	_	0	<n:o>.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1111.474|End=1112.046	0x1	Slow=0-2	_	_
 603-0	BOI089	603	_	_	0	[ho]	ho	_	_	_	_	_	linguistic	_	_	_	Begin=1113.409|End=1113.614	_	_	_	0-2(11)
 604-0	BOR028	604	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1113.409|End=1113.614	_	_	_	0-2(11)

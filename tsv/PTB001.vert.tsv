@@ -14779,7 +14779,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2460-0	TOI022	2460	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=4379.038	_	_	_	_
 2460-1	TOI022	2460	_	_	1	(novantasei	novantasei	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-10(0)	_
 2460-2	TOI022	2460	_	_	2	anni)	anni	_	_	_	_	_	linguistic	_	_	_	End=4380.47	_	_	0-4(0)	_
-2461-0	TOI023	2461	_	_	0	[~kay]	~kay	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=4379.788|End=4380.128	_	_	_	0-4(639)
+2461-0	TOI023	2461	_	_	0	[(o)kay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=4379.788|End=4380.128	_	_	0-1(0)	0-4(639)
 2462-0	TOI022	2462	_	_	0	[se	se	_	_	_	_	_	linguistic	_	_	_	Begin=4380.97	_	_	_	0-2(567)
 2462-1	TOI022	2462	_	_	1	hai]	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(567)
 2462-2	TOI022	2462	_	_	2	bisogno	bisogno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15334,8 +15334,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 2581-4	TOR005	2581	_	_	4	[già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(584)
 2581-5	TOR005	2581	_	_	5	gia]	gia	_	_	_	_	_	linguistic	_	_	_	End=4561.629	_	_	_	0-3(584)
 2582-0	TOI023	2582	_	_	0	[dal	dal	_	_	_	_	_	linguistic	_	_	_	Begin=4560.882	_	_	_	0-3(584)
-2582-1	TOI023	2582	_	_	1	settan~]	settan~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=4561.632	_	_	_	0-7(584)
-2583-0	TOI023	2583	_	_	0	~totto	~totto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=4561.959	_	_	_	_
+2582-1	TOI023	2582	_	_	1	settan~]	settantotto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=4561.632	_	_	_	0-7(584)
+2583-0	TOI023	2583	_	_	0	~totto	_	_	_	_	_	_	linguistic	_	Continues=2582-1	_	Begin=4561.959	_	_	_	_
 2583-1	TOI023	2583	_	_	1	[°settantasei°]	settantasei	_	_	_	_	_	linguistic	_	Volume=Low	_	End=4563.09	_	_	_	0-11(585)
 2584-0	TOR005	2584	_	_	0	[già	già	_	_	_	_	_	linguistic	_	_	_	Begin=4562.563	_	_	_	0-3(585)
 2584-1	TOR005	2584	_	_	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-4(585)

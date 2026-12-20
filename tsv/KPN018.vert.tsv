@@ -3614,7 +3614,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 479-9	PKP146	479	_	_	9	mor~	mor~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 479-10	PKP146	479	_	_	10	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 479-11	PKP146	479	_	_	11	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-479-12	PKP146	479	_	_	12	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+479-12	PKP146	479	_	_	12	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 479-13	PKP146	479	_	_	13	storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 479-14	PKP146	479	_	_	14	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 479-15	PKP146	479	_	_	15	congiunti	congiunti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

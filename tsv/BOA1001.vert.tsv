@@ -3125,8 +3125,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 440-5	BO020	440	_	_	5	<quale	quale	quale	PRON	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 440-6	BO020	440	_	_	6	sia	sia	essere	AUX	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
 440-7	BO020	440	_	_	7	la>	la	il	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
-440-8	BO020	440	_	_	8	strad~	strad~	x	X	_	_	_	linguistic	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	_	_
-440-9	BO020	440	_	_	9	~tegia	~tegia	x	X	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+440-8	BO020	440	_	_	8	strad~	strategia	_	_	_	_	_	linguistic	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	_	_
+440-9	BO020	440	_	_	9	~tegia	_	_	_	_	_	_	linguistic	_	Continues=440-8	_	_	_	_	_	_
 440-10	BO020	440	_	_	10	migliore	migliore	migliore	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 440-11	BO020	440	_	_	11	pe:r,	per	per	ADP	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1172.724	1x1	_	_	_
 441-0	BO020	441	_	_	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	ProsodicLink=Yes	_	Begin=1172.966	0x2	_	_	_

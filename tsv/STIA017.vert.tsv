@@ -3996,9 +3996,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1016-0	PST203	1016	_	_	0	[a:::h]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1739.12|End=1739.77	0x3	_	_	0-2(248)
 1017-0	PST211	1017	_	_	0	certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1739.9|End=1740.48	_	_	_	_
 1018-0	PST088	1018	_	_	0	qualche	qualche	_	_	_	_	_	linguistic	_	_	_	Begin=1740.66|End=1741.33	_	_	_	_
-1019-0	PST088	1019	_	_	0	raga~,	raga~	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes|PauseAfter=Yes	_	Begin=1741.75	_	_	_	_
+1019-0	PST088	1019	_	_	0	raga~,	ragazzi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes|PauseAfter=Yes	_	Begin=1741.75	_	_	_	_
 1019-1	PST088	1019	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-1019-2	PST088	1019	_	_	2	~zzi.	~zzi	_	_	_	_	_	linguistic	_	Intonation=Falling|Interrupted=Yes	_	End=1743.04	_	_	_	_
+1019-2	PST088	1019	_	_	2	~zzi.	_	_	_	_	_	_	linguistic	_	Intonation=Falling|Continues=1019-0	_	End=1743.04	_	_	_	_
 1020-0	PST203	1020	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1743.29	_	_	_	_
 1020-1	PST203	1020	_	_	1	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=1743.91	_	_	_	0-2(138)
 1021-0	PST211	1021	_	_	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1743.56|End=1743.9	_	_	_	0-2(138)
@@ -5385,7 +5385,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 1372-0	PST203	1372	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2340.91	_	_	_	0-2(213)
 1372-1	PST203	1372	_	_	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=2341.66	_	_	_	0-2(213)
 1373-0	PST088	1373	_	_	0	gregoriano,	gregoriano	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=2346.48|End=2347.33	_	_	_	_
-1374-0	PST088	1374	_	_	0	~mila::	~mila	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=2347.58	3x2	_	_	_
+1374-0	PST088	1374	_	_	0	(due)mila::	duemila	_	_	_	_	_	linguistic	_	_	_	Begin=2347.58	6x2	_	0-3(0)	_
 1374-1	PST088	1374	_	_	1	x	x	_	_	_	_	_	unknown	_	Syllables=1	_	End=2348.71	_	_	_	_
 1375-0	PST203	1375	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2348.73|End=2348.92	_	_	_	_
 1376-0	PST088	1376	_	_	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=2349.76	_	_	_	_

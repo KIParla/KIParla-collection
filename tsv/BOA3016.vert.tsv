@@ -1743,7 +1743,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 228-5	BO148	228	_	_	5	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 228-6	BO148	228	_	_	6	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 228-7	BO148	228	_	_	7	po':	po'	poco	ADV	_	_	_	linguistic	_	_	_	End=460.407	1x1	_	_	_
-229-0	BO148	229	_	_	0	'sta	'sta	questo	DET	_	_	_	linguistic	_	Truncated=Yes	_	Begin=460.709	_	_	_	_
+229-0	BO148	229	_	_	0	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	Begin=460.709	_	_	_	_
 229-1	BO148	229	_	_	1	cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 229-2	BO148	229	_	_	2	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 229-3	BO148	229	_	_	3	dice:	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	3x1	_	_	_

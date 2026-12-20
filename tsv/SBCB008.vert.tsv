@@ -710,8 +710,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 159-2	PSB151	159	_	_	2	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 159-3	PSB151	159	_	_	3	un:	un	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 159-4	PSB151	159	_	_	4	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-159-5	PSB151	159	_	_	5	fat~	fat~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=374.318	_	_	_	_
-160-0	PSB151	160	_	_	0	~to	~to	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=374.737	_	_	_	_
+159-5	PSB151	159	_	_	5	fat~	fatto	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=374.318	_	_	_	_
+160-0	PSB151	160	_	_	0	~to	_	_	_	_	_	_	linguistic	_	Continues=159-5	_	Begin=374.737	_	_	_	_
 160-1	PSB151	160	_	_	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 160-2	PSB151	160	_	_	2	bambino	bambino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 160-3	PSB151	160	_	_	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -1527,7 +1527,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 290-2	PST092	290	_	_	2	tantissimo]	tantissimo	_	_	_	_	_	linguistic	_	_	_	End=455.19	_	_	_	0-10(105)
 292-0	PST092	292	_	_	0	nata	nata	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=455.55	_	_	_	_
 292-1	PST092	292	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-292-2	PST092	292	_	_	2	[~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-7(106)
+292-2	PST092	292	_	_	2	[(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	0-7(106)
 292-3	PST092	292	_	_	3	che]	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(106)
 292-4	PST092	292	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 292-5	PST092	292	_	_	5	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2119,7 +2119,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 404-1	PST094	404	_	_	1	martedì	martedì	_	_	_	_	_	linguistic	_	_	_	End=618.33	_	_	_	_
 405-0	PST203	405	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=618.73	_	_	_	_
 405-1	PST203	405	_	_	1	lune:d~	luned~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	3x1	_	_	_
-405-2	PST203	405	_	_	2	~spetta°	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=621.014	_	_	_	_
+405-2	PST203	405	_	_	2	(a)spetta°	aspetta	_	_	_	_	_	linguistic	_	_	_	End=621.014	_	_	0-1(0)	_
 406-0	PST094	406	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=622.16	_	_	_	_
 406-1	PST094	406	_	_	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 406-2	PST094	406	_	_	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3100,7 +3100,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 585-2	PST086	585	_	_	2	come::	come	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
 585-3	PST086	585	_	_	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 585-4	PST086	585	_	_	4	trovato::	trovato	_	_	_	_	_	linguistic	_	_	_	End=856.7155	6x2	_	_	_
-586-0	PST092	586	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=856.7155	_	_	_	_
+586-0	PST092	586	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=856.7155	_	_	0-1(0)	_
 586-1	PST092	586	_	_	1	fammele	fammele	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 586-2	PST092	586	_	_	2	scrivere	scrivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 586-3	PST092	586	_	_	3	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3998,7 +3998,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 763-2	PST085	763	_	_	2	stare	stare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 763-3	PST085	763	_	_	3	@daniel	@daniel	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1125.555	_	_	_	_
 764-0	PST092	764	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1125.555|End=1126.391	_	_	_	_
-765-0	PST092	765	_	_	0	~spetta	~spetta	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1126.391	_	_	_	_
+765-0	PST092	765	_	_	0	(a)spetta	aspetta	_	_	_	_	_	linguistic	_	_	_	Begin=1126.391	_	_	0-1(0)	_
 765-1	PST092	765	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 765-2	PST092	765	_	_	2	ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 765-3	PST092	765	_	_	3	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4920,9 +4920,9 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 948-3	PST212	948	_	_	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(414)
 948-4	PST212	948	_	_	4	hai]	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(414)
 948-5	PST212	948	_	_	5	vis[to]?	visto	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=1413.19	_	_	_	3-5(306)
-949-0	PST092	949	_	_	0	[°ricor]dia~	ricordia~	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes|Volume=Low	_	Begin=1412.85	_	_	_	0-5(306)
+949-0	PST092	949	_	_	0	[°ricor]dia~	ricordiamoci	_	_	_	_	_	linguistic	_	Interrupted=Yes|PauseAfter=Yes|Volume=Low	_	Begin=1412.85	_	_	_	0-5(306)
 949-1	PST092	949	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-949-2	PST092	949	_	_	2	~cor[diamoci]°	~cordiamoci	_	_	_	_	_	linguistic	_	Interrupted=Yes|Volume=Low	_	_	_	_	_	4-11(415)
+949-2	PST092	949	_	_	2	~cor[diamoci]°	_	_	_	_	_	_	linguistic	_	Volume=Low|Continues=949-0	_	_	_	_	_	4-11(415)
 949-3	PST092	949	_	_	3	((ridendo))	((ridendo))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1414.671	_	_	_	_
 950-0	PST211	950	_	_	0	[no:	no	_	_	_	_	_	linguistic	_	_	_	Begin=1413.975	1x1	_	_	0-2(415)
 950-1	PST211	950	_	_	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(415)
