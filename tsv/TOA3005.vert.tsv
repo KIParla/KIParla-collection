@@ -1042,7 +1042,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 141-9	TO030	141	_	_	9	dio	dio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 141-10	TO030	141	_	_	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 141-11	TO030	141	_	_	11	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-141-12	TO030	141	_	_	12	sti	sti	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+141-12	TO030	141	_	_	12	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 141-13	TO030	141	_	_	13	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 141-14	TO030	141	_	_	14	gengive	gengive	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 141-15	TO030	141	_	_	15	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
